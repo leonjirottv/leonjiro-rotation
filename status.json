@@ -1,16 +1,42 @@
 {
- "generated": "2026-11-27 18:57:38",
- "generatedEpoch": 1795823858,
+ "generated": "2026-12-12 12:54:32",
+ "generatedEpoch": 1797098072,
  "switches": [
   {
    "switch": "S3",
-   "currentSlot": 123,
-   "nowLabel": "!ROTATING"
+   "currentSlot": 54,
+   "nowLabel": "!ROTATING",
+   "slotSec": 458
   },
   {
    "switch": "S6",
-   "currentSlot": 60,
-   "nowLabel": "!ROTATING"
+   "currentSlot": 270,
+   "nowLabel": "!ROTATING",
+   "slotSec": 484
   }
- ]
+ ],
+ "sv": [
+  {
+   "switch": "S1",
+   "currentSlot": null,
+   "slotSec": 667,
+   "idle": true,
+   "lastRaid": "2026-12-12 12:40:24"
+  },
+  {
+   "switch": "S2",
+   "currentSlot": 17,
+   "slotSec": 533,
+   "idle": false,
+   "lastRaid": "2026-12-12 12:53:33"
+  },
+  {
+   "switch": "S4",
+   "currentSlot": 12,
+   "slotSec": 518,
+   "idle": false,
+   "lastRaid": "2026-12-12 12:49:19"
+  }
+ ],
+ "visits": "423"
 }
