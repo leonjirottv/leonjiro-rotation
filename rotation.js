@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 143,
+   "known": 144,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1154,7 +1154,7 @@ window.ROTATION = {
      "slot": 85,
      "species": "Koffing",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -1175,7 +1175,26 @@ window.ROTATION = {
     },
     {
      "slot": 86,
-     "species": null
+     "species": "Krabby",
+     "level": 20,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       14,
+       31,
+       21,
+       31,
+       24,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 87,
@@ -4223,7 +4242,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Spheal",
      "level": 37,
-     "hosted": 7
+     "hosted": 10
     },
     {
      "slot": 199,
