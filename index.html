@@ -48,6 +48,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 .card.current{border-color:var(--now);box-shadow:0 0 0 2px var(--now) inset}
 .card.current::after{content:"NOW";position:absolute;left:50%;bottom:6px;transform:translateX(-50%);background:var(--now);color:#fff;font-size:.65rem;font-weight:700;padding:1px 8px;border-radius:999px}
 .card.pending{opacity:.55;border-style:dashed}
+.card.approx{opacity:.8;border-style:dashed}
 .card.pending .q{height:80px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:var(--muted);margin-top:12px}
 /* socials slide-out tab */
 .soc-toggle{position:fixed;right:0;top:40%;z-index:30;background:var(--accent);color:#fff;border:0;border-radius:12px 0 0 12px;padding:14px 9px;font:inherit;font-weight:700;font-size:.85rem;letter-spacing:.04em;cursor:pointer;writing-mode:vertical-rl;text-orientation:mixed;box-shadow:0 2px 12px rgba(0,0,0,.35);transition:right .28s ease}
@@ -277,13 +278,14 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     var shown = 0;
     s.slots.forEach(function(x){
       if(q && !(x.species && x.species.toLowerCase().indexOf(q)>-1)) return;
-      var c = mk('div','card'+(x.species?'':' pending')+((x.slot===s.currentSlot&&!x.pending)?' current':''));
+      var c = mk('div','card'+(x.species?'':' pending')+(x.approx?' approx':'')+((x.slot===s.currentSlot&&!x.pending)?' current':''));
       c.appendChild(mk('span','slot','#'+x.slot));
       if(x.species){
         if(x.level) c.appendChild(mk('span','lv','Lv. '+x.level));
         c.appendChild(sprite(x.species));
         c.appendChild(mk('div','name',x.species));
         if(x.manual){ c.appendChild(mk('div','tag','Just added · not hosted yet')); }
+        else if(x.approx){ c.appendChild(mk('div','tag','Slot # approximate · re-checking')); }
         if(x.stats){ c.appendChild(statBlock(x.stats)); }
         else if(x.statsVariants){ c.appendChild(mk('div','statnote','Several versions exist')); }
         else { c.appendChild(mk('div','statnote','Stats coming soon')); }
@@ -296,9 +298,11 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     if(!shown) grid.appendChild(mk('div','empty','No Pokemon match "'+q+'".'));
     el('count').textContent = shown+' shown';
     var pend = s.count - s.known;
-    el('note').textContent = pend>0
-      ? pend+' slot'+(pend===1?' is':'s are')+' being re-checked after the list changed and will fill in as the rotation cycles through them.'
-      : 'All slots verified.';
+    var apx = s.slots.filter(function(x){return x.approx;}).length;
+    var msg = [];
+    if(apx>0) msg.push(apx+' card'+(apx===1?'':'s')+' (marked "approximate") kept from before the list changed; the slot number may be off by a few until the rotation re-checks it.');
+    if(pend>0) msg.push(pend+' slot'+(pend===1?' is':'s are')+' not known yet and will fill in as the rotation cycles through them.');
+    el('note').textContent = msg.length ? msg.join(' ') : 'All slots verified.';
   }
 
   el('q').addEventListener('input', render);
