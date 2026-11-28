@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 144,
+   "known": 145,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1198,7 +1198,10 @@ window.ROTATION = {
     },
     {
      "slot": 87,
-     "species": null
+     "species": "Lapras",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 88,
@@ -4242,7 +4245,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Spheal",
      "level": 37,
-     "hosted": 10
+     "hosted": 12
     },
     {
      "slot": 199,
