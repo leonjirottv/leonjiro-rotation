@@ -450,7 +450,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Indeedee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -1757,7 +1757,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Snom",
      "level": 19,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 196,
