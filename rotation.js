@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 17,
+   "known": 18,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -457,12 +457,31 @@ window.ROTATION = {
      "slot": 82,
      "species": "Jangmoo",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 83,
-     "species": null
+     "species": "Karrablast",
+     "level": 25,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Shed Skin",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       18,
+       30,
+       30,
+       30,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 84,
@@ -878,7 +897,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 17,
+   "known": 18,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -1771,7 +1790,26 @@ window.ROTATION = {
     },
     {
      "slot": 197,
-     "species": null
+     "species": "Solosis",
+     "level": 16,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       9,
+       11,
+       31,
+       9,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 198,
