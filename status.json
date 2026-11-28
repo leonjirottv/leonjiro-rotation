@@ -1,16 +1,42 @@
 {
- "generated": "2026-11-27 18:57:38",
- "generatedEpoch": 1795823858,
+ "generated": "2026-12-19 15:13:38",
+ "generatedEpoch": 1797711218,
  "switches": [
   {
    "switch": "S3",
-   "currentSlot": 123,
-   "nowLabel": "!ROTATING"
+   "currentSlot": 15,
+   "nowLabel": "Arrokuda",
+   "slotSec": 481
   },
   {
    "switch": "S6",
-   "currentSlot": 60,
-   "nowLabel": "!ROTATING"
+   "currentSlot": 311,
+   "nowLabel": "Trapinch",
+   "slotSec": 497
   }
- ]
+ ],
+ "sv": [
+  {
+   "switch": "S1",
+   "currentSlot": null,
+   "slotSec": 669,
+   "idle": true,
+   "lastRaid": "2026-12-19 14:47:56"
+  },
+  {
+   "switch": "S2",
+   "currentSlot": null,
+   "slotSec": 712,
+   "idle": true,
+   "lastRaid": "2026-12-19 14:50:54"
+  },
+  {
+   "switch": "S4",
+   "currentSlot": null,
+   "slotSec": 630,
+   "idle": true,
+   "lastRaid": "2026-12-19 00:15:31"
+  }
+ ],
+ "visits": "647"
 }
