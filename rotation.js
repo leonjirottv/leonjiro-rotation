@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 177,
+   "known": 178,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -801,11 +801,13 @@ window.ROTATION = {
      "slot": 57,
      "species": "Elgyem",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 58,
-     "species": null
+     "species": "Escavalier",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 59,
@@ -3535,7 +3537,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Magnemite",
      "level": 46,
-     "hosted": 85
+     "hosted": 87
     },
     {
      "slot": 119,
