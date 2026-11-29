@@ -578,7 +578,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 159,
+   "known": 160,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3466,7 +3466,9 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": null
+     "species": "Lillipup",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 108,
