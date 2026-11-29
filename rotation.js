@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 171,
+   "known": 172,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1471,7 +1471,9 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": null
+     "species": "Noibat",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 115,
@@ -2236,7 +2238,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 41,
+   "known": 42,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3328,7 +3330,26 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": null
+     "species": "Venusaur",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 222,
