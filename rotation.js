@@ -1847,9 +1847,8 @@ window.ROTATION = {
     {
      "slot": 146,
      "species": "Sneasel",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "level": 16,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -1941,10 +1940,6 @@ window.ROTATION = {
     },
     {
      "slot": 152,
-     "species": null
-    },
-    {
-     "slot": 153,
      "species": "Stunfisk",
      "level": 59,
      "hosted": 2,
@@ -1966,6 +1961,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 153,
+     "species": null
     },
     {
      "slot": 154,
@@ -2117,15 +2116,15 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": null
-    },
-    {
-     "slot": 166,
      "species": "Venusaur",
      "level": 57,
      "hosted": 2,
      "approx": true,
      "statsVariants": 4
+    },
+    {
+     "slot": 166,
+     "species": null
     },
     {
      "slot": 167,
@@ -2333,7 +2332,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 76,
+   "known": 77,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2572,7 +2571,10 @@ window.ROTATION = {
     },
     {
      "slot": 23,
-     "species": null
+     "species": "Bounsweet",
+     "level": 16,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 24,
