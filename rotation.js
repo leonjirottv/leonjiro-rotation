@@ -1659,8 +1659,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Relicanth",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 126,
@@ -1726,15 +1725,15 @@ window.ROTATION = {
     },
     {
      "slot": 134,
-     "species": null
-    },
-    {
-     "slot": 135,
      "species": "Scrafty",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 135,
+     "species": null
     },
     {
      "slot": 136,
