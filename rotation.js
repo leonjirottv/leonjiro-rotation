@@ -946,10 +946,26 @@ window.ROTATION = {
     },
     {
      "slot": 70,
-     "species": "Gothitelle",
-     "level": 59,
-     "hosted": 2,
-     "statsVariants": 2
+     "species": "Gothita",
+     "level": 25,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Competitive",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       5,
+       5,
+       8,
+       24
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 71,
@@ -3673,7 +3689,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Milotic",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
