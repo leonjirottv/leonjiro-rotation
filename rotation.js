@@ -689,7 +689,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Dratini",
      "level": 47,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 48,
@@ -3527,7 +3527,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Luxio",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
