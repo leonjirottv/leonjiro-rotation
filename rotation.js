@@ -976,9 +976,10 @@ window.ROTATION = {
     },
     {
      "slot": 72,
-     "species": "Gourgeist",
-     "level": 56,
-     "hosted": 2
+     "species": "Gothitelle",
+     "level": 59,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 73,
@@ -3702,7 +3703,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
