@@ -1719,8 +1719,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Scrafty",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
@@ -1779,10 +1778,6 @@ window.ROTATION = {
     },
     {
      "slot": 142,
-     "species": null
-    },
-    {
-     "slot": 143,
      "species": "Skarmory",
      "level": 59,
      "hosted": 2,
@@ -1804,6 +1799,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 143,
+     "species": null
     },
     {
      "slot": 144,
@@ -2035,15 +2034,15 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": null
-    },
-    {
-     "slot": 160,
      "species": "Toxel",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 160,
+     "species": null
     },
     {
      "slot": 161,
@@ -2345,7 +2344,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 62,
+   "known": 63,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2411,7 +2410,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Aron",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -2432,7 +2431,26 @@ window.ROTATION = {
     },
     {
      "slot": 9,
-     "species": null
+     "species": "Arrokuda",
+     "level": 15,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       31,
+       5,
+       22,
+       7,
+       23
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 10,
