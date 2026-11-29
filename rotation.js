@@ -1726,8 +1726,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Scraggy",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -1802,14 +1801,14 @@ window.ROTATION = {
     },
     {
      "slot": 143,
-     "species": null
-    },
-    {
-     "slot": 144,
      "species": "Skorupi",
      "level": 28,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 144,
+     "species": null
     },
     {
      "slot": 145,
@@ -2212,10 +2211,6 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": null
-    },
-    {
-     "slot": 178,
      "species": "Wooloo",
      "level": null,
      "hosted": 2,
@@ -2237,6 +2232,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 178,
+     "species": null
     },
     {
      "slot": 179,
@@ -2433,7 +2432,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Arrokuda",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
