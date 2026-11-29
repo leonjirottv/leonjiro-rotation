@@ -713,7 +713,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Dubwool",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 170,
+   "known": 171,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3584,7 +3584,9 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": null
+     "species": "Magnemite",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 119,
