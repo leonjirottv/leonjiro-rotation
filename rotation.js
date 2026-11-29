@@ -542,7 +542,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 157,
+   "known": 158,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3454,7 +3454,9 @@ window.ROTATION = {
     },
     {
      "slot": 105,
-     "species": null
+     "species": "Larvitar",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 106,
