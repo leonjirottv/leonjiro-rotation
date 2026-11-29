@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 170,
+   "known": 171,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1461,11 +1461,13 @@ window.ROTATION = {
      "slot": 112,
      "species": "NidoranF",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 113,
-     "species": null
+     "species": "NidoranM",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 114,
@@ -2234,7 +2236,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 40,
+   "known": 41,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3320,7 +3322,9 @@ window.ROTATION = {
     },
     {
      "slot": 220,
-     "species": null
+     "species": "Venipede",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 221,
