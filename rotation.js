@@ -467,7 +467,7 @@ window.ROTATION = {
      "slot": 33,
      "species": "Clauncher",
      "level": 36,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 153,
+   "known": 154,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3413,7 +3413,9 @@ window.ROTATION = {
     },
     {
      "slot": 101,
-     "species": null
+     "species": "Kingdra",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 102,
