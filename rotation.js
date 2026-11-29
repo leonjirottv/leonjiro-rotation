@@ -917,26 +917,9 @@ window.ROTATION = {
     },
     {
      "slot": 68,
-     "species": "Gothita",
-     "level": 25,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Competitive",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       5,
-       5,
-       8,
-       24
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Goldeen",
+     "level": 37,
+     "hosted": 1
     },
     {
      "slot": 69,
@@ -3628,7 +3611,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Mienfoo",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
