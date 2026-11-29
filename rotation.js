@@ -884,7 +884,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Fomantis",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -905,9 +905,9 @@ window.ROTATION = {
     },
     {
      "slot": 66,
-     "species": "Goldeen",
-     "level": 37,
-     "hosted": 17
+     "species": "Frillish",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 67,
@@ -2294,7 +2294,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 175,
+   "known": 176,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3631,7 +3631,9 @@ window.ROTATION = {
     },
     {
      "slot": 123,
-     "species": null
+     "species": "Maractus",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 124,
