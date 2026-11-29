@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 156,
+   "known": 158,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1342,11 +1342,15 @@ window.ROTATION = {
     },
     {
      "slot": 99,
-     "species": null
+     "species": "Mantyke",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 100,
-     "species": null
+     "species": "Mareanie",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 101,
@@ -2167,7 +2171,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 28,
+   "known": 30,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3145,11 +3149,15 @@ window.ROTATION = {
     },
     {
      "slot": 208,
-     "species": null
+     "species": "Throh",
+     "level": 56,
+     "hosted": 2
     },
     {
      "slot": 209,
-     "species": null
+     "species": "Timburr",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 210,
