@@ -1698,8 +1698,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Sandshrew",
      "level": 36,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -1759,15 +1758,15 @@ window.ROTATION = {
     },
     {
      "slot": 139,
-     "species": null
-    },
-    {
-     "slot": 140,
      "species": "Silicobra",
      "level": 20,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 140,
+     "species": null
     },
     {
      "slot": 141,
@@ -2348,7 +2347,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 58,
+   "known": 59,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2373,11 +2372,13 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aggron",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 5,
-     "species": null
+     "species": "Altaria",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 6,
