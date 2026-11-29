@@ -1012,9 +1012,26 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": "Helioptile",
-     "level": 29,
-     "hosted": 2
+     "species": "Grubbin",
+     "level": 19,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       19,
+       31,
+       24,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 76,
@@ -2277,7 +2294,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 184,
+   "known": 185,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3770,7 +3787,10 @@ window.ROTATION = {
     },
     {
      "slot": 132,
-     "species": null
+     "species": "Morpeko",
+     "level": 59,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 133,
