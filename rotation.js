@@ -1314,7 +1314,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Magikarp",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -2148,7 +2148,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 27,
+   "known": 28,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3120,7 +3120,9 @@ window.ROTATION = {
     },
     {
      "slot": 207,
-     "species": null
+     "species": "Tentacool",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 208,
