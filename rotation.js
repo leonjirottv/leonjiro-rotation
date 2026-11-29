@@ -1705,7 +1705,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Sandygast",
      "level": 35,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
@@ -2346,7 +2346,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 59,
+   "known": 60,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2381,7 +2381,26 @@ window.ROTATION = {
     },
     {
      "slot": 6,
-     "species": null
+     "species": "Armaldo",
+     "level": 58,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Swift Swim",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 7,
