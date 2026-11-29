@@ -1006,8 +1006,8 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": "Hatenna",
-     "level": 38,
+     "species": "Gourgeist",
+     "level": 56,
      "hosted": 2
     },
     {
@@ -3749,7 +3749,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Morelull",
      "level": 19,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
