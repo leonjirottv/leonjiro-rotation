@@ -1733,8 +1733,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Scyther",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 137,
@@ -2041,10 +2040,6 @@ window.ROTATION = {
     },
     {
      "slot": 160,
-     "species": null
-    },
-    {
-     "slot": 161,
      "species": "Tranquill",
      "level": null,
      "hosted": 2,
@@ -2066,6 +2061,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 161,
+     "species": null
     },
     {
      "slot": 162,
@@ -2343,7 +2342,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 64,
+   "known": 65,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2459,7 +2458,9 @@ window.ROTATION = {
     },
     {
      "slot": 11,
-     "species": null
+     "species": "Axew",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 12,
