@@ -1691,7 +1691,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Sandile",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2348,7 +2348,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 57,
+   "known": 58,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2371,7 +2371,9 @@ window.ROTATION = {
     },
     {
      "slot": 4,
-     "species": null
+     "species": "Aggron",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 5,
