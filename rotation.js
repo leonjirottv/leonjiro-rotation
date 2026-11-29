@@ -608,7 +608,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Darumaka",
      "level": 29,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 43,
@@ -3480,7 +3480,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Lotad",
      "level": 20,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 110,
