@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 165,
+   "known": 166,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1410,7 +1410,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Morelull",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -1431,7 +1431,10 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": null
+     "species": "Morpeko",
+     "level": 59,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 109,
@@ -2220,7 +2223,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 36,
+   "known": 37,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3265,7 +3268,9 @@ window.ROTATION = {
     },
     {
      "slot": 216,
-     "species": null
+     "species": "Tyrogue",
+     "level": 18,
+     "hosted": 1
     },
     {
      "slot": 217,
