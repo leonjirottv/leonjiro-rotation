@@ -1995,15 +1995,14 @@ window.ROTATION = {
      "slot": 156,
      "species": "Thievul",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 157,
      "species": "Togedemaru",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 158,
@@ -2217,14 +2216,14 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": null
-    },
-    {
-     "slot": 179,
      "species": "Wooper",
      "level": 18,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 179,
+     "species": null
     },
     {
      "slot": 180,
@@ -2325,7 +2324,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 88,
+   "known": 89,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2706,11 +2705,13 @@ window.ROTATION = {
      "slot": 35,
      "species": "Corsola",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 36,
-     "species": null
+     "species": "Corsola",
+     "level": 49,
+     "hosted": 2
     },
     {
      "slot": 37,
