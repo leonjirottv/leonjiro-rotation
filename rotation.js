@@ -695,7 +695,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 49,
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 167,
+   "known": 168,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3548,7 +3548,26 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": null
+     "species": "Lycanroc",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Tough Claws",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 116,
