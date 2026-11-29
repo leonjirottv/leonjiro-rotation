@@ -820,7 +820,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Falinks",
      "level": 48,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 61,
@@ -3542,7 +3542,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Magnemite",
      "level": 46,
-     "hosted": 92
+     "hosted": 93
     },
     {
      "slot": 119,
