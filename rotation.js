@@ -666,7 +666,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Dracozolt",
      "level": 58,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 165,
+   "known": 166,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3519,7 +3519,9 @@ window.ROTATION = {
     },
     {
      "slot": 113,
-     "species": null
+     "species": "Lurantis",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 114,
