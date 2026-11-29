@@ -1659,7 +1659,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Relicanth",
      "level": 58,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 126,
@@ -2353,7 +2353,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 51,
+   "known": 52,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3539,7 +3539,9 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": null
+     "species": "Yamper",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 232,
