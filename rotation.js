@@ -1943,8 +1943,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Stunfisk",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -2197,10 +2196,6 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": null
-    },
-    {
-     "slot": 178,
      "species": "Wooloo",
      "level": null,
      "hosted": 2,
@@ -2222,6 +2217,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 178,
+     "species": null
     },
     {
      "slot": 179,
@@ -2329,7 +2328,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 84,
+   "known": 85,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2656,7 +2655,26 @@ window.ROTATION = {
     },
     {
      "slot": 32,
-     "species": null
+     "species": "Comfey",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Flower Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 33,
