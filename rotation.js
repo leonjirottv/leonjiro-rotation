@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 180,
+   "known": 181,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1866,6 +1866,29 @@ window.ROTATION = {
     },
     {
      "slot": 149,
+     "species": "Snorlax",
+     "level": null,
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Gluttony",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 150,
      "species": "Solrock",
      "level": 57,
      "hosted": 2,
@@ -1889,14 +1912,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 150,
+     "slot": 151,
      "species": "Spheal",
      "level": 39,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 151,
+     "slot": 152,
      "species": "Stonjourner",
      "level": 59,
      "hosted": 2,
@@ -1920,7 +1943,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 152,
+     "slot": 153,
      "species": "Stunfisk",
      "level": 59,
      "hosted": 2,
@@ -1944,15 +1967,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 153,
+     "slot": 154,
      "species": "Stunky",
      "level": null,
      "hosted": 2,
      "approx": true
-    },
-    {
-     "slot": 154,
-     "species": null
     },
     {
      "slot": 155,
@@ -1995,6 +2014,10 @@ window.ROTATION = {
     },
     {
      "slot": 158,
+     "species": null
+    },
+    {
+     "slot": 159,
      "species": "Togepi",
      "level": 16,
      "hosted": 2,
@@ -2002,7 +2025,7 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 159,
+     "slot": 160,
      "species": "Toxel",
      "level": null,
      "hosted": 2,
@@ -2010,7 +2033,7 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 160,
+     "slot": 161,
      "species": "Tranquill",
      "level": null,
      "hosted": 2,
@@ -2034,7 +2057,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 161,
+     "slot": 162,
      "species": "Trubbish",
      "level": 26,
      "hosted": 2,
@@ -2058,21 +2081,21 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 162,
+     "slot": 163,
      "species": "Turtonator",
      "level": 56,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 163,
+     "slot": 164,
      "species": "Tympole",
      "level": 26,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 164,
+     "slot": 165,
      "species": "Unfezant",
      "level": 57,
      "hosted": 2,
@@ -2096,16 +2119,12 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 165,
+     "slot": 166,
      "species": "Venusaur",
      "level": 57,
      "hosted": 2,
      "approx": true,
      "statsVariants": 4
-    },
-    {
-     "slot": 166,
-     "species": null
     },
     {
      "slot": 167,
@@ -2181,6 +2200,10 @@ window.ROTATION = {
     },
     {
      "slot": 177,
+     "species": null
+    },
+    {
+     "slot": 178,
      "species": "Wooloo",
      "level": null,
      "hosted": 2,
@@ -2204,22 +2227,18 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 178,
+     "slot": 179,
      "species": "Wooper",
      "level": 18,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 179,
+     "slot": 180,
      "species": "Wynaut",
      "level": null,
      "hosted": 2,
      "approx": true
-    },
-    {
-     "slot": 180,
-     "species": null
     },
     {
      "slot": 181,
@@ -2313,7 +2332,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 79,
+   "known": 80,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2572,7 +2591,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Charizard",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -2593,7 +2612,9 @@ window.ROTATION = {
     },
     {
      "slot": 27,
-     "species": null
+     "species": "Cherubi",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 28,
