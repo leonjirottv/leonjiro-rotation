@@ -1300,7 +1300,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -2142,7 +2142,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 25,
+   "known": 26,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3102,7 +3102,9 @@ window.ROTATION = {
     },
     {
      "slot": 205,
-     "species": null
+     "species": "Sylveon",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 206,
