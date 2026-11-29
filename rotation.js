@@ -1712,8 +1712,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Sawk",
      "level": 56,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -1772,15 +1771,15 @@ window.ROTATION = {
     },
     {
      "slot": 141,
-     "species": null
-    },
-    {
-     "slot": 142,
      "species": "Sirfetchd",
      "level": 59,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 142,
+     "species": null
     },
     {
      "slot": 143,
@@ -2346,7 +2345,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 60,
+   "known": 61,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2404,7 +2403,9 @@ window.ROTATION = {
     },
     {
      "slot": 7,
-     "species": null
+     "species": "Aromatisse",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 8,
