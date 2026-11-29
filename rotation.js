@@ -736,7 +736,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Dunsparce",
      "level": 59,
-     "hosted": 33,
+     "hosted": 34,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -3586,7 +3586,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Magnemite",
      "level": 26,
-     "hosted": 36
+     "hosted": 37
     },
     {
      "slot": 119,
