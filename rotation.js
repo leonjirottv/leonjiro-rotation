@@ -1739,7 +1739,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Seedot",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2465,7 +2465,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Azurill",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
