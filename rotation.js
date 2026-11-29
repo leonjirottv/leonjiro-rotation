@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 174,
+   "known": 175,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1523,7 +1523,26 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": null
+     "species": "Omastar",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 118,
@@ -3399,7 +3418,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Wailmer",
      "level": 46,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 224,
