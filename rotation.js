@@ -565,7 +565,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Cramorant",
      "level": 57,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 39,
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 158,
+   "known": 159,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3460,7 +3460,9 @@ window.ROTATION = {
     },
     {
      "slot": 106,
-     "species": null
+     "species": "Leafeon",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 107,
