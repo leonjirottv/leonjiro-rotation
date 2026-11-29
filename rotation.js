@@ -1665,15 +1665,13 @@ window.ROTATION = {
      "slot": 126,
      "species": "Remoraid",
      "level": 27,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 127,
      "species": "Rockruff",
      "level": 37,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 128,
@@ -1733,10 +1731,6 @@ window.ROTATION = {
     },
     {
      "slot": 135,
-     "species": null
-    },
-    {
-     "slot": 136,
      "species": "Scraggy",
      "level": 20,
      "hosted": 2,
@@ -1744,11 +1738,15 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 137,
+     "slot": 136,
      "species": "Scyther",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 137,
+     "species": null
     },
     {
      "slot": 138,
@@ -1996,10 +1994,6 @@ window.ROTATION = {
     },
     {
      "slot": 155,
-     "species": null
-    },
-    {
-     "slot": 156,
      "species": "Swirlix",
      "level": 27,
      "hosted": 2,
@@ -2021,6 +2015,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 156,
+     "species": null
     },
     {
      "slot": 157,
@@ -2353,7 +2351,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 52,
+   "known": 53,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3545,7 +3543,26 @@ window.ROTATION = {
     },
     {
      "slot": 232,
-     "species": null
+     "species": "Zorua",
+     "level": 36,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Illusion",
+      "abilityHidden": true,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 233,
