@@ -1363,7 +1363,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Meowstic",
      "level": 47,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2193,7 +2193,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 31,
+   "known": 32,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3189,7 +3189,10 @@ window.ROTATION = {
     },
     {
      "slot": 211,
-     "species": null
+     "species": "Togepi",
+     "level": 18,
+     "hosted": 2,
+     "statsVariants": 3
     },
     {
      "slot": 212,
