@@ -911,26 +911,9 @@ window.ROTATION = {
     },
     {
      "slot": 67,
-     "species": "Gothita",
-     "level": null,
-     "hosted": 99,
-     "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Competitive",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       5,
-       5,
-       8,
-       24
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Frillish",
+     "level": 25,
+     "hosted": 2
     },
     {
      "slot": 68,
@@ -2294,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 177,
+   "known": 178,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3639,11 +3622,30 @@ window.ROTATION = {
      "slot": 124,
      "species": "Mareanie",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 125,
-     "species": null
+     "species": "Mienfoo",
+     "level": 38,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Reckless",
+      "abilityHidden": true,
+      "ivs": [
+       17,
+       3,
+       17,
+       21,
+       31,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 126,
