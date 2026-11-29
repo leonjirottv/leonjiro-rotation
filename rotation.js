@@ -2084,11 +2084,26 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": "Venusaur",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 4
+     "species": "Umbreon",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       2,
+       31,
+       31,
+       30
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 166,
@@ -2793,7 +2808,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 46,
