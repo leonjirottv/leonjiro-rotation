@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 155,
+   "known": 156,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1319,7 +1319,26 @@ window.ROTATION = {
     },
     {
      "slot": 98,
-     "species": null
+     "species": "Magnezone",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Naive",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 99,
@@ -3122,7 +3141,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Tentacool",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 208,
