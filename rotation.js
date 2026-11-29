@@ -1705,8 +1705,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Sandygast",
      "level": 35,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 3
     },
     {
@@ -1766,14 +1765,14 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": null
-    },
-    {
-     "slot": 141,
      "species": "Sinistea",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 141,
+     "species": null
     },
     {
      "slot": 142,
@@ -2029,15 +2028,15 @@ window.ROTATION = {
     },
     {
      "slot": 158,
-     "species": null
-    },
-    {
-     "slot": 159,
      "species": "Togepi",
      "level": 16,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 159,
+     "species": null
     },
     {
      "slot": 160,
@@ -2378,7 +2377,7 @@ window.ROTATION = {
      "slot": 5,
      "species": "Altaria",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 6,
