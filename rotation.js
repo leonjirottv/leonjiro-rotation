@@ -1525,7 +1525,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Omastar",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -2295,7 +2295,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 44,
+   "known": 45,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3422,7 +3422,9 @@ window.ROTATION = {
     },
     {
      "slot": 224,
-     "species": null
+     "species": "Walrein",
+     "level": 55,
+     "hosted": 2
     },
     {
      "slot": 225,
