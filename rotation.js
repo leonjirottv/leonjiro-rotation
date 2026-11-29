@@ -2002,14 +2002,13 @@ window.ROTATION = {
      "slot": 157,
      "species": "Togedemaru",
      "level": 57,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 158,
      "species": "Togepi",
      "level": 16,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2084,10 +2083,6 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": null
-    },
-    {
-     "slot": 165,
      "species": "Unfezant",
      "level": 57,
      "hosted": 2,
@@ -2109,6 +2104,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 165,
+     "species": null
     },
     {
      "slot": 166,
@@ -2324,7 +2323,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 89,
+   "known": 91,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2715,11 +2714,32 @@ window.ROTATION = {
     },
     {
      "slot": 37,
-     "species": null
+     "species": "Cottonee",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 38,
-     "species": null
+     "species": "Cradily",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Storm Drain",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 39,
