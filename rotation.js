@@ -1760,14 +1760,13 @@ window.ROTATION = {
      "slot": 140,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 141,
      "species": "Sirfetchd",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -1867,10 +1866,6 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": null
-    },
-    {
-     "slot": 149,
      "species": "Snorlax",
      "level": null,
      "hosted": 2,
@@ -1892,6 +1887,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 149,
+     "species": null
     },
     {
      "slot": 150,
@@ -2230,14 +2229,14 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": null
-    },
-    {
-     "slot": 179,
      "species": "Wooper",
      "level": 18,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 179,
+     "species": null
     },
     {
      "slot": 180,
@@ -2338,7 +2337,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 69,
+   "known": 70,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2501,7 +2500,26 @@ window.ROTATION = {
     },
     {
      "slot": 16,
-     "species": null
+     "species": "Basculin",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Mold Breaker",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 17,
