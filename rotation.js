@@ -1753,7 +1753,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Silicobra",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2339,7 +2339,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 68,
+   "known": 69,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2496,7 +2496,9 @@ window.ROTATION = {
     },
     {
      "slot": 15,
-     "species": null
+     "species": "Barboach",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 16,
