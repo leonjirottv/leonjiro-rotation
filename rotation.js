@@ -1746,8 +1746,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Shellos",
      "level": 15,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -1830,10 +1829,6 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": null
-    },
-    {
-     "slot": 146,
      "species": "Slurpuff",
      "level": 56,
      "hosted": 2,
@@ -1855,6 +1850,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 146,
+     "species": null
     },
     {
      "slot": 147,
@@ -2063,10 +2062,6 @@ window.ROTATION = {
     },
     {
      "slot": 161,
-     "species": null
-    },
-    {
-     "slot": 162,
      "species": "Trubbish",
      "level": 26,
      "hosted": 2,
@@ -2088,6 +2083,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 162,
+     "species": null
     },
     {
      "slot": 163,
@@ -2341,7 +2340,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 66,
+   "known": 67,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2486,7 +2485,9 @@ window.ROTATION = {
     },
     {
      "slot": 13,
-     "species": null
+     "species": "Baltoy",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 14,
