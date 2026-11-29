@@ -1966,8 +1966,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Stunky",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 155,
@@ -2050,10 +2049,6 @@ window.ROTATION = {
     },
     {
      "slot": 161,
-     "species": null
-    },
-    {
-     "slot": 162,
      "species": "Trubbish",
      "level": 26,
      "hosted": 2,
@@ -2075,6 +2070,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 162,
+     "species": null
     },
     {
      "slot": 163,
@@ -2328,7 +2327,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 85,
+   "known": 86,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2657,7 +2656,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Comfey",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -2678,7 +2677,26 @@ window.ROTATION = {
     },
     {
      "slot": 33,
-     "species": null
+     "species": "Conkeldurr",
+     "level": 58,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Iron Fist",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 34,
