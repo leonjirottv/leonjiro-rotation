@@ -444,7 +444,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Chinchou",
      "level": 25,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -3369,7 +3369,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
