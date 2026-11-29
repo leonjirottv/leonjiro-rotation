@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 168,
+   "known": 169,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1447,12 +1447,15 @@ window.ROTATION = {
      "slot": 110,
      "species": "Munna",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 111,
-     "species": null
+     "species": "Nickit",
+     "level": 20,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 112,
@@ -2229,7 +2232,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 38,
+   "known": 39,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3286,7 +3289,26 @@ window.ROTATION = {
     },
     {
      "slot": 218,
-     "species": null
+     "species": "Vanillite",
+     "level": 18,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Ice Body",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       31,
+       13,
+       2,
+       31,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 219,
