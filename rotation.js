@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 181,
+   "known": 182,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -847,7 +847,26 @@ window.ROTATION = {
     },
     {
      "slot": 62,
-     "species": null
+     "species": "Feebas",
+     "level": 38,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       13,
+       22,
+       14,
+       24,
+       17,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 63,
@@ -2252,7 +2271,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 172,
+   "known": 173,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3571,7 +3590,9 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": null
+     "species": "Mamoswine",
+     "level": 56,
+     "hosted": 1
     },
     {
      "slot": 121,
