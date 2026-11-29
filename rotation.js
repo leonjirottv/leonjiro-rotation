@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 182,
+   "known": 183,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -849,7 +849,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Feebas",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -870,7 +870,9 @@ window.ROTATION = {
     },
     {
      "slot": 63,
-     "species": null
+     "species": "Flapple",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 64,
@@ -3592,7 +3594,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Mamoswine",
      "level": 56,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 121,
