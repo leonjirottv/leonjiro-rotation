@@ -2132,7 +2132,7 @@ window.ROTATION = {
      "slot": 167,
      "species": "Venusaur",
      "level": 57,
-     "hosted": 2,
+     "hosted": 3,
      "statsVariants": 4
     },
     {
@@ -2319,7 +2319,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 100,
+   "known": 101,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2828,7 +2828,9 @@ window.ROTATION = {
     },
     {
      "slot": 48,
-     "species": null
+     "species": "Drakloak",
+     "level": 48,
+     "hosted": 1
     },
     {
      "slot": 49,
