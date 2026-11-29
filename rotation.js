@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 185,
+   "known": 173,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -757,134 +757,74 @@ window.ROTATION = {
     },
     {
      "slot": 53,
-     "species": "Eevee",
-     "level": 58,
+     "species": "Dunsparce",
+     "level": 59,
      "hosted": 2,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 54,
-     "species": "Electrike",
-     "level": 18,
-     "hosted": 2
+     "species": null
     },
     {
      "slot": 55,
-     "species": "Elgyem",
-     "level": 26,
-     "hosted": 2
+     "species": null
     },
     {
      "slot": 56,
-     "species": "Escavalier",
-     "level": 58,
-     "hosted": 2
+     "species": null
     },
     {
      "slot": 57,
-     "species": "Exeggcute",
-     "level": 45,
-     "hosted": 2,
-     "statsVariants": 3
+     "species": null
     },
     {
      "slot": 58,
-     "species": "Falinks",
-     "level": 48,
-     "hosted": 2
+     "species": null
     },
     {
      "slot": 59,
-     "species": "Farfetchd",
-     "level": 39,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Steadfast",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       29,
-       20,
-       27,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 60,
-     "species": "Feebas",
-     "level": 38,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Swift Swim",
-      "abilityHidden": false,
-      "ivs": [
-       13,
-       22,
-       14,
-       24,
-       17,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 61,
-     "species": "Flapple",
-     "level": 58,
-     "hosted": 2
+     "species": null
     },
     {
      "slot": 62,
-     "species": "Fletchling",
-     "level": 29,
-     "hosted": 2
+     "species": null
     },
     {
      "slot": 63,
-     "species": "Fomantis",
-     "level": 39,
-     "hosted": 7,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Leaf Guard",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       20,
-       27,
-       31,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 64,
-     "species": "Frillish",
-     "level": 28,
-     "hosted": 2
+     "species": null
     },
     {
      "slot": 65,
-     "species": "Frillish",
-     "level": 25,
-     "hosted": 2
+     "species": null
     },
     {
      "slot": 66,
@@ -3586,7 +3526,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Magnemite",
      "level": 46,
-     "hosted": 73
+     "hosted": 75
     },
     {
      "slot": 119,
