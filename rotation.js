@@ -1712,7 +1712,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Sawk",
      "level": 56,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2345,7 +2345,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 61,
+   "known": 62,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2409,7 +2409,26 @@ window.ROTATION = {
     },
     {
      "slot": 8,
-     "species": null
+     "species": "Aron",
+     "level": 38,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       8,
+       31,
+       28
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 9,
