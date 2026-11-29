@@ -2015,15 +2015,14 @@ window.ROTATION = {
      "slot": 159,
      "species": "Toxel",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 160,
      "species": "Tranquill",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2114,14 +2113,14 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": null
-    },
-    {
-     "slot": 167,
      "species": "Vespiquen",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 167,
+     "species": null
     },
     {
      "slot": 168,
@@ -2322,7 +2321,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 91,
+   "known": 92,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2742,7 +2741,26 @@ window.ROTATION = {
     },
     {
      "slot": 39,
-     "species": null
+     "species": "Croagunk",
+     "level": 28,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Dry Skin",
+      "abilityHidden": false,
+      "ivs": [
+       9,
+       11,
+       31,
+       9,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 40,
