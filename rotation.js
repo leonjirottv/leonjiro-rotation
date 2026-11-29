@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 166,
+   "known": 167,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1433,12 +1433,15 @@ window.ROTATION = {
      "slot": 108,
      "species": "Morpeko",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 109,
-     "species": null
+     "species": "Mudbray",
+     "level": 15,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 110,
@@ -2223,7 +2226,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 37,
+   "known": 38,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3270,11 +3273,13 @@ window.ROTATION = {
      "slot": 216,
      "species": "Tyrogue",
      "level": 18,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 217,
-     "species": null
+     "species": "Umbreon",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 218,
