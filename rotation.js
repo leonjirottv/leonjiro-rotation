@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 159,
+   "known": 160,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1356,12 +1356,31 @@ window.ROTATION = {
      "slot": 101,
      "species": "Mawile",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 102,
-     "species": null
+     "species": "Meowstic",
+     "level": 47,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       9,
+       10,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 103,
@@ -3166,7 +3185,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Togedemaru",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 211,
