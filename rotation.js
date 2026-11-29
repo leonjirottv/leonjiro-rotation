@@ -2132,14 +2132,14 @@ window.ROTATION = {
      "slot": 167,
      "species": "Venusaur",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 4
     },
     {
      "slot": 168,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 169,
@@ -2319,7 +2319,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 101,
+   "known": 102,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2830,11 +2830,13 @@ window.ROTATION = {
      "slot": 48,
      "species": "Drakloak",
      "level": 48,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 49,
-     "species": null
+     "species": "Drampa",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 50,
