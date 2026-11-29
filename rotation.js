@@ -513,7 +513,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Comfey",
      "level": 55,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 155,
+   "known": 156,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3425,7 +3425,26 @@ window.ROTATION = {
     },
     {
      "slot": 103,
-     "species": null
+     "species": "Krabby",
+     "level": 18,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Hyper Cutter",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
