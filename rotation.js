@@ -1891,8 +1891,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Solrock",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -2014,15 +2013,15 @@ window.ROTATION = {
     },
     {
      "slot": 158,
-     "species": null
-    },
-    {
-     "slot": 159,
      "species": "Togepi",
      "level": 16,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 159,
+     "species": null
     },
     {
      "slot": 160,
@@ -2332,7 +2331,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 80,
+   "known": 82,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2618,11 +2617,15 @@ window.ROTATION = {
     },
     {
      "slot": 28,
-     "species": null
+     "species": "Chinchou",
+     "level": 25,
+     "hosted": 2
     },
     {
      "slot": 29,
-     "species": null
+     "species": "Clobbopus",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 30,
