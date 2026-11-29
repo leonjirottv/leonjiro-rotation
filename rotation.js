@@ -542,7 +542,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -3450,7 +3450,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Larvesta",
      "level": 49,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 105,
