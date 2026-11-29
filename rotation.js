@@ -1766,15 +1766,14 @@ window.ROTATION = {
      "slot": 141,
      "species": "Sirfetchd",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 142,
      "species": "Skarmory",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -2090,14 +2089,14 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": null
-    },
-    {
-     "slot": 164,
      "species": "Tympole",
      "level": 26,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 164,
+     "species": null
     },
     {
      "slot": 165,
@@ -2337,7 +2336,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 70,
+   "known": 72,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2523,11 +2522,15 @@ window.ROTATION = {
     },
     {
      "slot": 17,
-     "species": null
+     "species": "Beartic",
+     "level": 55,
+     "hosted": 2
     },
     {
      "slot": 18,
-     "species": null
+     "species": "Bewear",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 19,
