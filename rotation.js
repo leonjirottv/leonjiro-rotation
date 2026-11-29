@@ -2022,7 +2022,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Tranquill",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2321,7 +2321,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 92,
+   "known": 93,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2764,7 +2764,9 @@ window.ROTATION = {
     },
     {
      "slot": 40,
-     "species": null
+     "species": "Crustle",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 41,
