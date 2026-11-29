@@ -923,10 +923,26 @@ window.ROTATION = {
     },
     {
      "slot": 69,
-     "species": "Gothitelle",
-     "level": 57,
+     "species": "Gothita",
+     "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Competitive",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       5,
+       5,
+       8,
+       24
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 70,
@@ -2260,7 +2276,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 179,
+   "known": 180,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3655,7 +3671,26 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": null
+     "species": "Milotic",
+     "level": 55,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Marvel Scale",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 128,
