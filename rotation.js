@@ -1671,7 +1671,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Rockruff",
      "level": 37,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 128,
@@ -2351,7 +2351,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 53,
+   "known": 54,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3566,7 +3566,9 @@ window.ROTATION = {
     },
     {
      "slot": 233,
-     "species": null
+     "species": "Zubat",
+     "level": 27,
+     "hosted": 2
     }
    ]
   }
