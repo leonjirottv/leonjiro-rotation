@@ -1684,15 +1684,14 @@ window.ROTATION = {
      "slot": 129,
      "species": "Rufflet",
      "level": 38,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 130,
      "species": "Sandile",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -2024,14 +2023,14 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": null
-    },
-    {
-     "slot": 158,
      "species": "Togedemaru",
      "level": 57,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 158,
+     "species": null
     },
     {
      "slot": 159,
@@ -2349,7 +2348,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 56,
+   "known": 57,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2366,7 +2365,9 @@ window.ROTATION = {
     },
     {
      "slot": 3,
-     "species": null
+     "species": "Accelgor",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 4,
