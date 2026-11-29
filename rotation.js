@@ -490,7 +490,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Cleffa",
      "level": 20,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -3415,7 +3415,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Kingdra",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 102,
