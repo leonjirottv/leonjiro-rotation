@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 181,
+   "known": 183,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -2107,86 +2107,101 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": "Vespiquen",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Unfezant",
+     "level": 57,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Big Pecks",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 167,
-     "species": "Vulpix",
-     "level": 19,
+     "species": "Venusaur",
+     "level": 57,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 4
     },
     {
      "slot": 168,
-     "species": "Wailord",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Vespiquen",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 169,
-     "species": null
+     "species": "Vulpix",
+     "level": 19,
+     "hosted": 2
     },
     {
      "slot": 170,
-     "species": "Weavile",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Wailord",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 171,
      "species": "Weavile",
-     "level": 56,
+     "level": null,
      "hosted": 2,
-     "approx": true,
      "statsVariants": 2
     },
     {
      "slot": 172,
-     "species": "Whismur",
-     "level": 29,
+     "species": "Weavile",
+     "level": 56,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 2
     },
     {
      "slot": 173,
-     "species": "Wimpod",
-     "level": 15,
-     "hosted": 2,
-     "approx": true
+     "species": "Whismur",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 174,
-     "species": "Wingull",
-     "level": 25,
-     "hosted": 2,
-     "approx": true
+     "species": "Wimpod",
+     "level": 15,
+     "hosted": 2
     },
     {
      "slot": 175,
-     "species": "Wishiwashi",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Wingull",
+     "level": 25,
+     "hosted": 2
     },
     {
      "slot": 176,
-     "species": "Woobat",
-     "level": 29,
-     "hosted": 2,
-     "approx": true
+     "species": "Wishiwashi",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 177,
+     "species": "Woobat",
+     "level": 29,
+     "hosted": 2
+    },
+    {
+     "slot": 178,
      "species": "Wooloo",
      "level": null,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2206,36 +2221,28 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 178,
+     "slot": 179,
      "species": "Wooper",
      "level": 18,
-     "hosted": 2,
-     "approx": true
-    },
-    {
-     "slot": 179,
-     "species": "Wynaut",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 2
     },
     {
      "slot": 180,
-     "species": null
+     "species": "Wynaut",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 181,
      "species": "Yamask",
      "level": 29,
-     "hosted": 2,
-     "approx": true
+     "hosted": 2
     },
     {
      "slot": 182,
      "species": "Yamper",
      "level": 18,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -2259,7 +2266,6 @@ window.ROTATION = {
      "species": "Zigzagoon",
      "level": 20,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2283,7 +2289,6 @@ window.ROTATION = {
      "species": "Zorua",
      "level": 38,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2306,8 +2311,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Zubat",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 2
     }
    ]
   },
@@ -2315,7 +2319,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 99,
+   "known": 100,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2818,7 +2822,9 @@ window.ROTATION = {
     },
     {
      "slot": 47,
-     "species": null
+     "species": "Dragonite",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 48,
