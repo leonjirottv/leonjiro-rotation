@@ -782,7 +782,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Durant",
      "level": 56,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 55,
@@ -3528,7 +3528,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Magnemite",
      "level": 46,
-     "hosted": 77
+     "hosted": 79
     },
     {
      "slot": 119,
