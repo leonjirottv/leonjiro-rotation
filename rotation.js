@@ -1739,8 +1739,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Seedot",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -1807,10 +1806,6 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": null
-    },
-    {
-     "slot": 145,
      "species": "Skwovet",
      "level": 20,
      "hosted": 2,
@@ -1832,6 +1827,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 145,
+     "species": null
     },
     {
      "slot": 146,
@@ -2342,7 +2341,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 65,
+   "known": 66,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2464,7 +2463,26 @@ window.ROTATION = {
     },
     {
      "slot": 12,
-     "species": null
+     "species": "Azurill",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Thick Fat",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       19,
+       31,
+       31,
+       6,
+       15
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 13,
