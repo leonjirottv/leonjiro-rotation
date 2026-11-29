@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 175,
+   "known": 176,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1546,7 +1546,26 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": null
+     "species": "Pangoro",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Mold Breaker",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 119,
