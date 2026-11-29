@@ -1972,7 +1972,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Swirlix",
      "level": 27,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -1995,8 +1995,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Thievul",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -2079,14 +2078,14 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": null
-    },
-    {
-     "slot": 164,
      "species": "Tympole",
      "level": 26,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 164,
+     "species": null
     },
     {
      "slot": 165,
@@ -2326,7 +2325,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 87,
+   "known": 88,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2705,7 +2704,9 @@ window.ROTATION = {
     },
     {
      "slot": 35,
-     "species": null
+     "species": "Corsola",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 36,
