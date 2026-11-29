@@ -1914,8 +1914,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Spheal",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 152,
@@ -2021,15 +2020,15 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": null
-    },
-    {
-     "slot": 160,
      "species": "Toxel",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 160,
+     "species": null
     },
     {
      "slot": 161,
@@ -2331,7 +2330,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 82,
+   "known": 83,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2625,11 +2624,30 @@ window.ROTATION = {
      "slot": 29,
      "species": "Clobbopus",
      "level": 28,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 30,
-     "species": null
+     "species": "Cloyster",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Skill Link",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 31,
