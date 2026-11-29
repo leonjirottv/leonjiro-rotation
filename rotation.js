@@ -701,7 +701,7 @@ window.ROTATION = {
      "slot": 49,
      "species": "Drifloon",
      "level": 38,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 50,
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 168,
+   "known": 169,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3571,7 +3571,9 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": null
+     "species": "Magby",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 117,
