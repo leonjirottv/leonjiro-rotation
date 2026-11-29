@@ -444,7 +444,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Chinchou",
      "level": 25,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 152,
+   "known": 153,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3390,7 +3390,26 @@ window.ROTATION = {
     },
     {
      "slot": 100,
-     "species": null
+     "species": "Karrablast",
+     "level": 39,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       30,
+       22,
+       26
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 101,
