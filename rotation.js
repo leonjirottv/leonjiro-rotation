@@ -919,7 +919,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Goldeen",
      "level": 37,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 69,
@@ -2260,7 +2260,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 178,
+   "known": 179,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3632,7 +3632,26 @@ window.ROTATION = {
     },
     {
      "slot": 126,
-     "species": null
+     "species": "Mienshao",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Reckless",
+      "abilityHidden": true,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 127,
