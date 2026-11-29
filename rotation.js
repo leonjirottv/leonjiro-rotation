@@ -948,7 +948,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Gothita",
      "level": 25,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -969,26 +969,10 @@ window.ROTATION = {
     },
     {
      "slot": 71,
-     "species": "Gothorita",
-     "level": 47,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Brave",
-      "ability": "Competitive",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       9,
-       10,
-       31,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Gothitelle",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 72,
@@ -2292,7 +2276,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 180,
+   "known": 181,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3710,7 +3694,9 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": null
+     "species": "Miltank",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 129,
