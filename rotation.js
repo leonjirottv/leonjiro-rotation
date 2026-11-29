@@ -1802,8 +1802,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Skwovet",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -1912,14 +1911,14 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": null
-    },
-    {
-     "slot": 151,
      "species": "Spheal",
      "level": 39,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 151,
+     "species": null
     },
     {
      "slot": 152,
@@ -2095,10 +2094,6 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": null
-    },
-    {
-     "slot": 165,
      "species": "Unfezant",
      "level": 57,
      "hosted": 2,
@@ -2120,6 +2115,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 165,
+     "species": null
     },
     {
      "slot": 166,
@@ -2335,7 +2334,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 73,
+   "known": 74,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2556,7 +2555,9 @@ window.ROTATION = {
     },
     {
      "slot": 20,
-     "species": null
+     "species": "Blastoise",
+     "level": 55,
+     "hosted": 1
     },
     {
      "slot": 21,
