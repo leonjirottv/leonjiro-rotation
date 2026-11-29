@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 150,
+   "known": 151,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1248,7 +1248,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Linoone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -1269,7 +1269,26 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": null
+     "species": "Lopunny",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Limber",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 94,
@@ -2118,7 +2137,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 23,
+   "known": 24,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3065,7 +3084,10 @@ window.ROTATION = {
     },
     {
      "slot": 203,
-     "species": null
+     "species": "Swablu",
+     "level": 36,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 204,
