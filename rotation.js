@@ -666,7 +666,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Dracozolt",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 166,
+   "known": 167,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3525,7 +3525,26 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": null
+     "species": "Luxio",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Rivalry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       30,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 115,
