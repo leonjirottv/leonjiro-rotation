@@ -536,7 +536,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Corphish",
      "level": 26,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 37,
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 156,
+   "known": 157,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3427,7 +3427,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Krabby",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -3448,7 +3448,9 @@ window.ROTATION = {
     },
     {
      "slot": 104,
-     "species": null
+     "species": "Larvesta",
+     "level": 49,
+     "hosted": 1
     },
     {
      "slot": 105,
