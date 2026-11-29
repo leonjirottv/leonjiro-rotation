@@ -983,23 +983,23 @@ window.ROTATION = {
     },
     {
      "slot": 73,
-     "species": "Grubbin",
-     "level": 19,
-     "hosted": 2,
+     "species": "Gothorita",
+     "level": 47,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Quirky",
-      "ability": "Swarm",
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Competitive",
       "abilityHidden": false,
       "ivs": [
        31,
-       28,
-       19,
        31,
-       24,
+       9,
+       10,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": 4,
       "shiny": "square",
       "gmax": false
      }
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 182,
+   "known": 183,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3724,7 +3724,26 @@ window.ROTATION = {
     },
     {
      "slot": 130,
-     "species": null
+     "species": "Minccino",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 131,
