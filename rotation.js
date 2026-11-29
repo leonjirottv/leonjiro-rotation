@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 180,
+   "known": 181,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -824,7 +824,26 @@ window.ROTATION = {
     },
     {
      "slot": 61,
-     "species": null
+     "species": "Farfetchd",
+     "level": 39,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 62,
@@ -2233,7 +2252,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 171,
+   "known": 172,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3546,7 +3565,9 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": null
+     "species": "Magnemite",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 120,
