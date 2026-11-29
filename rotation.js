@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 176,
+   "known": 178,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1569,11 +1569,32 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": null
+     "species": "Passimian",
+     "level": 49,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Defiant",
+      "abilityHidden": true,
+      "ivs": [
+       4,
+       11,
+       31,
+       31,
+       31,
+       5
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 120,
-     "species": null
+     "species": "Petilil",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 121,
@@ -2314,7 +2335,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 45,
+   "known": 47,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3447,11 +3468,32 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": null
+     "species": "Weezing",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 226,
-     "species": null
+     "species": "Whismur",
+     "level": 28,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       27,
+       30
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 227,
