@@ -872,7 +872,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Flapple",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 64,
@@ -2273,7 +2273,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 173,
+   "known": 174,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3598,7 +3598,9 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": null
+     "species": "Mantine",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 122,
