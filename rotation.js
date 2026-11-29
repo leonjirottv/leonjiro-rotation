@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 152,
+   "known": 153,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1294,11 +1294,14 @@ window.ROTATION = {
      "slot": 94,
      "species": "Lucario",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 95,
-     "species": null
+     "species": "Lycanroc",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 96,
