@@ -614,7 +614,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Deino",
      "level": 29,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 162,
+   "known": 163,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3484,7 +3484,9 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": null
+     "species": "Lucario",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 111,
