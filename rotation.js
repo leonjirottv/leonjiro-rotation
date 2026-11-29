@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 173,
+   "known": 174,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1500,7 +1500,26 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": null
+     "species": "Oddish",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       20,
+       30,
+       26,
+       31,
+       26,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 117,
@@ -2257,7 +2276,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 43,
+   "known": 44,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3378,7 +3397,9 @@ window.ROTATION = {
     },
     {
      "slot": 223,
-     "species": null
+     "species": "Wailmer",
+     "level": 46,
+     "hosted": 1
     },
     {
      "slot": 224,
