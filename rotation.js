@@ -431,7 +431,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Charmander",
      "level": 27,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 31,
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 150,
+   "known": 151,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3344,7 +3344,26 @@ window.ROTATION = {
     },
     {
      "slot": 98,
-     "species": null
+     "species": "Kabutops",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 99,
