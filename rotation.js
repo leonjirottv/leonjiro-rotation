@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 172,
+   "known": 173,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1477,7 +1477,26 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": null
+     "species": "Obstagoon",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Defiant",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 116,
@@ -2238,7 +2257,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 42,
+   "known": 43,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3353,7 +3372,9 @@ window.ROTATION = {
     },
     {
      "slot": 222,
-     "species": null
+     "species": "Vespiquen",
+     "level": 55,
+     "hosted": 1
     },
     {
      "slot": 223,
