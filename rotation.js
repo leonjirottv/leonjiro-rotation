@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 184,
+   "known": 185,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -882,7 +882,26 @@ window.ROTATION = {
     },
     {
      "slot": 65,
-     "species": null
+     "species": "Fomantis",
+     "level": 37,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       20,
+       27,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 66,
