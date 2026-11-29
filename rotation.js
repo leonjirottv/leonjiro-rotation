@@ -1629,7 +1629,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Pikachu",
      "level": 37,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -1652,8 +1652,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Pinsir",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 4
     },
     {
@@ -1991,14 +1990,14 @@ window.ROTATION = {
     },
     {
      "slot": 154,
-     "species": null
-    },
-    {
-     "slot": 155,
      "species": "Stunky",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 155,
+     "species": null
     },
     {
      "slot": 156,
@@ -2355,7 +2354,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 50,
+   "known": 51,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3531,11 +3530,13 @@ window.ROTATION = {
      "slot": 229,
      "species": "Wynaut",
      "level": 20,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 230,
-     "species": null
+     "species": "Yamask",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 231,
