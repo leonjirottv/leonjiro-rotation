@@ -614,7 +614,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Deino",
      "level": 29,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -637,7 +637,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Dewpider",
      "level": 25,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 45,
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 163,
+   "known": 164,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3490,7 +3490,9 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": null
+     "species": "Lotad",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 112,
