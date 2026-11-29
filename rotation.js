@@ -1860,27 +1860,9 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Snorlax",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Gluttony",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Snom",
+     "level": 20,
+     "hosted": 2
     },
     {
      "slot": 149,
@@ -2331,7 +2313,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 78,
+   "known": 79,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2588,7 +2570,26 @@ window.ROTATION = {
     },
     {
      "slot": 26,
-     "species": null
+     "species": "Charizard",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 27,
