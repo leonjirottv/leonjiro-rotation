@@ -1854,9 +1854,8 @@ window.ROTATION = {
     {
      "slot": 147,
      "species": "Sneasel",
-     "level": 16,
-     "hosted": 2,
-     "approx": true,
+     "level": 20,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -1964,14 +1963,14 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": null
-    },
-    {
-     "slot": 154,
      "species": "Stunky",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 154,
+     "species": null
     },
     {
      "slot": 155,
@@ -2231,14 +2230,14 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": null
-    },
-    {
-     "slot": 180,
      "species": "Wynaut",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 180,
+     "species": null
     },
     {
      "slot": 181,
@@ -2332,7 +2331,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 77,
+   "known": 78,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2573,12 +2572,15 @@ window.ROTATION = {
      "slot": 23,
      "species": "Bounsweet",
      "level": 16,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
      "slot": 24,
-     "species": null
+     "species": "Carbink",
+     "level": 59,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 25,
