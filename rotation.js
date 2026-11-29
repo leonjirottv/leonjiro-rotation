@@ -2015,8 +2015,7 @@ window.ROTATION = {
      "slot": 159,
      "species": "Toxel",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -2107,15 +2106,15 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": null
-    },
-    {
-     "slot": 166,
      "species": "Venusaur",
      "level": 57,
      "hosted": 2,
      "approx": true,
      "statsVariants": 4
+    },
+    {
+     "slot": 166,
+     "species": null
     },
     {
      "slot": 167,
@@ -2722,7 +2721,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Cradily",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
