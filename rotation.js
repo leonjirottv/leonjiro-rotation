@@ -1773,7 +1773,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Skarmory",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -1796,8 +1796,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Skorupi",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 144,
@@ -1889,10 +1888,6 @@ window.ROTATION = {
     },
     {
      "slot": 149,
-     "species": null
-    },
-    {
-     "slot": 150,
      "species": "Solrock",
      "level": 57,
      "hosted": 2,
@@ -1914,6 +1909,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 150,
+     "species": null
     },
     {
      "slot": 151,
@@ -2336,7 +2335,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 72,
+   "known": 73,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2530,11 +2529,30 @@ window.ROTATION = {
      "slot": 18,
      "species": "Bewear",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 19,
-     "species": null
+     "species": "Binacle",
+     "level": 15,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       28,
+       8,
+       31,
+       21,
+       16
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 20,
