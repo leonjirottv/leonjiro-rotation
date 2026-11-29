@@ -807,7 +807,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Escavalier",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 59,
@@ -3537,7 +3537,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Magnemite",
      "level": 46,
-     "hosted": 87
+     "hosted": 88
     },
     {
      "slot": 119,
