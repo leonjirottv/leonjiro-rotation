@@ -1920,7 +1920,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Stonjourner",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2329,7 +2329,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 83,
+   "known": 84,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2650,7 +2650,9 @@ window.ROTATION = {
     },
     {
      "slot": 31,
-     "species": null
+     "species": "Combee",
+     "level": 20,
+     "hosted": 2
     },
     {
      "slot": 32,
