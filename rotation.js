@@ -1920,8 +1920,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Stonjourner",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2028,10 +2027,6 @@ window.ROTATION = {
     },
     {
      "slot": 160,
-     "species": null
-    },
-    {
-     "slot": 161,
      "species": "Tranquill",
      "level": null,
      "hosted": 2,
@@ -2053,6 +2048,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 161,
+     "species": null
     },
     {
      "slot": 162,
@@ -2630,7 +2629,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Cloyster",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
