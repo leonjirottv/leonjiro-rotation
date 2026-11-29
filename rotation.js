@@ -1972,8 +1972,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Swirlix",
      "level": 27,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -2073,14 +2072,14 @@ window.ROTATION = {
     },
     {
      "slot": 162,
-     "species": null
-    },
-    {
-     "slot": 163,
      "species": "Turtonator",
      "level": 56,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 163,
+     "species": null
     },
     {
      "slot": 164,
@@ -2327,7 +2326,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 86,
+   "known": 87,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2700,7 +2699,9 @@ window.ROTATION = {
     },
     {
      "slot": 34,
-     "species": null
+     "species": "Corphish",
+     "level": 25,
+     "hosted": 2
     },
     {
      "slot": 35,
