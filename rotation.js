@@ -1760,8 +1760,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 141,
@@ -1860,15 +1859,15 @@ window.ROTATION = {
     },
     {
      "slot": 147,
-     "species": null
-    },
-    {
-     "slot": 148,
      "species": "Sneasel",
      "level": 16,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 148,
+     "species": null
     },
     {
      "slot": 149,
@@ -2085,14 +2084,14 @@ window.ROTATION = {
     },
     {
      "slot": 162,
-     "species": null
-    },
-    {
-     "slot": 163,
      "species": "Turtonator",
      "level": 56,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 163,
+     "species": null
     },
     {
      "slot": 164,
@@ -2498,7 +2497,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Barboach",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 16,
