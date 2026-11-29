@@ -2068,38 +2068,19 @@ window.ROTATION = {
      "slot": 162,
      "species": "Turtonator",
      "level": 56,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 163,
      "species": "Tympole",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 164,
-     "species": "Unfezant",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Big Pecks",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Tyrantrum",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 165,
@@ -2125,14 +2106,14 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": null
-    },
-    {
-     "slot": 169,
      "species": "Wailord",
      "level": 57,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 169,
+     "species": null
     },
     {
      "slot": 170,
@@ -2319,7 +2300,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 94,
+   "known": 98,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2791,19 +2772,28 @@ window.ROTATION = {
     },
     {
      "slot": 42,
-     "species": null
+     "species": "Cutiefly",
+     "level": 25,
+     "hosted": 2
     },
     {
      "slot": 43,
-     "species": null
+     "species": "Dedenne",
+     "level": 58,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 44,
-     "species": null
+     "species": "Dewpider",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 45,
-     "species": null
+     "species": "Dhelmise",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 46,
