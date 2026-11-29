@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 163,
+   "known": 164,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1402,7 +1402,9 @@ window.ROTATION = {
     },
     {
      "slot": 106,
-     "species": null
+     "species": "Mimikyu",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 107,
@@ -2199,7 +2201,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 34,
+   "known": 35,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3215,7 +3217,26 @@ window.ROTATION = {
     },
     {
      "slot": 214,
-     "species": null
+     "species": "Trubbish",
+     "level": 28,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Aftermath",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       17,
+       27,
+       24,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 215,
