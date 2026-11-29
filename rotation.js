@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 164,
+   "known": 165,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1408,7 +1408,26 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": null
+     "species": "Morelull",
+     "level": 37,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Illuminate",
+      "abilityHidden": false,
+      "ivs": [
+       15,
+       1,
+       31,
+       31,
+       8,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 108,
@@ -2201,7 +2220,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 35,
+   "known": 36,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3240,7 +3259,9 @@ window.ROTATION = {
     },
     {
      "slot": 215,
-     "species": null
+     "species": "Tympole",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 216,
