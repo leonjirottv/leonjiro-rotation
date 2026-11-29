@@ -490,7 +490,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Cleffa",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -513,7 +513,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Comfey",
      "level": 55,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 154,
+   "known": 155,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3419,7 +3419,9 @@ window.ROTATION = {
     },
     {
      "slot": 102,
-     "species": null
+     "species": "Klefki",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 103,
