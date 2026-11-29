@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 158,
+   "known": 159,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1350,11 +1350,14 @@ window.ROTATION = {
      "slot": 100,
      "species": "Mareanie",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 101,
-     "species": null
+     "species": "Mawile",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 102,
@@ -2171,7 +2174,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 30,
+   "known": 31,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3157,11 +3160,13 @@ window.ROTATION = {
      "slot": 209,
      "species": "Timburr",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 210,
-     "species": null
+     "species": "Togedemaru",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 211,
