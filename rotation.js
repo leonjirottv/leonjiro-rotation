@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 149,
+   "known": 150,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1246,7 +1246,26 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": null
+     "species": "Linoone",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Gluttony",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       20,
+       27,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 93,
@@ -3041,7 +3060,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Stufful",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
