@@ -578,7 +578,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -601,7 +601,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Darmanitan",
      "level": 56,
-     "hosted": 2,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 160,
+   "known": 161,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3472,7 +3472,9 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": null
+     "species": "Litwick",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 109,
