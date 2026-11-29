@@ -1684,8 +1684,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Rufflet",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -1753,15 +1752,15 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": null
-    },
-    {
-     "slot": 139,
      "species": "Shellos",
      "level": 15,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 139,
+     "species": null
     },
     {
      "slot": 140,
@@ -2211,14 +2210,14 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": null
-    },
-    {
-     "slot": 177,
      "species": "Woobat",
      "level": 29,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 177,
+     "species": null
     },
     {
      "slot": 178,
@@ -2350,7 +2349,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 55,
+   "known": 56,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -2361,7 +2360,9 @@ window.ROTATION = {
     },
     {
      "slot": 2,
-     "species": null
+     "species": "Absol",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 3,
