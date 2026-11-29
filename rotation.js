@@ -1677,8 +1677,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Roggenrola",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -1746,15 +1745,15 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": null
-    },
-    {
-     "slot": 138,
      "species": "Seedot",
      "level": 20,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 138,
+     "species": null
     },
     {
      "slot": 139,
@@ -2018,15 +2017,15 @@ window.ROTATION = {
     },
     {
      "slot": 156,
-     "species": null
-    },
-    {
-     "slot": 157,
      "species": "Thievul",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 157,
+     "species": null
     },
     {
      "slot": 158,
@@ -2351,12 +2350,14 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 54,
+   "known": 55,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
      "slot": 1,
-     "species": null
+     "species": "Abra",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 2,
