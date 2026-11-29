@@ -424,7 +424,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Chansey",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 149,
+   "known": 150,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3338,7 +3338,9 @@ window.ROTATION = {
     },
     {
      "slot": 97,
-     "species": null
+     "species": "Kabuto",
+     "level": 16,
+     "hosted": 1
     },
     {
      "slot": 98,
