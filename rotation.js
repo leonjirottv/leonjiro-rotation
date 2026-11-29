@@ -971,7 +971,7 @@ window.ROTATION = {
      "slot": 71,
      "species": "Gothitelle",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -2276,7 +2276,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 181,
+   "known": 182,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3700,7 +3700,26 @@ window.ROTATION = {
     },
     {
      "slot": 129,
-     "species": null
+     "species": "Mimikyu",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Disguise",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 130,
