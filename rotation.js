@@ -1600,7 +1600,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Pichu",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 122,
@@ -2337,7 +2337,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 48,
+   "known": 49,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3505,7 +3505,9 @@ window.ROTATION = {
     },
     {
      "slot": 228,
-     "species": null
+     "species": "Wingull",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 229,
