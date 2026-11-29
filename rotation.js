@@ -601,14 +601,14 @@ window.ROTATION = {
      "slot": 41,
      "species": "Darmanitan",
      "level": 56,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 42,
      "species": "Darumaka",
      "level": 29,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 43,
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 161,
+   "known": 162,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3474,11 +3474,13 @@ window.ROTATION = {
      "slot": 108,
      "species": "Litwick",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 109,
-     "species": null
+     "species": "Lotad",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 110,
