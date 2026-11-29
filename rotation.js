@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 185,
-   "known": 179,
+   "known": 180,
    "listChanged": "2026-11-28 15:54:06",
    "slots": [
     {
@@ -1604,7 +1604,26 @@ window.ROTATION = {
     },
     {
      "slot": 122,
-     "species": null
+     "species": "Pidove",
+     "level": 20,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Super Luck",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 123,
@@ -3507,7 +3526,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Wingull",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 229,
