@@ -2001,7 +2001,7 @@ window.ROTATION = {
      "slot": 161,
      "species": "Togepi",
      "level": 16,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4471,26 +4471,10 @@ window.ROTATION = {
     },
     {
      "slot": 214,
-     "species": "Trubbish",
-     "level": 28,
+     "species": "Toxel",
+     "level": 20,
      "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Modest",
-      "ability": "Aftermath",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       17,
-       27,
-       24,
-       31,
-       31
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 215,
