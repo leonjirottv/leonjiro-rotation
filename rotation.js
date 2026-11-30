@@ -306,14 +306,13 @@ window.ROTATION = {
      "slot": 18,
      "species": "Beldum",
      "level": 27,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 19,
      "species": "Bewear",
      "level": 38,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 20,
@@ -428,15 +427,15 @@ window.ROTATION = {
     },
     {
      "slot": 28,
-     "species": null
-    },
-    {
-     "slot": 29,
      "species": "Carbink",
      "level": 55,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 29,
+     "species": null
     },
     {
      "slot": 30,
@@ -941,14 +940,14 @@ window.ROTATION = {
     },
     {
      "slot": 67,
-     "species": null
-    },
-    {
-     "slot": 68,
      "species": "Fletchling",
      "level": 29,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 68,
+     "species": null
     },
     {
      "slot": 69,
@@ -1184,15 +1183,15 @@ window.ROTATION = {
     },
     {
      "slot": 87,
-     "species": null
-    },
-    {
-     "slot": 88,
      "species": "Indeedee",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 88,
+     "species": null
     },
     {
      "slot": 89,
@@ -1446,14 +1445,14 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": null
-    },
-    {
-     "slot": 108,
      "species": "Mareanie",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 108,
+     "species": null
     },
     {
      "slot": 109,
@@ -2920,7 +2919,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Crustle",
      "level": 57,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 41,
