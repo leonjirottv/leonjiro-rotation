@@ -1395,10 +1395,26 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": "Mudbray",
-     "level": 15,
-     "hosted": 2,
-     "statsVariants": 2
+     "species": "Morelull",
+     "level": 37,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Illuminate",
+      "abilityHidden": false,
+      "ivs": [
+       15,
+       1,
+       31,
+       31,
+       8,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 110,
@@ -2276,7 +2292,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 214,
+   "known": 215,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4062,7 +4078,9 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": null
+     "species": "Riolu",
+     "level": 20,
+     "hosted": 2
     },
     {
      "slot": 165,
