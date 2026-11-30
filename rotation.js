@@ -1683,9 +1683,9 @@ window.ROTATION = {
     },
     {
      "slot": 133,
-     "species": "Sawk",
-     "level": 56,
-     "hosted": 4,
+     "species": "Sandshrew",
+     "level": 36,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4253,23 +4253,23 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": "Silicobra",
-     "level": 20,
+     "species": "Shuckle",
+     "level": null,
      "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Lax",
-      "ability": "Sand Spit",
-      "abilityHidden": false,
+      "nature": "Jolly",
+      "ability": "Contrary",
+      "abilityHidden": true,
       "ivs": [
-       16,
        31,
-       29,
        31,
-       19,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
