@@ -1204,13 +1204,13 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": "Linoone",
+     "species": "Liepard",
      "level": null,
-     "hosted": 2,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
-      "ability": "Gluttony",
+      "ability": "Unburden",
       "abilityHidden": false,
       "ivs": [
        29,
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 198,
+   "known": 199,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3898,7 +3898,9 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": null
+     "species": "Pidove",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 149,
