@@ -1658,13 +1658,13 @@ window.ROTATION = {
      "slot": 129,
      "species": "Rockruff",
      "level": 37,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 130,
-     "species": "Sandile",
-     "level": null,
-     "hosted": 4,
+     "species": "Roggenrola",
+     "level": 18,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -4234,9 +4234,9 @@ window.ROTATION = {
     },
     {
      "slot": 184,
-     "species": "Shinx",
-     "level": 36,
-     "hosted": 2
+     "species": "Shellder",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 185,
