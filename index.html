@@ -89,19 +89,29 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 .empty{color:var(--muted);padding:24px;text-align:center}
 .shiny{display:inline-block;margin-left:4px;color:#fbbf24}
 @media (max-width:420px){.grid{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}}
+/* S5 Herba Mystica section */
+.herba{display:inline-block;margin-top:6px;background:#15803d;color:#fff;font-weight:800;font-size:.85rem;padding:2px 10px;border-radius:999px}
+.herba.top{background:#b45309}
+.flav{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;margin:6px 4px 0}
+.flav span{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:0 7px;font-size:.7rem;color:var(--muted)}
+.tera{margin-top:4px;font-size:.78rem;color:var(--text)}
+.sbadge{position:absolute;right:8px;top:4px;color:#fbbf24;font-size:.85rem}
+.card.s5{min-height:300px}
+.herbaintro b{font-size:1.1rem}
+.herbaintro .sub{color:var(--muted);font-size:.9rem;margin-top:2px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <h1>Leonjiro's Free Shiny Raid Rotation</h1>
-    <p>Every Pokemon the S3 (Sword) and S6 (Shield) hosts cycle through, in order. Live status updated <span id="gen">…</span>.</p>
+    <p>Every Pokemon the S3 (Sword) and S6 (Shield) hosts cycle through, in order, plus S5's max Herba Mystica raids. Live status updated <span id="gen">…</span>.</p>
   </header>
   <p class="stale" id="stale" style="display:none"><b>Live status is out of date.</b> The hosts may be offline or restarting. The list below is still correct.</p>
 
   <div class="tabs" role="tablist" id="tabs"></div>
   <div id="now"></div>
-  <p class="disclaimer"><b>Heads up:</b> nature, IVs, ability and gender are matched by Pokemon from my saved copies and may not be exact for every slot yet. Exact stats are being verified. If it matters, check the in-game raid screen.</p>
+  <p class="disclaimer" id="disc"><b>Heads up:</b> nature, IVs, ability and gender are matched by Pokemon from my saved copies and may not be exact for every slot yet. Exact stats are being verified. If it matters, check the in-game raid screen.</p>
   <div class="tools">
     <input id="q" type="search" placeholder="Search a Pokemon…" aria-label="Search a Pokemon">
     <span class="count" id="count"></span>
@@ -126,6 +136,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
   <p class="soc-visits" id="socVisits" hidden><span id="socVisitsN"></span> visits so far</p>
 </aside>
 
+<script>/*S5DATA*/window.S5_HERBA=[{"n":1,"species":"Farigiraf","herba":8,"flavors":[["Bitter",3],["Sour",2],["Sweet",2],["Salty",1]],"tera":"Dark","ability":"Sap Sipper","nature":"Naughty","ivs":[19,31,31,31,31,31],"gender":"Male","shiny":true},{"n":2,"species":"Vaporeon","herba":7,"flavors":[["Salty",3],["Sour",2],["Sweet",1],["Spicy",1]],"tera":"Grass","ability":"Hydration","nature":"Quirky","ivs":[21,31,31,31,31,31],"gender":"Male","shiny":true},{"n":3,"species":"Vaporeon","herba":7,"flavors":[["Salty",2],["Sour",2],["Bitter",2],["Sweet",1]],"tera":"Steel","ability":"Hydration","nature":"Quiet","ivs":[31,31,31,31,31,26],"gender":"Male","shiny":true},{"n":4,"species":"Dondozo","herba":7,"flavors":[["Bitter",2],["Spicy",2],["Salty",1],["Sour",1],["Sweet",1]],"tera":"Rock","ability":"Water Veil","nature":"Sassy","ivs":[23,31,31,31,31,31],"gender":"Female","shiny":true},{"n":5,"species":"Dondozo","herba":7,"flavors":[["Spicy",2],["Sour",2],["Salty",1],["Sweet",1],["Bitter",1]],"tera":"Steel","ability":"Water Veil","nature":"Naughty","ivs":[16,31,31,31,31,31],"gender":"Female","shiny":true},{"n":6,"species":"Farigiraf","herba":7,"flavors":[["Salty",2],["Bitter",2],["Spicy",2],["Sour",1]],"tera":"Rock","ability":"Sap Sipper","nature":"Rash","ivs":[31,31,10,31,31,31],"gender":"Female","shiny":true},{"n":7,"species":"Blissey","herba":7,"flavors":[["Spicy",2],["Salty",2],["Bitter",1],["Sour",1],["Sweet",1]],"tera":"Poison","ability":"Healer","nature":"Docile","ivs":[20,31,31,31,31,31],"gender":"Female","shiny":true},{"n":8,"species":"Cetitan","herba":7,"flavors":[["Spicy",3],["Bitter",2],["Sweet",2]],"tera":"Grass","ability":"Sheer Force","nature":"Jolly","ivs":[1,31,31,31,31,31],"gender":"Female","shiny":true},{"n":9,"species":"Dondozo","herba":7,"flavors":[["Salty",3],["Spicy",2],["Sweet",1],["Sour",1]],"tera":"Rock","ability":"Water Veil","nature":"Lax","ivs":[31,31,31,20,31,31],"gender":"Female","shiny":true},{"n":10,"species":"Blissey","herba":7,"flavors":[["Spicy",4],["Bitter",1],["Sour",1],["Sweet",1]],"tera":"Water","ability":"Healer","nature":"Lax","ivs":[31,31,31,18,31,31],"gender":"Female","shiny":true},{"n":11,"species":"Farigiraf","herba":10,"flavors":[["Sweet",4],["Bitter",3],["Spicy",2],["Salty",1]],"tera":"Electric","ability":"Sap Sipper","nature":"Mild","ivs":[31,31,31,9,31,31],"gender":"Female","shiny":false},{"n":12,"species":"Amoonguss","herba":10,"flavors":[["Sweet",4],["Salty",3],["Sour",2],["Spicy",1]],"tera":"Dark","ability":"Regenerator","nature":"Bashful","ivs":[31,8,31,31,31,31],"gender":"Male","shiny":false},{"n":13,"species":"Amoonguss","herba":10,"flavors":[["Spicy",5],["Salty",3],["Bitter",1],["Sour",1]],"tera":"Ice","ability":"Regenerator","nature":"Mild","ivs":[24,31,31,31,31,31],"gender":"Female","shiny":false},{"n":14,"species":"Farigiraf","herba":10,"flavors":[["Salty",4],["Sour",2],["Bitter",2],["Sweet",1],["Spicy",1]],"tera":"Poison","ability":"Sap Sipper","nature":"Serious","ivs":[31,31,24,31,31,31],"gender":"Female","shiny":false},{"n":15,"species":"Cetitan","herba":10,"flavors":[["Spicy",3],["Bitter",2],["Salty",2],["Sweet",2],["Sour",1]],"tera":"Fighting","ability":"Sheer Force","nature":"Mild","ivs":[31,31,7,31,31,31],"gender":"Male","shiny":false},{"n":16,"species":"Vaporeon","herba":10,"flavors":[["Salty",2],["Bitter",2],["Spicy",2],["Sour",2],["Sweet",2]],"tera":"Dark","ability":"Hydration","nature":"Timid","ivs":[31,31,31,31,31,19],"gender":"Male","shiny":false}];/*/S5DATA*/</script>
 <script src="rotation.js"></script>
 <script>
 (function(){
@@ -154,6 +165,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 <script>
 (function(){
   var D = window.ROTATION;
+  var S5 = window.S5_HERBA || [];
   if(!D){ document.getElementById('grid').innerHTML='<div class="empty">Rotation data not found.</div>'; return; }
   var active = 0;
   var el = function(id){ return document.getElementById(id); };
@@ -201,13 +213,14 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
   setInterval(function(){ if(statusAge!==null){ statusAge += 0.5; showAge(); } }, 30000);
   setInterval(function(){ loadStatus(0); }, 60000);
 
-  function sprite(name){
+  function sprite(name, shiny){
     var img = new Image();
     img.alt = name; img.loading = 'lazy';
     var id = sid(name);
+    var sh = shiny !== false;
     var tries = [
-      'https://play.pokemonshowdown.com/sprites/ani-shiny/'+id+'.gif',
-      'https://play.pokemonshowdown.com/sprites/gen5-shiny/'+id+'.png'
+      'https://play.pokemonshowdown.com/sprites/'+(sh?'ani-shiny':'ani')+'/'+id+'.gif',
+      'https://play.pokemonshowdown.com/sprites/'+(sh?'gen5-shiny':'gen5')+'/'+id+'.png'
     ];
     var i = 0;
     img.onerror = function(){ i++; if(i<tries.length){ img.src = tries[i]; } else { img.style.visibility='hidden'; } };
@@ -241,6 +254,47 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
       b.onclick = function(){ active=i; render(); };
       t.appendChild(b);
     });
+    if(S5.length){
+      var i5 = D.switches.length;
+      var b5 = mk('button','tab','S5 · Herba Mystica');
+      b5.setAttribute('role','tab'); b5.setAttribute('aria-selected', active===i5);
+      b5.appendChild(mk('small',null,S5.length+' raids'));
+      b5.onclick = function(){ active=i5; render(); };
+      t.appendChild(b5);
+    }
+  }
+
+  function renderS5(){
+    var box = el('now'); box.innerHTML='';
+    var nS = S5.filter(function(x){return x.shiny;}).length;
+    var mx = Math.max.apply(null, S5.map(function(x){return x.herba;}));
+    var d = mk('div','now herbaintro');
+    d.appendChild(mk('b',null,'S5: max Herba Mystica raids (6★ Black Crystal)'));
+    d.appendChild(mk('div','sub','The raids on S5 are picked for the biggest Herba Mystica rewards. '+nS+' shiny and '+(S5.length-nS)+' non-shiny. Herba Mystica is what you get from Black Crystal raids, and the flavor mix is shown on each card.'));
+    d.appendChild(mk('div','sub','Biggest drop in the list: '+mx+' Herba Mystica. Order below is the hosting order.'));
+    box.appendChild(d);
+    var dis = el('disc'); dis.style.display='none';
+    var q = el('q').value.trim().toLowerCase();
+    var grid = el('grid'); grid.innerHTML='';
+    var shown = 0;
+    S5.forEach(function(x){
+      if(q && x.species.toLowerCase().indexOf(q)===-1) return;
+      var c = mk('div','card s5');
+      c.appendChild(mk('span','slot','#'+x.n));
+      if(x.shiny) c.appendChild(mk('span','sbadge','★'));
+      c.appendChild(sprite(x.species, x.shiny));
+      c.appendChild(mk('div','name',x.species));
+      c.appendChild(mk('div','herba'+(x.herba>=mx?' top':''),'🌿 '+x.herba+' Herba Mystica'));
+      var fl = mk('div','flav');
+      x.flavors.forEach(function(f){ fl.appendChild(mk('span',null,f[0]+(f[1]>1?' ×'+f[1]:''))); });
+      c.appendChild(fl);
+      c.appendChild(mk('div','tera',(x.shiny?'Shiny · ':'')+x.tera+' Tera'));
+      c.appendChild(statBlock({nature:x.nature, gender:x.gender, ability:x.ability, ivs:x.ivs, stars:6}));
+      grid.appendChild(c); shown++;
+    });
+    if(!shown) grid.appendChild(mk('div','empty','No Pokemon match "'+q+'".'));
+    el('count').textContent = shown+' shown';
+    el('note').textContent = 'Herba Mystica counts are calculated from each raid\'s seed and have not been confirmed on stream yet. Check the reward screen to be sure.';
   }
 
   function nowBox(s){
@@ -271,6 +325,8 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 
   function render(){
     drawTabs();
+    if(active >= D.switches.length){ renderS5(); return; }
+    el('disc').style.display = '';
     var s = D.switches[active];
     nowBox(s);
     var q = el('q').value.trim().toLowerCase();
