@@ -1279,10 +1279,9 @@ window.ROTATION = {
     },
     {
      "slot": 96,
-     "species": "Machamp",
-     "level": 58,
-     "hosted": 2,
-     "statsVariants": 2
+     "species": "Lucario",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 97,
@@ -2293,7 +2292,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 202,
+   "known": 203,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3972,7 +3971,26 @@ window.ROTATION = {
     },
     {
      "slot": 152,
-     "species": null
+     "species": "Poliwag",
+     "level": 27,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       29,
+       31,
+       20,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 153,
