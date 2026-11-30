@@ -1256,10 +1256,26 @@ window.ROTATION = {
     },
     {
      "slot": 95,
-     "species": "Lycanroc",
-     "level": null,
+     "species": "Lopunny",
+     "level": 58,
      "hosted": 2,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Limber",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 96,
@@ -3935,7 +3951,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Politoed",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
