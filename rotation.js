@@ -1089,10 +1089,10 @@ window.ROTATION = {
     },
     {
      "slot": 82,
-     "species": "Jangmoo",
-     "level": 18,
-     "hosted": 2,
-     "statsVariants": 2
+     "species": "Indeedee",
+     "level": 59,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 83,
@@ -2292,7 +2292,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 190,
+   "known": 191,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3844,7 +3844,9 @@ window.ROTATION = {
     },
     {
      "slot": 139,
-     "species": null
+     "species": "Nidoqueen",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 140,
