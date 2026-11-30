@@ -2221,26 +2221,9 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": "Zigzagoon",
-     "level": 20,
-     "hosted": 4,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Gluttony",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       29,
-       20,
-       27,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Wynaut",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 184,
@@ -2366,7 +2349,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Arrokuda",
      "level": 15,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
