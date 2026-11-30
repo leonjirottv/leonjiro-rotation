@@ -11,7 +11,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Absol",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -2384,7 +2384,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Azurill",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
