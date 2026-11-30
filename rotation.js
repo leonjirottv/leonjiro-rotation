@@ -3843,7 +3843,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Octillery",
      "level": 47,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 142,
