@@ -1377,8 +1377,8 @@ window.ROTATION = {
     },
     {
      "slot": 106,
-     "species": "Mimikyu",
-     "level": 59,
+     "species": "Milcery",
+     "level": 18,
      "hosted": 2
     },
     {
@@ -2294,7 +2294,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 212,
+   "known": 213,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4051,7 +4051,26 @@ window.ROTATION = {
     },
     {
      "slot": 162,
-     "species": null
+     "species": "Reuniclus",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 163,
