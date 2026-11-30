@@ -1637,9 +1637,10 @@ window.ROTATION = {
     },
     {
      "slot": 126,
-     "species": "Remoraid",
-     "level": 27,
-     "hosted": 4
+     "species": "Pinsir",
+     "level": 59,
+     "hosted": 1,
+     "statsVariants": 4
     },
     {
      "slot": 127,
@@ -4194,9 +4195,26 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": "Seaking",
-     "level": 57,
-     "hosted": 2
+     "species": "Scizor",
+     "level": 56,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 181,
