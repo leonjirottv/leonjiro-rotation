@@ -339,7 +339,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Braviary",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -2963,8 +2963,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 46,
@@ -3103,14 +3102,14 @@ window.ROTATION = {
     },
     {
      "slot": 58,
-     "species": null
-    },
-    {
-     "slot": 59,
      "species": "Dwebble",
      "level": 28,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 59,
+     "species": null
     },
     {
      "slot": 60,
@@ -3449,15 +3448,15 @@ window.ROTATION = {
     },
     {
      "slot": 86,
-     "species": null
-    },
-    {
-     "slot": 87,
      "species": "Growlithe",
      "level": 15,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 87,
+     "species": null
     },
     {
      "slot": 88,
@@ -3764,10 +3763,6 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": null
-    },
-    {
-     "slot": 115,
      "species": "Lunatone",
      "level": 57,
      "hosted": 2,
@@ -3789,6 +3784,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 115,
+     "species": null
     },
     {
      "slot": 116,
@@ -4127,14 +4126,14 @@ window.ROTATION = {
     },
     {
      "slot": 142,
-     "species": null
-    },
-    {
-     "slot": 143,
      "species": "Nidoqueen",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 143,
+     "species": null
     },
     {
      "slot": 144,
