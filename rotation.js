@@ -46,7 +46,7 @@ window.ROTATION = {
      "slot": 4,
      "species": "Alcremie",
      "level": 56,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -2425,7 +2425,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Basculin",
      "level": 59,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
