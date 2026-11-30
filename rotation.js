@@ -178,8 +178,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Axew",
      "level": 29,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -325,15 +324,15 @@ window.ROTATION = {
     },
     {
      "slot": 20,
-     "species": null
-    },
-    {
-     "slot": 21,
      "species": "Roggenrola",
      "level": 15,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 21,
+     "species": null
     },
     {
      "slot": 22,
@@ -613,15 +612,15 @@ window.ROTATION = {
     },
     {
      "slot": 41,
-     "species": null
-    },
-    {
-     "slot": 42,
      "species": "Cubone",
      "level": 39,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 42,
+     "species": null
     },
     {
      "slot": 43,
@@ -1138,14 +1137,14 @@ window.ROTATION = {
     },
     {
      "slot": 82,
-     "species": null
-    },
-    {
-     "slot": 83,
      "species": "Hippopotas",
      "level": 26,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 83,
+     "species": null
     },
     {
      "slot": 84,
@@ -1407,15 +1406,15 @@ window.ROTATION = {
     },
     {
      "slot": 103,
-     "species": null
-    },
-    {
-     "slot": 104,
      "species": "Machamp",
      "level": 58,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 104,
+     "species": null
     },
     {
      "slot": 105,
@@ -1873,15 +1872,15 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": null
-    },
-    {
-     "slot": 145,
      "species": "Scraggy",
      "level": 20,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 145,
+     "species": null
     },
     {
      "slot": 146,
@@ -2835,7 +2834,7 @@ window.ROTATION = {
      "slot": 33,
      "species": "Conkeldurr",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
