@@ -2065,26 +2065,9 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": "Unfezant",
-     "level": 57,
-     "hosted": 4,
-     "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Big Pecks",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Tympole",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 167,
@@ -4531,26 +4514,9 @@ window.ROTATION = {
     },
     {
      "slot": 218,
-     "species": "Vanillite",
+     "species": "Tyrogue",
      "level": 18,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Ice Body",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       31,
-       13,
-       2,
-       31,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 2
     },
     {
      "slot": 219,
