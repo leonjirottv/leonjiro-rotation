@@ -325,8 +325,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Bonsly",
      "level": 20,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 3
     },
     {
@@ -442,15 +441,15 @@ window.ROTATION = {
     },
     {
      "slot": 30,
-     "species": null
-    },
-    {
-     "slot": 31,
      "species": "Chansey",
      "level": 59,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 31,
+     "species": null
     },
     {
      "slot": 32,
@@ -729,14 +728,14 @@ window.ROTATION = {
     },
     {
      "slot": 49,
-     "species": null
-    },
-    {
-     "slot": 50,
      "species": "Dratini",
      "level": 47,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 50,
+     "species": null
     },
     {
      "slot": 51,
@@ -970,14 +969,14 @@ window.ROTATION = {
     },
     {
      "slot": 69,
-     "species": null
-    },
-    {
-     "slot": 70,
      "species": "Frillish",
      "level": 28,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 70,
+     "species": null
     },
     {
      "slot": 71,
@@ -1190,15 +1189,15 @@ window.ROTATION = {
     },
     {
      "slot": 88,
-     "species": null
-    },
-    {
-     "slot": 89,
      "species": "Jangmoo",
      "level": 18,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 89,
+     "species": null
     },
     {
      "slot": 90,
@@ -1451,15 +1450,15 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": null
-    },
-    {
-     "slot": 109,
      "species": "Mawile",
      "level": 57,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 109,
+     "species": null
     },
     {
      "slot": 110,
@@ -2953,8 +2952,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Dedenne",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -3077,14 +3075,14 @@ window.ROTATION = {
     },
     {
      "slot": 56,
-     "species": null
-    },
-    {
-     "slot": 57,
      "species": "Duraludon",
      "level": 56,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 57,
+     "species": null
     },
     {
      "slot": 58,
@@ -3762,14 +3760,14 @@ window.ROTATION = {
     },
     {
      "slot": 113,
-     "species": null
-    },
-    {
-     "slot": 114,
      "species": "Lotad",
      "level": 20,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 114,
+     "species": null
     },
     {
      "slot": 115,
@@ -4125,14 +4123,14 @@ window.ROTATION = {
     },
     {
      "slot": 141,
-     "species": null
-    },
-    {
-     "slot": 142,
      "species": "Nidoking",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 142,
+     "species": null
     },
     {
      "slot": 143,
@@ -4689,10 +4687,6 @@ window.ROTATION = {
     },
     {
      "slot": 198,
-     "species": null
-    },
-    {
-     "slot": 199,
      "species": "Skorupi",
      "level": 29,
      "hosted": 2,
@@ -4714,6 +4708,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 199,
+     "species": null
     },
     {
      "slot": 200,
