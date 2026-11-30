@@ -1859,13 +1859,13 @@ window.ROTATION = {
     },
     {
      "slot": 152,
-     "species": "Stonjourner",
-     "level": 59,
-     "hosted": 4,
+     "species": "Snorlax",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
-      "ability": "Power Spot",
+      "ability": "Gluttony",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -4416,9 +4416,10 @@ window.ROTATION = {
     },
     {
      "slot": 205,
-     "species": "Sylveon",
-     "level": null,
-     "hosted": 2
+     "species": "Swablu",
+     "level": 36,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 206,
