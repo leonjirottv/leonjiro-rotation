@@ -1556,9 +1556,26 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Pichu",
-     "level": null,
-     "hosted": 2
+     "species": "Passimian",
+     "level": 49,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Defiant",
+      "abilityHidden": true,
+      "ivs": [
+       4,
+       11,
+       31,
+       31,
+       31,
+       5
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 122,
@@ -4132,7 +4149,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Rotom",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 176,
