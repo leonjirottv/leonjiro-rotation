@@ -325,15 +325,14 @@ window.ROTATION = {
      "slot": 21,
      "species": "Bonsly",
      "level": 20,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 3
     },
     {
      "slot": 22,
      "species": "Bounsweet",
      "level": 26,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -449,14 +448,14 @@ window.ROTATION = {
     },
     {
      "slot": 31,
-     "species": null
-    },
-    {
-     "slot": 32,
      "species": "Charmander",
      "level": 27,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 32,
+     "species": null
     },
     {
      "slot": 33,
@@ -735,14 +734,14 @@ window.ROTATION = {
     },
     {
      "slot": 50,
-     "species": null
-    },
-    {
-     "slot": 51,
      "species": "Dreepy",
      "level": 39,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 51,
+     "species": null
     },
     {
      "slot": 52,
@@ -1197,10 +1196,6 @@ window.ROTATION = {
     },
     {
      "slot": 89,
-     "species": null
-    },
-    {
-     "slot": 90,
      "species": "Karrablast",
      "level": 25,
      "hosted": 2,
@@ -1222,6 +1217,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 90,
+     "species": null
     },
     {
      "slot": 91,
@@ -1885,15 +1884,15 @@ window.ROTATION = {
     },
     {
      "slot": 147,
-     "species": null
-    },
-    {
-     "slot": 148,
      "species": "Shellos",
      "level": 15,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 148,
+     "species": null
     },
     {
      "slot": 149,
@@ -2952,15 +2951,14 @@ window.ROTATION = {
      "slot": 43,
      "species": "Dedenne",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 44,
      "species": "Dewpider",
      "level": 29,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 45,
@@ -3082,10 +3080,6 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": null
-    },
-    {
-     "slot": 58,
      "species": "Duskull",
      "level": 18,
      "hosted": 2,
@@ -3107,6 +3101,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 58,
+     "species": null
     },
     {
      "slot": 59,
@@ -3428,10 +3426,6 @@ window.ROTATION = {
     },
     {
      "slot": 85,
-     "species": null
-    },
-    {
-     "slot": 86,
      "species": "Gourgeist",
      "level": 58,
      "hosted": 2,
@@ -3453,6 +3447,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 86,
+     "species": null
     },
     {
      "slot": 87,
@@ -4406,14 +4404,14 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": null
-    },
-    {
-     "slot": 171,
      "species": "Rockruff",
      "level": 49,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 171,
+     "species": null
     },
     {
      "slot": 172,
