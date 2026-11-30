@@ -1162,9 +1162,26 @@ window.ROTATION = {
     },
     {
      "slot": 88,
-     "species": "Larvesta",
-     "level": 48,
-     "hosted": 2
+     "species": "Krabby",
+     "level": 20,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       14,
+       31,
+       21,
+       31,
+       24,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 89,
@@ -3871,7 +3888,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Oranguru",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 144,

@@ -99,6 +99,12 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 .card.s5{min-height:300px}
 .herbaintro b{font-size:1.1rem}
 .herbaintro .sub{color:var(--muted);font-size:.9rem;margin-top:2px}
+.mv{margin:6px 6px 0;text-align:left;font-size:.75rem;color:var(--muted);line-height:1.35}
+.mv b{color:var(--text)}
+.rw{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;margin:6px 4px 0}
+.rw span{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:0 7px;font-size:.7rem;color:var(--text)}
+.xn{position:absolute;right:8px;bottom:6px;color:var(--muted);font-size:.7rem}
+.card.s1{min-height:340px}
 </style>
 </head>
 <body>
@@ -137,6 +143,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 </aside>
 
 <script>/*S5DATA*/window.S5_HERBA=[{"n":1,"species":"Farigiraf","herba":8,"flavors":[["Bitter",3],["Sour",2],["Sweet",2],["Salty",1]],"tera":"Dark","ability":"Sap Sipper","nature":"Naughty","ivs":[19,31,31,31,31,31],"gender":"Male","shiny":true},{"n":2,"species":"Vaporeon","herba":7,"flavors":[["Salty",3],["Sour",2],["Sweet",1],["Spicy",1]],"tera":"Grass","ability":"Hydration","nature":"Quirky","ivs":[21,31,31,31,31,31],"gender":"Male","shiny":true},{"n":3,"species":"Vaporeon","herba":7,"flavors":[["Salty",2],["Sour",2],["Bitter",2],["Sweet",1]],"tera":"Steel","ability":"Hydration","nature":"Quiet","ivs":[31,31,31,31,31,26],"gender":"Male","shiny":true},{"n":4,"species":"Dondozo","herba":7,"flavors":[["Bitter",2],["Spicy",2],["Salty",1],["Sour",1],["Sweet",1]],"tera":"Rock","ability":"Water Veil","nature":"Sassy","ivs":[23,31,31,31,31,31],"gender":"Female","shiny":true},{"n":5,"species":"Dondozo","herba":7,"flavors":[["Spicy",2],["Sour",2],["Salty",1],["Sweet",1],["Bitter",1]],"tera":"Steel","ability":"Water Veil","nature":"Naughty","ivs":[16,31,31,31,31,31],"gender":"Female","shiny":true},{"n":6,"species":"Farigiraf","herba":7,"flavors":[["Salty",2],["Bitter",2],["Spicy",2],["Sour",1]],"tera":"Rock","ability":"Sap Sipper","nature":"Rash","ivs":[31,31,10,31,31,31],"gender":"Female","shiny":true},{"n":7,"species":"Blissey","herba":7,"flavors":[["Spicy",2],["Salty",2],["Bitter",1],["Sour",1],["Sweet",1]],"tera":"Poison","ability":"Healer","nature":"Docile","ivs":[20,31,31,31,31,31],"gender":"Female","shiny":true},{"n":8,"species":"Cetitan","herba":7,"flavors":[["Spicy",3],["Bitter",2],["Sweet",2]],"tera":"Grass","ability":"Sheer Force","nature":"Jolly","ivs":[1,31,31,31,31,31],"gender":"Female","shiny":true},{"n":9,"species":"Dondozo","herba":7,"flavors":[["Salty",3],["Spicy",2],["Sweet",1],["Sour",1]],"tera":"Rock","ability":"Water Veil","nature":"Lax","ivs":[31,31,31,20,31,31],"gender":"Female","shiny":true},{"n":10,"species":"Blissey","herba":7,"flavors":[["Spicy",4],["Bitter",1],["Sour",1],["Sweet",1]],"tera":"Water","ability":"Healer","nature":"Lax","ivs":[31,31,31,18,31,31],"gender":"Female","shiny":true},{"n":11,"species":"Farigiraf","herba":10,"flavors":[["Sweet",4],["Bitter",3],["Spicy",2],["Salty",1]],"tera":"Electric","ability":"Sap Sipper","nature":"Mild","ivs":[31,31,31,9,31,31],"gender":"Female","shiny":false},{"n":12,"species":"Amoonguss","herba":10,"flavors":[["Sweet",4],["Salty",3],["Sour",2],["Spicy",1]],"tera":"Dark","ability":"Regenerator","nature":"Bashful","ivs":[31,8,31,31,31,31],"gender":"Male","shiny":false},{"n":13,"species":"Amoonguss","herba":10,"flavors":[["Spicy",5],["Salty",3],["Bitter",1],["Sour",1]],"tera":"Ice","ability":"Regenerator","nature":"Mild","ivs":[24,31,31,31,31,31],"gender":"Female","shiny":false},{"n":14,"species":"Farigiraf","herba":10,"flavors":[["Salty",4],["Sour",2],["Bitter",2],["Sweet",1],["Spicy",1]],"tera":"Poison","ability":"Sap Sipper","nature":"Serious","ivs":[31,31,24,31,31,31],"gender":"Female","shiny":false},{"n":15,"species":"Cetitan","herba":10,"flavors":[["Spicy",3],["Bitter",2],["Salty",2],["Sweet",2],["Sour",1]],"tera":"Fighting","ability":"Sheer Force","nature":"Mild","ivs":[31,31,7,31,31,31],"gender":"Male","shiny":false},{"n":16,"species":"Vaporeon","herba":10,"flavors":[["Salty",2],["Bitter",2],["Spicy",2],["Sour",2],["Sweet",2]],"tera":"Dark","ability":"Hydration","nature":"Timid","ivs":[31,31,31,31,31,19],"gender":"Male","shiny":false}];/*/S5DATA*/</script>
+<script>/*S1DATA*/window.S1_DATA=[{"name":"Espeon","species":"Espeon","stars":6,"shiny":true,"crystal":1,"tera":"Bug","ability":"Magic Bounce","nature":"Adamant","ivs":[31,31,31,31,31,31],"scale":"S (87)","gender":null,"moves":["Tera Blast","Psychic","Psyshock","Tickle"],"extra":["Psychic Terrain","Calm Mind"],"rewards":[["Rare Candy",1],["Exp. Candy L",3],["Exp. Candy XL",1],["Ability Capsule",1]],"count":1,"sprite":"Espeon"},{"name":"Flareon","species":"Flareon","stars":6,"shiny":true,"crystal":1,"tera":"Normal","ability":"Guts","nature":"Calm","ivs":[31,31,31,31,31,31],"scale":"AV (125)","gender":null,"moves":["Tera Blast","Flare Blitz","Lava Plume","Will-O-Wisp"],"extra":["Sunny Day","Curse"],"rewards":[["Exp. Candy L",3],["Exp. Candy XL",2],["Spicy Herba  Mystica",1]],"count":1,"sprite":"Flareon"},{"name":"Maushold (Family of Three)","species":"Maushold","stars":6,"shiny":true,"crystal":1,"tera":"Flying","ability":"Technician","nature":"Hardy","ivs":[31,31,31,31,31,31],"scale":"98","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Maushold"},{"name":"Eevee (Male)","species":"Eevee","stars":5,"shiny":true,"crystal":0,"tera":"Steel","ability":"Adaptability","nature":"Gentle","ivs":[31,31,23,31,11,31],"scale":"131","gender":"Male","moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Eevee"},{"name":"Eevee (Female)","species":"Eevee","stars":5,"shiny":true,"crystal":0,"tera":"Normal","ability":"Anticipation","nature":"Rash","ivs":[31,31,31,31,16,14],"scale":"181","gender":"Female","moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Eevee"},{"name":"Eevee (Female)","species":"Eevee","stars":5,"shiny":true,"crystal":0,"tera":"Dark","ability":"Adaptability","nature":"Hardy","ivs":[31,31,27,28,31,31],"scale":"105","gender":"Female","moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Eevee"},{"name":"Eevee (Male)","species":"Eevee","stars":5,"shiny":true,"crystal":0,"tera":"Poison","ability":"Run","nature":"Lonely","ivs":[31,31,31,31,28,31],"scale":"67","gender":"Male","moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Eevee"},{"name":"Glaceon","species":"Glaceon","stars":6,"shiny":true,"crystal":1,"tera":"Grass","ability":"Ice Body","nature":"Mild","ivs":[31,31,31,31,31,31],"scale":"S (69)","gender":null,"moves":["Tera Blast","Ice Beam","Blizzard","Charm"],"extra":["Snowscape","Calm Mind"],"rewards":[["Rare Candy",1],["Exp. Candy L",2],["Exp. Candy XL",1]],"count":1,"sprite":"Glaceon"},{"name":"Jolteon","species":"Jolteon","stars":6,"shiny":true,"crystal":1,"tera":"Bug","ability":"Quick Feet","nature":"Bashful","ivs":[31,31,31,31,31,31],"scale":"XL (216)","gender":null,"moves":["Tera Blast","Thunderbolt","Shadow Ball","Thunder Wave"],"extra":["Electric Terrain","Calm Mind"],"rewards":[["Exp. Candy L",5],["Exp. Candy XL",1]],"count":1,"sprite":"Jolteon"},{"name":"Leafeon","species":"Leafeon","stars":6,"shiny":true,"crystal":1,"tera":"Psychic","ability":"Chlorophyll","nature":"Quiet","ivs":[31,31,31,31,31,31],"scale":"AV (110)","gender":null,"moves":["Tera Blast","Leaf Blade","Double Kick","Charm"],"extra":["Sunny Day","Swords Dance"],"rewards":[["Exp. Candy L",2],["Exp. Candy XL",2],["Spicy Herba  Mystica",1]],"count":1,"sprite":"Leafeon"},{"name":"Sylveon","species":"Sylveon","stars":6,"shiny":true,"crystal":1,"tera":"Ice","ability":"Pixilate","nature":"Hardy","ivs":[31,31,31,31,31,31],"scale":"AV (100)","gender":null,"moves":["Tera Blast","Hyper Voice","Moonblast","Yawn"],"extra":["Misty Terrain","Calm Mind"],"rewards":[["Rare Candy",2],["Exp. Candy L",5],["Exp. Candy XL",1]],"count":1,"sprite":"Sylveon"},{"name":"Umbreon","species":"Umbreon","stars":6,"shiny":true,"crystal":1,"tera":"Fighting","ability":"Inner Focus","nature":"Hasty","ivs":[31,31,31,31,31,31],"scale":"XL (223)","gender":null,"moves":["Tera Blast","Dark Pulse","Foul Play","Tickle"],"extra":["Calm Mind","Curse"],"rewards":[["Exp. Candy L",1],["Exp. Candy XL",1],["Bottle Cap",1]],"count":1,"sprite":"Umbreon"},{"name":"Vaporeon","species":"Vaporeon","stars":6,"shiny":true,"crystal":1,"tera":"Fairy","ability":"Hydration","nature":"Mild","ivs":[31,31,31,31,31,31],"scale":"AV (122)","gender":null,"moves":["Tera Blast","Surf","Hyper Voice","Yawn"],"extra":["Rain Dance","Calm Mind"],"rewards":[["Rare Candy",2],["Exp. Candy L",2],["Exp. Candy XL",1]],"count":1,"sprite":"Vaporeon"},{"name":"Lycanroc","species":"Lycanroc","stars":6,"shiny":true,"crystal":1,"tera":"Water","ability":"Tough Claws","nature":"Docile","ivs":[31,31,31,31,31,31],"scale":"AV (138)","gender":null,"moves":["Accelerock","Rock Slide","Crunch","Taunt"],"extra":["Sandstorm"],"rewards":[["Exp. Candy L",3],["Exp. Candy XL",1]],"count":1,"sprite":"Lycanroc-Dusk"},{"name":"Ditto","species":"Ditto","stars":6,"shiny":true,"crystal":1,"tera":"Normal","ability":"Imposter","nature":"Quiet","ivs":[31,31,31,31,31,31],"scale":"144","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Ditto"},{"name":"Dragapult","species":"Dragapult","stars":7,"shiny":false,"crystal":3,"tera":"Dragon","ability":"Cursed Body","nature":"Naive","ivs":[31,31,31,31,31,31],"scale":"AV (128)","gender":null,"moves":["Dragon Darts","Shadow Ball","Acrobatics","Flamethrower"],"extra":[],"rewards":[],"count":3,"sprite":"Dragapult"}];/*/S1DATA*/</script>
 <script src="rotation.js"></script>
 <script>
 (function(){
@@ -166,6 +173,8 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 (function(){
   var D = window.ROTATION;
   var S5 = window.S5_HERBA || [];
+  var S1 = window.S1_DATA || [];
+  var I1 = function(){ return D.switches.length + (S5.length?1:0); };
   if(!D){ document.getElementById('grid').innerHTML='<div class="empty">Rotation data not found.</div>'; return; }
   var active = 0;
   var el = function(id){ return document.getElementById(id); };
@@ -232,7 +241,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
   var GSYM = {Male:'♂', Female:'♀', Genderless:'—'};
   function statBlock(st){
     var b = mk('div','stats');
-    b.appendChild(mk('div','nat', st.nature+' · '+(GSYM[st.gender]||st.gender)));
+    b.appendChild(mk('div','nat', st.nature+(st.gender?' · '+(GSYM[st.gender]||st.gender):'')));
     b.appendChild(mk('div','abl', st.ability+(st.abilityHidden?' (HA)':'')));
     var iv = mk('div','ivs');
     st.ivs.forEach(function(v,i){
@@ -262,6 +271,54 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
       b5.onclick = function(){ active=i5; render(); };
       t.appendChild(b5);
     }
+    if(S1.length){
+      var n1 = S1.reduce(function(a,x){return a+x.count;},0);
+      var b1 = mk('button','tab','S1 · Scarlet');
+      b1.setAttribute('role','tab'); b1.setAttribute('aria-selected', active===I1());
+      b1.appendChild(mk('small',null,n1+' raids'));
+      b1.onclick = function(){ active=I1(); render(); };
+      t.appendChild(b1);
+    }
+  }
+
+  var CRYS = {0:'', 1:'Black Crystal', 2:'Event', 3:'Mighty (7★)'};
+  function renderS1(){
+    var box = el('now'); box.innerHTML='';
+    var total = S1.reduce(function(a,x){return a+x.count;},0);
+    var nS = S1.filter(function(x){return x.shiny;}).reduce(function(a,x){return a+x.count;},0);
+    var d = mk('div','now herbaintro');
+    d.appendChild(mk('b',null,'S1: Scarlet raids, '+total+' in the rotation'));
+    d.appendChild(mk('div','sub',nS+' shiny and '+(total-nS)+' non-shiny, 5★ to 7★. Each card shows the Tera type, nature, ability, IVs'+', size, and the moves and rewards that are set for it.'));
+    d.appendChild(mk('div','sub','Cards are in the order the raids run. A Pokemon that runs more than once in a row shows a count in the corner.'));
+    box.appendChild(d);
+    el('disc').style.display='none';
+    var q = el('q').value.trim().toLowerCase();
+    var grid = el('grid'); grid.innerHTML='';
+    var shown = 0;
+    S1.forEach(function(x, idx){
+      if(q && x.name.toLowerCase().indexOf(q)===-1) return;
+      var c = mk('div','card s1');
+      c.appendChild(mk('span','slot','#'+(idx+1)));
+      if(x.shiny) c.appendChild(mk('span','sbadge','★'));
+      c.appendChild(sprite(x.sprite, x.shiny));
+      c.appendChild(mk('div','name',x.name));
+      c.appendChild(mk('div','tera',(x.shiny?'Shiny · ':'')+x.stars+'★ · '+x.tera+' Tera'+(CRYS[x.crystal]?' · '+CRYS[x.crystal]:'')));
+      c.appendChild(statBlock({nature:x.nature, gender:x.gender||'', ability:x.ability, ivs:x.ivs, stars:x.stars}));
+      c.appendChild(mk('div','stats','Size: '+x.scale));
+      if(x.moves){
+        var mv = mk('div','mv'); var bb = mk('b',null,'Moves: '); mv.appendChild(bb); mv.appendChild(document.createTextNode(x.moves.join(', ')));
+        c.appendChild(mv);
+        if(x.extra && x.extra.length){ var ex = mk('div','mv'); ex.appendChild(mk('b',null,'Also: ')); ex.appendChild(document.createTextNode(x.extra.join(', '))); c.appendChild(ex); }
+      } else { c.appendChild(mk('div','statnote','Moves not listed yet')); }
+      if(x.rewards && x.rewards.length){
+        var rw = mk('div','rw'); x.rewards.forEach(function(r){ rw.appendChild(mk('span',null,r[0]+(r[1]>1?' ×'+r[1]:''))); }); c.appendChild(rw);
+      } else { c.appendChild(mk('div','statnote','Rewards not listed yet')); }
+      if(x.count>1) c.appendChild(mk('span','xn','×'+x.count+' in a row'));
+      grid.appendChild(c); shown++;
+    });
+    if(!shown) grid.appendChild(mk('div','empty','No Pokemon match "'+q+'".'));
+    el('count').textContent = shown+' shown';
+    el('note').textContent = 'Taken from the raid settings S1 is running right now. Gender is only shown where the raid settings specify it.';
   }
 
   function renderS5(){
@@ -325,6 +382,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 
   function render(){
     drawTabs();
+    if(S1.length && active === I1()){ renderS1(); return; }
     if(active >= D.switches.length){ renderS5(); return; }
     el('disc').style.display = '';
     var s = D.switches[active];
