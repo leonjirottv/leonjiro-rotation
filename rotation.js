@@ -1066,10 +1066,26 @@ window.ROTATION = {
     },
     {
      "slot": 81,
-     "species": "Indeedee",
+     "species": "Hydreigon",
      "level": null,
      "hosted": 2,
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 82,
@@ -3824,7 +3840,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Nidoking",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 139,
