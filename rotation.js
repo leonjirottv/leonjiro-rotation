@@ -1105,7 +1105,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Jangmoo",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -3843,7 +3843,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Octillery",
      "level": 47,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 142,
