@@ -224,8 +224,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Bagon",
      "level": 36,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -339,15 +338,15 @@ window.ROTATION = {
     },
     {
      "slot": 22,
-     "species": null
-    },
-    {
-     "slot": 23,
      "species": "Bounsweet",
      "level": 26,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 23,
+     "species": null
     },
     {
      "slot": 24,
@@ -885,14 +884,14 @@ window.ROTATION = {
     },
     {
      "slot": 63,
-     "species": null
-    },
-    {
-     "slot": 64,
      "species": "Falinks",
      "level": 48,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 64,
+     "species": null
     },
     {
      "slot": 65,
@@ -1413,15 +1412,15 @@ window.ROTATION = {
     },
     {
      "slot": 104,
-     "species": null
-    },
-    {
-     "slot": 105,
      "species": "Magikarp",
      "level": 26,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 105,
+     "species": null
     },
     {
      "slot": 106,
@@ -1624,10 +1623,6 @@ window.ROTATION = {
     },
     {
      "slot": 124,
-     "species": null
-    },
-    {
-     "slot": 125,
      "species": "Oddish",
      "level": null,
      "hosted": 2,
@@ -1649,6 +1644,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 125,
+     "species": null
     },
     {
      "slot": 126,
@@ -2862,7 +2861,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Corsola",
      "level": 49,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 36,
