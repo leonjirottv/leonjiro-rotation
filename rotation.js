@@ -1053,26 +1053,9 @@ window.ROTATION = {
     },
     {
      "slot": 79,
-     "species": "Hydreigon",
-     "level": null,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Levitate",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Hitmonlee",
+     "level": 48,
+     "hosted": 1
     },
     {
      "slot": 80,
@@ -2293,7 +2276,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 188,
+   "known": 189,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3816,7 +3799,26 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": null
+     "species": "Nickit",
+     "level": 18,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       0,
+       31,
+       31,
+       31,
+       8
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 138,
