@@ -1454,7 +1454,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "NidoranM",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 116,
@@ -4102,7 +4102,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Rookidee",
      "level": 16,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 171,
