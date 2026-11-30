@@ -2460,7 +2460,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Binacle",
      "level": 15,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
