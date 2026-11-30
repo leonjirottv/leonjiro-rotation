@@ -1853,9 +1853,9 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": "Spheal",
-     "level": 39,
-     "hosted": 4
+     "species": "Snom",
+     "level": 20,
+     "hosted": 2
     },
     {
      "slot": 152,
@@ -4411,7 +4411,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Stufful",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
