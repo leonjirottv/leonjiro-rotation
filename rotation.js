@@ -1103,9 +1103,10 @@ window.ROTATION = {
     },
     {
      "slot": 84,
-     "species": "Klink",
-     "level": 16,
-     "hosted": 2
+     "species": "Jangmoo",
+     "level": 18,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 85,
@@ -2276,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 192,
+   "known": 193,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3840,7 +3841,9 @@ window.ROTATION = {
     },
     {
      "slot": 141,
-     "species": null
+     "species": "Octillery",
+     "level": 47,
+     "hosted": 1
     },
     {
      "slot": 142,
