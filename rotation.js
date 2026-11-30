@@ -2073,7 +2073,7 @@ window.ROTATION = {
      "slot": 167,
      "species": "Tyrantrum",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 168,
@@ -4525,9 +4525,26 @@ window.ROTATION = {
     },
     {
      "slot": 220,
-     "species": "Venipede",
-     "level": 26,
-     "hosted": 2
+     "species": "Vanillite",
+     "level": 18,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Ice Body",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       31,
+       13,
+       2,
+       31,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 221,
