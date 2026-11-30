@@ -1731,9 +1731,10 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": "Sinistea",
-     "level": 59,
-     "hosted": 4
+     "species": "Shellos",
+     "level": 15,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 141,
@@ -4342,7 +4343,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Skorupi",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
