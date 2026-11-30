@@ -2015,7 +2015,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Tranquill",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4502,9 +4502,26 @@ window.ROTATION = {
     },
     {
      "slot": 216,
-     "species": "Tyrogue",
-     "level": 18,
-     "hosted": 2
+     "species": "Trubbish",
+     "level": 28,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Aftermath",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       17,
+       27,
+       24,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 217,
