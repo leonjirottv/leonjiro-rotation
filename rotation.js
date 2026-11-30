@@ -201,7 +201,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Azurill",
      "level": 28,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -2861,9 +2861,8 @@ window.ROTATION = {
     {
      "slot": 35,
      "species": "Corsola",
-     "level": 38,
-     "hosted": 2,
-     "approx": true
+     "level": 49,
+     "hosted": 3
     },
     {
      "slot": 36,
@@ -3010,14 +3009,14 @@ window.ROTATION = {
     },
     {
      "slot": 49,
-     "species": null
-    },
-    {
-     "slot": 50,
      "species": "Drampa",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 50,
+     "species": null
     },
     {
      "slot": 51,
@@ -3346,14 +3345,14 @@ window.ROTATION = {
     },
     {
      "slot": 78,
-     "species": null
-    },
-    {
-     "slot": 79,
      "species": "Glaceon",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 79,
+     "species": null
     },
     {
      "slot": 80,
@@ -3743,14 +3742,14 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": null
-    },
-    {
-     "slot": 109,
      "species": "Leafeon",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 109,
+     "species": null
     },
     {
      "slot": 110,
@@ -4095,14 +4094,14 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": null
-    },
-    {
-     "slot": 138,
      "species": "Munchlax",
      "level": 37,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 138,
+     "species": null
     },
     {
      "slot": 139,
