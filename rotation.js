@@ -1133,26 +1133,9 @@ window.ROTATION = {
     },
     {
      "slot": 86,
-     "species": "Krabby",
-     "level": 20,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Mild",
-      "ability": "Shell Armor",
-      "abilityHidden": false,
-      "ivs": [
-       14,
-       31,
-       21,
-       31,
-       24,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Klink",
+     "level": 16,
+     "hosted": 1
     },
     {
      "slot": 87,
@@ -2277,7 +2260,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 193,
+   "known": 194,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3847,7 +3830,26 @@ window.ROTATION = {
     },
     {
      "slot": 142,
-     "species": null
+     "species": "Oddish",
+     "level": 16,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       6,
+       16,
+       19,
+       30
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 143,
