@@ -1753,7 +1753,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Sirfetchd",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4366,26 +4366,9 @@ window.ROTATION = {
     },
     {
      "slot": 197,
-     "species": "Solosis",
-     "level": 16,
-     "hosted": 6,
-     "stats": {
-      "gender": "Female",
-      "nature": "Impish",
-      "ability": "Magic Guard",
-      "abilityHidden": false,
-      "ivs": [
-       9,
-       11,
-       31,
-       9,
-       8,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Snom",
+     "level": 19,
+     "hosted": 2
     },
     {
      "slot": 198,
