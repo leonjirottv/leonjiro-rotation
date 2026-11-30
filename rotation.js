@@ -2079,7 +2079,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Umbreon",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -4571,8 +4571,8 @@ window.ROTATION = {
     },
     {
      "slot": 222,
-     "species": "Vespiquen",
-     "level": 55,
+     "species": "Venipede",
+     "level": 26,
      "hosted": 2
     },
     {
