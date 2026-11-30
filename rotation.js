@@ -1343,7 +1343,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Mawile",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 209,
+   "known": 210,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4016,7 +4016,9 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": null
+     "species": "Ralts",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 160,
