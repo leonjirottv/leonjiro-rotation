@@ -2067,7 +2067,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Tympole",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 167,
@@ -4520,9 +4520,9 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": "Vaporeon",
+     "species": "Umbreon",
      "level": null,
-     "hosted": 2
+     "hosted": 1
     },
     {
      "slot": 220,
