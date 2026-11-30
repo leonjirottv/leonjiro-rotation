@@ -1758,23 +1758,23 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": "Skwovet",
-     "level": 20,
-     "hosted": 4,
+     "species": "Skarmory",
+     "level": 59,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Cheek Pouch",
+      "nature": "Lax",
+      "ability": "Sturdy",
       "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -4372,9 +4372,10 @@ window.ROTATION = {
     },
     {
      "slot": 198,
-     "species": "Spheal",
-     "level": 37,
-     "hosted": 12
+     "species": "Snorunt",
+     "level": 39,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 199,
