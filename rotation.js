@@ -1164,7 +1164,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Krabby",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -2293,7 +2293,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 195,
+   "known": 196,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3896,7 +3896,9 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": null
+     "species": "Pancham",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 146,
