@@ -270,8 +270,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -369,15 +368,15 @@ window.ROTATION = {
     },
     {
      "slot": 24,
-     "species": null
-    },
-    {
-     "slot": 25,
      "species": "Bronzor",
      "level": 36,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 25,
+     "species": null
     },
     {
      "slot": 26,
@@ -649,14 +648,14 @@ window.ROTATION = {
     },
     {
      "slot": 44,
-     "species": null
-    },
-    {
-     "slot": 45,
      "species": "Darumaka",
      "level": 29,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 45,
+     "species": null
     },
     {
      "slot": 46,
@@ -1419,10 +1418,6 @@ window.ROTATION = {
     },
     {
      "slot": 105,
-     "species": null
-    },
-    {
-     "slot": 106,
      "species": "Magnezone",
      "level": 59,
      "hosted": 2,
@@ -1444,6 +1439,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 106,
+     "species": null
     },
     {
      "slot": 107,
@@ -1646,10 +1645,6 @@ window.ROTATION = {
     },
     {
      "slot": 125,
-     "species": null
-    },
-    {
-     "slot": 126,
      "species": "Omastar",
      "level": 59,
      "hosted": 2,
@@ -1671,6 +1666,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 126,
+     "species": null
     },
     {
      "slot": 127,
@@ -1877,14 +1876,14 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": null
-    },
-    {
-     "slot": 146,
      "species": "Scyther",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 146,
+     "species": null
     },
     {
      "slot": 147,
@@ -2872,8 +2871,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Cottonee",
      "level": 29,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 38,
@@ -3020,14 +3018,14 @@ window.ROTATION = {
     },
     {
      "slot": 51,
-     "species": null
-    },
-    {
-     "slot": 52,
      "species": "Dreepy",
      "level": 39,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 52,
+     "species": null
     },
     {
      "slot": 53,
@@ -3356,14 +3354,14 @@ window.ROTATION = {
     },
     {
      "slot": 80,
-     "species": null
-    },
-    {
-     "slot": 81,
      "species": "Golett",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 81,
+     "species": null
     },
     {
      "slot": 82,
@@ -3746,14 +3744,14 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": null
-    },
-    {
-     "slot": 110,
      "species": "Lillipup",
      "level": 29,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 110,
+     "species": null
     },
     {
      "slot": 111,
@@ -4098,15 +4096,15 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": null
-    },
-    {
-     "slot": 139,
      "species": "Munna",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 139,
+     "species": null
     },
     {
      "slot": 140,
