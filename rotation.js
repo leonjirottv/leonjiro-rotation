@@ -1292,26 +1292,10 @@ window.ROTATION = {
     },
     {
      "slot": 98,
-     "species": "Magnezone",
-     "level": 59,
-     "hosted": 2,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Analytic",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Machamp",
+     "level": 58,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 99,
@@ -2292,7 +2276,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 204,
+   "known": 205,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4000,7 +3984,10 @@ window.ROTATION = {
     },
     {
      "slot": 154,
-     "species": null
+     "species": "Psyduck",
+     "level": 38,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 155,
