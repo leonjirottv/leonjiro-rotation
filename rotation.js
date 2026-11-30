@@ -2142,9 +2142,9 @@ window.ROTATION = {
     },
     {
      "slot": 173,
-     "species": "Whismur",
-     "level": 29,
-     "hosted": 4
+     "species": "Wailord",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 174,
@@ -4669,9 +4669,9 @@ window.ROTATION = {
     },
     {
      "slot": 230,
-     "species": "Yamask",
-     "level": 18,
-     "hosted": 2
+     "species": "Wingull",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 231,
