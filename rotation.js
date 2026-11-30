@@ -1789,7 +1789,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Skwovet",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4401,9 +4401,9 @@ window.ROTATION = {
     },
     {
      "slot": 200,
-     "species": "Staryu",
-     "level": 39,
-     "hosted": 6
+     "species": "Spheal",
+     "level": 37,
+     "hosted": 2
     },
     {
      "slot": 201,
