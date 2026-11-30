@@ -1452,26 +1452,9 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": "Obstagoon",
-     "level": null,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Defiant",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "NidoranM",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 116,
@@ -2294,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 220,
+   "known": 221,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4117,7 +4100,9 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": null
+     "species": "Rookidee",
+     "level": 16,
+     "hosted": 1
     },
     {
      "slot": 171,
