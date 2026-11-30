@@ -136,9 +136,9 @@ window.ROTATION = {
     },
     {
      "slot": 8,
-     "species": "Aron",
-     "level": null,
-     "hosted": 4
+     "species": "Wishiwashi",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 9,
@@ -2519,7 +2519,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Charizard",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
