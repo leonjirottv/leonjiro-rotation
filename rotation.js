@@ -1385,7 +1385,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Miltank",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 108,
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 213,
+   "known": 214,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4057,7 +4057,9 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": null
+     "species": "Rhyhorn",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 164,

@@ -209,6 +209,8 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
       var x = byName[s.switch]; if(!x) return;
       s.currentSlot = x.currentSlot; s.nowLabel = x.nowLabel;
     });
+    // Visit total fallback: carried in status.json so ad blockers can't hide it.
+    if(st.visits && st.visits !== '0'){ el('socVisitsN').textContent = st.visits; el('socVisits').hidden = false; }
     statusAge = Math.max(0, (Date.now()/1000 - st.generatedEpoch)/60);
     showAge(); render();
   }
