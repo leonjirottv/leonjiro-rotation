@@ -362,8 +362,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Bronzor",
      "level": 36,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -462,10 +461,6 @@ window.ROTATION = {
     },
     {
      "slot": 33,
-     "species": null
-    },
-    {
-     "slot": 34,
      "species": "Chinchou",
      "level": 25,
      "hosted": 4,
@@ -487,6 +482,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 34,
+     "species": null
     },
     {
      "slot": 35,
@@ -747,14 +746,14 @@ window.ROTATION = {
     },
     {
      "slot": 52,
-     "species": null
-    },
-    {
-     "slot": 53,
      "species": "Druddigon",
      "level": 59,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 53,
+     "species": null
     },
     {
      "slot": 54,
@@ -981,14 +980,14 @@ window.ROTATION = {
     },
     {
      "slot": 71,
-     "species": null
-    },
-    {
-     "slot": 72,
      "species": "Goldeen",
      "level": 37,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 72,
+     "species": null
     },
     {
      "slot": 73,
@@ -1219,14 +1218,14 @@ window.ROTATION = {
     },
     {
      "slot": 90,
-     "species": null
-    },
-    {
-     "slot": 91,
      "species": "Klink",
      "level": 16,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 91,
+     "species": null
     },
     {
      "slot": 92,
@@ -2962,8 +2961,8 @@ window.ROTATION = {
     {
      "slot": 45,
      "species": "Dhelmise",
-     "level": 59,
-     "hosted": 4
+     "level": 36,
+     "hosted": 5
     },
     {
      "slot": 46,
