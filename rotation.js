@@ -362,7 +362,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Bronzor",
      "level": 59,
-     "hosted": 17,
+     "hosted": 19,
      "statsVariants": 2
     },
     {
@@ -2961,8 +2961,8 @@ window.ROTATION = {
     {
      "slot": 45,
      "species": "Dhelmise",
-     "level": 36,
-     "hosted": 16
+     "level": 38,
+     "hosted": 19
     },
     {
      "slot": 46,
