@@ -1965,7 +1965,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Swirlix",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -4487,7 +4487,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Timburr",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 212,
