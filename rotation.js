@@ -1227,26 +1227,9 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": "Lopunny",
-     "level": 58,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Limber",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Lillipup",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 94,
@@ -3906,7 +3889,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Pikachu",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
