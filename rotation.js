@@ -1464,14 +1464,14 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": "Omastar",
-     "level": 59,
-     "hosted": 2,
+     "species": "Obstagoon",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Swift Swim",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Defiant",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -2260,7 +2260,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 222,
+   "known": 223,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4095,7 +4095,9 @@ window.ROTATION = {
     },
     {
      "slot": 172,
-     "species": null
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 173,
