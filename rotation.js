@@ -1194,7 +1194,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Larvesta",
      "level": 48,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 91,
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 197,
+   "known": 198,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3892,7 +3892,9 @@ window.ROTATION = {
     },
     {
      "slot": 147,
-     "species": null
+     "species": "Phantump",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 148,
