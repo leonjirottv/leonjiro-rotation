@@ -2038,7 +2038,7 @@ window.ROTATION = {
      "slot": 164,
      "species": "Trubbish",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -4542,7 +4542,7 @@ window.ROTATION = {
     },
     {
      "slot": 217,
-     "species": "Umbreon",
+     "species": "Tympole",
      "level": null,
      "hosted": 2
     },
