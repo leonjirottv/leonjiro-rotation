@@ -1591,10 +1591,26 @@ window.ROTATION = {
     },
     {
      "slot": 124,
-     "species": "Pinsir",
-     "level": 59,
-     "hosted": 4,
-     "statsVariants": 4
+     "species": "Pidove",
+     "level": 20,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Super Luck",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 125,
@@ -4150,7 +4166,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Salandit",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 179,
