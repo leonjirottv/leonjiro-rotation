@@ -1593,7 +1593,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Pidove",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2276,7 +2276,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 229,
+   "known": 230,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4170,7 +4170,10 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": null
+     "species": "Sandygast",
+     "level": 35,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 180,
