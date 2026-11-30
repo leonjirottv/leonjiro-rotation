@@ -1706,7 +1706,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Scrafty",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -4306,26 +4306,9 @@ window.ROTATION = {
     },
     {
      "slot": 190,
-     "species": "Skarmory",
-     "level": 57,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Sturdy",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Sinistea",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 191,
