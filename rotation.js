@@ -2233,9 +2233,26 @@ window.ROTATION = {
     },
     {
      "slot": 185,
-     "species": "Zubat",
-     "level": 28,
-     "hosted": 4
+     "species": "Yamper",
+     "level": 18,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Ball Fetch",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     }
    ]
   },
@@ -2361,7 +2378,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Axew",
      "level": null,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 12,
