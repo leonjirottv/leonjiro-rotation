@@ -2182,7 +2182,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Wishiwashi",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 180,
@@ -2302,13 +2302,13 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aggron",
      "level": 59,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 5,
      "species": "Altaria",
-     "level": 57,
-     "hosted": 2
+     "level": null,
+     "hosted": 3
     },
     {
      "slot": 6,
