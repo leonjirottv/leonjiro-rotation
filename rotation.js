@@ -2130,10 +2130,9 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": "Weavile",
-     "level": 56,
-     "hosted": 4,
-     "statsVariants": 2
+     "species": "Vespiquen",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 172,
@@ -4642,9 +4641,26 @@ window.ROTATION = {
     },
     {
      "slot": 228,
-     "species": "Wingull",
-     "level": 26,
-     "hosted": 2
+     "species": "Whismur",
+     "level": 28,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       27,
+       30
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 229,
