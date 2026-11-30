@@ -1740,7 +1740,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Silicobra",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4370,8 +4370,8 @@ window.ROTATION = {
     },
     {
      "slot": 195,
-     "species": "Snom",
-     "level": 19,
+     "species": "Slowpoke",
+     "level": null,
      "hosted": 2
     },
     {
