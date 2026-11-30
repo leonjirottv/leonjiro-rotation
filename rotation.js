@@ -318,8 +318,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Roggenrola",
      "level": 15,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -435,15 +434,15 @@ window.ROTATION = {
     },
     {
      "slot": 29,
-     "species": null
-    },
-    {
-     "slot": 30,
      "species": "Carvanha",
      "level": 38,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 30,
+     "species": null
     },
     {
      "slot": 31,
@@ -706,10 +705,6 @@ window.ROTATION = {
     },
     {
      "slot": 48,
-     "species": null
-    },
-    {
-     "slot": 49,
      "species": "Dracozolt",
      "level": 58,
      "hosted": 4,
@@ -731,6 +726,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 49,
+     "species": null
     },
     {
      "slot": 50,
@@ -947,10 +946,6 @@ window.ROTATION = {
     },
     {
      "slot": 68,
-     "species": null
-    },
-    {
-     "slot": 69,
      "species": "Fomantis",
      "level": 37,
      "hosted": 2,
@@ -972,6 +967,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 69,
+     "species": null
     },
     {
      "slot": 70,
@@ -1689,10 +1688,6 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": null
-    },
-    {
-     "slot": 128,
      "species": "Passimian",
      "level": 49,
      "hosted": 2,
@@ -1714,6 +1709,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 128,
+     "species": null
     },
     {
      "slot": 129,
@@ -2141,10 +2140,6 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": null
-    },
-    {
-     "slot": 167,
      "species": "Swirlix",
      "level": 27,
      "hosted": 2,
@@ -2166,6 +2161,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 167,
+     "species": null
     },
     {
      "slot": 168,
@@ -2948,8 +2947,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 43,
@@ -3055,10 +3053,6 @@ window.ROTATION = {
     },
     {
      "slot": 55,
-     "species": null
-    },
-    {
-     "slot": 56,
      "species": "Duosion",
      "level": 49,
      "hosted": 2,
@@ -3080,6 +3074,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 56,
+     "species": null
     },
     {
      "slot": 57,
@@ -3408,10 +3406,6 @@ window.ROTATION = {
     },
     {
      "slot": 84,
-     "species": null
-    },
-    {
-     "slot": 85,
      "species": "Gourgeist",
      "level": 58,
      "hosted": 2,
@@ -3433,6 +3427,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 85,
+     "species": null
     },
     {
      "slot": 86,
@@ -3757,14 +3755,14 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": null
-    },
-    {
-     "slot": 113,
      "species": "Lucario",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 113,
+     "species": null
     },
     {
      "slot": 114,
