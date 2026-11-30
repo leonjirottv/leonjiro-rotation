@@ -1206,7 +1206,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Liepard",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 199,
+   "known": 200,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3904,7 +3904,26 @@ window.ROTATION = {
     },
     {
      "slot": 149,
-     "species": null
+     "species": "Pikachu",
+     "level": 37,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       5,
+       31,
+       1,
+       18,
+       27,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 150,
