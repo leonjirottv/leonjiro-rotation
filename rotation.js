@@ -2174,26 +2174,9 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": "Wooloo",
+     "species": "Wingull",
      "level": null,
-     "hosted": 4,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Run Away",
-      "abilityHidden": false,
-      "ivs": [
-       18,
-       4,
-       11,
-       31,
-       31,
-       5
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1
     },
     {
      "slot": 179,
@@ -2307,7 +2290,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": 57,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 3,
