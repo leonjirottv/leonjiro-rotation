@@ -1781,26 +1781,9 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": "Slurpuff",
-     "level": 56,
-     "hosted": 4,
-     "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Unburden",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       0
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Skorupi",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 146,
@@ -4379,9 +4362,26 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": "Spritzee",
-     "level": 20,
-     "hosted": 6
+     "species": "Solosis",
+     "level": 16,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       9,
+       11,
+       31,
+       9,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 200,
