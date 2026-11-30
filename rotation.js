@@ -1192,26 +1192,9 @@ window.ROTATION = {
     },
     {
      "slot": 90,
-     "species": "Liepard",
-     "level": null,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Unburden",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       20,
-       27,
-       31,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Larvesta",
+     "level": 48,
+     "hosted": 1
     },
     {
      "slot": 91,
@@ -2294,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 196,
+   "known": 197,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3903,7 +3886,9 @@ window.ROTATION = {
     },
     {
      "slot": 146,
-     "species": null
+     "species": "Pawniard",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 147,
