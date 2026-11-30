@@ -1650,10 +1650,9 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": "Roggenrola",
-     "level": 18,
-     "hosted": 4,
-     "statsVariants": 2
+     "species": "Remoraid",
+     "level": 27,
+     "hosted": 1
     },
     {
      "slot": 129,
@@ -4224,8 +4223,8 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": "Shellder",
-     "level": 38,
+     "species": "Seaking",
+     "level": 57,
      "hosted": 2
     },
     {
