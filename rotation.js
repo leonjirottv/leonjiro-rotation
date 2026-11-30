@@ -2192,9 +2192,26 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": "Yamask",
-     "level": 29,
-     "hosted": 4
+     "species": "Wooloo",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 182,
@@ -2314,7 +2331,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
