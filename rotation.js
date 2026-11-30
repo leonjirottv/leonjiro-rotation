@@ -1993,26 +1993,9 @@ window.ROTATION = {
     },
     {
      "slot": 160,
-     "species": "Tranquill",
-     "level": null,
-     "hosted": 4,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Super Luck",
-      "abilityHidden": false,
-      "ivs": [
-       18,
-       4,
-       11,
-       31,
-       31,
-       5
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Togedemaru",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 161,
@@ -4493,7 +4476,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Togedemaru",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 213,
