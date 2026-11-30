@@ -1510,23 +1510,23 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": "Passimian",
-     "level": 49,
-     "hosted": 2,
+     "species": "Omastar",
+     "level": 59,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "nature": "Hardy",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
       "ivs": [
-       4,
-       11,
        31,
        31,
        31,
-       5
+       31,
+       31,
+       31
       ],
-      "stars": 4,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -4103,7 +4103,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Rotom",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 174,
