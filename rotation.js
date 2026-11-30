@@ -2013,9 +2013,26 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": "Tympole",
-     "level": 26,
-     "hosted": 4
+     "species": "Tranquill",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Super Luck",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 164,
@@ -4479,8 +4496,8 @@ window.ROTATION = {
     },
     {
      "slot": 215,
-     "species": "Tympole",
-     "level": null,
+     "species": "Trevenant",
+     "level": 55,
      "hosted": 2
     },
     {
