@@ -2059,26 +2059,9 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": "Umbreon",
+     "species": "Turtonator",
      "level": 56,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Synchronize",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       2,
-       31,
-       31,
-       30
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 2
     },
     {
      "slot": 166,
