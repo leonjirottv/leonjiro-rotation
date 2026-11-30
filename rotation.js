@@ -1389,10 +1389,9 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": "Morpeko",
+     "species": "Mimikyu",
      "level": 59,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 2
     },
     {
      "slot": 109,
