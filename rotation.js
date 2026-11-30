@@ -1458,26 +1458,9 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Oddish",
-     "level": null,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Calm",
-      "ability": "Chlorophyll",
-      "abilityHidden": false,
-      "ivs": [
-       20,
-       30,
-       26,
-       31,
-       26,
-       31
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Noibat",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 117,
@@ -2277,7 +2260,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 221,
+   "known": 222,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4106,7 +4089,9 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": null
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 172,
