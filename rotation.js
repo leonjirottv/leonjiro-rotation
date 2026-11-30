@@ -2162,9 +2162,9 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": "Wishiwashi",
-     "level": 59,
-     "hosted": 4
+     "species": "Whismur",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 177,
