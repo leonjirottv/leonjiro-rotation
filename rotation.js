@@ -2077,9 +2077,26 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": "Vespiquen",
-     "level": null,
-     "hosted": 4
+     "species": "Umbreon",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       2,
+       31,
+       31,
+       30
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 169,
@@ -4527,7 +4544,7 @@ window.ROTATION = {
      "slot": 220,
      "species": "Vanillite",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
