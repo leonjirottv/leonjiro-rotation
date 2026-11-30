@@ -1061,7 +1061,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Hoothoot",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -2276,7 +2276,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 189,
+   "known": 190,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3822,7 +3822,9 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": null
+     "species": "Nidoking",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 139,
