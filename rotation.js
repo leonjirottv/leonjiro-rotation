@@ -2144,7 +2144,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Wailord",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 174,
@@ -4671,7 +4671,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Wingull",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 231,
