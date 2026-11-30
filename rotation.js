@@ -2227,26 +2227,9 @@ window.ROTATION = {
     },
     {
      "slot": 184,
-     "species": "Zorua",
-     "level": 38,
-     "hosted": 4,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Illusion",
-      "abilityHidden": true,
-      "ivs": [
-       3,
-       18,
-       4,
-       11,
-       31,
-       5
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Yamask",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 185,
@@ -2372,7 +2355,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Aurorus",
      "level": 56,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 11,
