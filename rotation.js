@@ -270,15 +270,14 @@ window.ROTATION = {
      "slot": 15,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
      "slot": 16,
      "species": "Barboach",
      "level": 26,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 17,
@@ -376,10 +375,6 @@ window.ROTATION = {
     },
     {
      "slot": 25,
-     "species": null
-    },
-    {
-     "slot": 26,
      "species": "Buneary",
      "level": null,
      "hosted": 4,
@@ -401,6 +396,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 26,
+     "species": null
     },
     {
      "slot": 27,
@@ -655,10 +654,6 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": null
-    },
-    {
-     "slot": 46,
      "species": "Deino",
      "level": 29,
      "hosted": 4,
@@ -680,6 +675,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 46,
+     "species": null
     },
     {
      "slot": 47,
@@ -913,10 +912,6 @@ window.ROTATION = {
     },
     {
      "slot": 65,
-     "species": null
-    },
-    {
-     "slot": 66,
      "species": "Feebas",
      "level": 38,
      "hosted": 2,
@@ -938,6 +933,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 66,
+     "species": null
     },
     {
      "slot": 67,
@@ -1155,10 +1154,6 @@ window.ROTATION = {
     },
     {
      "slot": 85,
-     "species": null
-    },
-    {
-     "slot": 86,
      "species": "Hydreigon",
      "level": null,
      "hosted": 2,
@@ -1180,6 +1175,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 86,
+     "species": null
     },
     {
      "slot": 87,
@@ -2871,14 +2870,13 @@ window.ROTATION = {
      "slot": 37,
      "species": "Cottonee",
      "level": 29,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 38,
      "species": "Cradily",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -3025,14 +3023,14 @@ window.ROTATION = {
     },
     {
      "slot": 52,
-     "species": null
-    },
-    {
-     "slot": 53,
      "species": "Drifloon",
      "level": 28,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 53,
+     "species": null
     },
     {
      "slot": 54,
@@ -3751,14 +3749,14 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": null
-    },
-    {
-     "slot": 111,
      "species": "Litwick",
      "level": 29,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 111,
+     "species": null
     },
     {
      "slot": 112,
@@ -4404,14 +4402,14 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": null
-    },
-    {
-     "slot": 169,
      "species": "Riolu",
      "level": 20,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 169,
+     "species": null
     },
     {
      "slot": 170,
@@ -4948,10 +4946,6 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": null
-    },
-    {
-     "slot": 227,
      "species": "Vanillite",
      "level": 18,
      "hosted": 2,
@@ -4973,6 +4967,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 227,
+     "species": null
     },
     {
      "slot": 228,
