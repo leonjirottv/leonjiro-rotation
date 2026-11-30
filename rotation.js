@@ -34,7 +34,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 3,
@@ -2407,7 +2407,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Baltoy",
      "level": 28,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 14,
