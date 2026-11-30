@@ -1441,14 +1441,14 @@ window.ROTATION = {
      "slot": 113,
      "species": "Nickit",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 114,
-     "species": "Noibat",
-     "level": 26,
-     "hosted": 2
+     "species": "NidoranF",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 115,
