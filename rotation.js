@@ -1724,9 +1724,9 @@ window.ROTATION = {
     },
     {
      "slot": 139,
-     "species": "Silicobra",
+     "species": "Seedot",
      "level": 20,
-     "hosted": 4,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -4319,7 +4319,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Skarmory",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
