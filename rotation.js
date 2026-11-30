@@ -1487,23 +1487,23 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": "Pangoro",
+     "species": "Oddish",
      "level": null,
      "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Timid",
-      "ability": "Mold Breaker",
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Chlorophyll",
       "abilityHidden": false,
       "ivs": [
+       20,
+       30,
+       26,
        31,
-       31,
-       31,
-       31,
-       31,
+       26,
        31
       ],
-      "stars": 5,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
@@ -2260,7 +2260,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 223,
+   "known": 224,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4101,7 +4101,9 @@ window.ROTATION = {
     },
     {
      "slot": 173,
-     "species": null
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 174,
