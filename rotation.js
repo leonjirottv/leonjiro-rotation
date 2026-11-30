@@ -1096,26 +1096,10 @@ window.ROTATION = {
     },
     {
      "slot": 83,
-     "species": "Karrablast",
-     "level": 25,
+     "species": "Indeedee",
+     "level": null,
      "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Shed Skin",
-      "abilityHidden": false,
-      "ivs": [
-       25,
-       18,
-       30,
-       30,
-       30,
-       31
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 3
     },
     {
      "slot": 84,
@@ -3852,7 +3836,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Ninetales",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 141,
