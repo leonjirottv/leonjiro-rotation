@@ -1373,7 +1373,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Metagross",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 106,
@@ -2294,7 +2294,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 211,
+   "known": 212,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4045,7 +4045,9 @@ window.ROTATION = {
     },
     {
      "slot": 161,
-     "species": null
+     "species": "Remoraid",
+     "level": 15,
+     "hosted": 2
     },
     {
      "slot": 162,
