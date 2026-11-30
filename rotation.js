@@ -1055,14 +1055,14 @@ window.ROTATION = {
      "slot": 79,
      "species": "Hitmonlee",
      "level": 48,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 80,
-     "species": "Indeedee",
-     "level": 59,
-     "hosted": 2,
-     "statsVariants": 3
+     "species": "Hoothoot",
+     "level": 18,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 81,
@@ -3801,7 +3801,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Nickit",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
