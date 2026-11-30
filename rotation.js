@@ -2079,7 +2079,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Umbreon",
      "level": 58,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
