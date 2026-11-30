@@ -2343,7 +2343,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Aron",
      "level": 38,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
