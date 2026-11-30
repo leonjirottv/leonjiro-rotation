@@ -2519,7 +2519,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Charizard",
      "level": 57,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
