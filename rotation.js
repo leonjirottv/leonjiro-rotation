@@ -138,7 +138,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Wishiwashi",
      "level": 58,
-     "hosted": 35
+     "hosted": 37
     },
     {
      "slot": 9,
@@ -2583,7 +2583,7 @@ window.ROTATION = {
      "slot": 31,
      "species": "Combee",
      "level": 46,
-     "hosted": 28
+     "hosted": 30
     },
     {
      "slot": 32,
