@@ -2500,8 +2500,8 @@ window.ROTATION = {
     {
      "slot": 23,
      "species": "Bounsweet",
-     "level": 16,
-     "hosted": 2,
+     "level": null,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
