@@ -1558,7 +1558,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Passimian",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2294,7 +2294,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 226,
+   "known": 227,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4153,7 +4153,9 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": null
+     "species": "Runerigus",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 177,
