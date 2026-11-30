@@ -138,7 +138,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Wishiwashi",
      "level": 59,
-     "hosted": 9
+     "hosted": 11
     },
     {
      "slot": 9,
@@ -2560,7 +2560,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Cloyster",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2583,7 +2583,7 @@ window.ROTATION = {
      "slot": 31,
      "species": "Combee",
      "level": 20,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 32,
