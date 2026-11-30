@@ -1745,26 +1745,9 @@ window.ROTATION = {
     },
     {
      "slot": 142,
-     "species": "Skarmory",
+     "species": "Sinistea",
      "level": 59,
-     "hosted": 4,
-     "stats": {
-      "gender": "Male",
-      "nature": "Lax",
-      "ability": "Sturdy",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 2
     },
     {
      "slot": 143,
@@ -4376,10 +4359,9 @@ window.ROTATION = {
     },
     {
      "slot": 196,
-     "species": "Snorunt",
-     "level": 39,
-     "hosted": 6,
-     "statsVariants": 2
+     "species": "Smoochum",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 197,
