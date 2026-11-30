@@ -1091,7 +1091,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Indeedee",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -2292,7 +2292,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 191,
+   "known": 192,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3850,7 +3850,9 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": null
+     "species": "Ninetales",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 141,
