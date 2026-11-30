@@ -1913,7 +1913,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Stonjourner",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -4437,7 +4437,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Tauros",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 209,
