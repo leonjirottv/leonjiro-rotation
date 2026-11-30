@@ -1959,7 +1959,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Stunky",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 158,
@@ -4463,8 +4463,8 @@ window.ROTATION = {
     },
     {
      "slot": 210,
-     "species": "Togedemaru",
-     "level": 59,
+     "species": "Throh",
+     "level": 56,
      "hosted": 2
     },
     {
