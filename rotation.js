@@ -1337,13 +1337,14 @@ window.ROTATION = {
      "slot": 102,
      "species": "Mareanie",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 103,
-     "species": "Metagross",
-     "level": 59,
-     "hosted": 2
+     "species": "Mawile",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 104,
@@ -4011,7 +4012,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 159,
