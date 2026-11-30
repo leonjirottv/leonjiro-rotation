@@ -1713,7 +1713,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Scraggy",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4312,26 +4312,9 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": "Skorupi",
-     "level": 29,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Sniper",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       12,
-       31,
-       28,
-       15,
-       24
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Sizzlipede",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 192,
