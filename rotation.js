@@ -1348,9 +1348,26 @@ window.ROTATION = {
     },
     {
      "slot": 104,
-     "species": "Milcery",
-     "level": 18,
-     "hosted": 2
+     "species": "Meowstic",
+     "level": 47,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       9,
+       10,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 105,
@@ -2277,7 +2294,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 210,
+   "known": 211,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4022,7 +4039,9 @@ window.ROTATION = {
     },
     {
      "slot": 160,
-     "species": null
+     "species": "Relicanth",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 161,
