@@ -362,15 +362,14 @@ window.ROTATION = {
      "slot": 24,
      "species": "Bronzor",
      "level": 39,
-     "hosted": 35,
+     "hosted": 36,
      "statsVariants": 2
     },
     {
      "slot": 25,
      "species": "Buneary",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -485,10 +484,6 @@ window.ROTATION = {
     },
     {
      "slot": 34,
-     "species": null
-    },
-    {
-     "slot": 35,
      "species": "Clauncher",
      "level": 36,
      "hosted": 4,
@@ -510,6 +505,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 35,
+     "species": null
     },
     {
      "slot": 36,
@@ -987,10 +986,6 @@ window.ROTATION = {
     },
     {
      "slot": 72,
-     "species": null
-    },
-    {
-     "slot": 73,
      "species": "Gothita",
      "level": null,
      "hosted": 2,
@@ -1012,6 +1007,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 73,
+     "species": null
     },
     {
      "slot": 74,
@@ -1479,14 +1478,14 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": null
-    },
-    {
-     "slot": 111,
      "species": "Metagross",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 111,
+     "species": null
     },
     {
      "slot": 112,
@@ -1890,15 +1889,15 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": null
-    },
-    {
-     "slot": 149,
      "species": "Silicobra",
      "level": 20,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 149,
+     "species": null
     },
     {
      "slot": 150,
@@ -2364,14 +2363,14 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": null
-    },
-    {
-     "slot": 187,
      "species": "Wimpod",
      "level": 15,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 187,
+     "species": null
     },
     {
      "slot": 188,
@@ -2962,7 +2961,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 35
+     "hosted": 37
     },
     {
      "slot": 46,
