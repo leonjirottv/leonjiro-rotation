@@ -1041,9 +1041,9 @@ window.ROTATION = {
     },
     {
      "slot": 77,
-     "species": "Hitmonlee",
-     "level": 48,
-     "hosted": 2
+     "species": "Helioptile",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 78,
@@ -2294,7 +2294,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 186,
+   "known": 187,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3800,11 +3800,14 @@ window.ROTATION = {
      "slot": 134,
      "species": "Munchlax",
      "level": 37,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 135,
-     "species": null
+     "species": "Munna",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 136,
