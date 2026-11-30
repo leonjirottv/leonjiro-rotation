@@ -312,7 +312,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Bewear",
      "level": 38,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 20,
@@ -2925,8 +2925,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cryogonal",
      "level": 49,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -3032,10 +3031,6 @@ window.ROTATION = {
     },
     {
      "slot": 54,
-     "species": null
-    },
-    {
-     "slot": 55,
      "species": "Dunsparce",
      "level": 58,
      "hosted": 2,
@@ -3057,6 +3052,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 55,
+     "species": null
     },
     {
      "slot": 56,
@@ -3385,10 +3384,6 @@ window.ROTATION = {
     },
     {
      "slot": 83,
-     "species": null
-    },
-    {
-     "slot": 84,
      "species": "Gourgeist",
      "level": 58,
      "hosted": 2,
@@ -3410,6 +3405,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 84,
+     "species": null
     },
     {
      "slot": 85,
@@ -4104,10 +4103,6 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": null
-    },
-    {
-     "slot": 141,
      "species": "Nickit",
      "level": 18,
      "hosted": 2,
@@ -4129,6 +4124,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 141,
+     "species": null
     },
     {
      "slot": 142,
@@ -4404,14 +4403,14 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": null
-    },
-    {
-     "slot": 170,
      "species": "Riolu",
      "level": 16,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 170,
+     "species": null
     },
     {
      "slot": 171,
