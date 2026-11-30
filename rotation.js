@@ -69,7 +69,7 @@ window.ROTATION = {
      "slot": 5,
      "species": "Arctovish",
      "level": 58,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -2425,7 +2425,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Basculin",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -2448,7 +2448,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Beartic",
      "level": 55,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 18,
