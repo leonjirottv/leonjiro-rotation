@@ -1644,9 +1644,9 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": "Rockruff",
-     "level": 37,
-     "hosted": 4
+     "species": "Relicanth",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 128,
@@ -4220,7 +4220,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Scyther",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 182,
