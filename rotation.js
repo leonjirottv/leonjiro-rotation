@@ -2078,8 +2078,8 @@ window.ROTATION = {
     {
      "slot": 168,
      "species": "Umbreon",
-     "level": 56,
-     "hosted": 1,
+     "level": 58,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -4565,26 +4565,9 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": "Venusaur",
-     "level": 59,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Chlorophyll",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Vaporeon",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 222,
