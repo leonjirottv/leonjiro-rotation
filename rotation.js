@@ -306,8 +306,7 @@ window.ROTATION = {
      "slot": 18,
      "species": "Beldum",
      "level": 27,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 19,
@@ -422,14 +421,14 @@ window.ROTATION = {
     },
     {
      "slot": 27,
-     "species": null
-    },
-    {
-     "slot": 28,
      "species": "Tangela",
      "level": 37,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 28,
+     "species": null
     },
     {
      "slot": 29,
@@ -684,10 +683,6 @@ window.ROTATION = {
     },
     {
      "slot": 47,
-     "species": null
-    },
-    {
-     "slot": 48,
      "species": "Dracovish",
      "level": 58,
      "hosted": 4,
@@ -709,6 +704,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 48,
+     "species": null
     },
     {
      "slot": 49,
@@ -1667,10 +1666,6 @@ window.ROTATION = {
     },
     {
      "slot": 126,
-     "species": null
-    },
-    {
-     "slot": 127,
      "species": "Pangoro",
      "level": null,
      "hosted": 2,
@@ -1692,6 +1687,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 127,
+     "species": null
     },
     {
      "slot": 128,
@@ -1881,15 +1880,15 @@ window.ROTATION = {
     },
     {
      "slot": 146,
-     "species": null
-    },
-    {
-     "slot": 147,
      "species": "Seedot",
      "level": 20,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 147,
+     "species": null
     },
     {
      "slot": 148,
@@ -2921,8 +2920,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Crustle",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 41,
@@ -3028,14 +3026,14 @@ window.ROTATION = {
     },
     {
      "slot": 53,
-     "species": null
-    },
-    {
-     "slot": 54,
      "species": "Druddigon",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 54,
+     "species": null
     },
     {
      "slot": 55,
@@ -3364,10 +3362,6 @@ window.ROTATION = {
     },
     {
      "slot": 82,
-     "species": null
-    },
-    {
-     "slot": 83,
      "species": "Gourgeist",
      "level": 58,
      "hosted": 2,
@@ -3389,6 +3383,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 83,
+     "species": null
     },
     {
      "slot": 84,
@@ -3754,14 +3752,14 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": null
-    },
-    {
-     "slot": 112,
      "species": "Lotad",
      "level": 20,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 112,
+     "species": null
     },
     {
      "slot": 113,
