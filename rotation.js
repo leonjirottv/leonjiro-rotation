@@ -1383,26 +1383,9 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": "Morelull",
-     "level": 37,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Illuminate",
-      "abilityHidden": false,
-      "ivs": [
-       15,
-       1,
-       31,
-       31,
-       8,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Miltank",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 108,
@@ -4053,7 +4036,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Reuniclus",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
