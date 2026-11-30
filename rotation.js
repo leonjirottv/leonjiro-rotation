@@ -2125,7 +2125,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Venusaur",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 4
     },
     {
@@ -4638,7 +4638,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Weezing",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 228,
