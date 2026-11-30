@@ -1397,7 +1397,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Morelull",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -1418,9 +1418,9 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": "Munna",
-     "level": 18,
-     "hosted": 2,
+     "species": "Morpeko",
+     "level": 59,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -2292,7 +2292,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 215,
+   "known": 216,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4084,7 +4084,9 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": null
+     "species": "Riolu",
+     "level": 16,
+     "hosted": 1
     },
     {
      "slot": 166,
