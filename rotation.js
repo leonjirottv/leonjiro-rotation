@@ -2006,9 +2006,10 @@ window.ROTATION = {
     },
     {
      "slot": 162,
-     "species": "Turtonator",
-     "level": 56,
-     "hosted": 4
+     "species": "Toxel",
+     "level": null,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 163,
