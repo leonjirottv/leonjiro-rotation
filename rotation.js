@@ -1726,7 +1726,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Seedot",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4340,9 +4340,26 @@ window.ROTATION = {
     },
     {
      "slot": 193,
-     "species": "Slowpoke",
-     "level": null,
-     "hosted": 6
+     "species": "Skorupi",
+     "level": 29,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       12,
+       31,
+       28,
+       15,
+       24
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 194,
