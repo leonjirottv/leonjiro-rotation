@@ -2186,9 +2186,9 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": "Wynaut",
-     "level": null,
-     "hosted": 4
+     "species": "Woobat",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 181,
@@ -2307,8 +2307,8 @@ window.ROTATION = {
     {
      "slot": 5,
      "species": "Altaria",
-     "level": null,
-     "hosted": 3
+     "level": 57,
+     "hosted": 4
     },
     {
      "slot": 6,
