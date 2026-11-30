@@ -1787,10 +1787,26 @@ window.ROTATION = {
     },
     {
      "slot": 146,
-     "species": "Sneasel",
-     "level": 16,
-     "hosted": 4,
-     "statsVariants": 2
+     "species": "Skwovet",
+     "level": 20,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Cheek Pouch",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 147,
