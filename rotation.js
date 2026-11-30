@@ -1614,9 +1614,26 @@ window.ROTATION = {
     },
     {
      "slot": 125,
-     "species": "Relicanth",
-     "level": 58,
-     "hosted": 4
+     "species": "Pikachu",
+     "level": 37,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       5,
+       31,
+       1,
+       18,
+       27,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 126,
