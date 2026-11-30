@@ -1432,9 +1432,10 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": "NidoranF",
-     "level": 39,
-     "hosted": 2
+     "species": "Munna",
+     "level": 18,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 113,
@@ -2292,7 +2293,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 217,
+   "known": 218,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4096,7 +4097,9 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": null
+     "species": "Rockruff",
+     "level": 46,
+     "hosted": 1
     },
     {
      "slot": 168,
