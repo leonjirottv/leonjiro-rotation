@@ -40,7 +40,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Alakazam",
      "level": 56,
-     "hosted": 4
+     "hosted": 6
     },
     {
      "slot": 4,
@@ -2413,7 +2413,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 15,
