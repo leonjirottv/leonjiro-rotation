@@ -1233,9 +1233,26 @@ window.ROTATION = {
     },
     {
      "slot": 94,
-     "species": "Lucario",
-     "level": 57,
-     "hosted": 2
+     "species": "Linoone",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Gluttony",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       20,
+       27,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 95,
@@ -2260,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 200,
+   "known": 201,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3910,7 +3927,9 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": null
+     "species": "Pincurchin",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 151,
