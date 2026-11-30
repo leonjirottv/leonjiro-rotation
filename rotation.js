@@ -1718,10 +1718,9 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": "Shellos",
-     "level": 15,
-     "hosted": 4,
-     "statsVariants": 2
+     "species": "Scyther",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 139,
@@ -4318,9 +4317,26 @@ window.ROTATION = {
     },
     {
      "slot": 192,
-     "species": "Skrelp",
-     "level": null,
-     "hosted": 6
+     "species": "Skarmory",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 193,
