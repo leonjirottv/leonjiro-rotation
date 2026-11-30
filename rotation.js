@@ -1306,9 +1306,26 @@ window.ROTATION = {
     },
     {
      "slot": 100,
-     "species": "Mareanie",
-     "level": null,
-     "hosted": 2
+     "species": "Magnezone",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Naive",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 101,
@@ -2277,7 +2294,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 206,
+   "known": 207,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3998,7 +4015,9 @@ window.ROTATION = {
     },
     {
      "slot": 156,
-     "species": null
+     "species": "Pumpkaboo",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 157,
