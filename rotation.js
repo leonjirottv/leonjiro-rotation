@@ -1839,26 +1839,10 @@ window.ROTATION = {
     },
     {
      "slot": 149,
-     "species": "Snorlax",
-     "level": null,
-     "hosted": 4,
-     "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Gluttony",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Sneasel",
+     "level": 16,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 150,
@@ -4431,7 +4415,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Staryu",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 203,
