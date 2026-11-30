@@ -283,8 +283,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Basculin",
      "level": 35,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -399,10 +398,6 @@ window.ROTATION = {
     },
     {
      "slot": 26,
-     "species": null
-    },
-    {
-     "slot": 27,
      "species": "Bunnelby",
      "level": 20,
      "hosted": 4,
@@ -424,6 +419,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 27,
+     "species": null
     },
     {
      "slot": 28,
@@ -678,14 +677,14 @@ window.ROTATION = {
     },
     {
      "slot": 46,
-     "species": null
-    },
-    {
-     "slot": 47,
      "species": "Dewpider",
      "level": 25,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 47,
+     "species": null
     },
     {
      "slot": 48,
@@ -936,14 +935,14 @@ window.ROTATION = {
     },
     {
      "slot": 66,
-     "species": null
-    },
-    {
-     "slot": 67,
      "species": "Flapple",
      "level": 58,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 67,
+     "species": null
     },
     {
      "slot": 68,
@@ -1178,15 +1177,15 @@ window.ROTATION = {
     },
     {
      "slot": 86,
-     "species": null
-    },
-    {
-     "slot": 87,
      "species": "Indeedee",
      "level": 59,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 87,
+     "species": null
     },
     {
      "slot": 88,
@@ -1441,14 +1440,14 @@ window.ROTATION = {
     },
     {
      "slot": 106,
-     "species": null
-    },
-    {
-     "slot": 107,
      "species": "Mantyke",
      "level": 18,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 107,
+     "species": null
     },
     {
      "slot": 108,
@@ -2899,8 +2898,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Croagunk",
      "level": 28,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -3359,14 +3357,14 @@ window.ROTATION = {
     },
     {
      "slot": 81,
-     "species": null
-    },
-    {
-     "slot": 82,
      "species": "Goomy",
      "level": 25,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 82,
+     "species": null
     },
     {
      "slot": 83,
@@ -4102,14 +4100,14 @@ window.ROTATION = {
     },
     {
      "slot": 139,
-     "species": null
-    },
-    {
-     "slot": 140,
      "species": "Natu",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 140,
+     "species": null
     },
     {
      "slot": 141,
@@ -4673,10 +4671,6 @@ window.ROTATION = {
     },
     {
      "slot": 197,
-     "species": null
-    },
-    {
-     "slot": 198,
      "species": "Skarmory",
      "level": 57,
      "hosted": 2,
@@ -4698,6 +4692,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 198,
+     "species": null
     },
     {
      "slot": 199,
