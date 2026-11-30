@@ -1986,9 +1986,9 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": "Toxel",
+     "species": "Thievul",
      "level": null,
-     "hosted": 4,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4491,10 +4491,9 @@ window.ROTATION = {
     },
     {
      "slot": 212,
-     "species": "Toxel",
-     "level": 20,
-     "hosted": 2,
-     "statsVariants": 2
+     "species": "Togedemaru",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 213,
