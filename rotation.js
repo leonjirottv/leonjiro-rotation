@@ -1995,7 +1995,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Togedemaru",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 161,
@@ -4480,9 +4480,10 @@ window.ROTATION = {
     },
     {
      "slot": 213,
-     "species": "Trevenant",
-     "level": 55,
-     "hosted": 2
+     "species": "Togepi",
+     "level": 18,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 214,
