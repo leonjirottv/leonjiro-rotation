@@ -1350,7 +1350,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Meowstic",
      "level": 47,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -1371,9 +1371,9 @@ window.ROTATION = {
     },
     {
      "slot": 105,
-     "species": "Miltank",
-     "level": null,
-     "hosted": 2
+     "species": "Metagross",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 106,
@@ -4041,7 +4041,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Relicanth",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 161,
