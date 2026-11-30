@@ -2071,10 +2071,9 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": "Venusaur",
-     "level": 57,
-     "hosted": 4,
-     "statsVariants": 4
+     "species": "Tyrantrum",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 168,
@@ -4522,7 +4521,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Umbreon",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 220,
