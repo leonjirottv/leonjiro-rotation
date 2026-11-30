@@ -256,29 +256,19 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 
   function drawTabs(){
     var t = el('tabs'); t.innerHTML='';
-    D.switches.forEach(function(s,i){
-      var b = mk('button','tab', s.switch+' · '+s.game);
-      b.setAttribute('role','tab'); b.setAttribute('aria-selected', i===active);
-      b.appendChild(mk('small',null,s.count+' Pokemon'));
-      b.onclick = function(){ active=i; render(); };
+    var list = [];
+    D.switches.forEach(function(s,i){ list.push({id:i, label:s.switch+' · '+s.game, small:s.count+' Pokemon'}); });
+    if(S5.length) list.push({id:D.switches.length, label:'S5 · Herba Mystica', small:S5.length+' raids'});
+    if(S1.length) list.push({id:I1(), label:'S1 · Scarlet', small:S1.reduce(function(a,x){return a+x.count;},0)+' raids'});
+    var num = function(l){ var m = /^S(\d+)/.exec(l); return m ? +m[1] : 99; };
+    list.sort(function(a,b){ return num(a.label) - num(b.label); });
+    list.forEach(function(x){
+      var b = mk('button','tab', x.label);
+      b.setAttribute('role','tab'); b.setAttribute('aria-selected', x.id===active);
+      b.appendChild(mk('small',null,x.small));
+      b.onclick = function(){ active=x.id; render(); };
       t.appendChild(b);
     });
-    if(S5.length){
-      var i5 = D.switches.length;
-      var b5 = mk('button','tab','S5 · Herba Mystica');
-      b5.setAttribute('role','tab'); b5.setAttribute('aria-selected', active===i5);
-      b5.appendChild(mk('small',null,S5.length+' raids'));
-      b5.onclick = function(){ active=i5; render(); };
-      t.appendChild(b5);
-    }
-    if(S1.length){
-      var n1 = S1.reduce(function(a,x){return a+x.count;},0);
-      var b1 = mk('button','tab','S1 · Scarlet');
-      b1.setAttribute('role','tab'); b1.setAttribute('aria-selected', active===I1());
-      b1.appendChild(mk('small',null,n1+' raids'));
-      b1.onclick = function(){ active=I1(); render(); };
-      t.appendChild(b1);
-    }
   }
 
   var CRYS = {0:'', 1:'Black Crystal', 2:'Event', 3:'Mighty (7★)'};

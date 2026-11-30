@@ -1185,9 +1185,10 @@ window.ROTATION = {
     },
     {
      "slot": 89,
-     "species": "Lickitung",
-     "level": 49,
-     "hosted": 2
+     "species": "Lapras",
+     "level": 57,
+     "hosted": 2,
+     "statsVariants": 3
     },
     {
      "slot": 90,
@@ -3898,7 +3899,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Pancham",
      "level": 28,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 146,
