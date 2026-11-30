@@ -1882,21 +1882,21 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": "Stunfisk",
-     "level": 59,
-     "hosted": 4,
+     "species": "Solrock",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Hardy",
-      "ability": "Mimicry",
-      "abilityHidden": false,
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Levitate",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       21
+       31
       ],
       "stars": 5,
       "shiny": "square",
@@ -4423,8 +4423,8 @@ window.ROTATION = {
     },
     {
      "slot": 206,
-     "species": "Tauros",
-     "level": 58,
+     "species": "Swinub",
+     "level": 27,
      "hosted": 2
     },
     {
