@@ -2132,7 +2132,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 172,
@@ -4643,7 +4643,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Whismur",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
