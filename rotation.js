@@ -2194,7 +2194,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Wooloo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2354,7 +2354,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 8,
