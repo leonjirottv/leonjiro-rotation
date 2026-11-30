@@ -1846,26 +1846,10 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": "Solrock",
-     "level": 57,
-     "hosted": 4,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Brave",
-      "ability": "Levitate",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Sneasel",
+     "level": 20,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 151,
@@ -4419,10 +4403,9 @@ window.ROTATION = {
     },
     {
      "slot": 203,
-     "species": "Swablu",
-     "level": 36,
-     "hosted": 2,
-     "statsVariants": 2
+     "species": "Steelix",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 204,
