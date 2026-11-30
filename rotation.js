@@ -1690,9 +1690,9 @@ window.ROTATION = {
     },
     {
      "slot": 134,
-     "species": "Scrafty",
-     "level": null,
-     "hosted": 4,
+     "species": "Sandygast",
+     "level": 35,
+     "hosted": 1,
      "statsVariants": 3
     },
     {
