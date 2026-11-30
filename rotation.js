@@ -2215,26 +2215,9 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": "Yamper",
+     "species": "Wooper",
      "level": 18,
-     "hosted": 4,
-     "stats": {
-      "gender": "Male",
-      "nature": "Mild",
-      "ability": "Ball Fetch",
-      "abilityHidden": false,
-      "ivs": [
-       21,
-       31,
-       17,
-       22,
-       17,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 2
     },
     {
      "slot": 183,
@@ -2354,7 +2337,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 8,
