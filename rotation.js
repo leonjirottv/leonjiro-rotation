@@ -2036,9 +2036,26 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": "Tyrantrum",
-     "level": 59,
-     "hosted": 2
+     "species": "Trubbish",
+     "level": 26,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Aftermath",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       29,
+       27,
+       31,
+       16
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 165,
@@ -4504,7 +4521,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Trubbish",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
