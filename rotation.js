@@ -1652,7 +1652,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Remoraid",
      "level": 27,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 129,
