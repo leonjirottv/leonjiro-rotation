@@ -1579,26 +1579,9 @@ window.ROTATION = {
     },
     {
      "slot": 122,
-     "species": "Pidove",
-     "level": 20,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Super Luck",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       18,
-       4,
-       11,
-       31,
-       5
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Petilil",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 123,
@@ -4155,7 +4138,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Runerigus",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 177,
