@@ -1934,10 +1934,26 @@ window.ROTATION = {
     },
     {
      "slot": 156,
-     "species": "Thievul",
-     "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "species": "Stunfisk",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Mimicry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       21
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 157,
@@ -4441,9 +4457,9 @@ window.ROTATION = {
     },
     {
      "slot": 209,
-     "species": "Timburr",
-     "level": 26,
-     "hosted": 2
+     "species": "Tentacool",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 210,
