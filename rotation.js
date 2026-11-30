@@ -2100,9 +2100,26 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": "Vulpix",
-     "level": 19,
-     "hosted": 4
+     "species": "Unfezant",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Big Pecks",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 170,
@@ -4612,26 +4629,9 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": "Whismur",
-     "level": 28,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Soundproof",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       28,
-       27,
-       30
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Walrein",
+     "level": 55,
+     "hosted": 2
     },
     {
      "slot": 227,
