@@ -247,8 +247,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Baltoy",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -346,10 +345,6 @@ window.ROTATION = {
     },
     {
      "slot": 23,
-     "species": null
-    },
-    {
-     "slot": 24,
      "species": "Braviary",
      "level": null,
      "hosted": 4,
@@ -371,6 +366,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 24,
+     "species": null
     },
     {
      "slot": 25,
@@ -642,15 +641,15 @@ window.ROTATION = {
     },
     {
      "slot": 43,
-     "species": null
-    },
-    {
-     "slot": 44,
      "species": "Darmanitan",
      "level": 56,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 44,
+     "species": null
     },
     {
      "slot": 45,
@@ -891,10 +890,6 @@ window.ROTATION = {
     },
     {
      "slot": 64,
-     "species": null
-    },
-    {
-     "slot": 65,
      "species": "Farfetchd",
      "level": 39,
      "hosted": 2,
@@ -916,6 +911,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 65,
+     "species": null
     },
     {
      "slot": 66,
@@ -1149,15 +1148,15 @@ window.ROTATION = {
     },
     {
      "slot": 84,
-     "species": null
-    },
-    {
-     "slot": 85,
      "species": "Hoothoot",
      "level": 18,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 85,
+     "species": null
     },
     {
      "slot": 86,
@@ -2140,14 +2139,14 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": null
-    },
-    {
-     "slot": 166,
      "species": "Stunky",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 166,
+     "species": null
     },
     {
      "slot": 167,
@@ -2866,9 +2865,8 @@ window.ROTATION = {
     {
      "slot": 36,
      "species": "Corsola",
-     "level": 49,
-     "hosted": 2,
-     "approx": true
+     "level": 38,
+     "hosted": 4
     },
     {
      "slot": 37,
@@ -3015,14 +3013,14 @@ window.ROTATION = {
     },
     {
      "slot": 50,
-     "species": null
-    },
-    {
-     "slot": 51,
      "species": "Dratini",
      "level": 46,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 51,
+     "species": null
     },
     {
      "slot": 52,
@@ -3351,14 +3349,14 @@ window.ROTATION = {
     },
     {
      "slot": 79,
-     "species": null
-    },
-    {
-     "slot": 80,
      "species": "Goldeen",
      "level": 39,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 80,
+     "species": null
     },
     {
      "slot": 81,
@@ -4401,14 +4399,14 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": null
-    },
-    {
-     "slot": 168,
      "species": "Rhyhorn",
      "level": 38,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 168,
+     "species": null
     },
     {
      "slot": 169,
