@@ -1285,10 +1285,10 @@ window.ROTATION = {
     },
     {
      "slot": 97,
-     "species": "Magikarp",
-     "level": 26,
+     "species": "Lycanroc",
+     "level": null,
      "hosted": 2,
-     "statsVariants": 3
+     "statsVariants": 2
     },
     {
      "slot": 98,
@@ -3996,7 +3996,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Ponyta",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 154,
