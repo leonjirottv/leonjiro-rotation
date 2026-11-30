@@ -1656,10 +1656,9 @@ window.ROTATION = {
     },
     {
      "slot": 129,
-     "species": "Rufflet",
-     "level": 38,
-     "hosted": 4,
-     "statsVariants": 2
+     "species": "Rockruff",
+     "level": 37,
+     "hosted": 1
     },
     {
      "slot": 130,
@@ -4229,10 +4228,9 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": "Shellos",
-     "level": 18,
-     "hosted": 2,
-     "statsVariants": 2
+     "species": "Seismitoad",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 184,
