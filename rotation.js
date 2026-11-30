@@ -1235,7 +1235,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Linoone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 201,
+   "known": 202,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -3933,7 +3933,26 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": null
+     "species": "Politoed",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Drizzle",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 152,
