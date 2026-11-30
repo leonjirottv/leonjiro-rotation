@@ -2123,9 +2123,10 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": "Wailord",
+     "species": "Venusaur",
      "level": 57,
-     "hosted": 4
+     "hosted": 1,
+     "statsVariants": 4
     },
     {
      "slot": 171,
@@ -4635,9 +4636,9 @@ window.ROTATION = {
     },
     {
      "slot": 227,
-     "species": "Wimpod",
-     "level": 19,
-     "hosted": 2
+     "species": "Weezing",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 228,
