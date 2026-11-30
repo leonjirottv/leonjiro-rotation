@@ -1669,9 +1669,9 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": "Sandshrew",
-     "level": 36,
-     "hosted": 4,
+     "species": "Rufflet",
+     "level": 38,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4240,26 +4240,10 @@ window.ROTATION = {
     },
     {
      "slot": 185,
-     "species": "Shuckle",
-     "level": null,
+     "species": "Shellos",
+     "level": 18,
      "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 186,
