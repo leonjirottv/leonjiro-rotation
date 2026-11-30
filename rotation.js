@@ -1963,10 +1963,26 @@ window.ROTATION = {
     },
     {
      "slot": 158,
-     "species": "Togepi",
-     "level": 16,
-     "hosted": 4,
-     "statsVariants": 2
+     "species": "Swirlix",
+     "level": 27,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       15,
+       31,
+       1,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 159,
@@ -4469,10 +4485,9 @@ window.ROTATION = {
     },
     {
      "slot": 211,
-     "species": "Togepi",
-     "level": 18,
-     "hosted": 2,
-     "statsVariants": 3
+     "species": "Timburr",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 212,
