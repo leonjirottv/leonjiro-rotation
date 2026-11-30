@@ -2495,7 +2495,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Bouffalant",
      "level": 57,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 23,
