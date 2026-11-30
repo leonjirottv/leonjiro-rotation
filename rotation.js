@@ -1329,10 +1329,9 @@ window.ROTATION = {
     },
     {
      "slot": 101,
-     "species": "Mawile",
-     "level": 57,
-     "hosted": 2,
-     "statsVariants": 2
+     "species": "Mantyke",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 102,
@@ -2294,7 +2293,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 233,
-   "known": 207,
+   "known": 208,
    "listChanged": "2026-11-28 15:54:42",
    "slots": [
     {
@@ -4021,7 +4020,9 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": null
+     "species": "Pyukumuku",
+     "level": 37,
+     "hosted": 2
     },
     {
      "slot": 158,
