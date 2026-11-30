@@ -2489,7 +2489,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Blipbug",
      "level": 19,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 22,
