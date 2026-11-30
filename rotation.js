@@ -1299,9 +1299,10 @@ window.ROTATION = {
     },
     {
      "slot": 99,
-     "species": "Mantyke",
-     "level": 18,
-     "hosted": 2
+     "species": "Magikarp",
+     "level": 26,
+     "hosted": 2,
+     "statsVariants": 3
     },
     {
      "slot": 100,
@@ -3993,7 +3994,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Pumpkaboo",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 156,
