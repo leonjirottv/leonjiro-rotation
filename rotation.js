@@ -1308,7 +1308,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Magnezone",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
