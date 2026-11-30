@@ -1664,7 +1664,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Roggenrola",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4236,7 +4236,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Shellder",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 185,
