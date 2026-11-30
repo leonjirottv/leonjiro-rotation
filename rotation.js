@@ -1639,7 +1639,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Pinsir",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 4
     },
     {
@@ -4218,9 +4218,9 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": "Seismitoad",
-     "level": 59,
-     "hosted": 2
+     "species": "Scyther",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 182,
