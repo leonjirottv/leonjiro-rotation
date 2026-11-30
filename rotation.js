@@ -1043,7 +1043,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Helioptile",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 78,
@@ -3806,7 +3806,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Munna",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
