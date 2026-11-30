@@ -2483,7 +2483,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Blastoise",
      "level": 55,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 21,
