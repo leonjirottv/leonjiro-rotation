@@ -2148,9 +2148,10 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": "Wimpod",
-     "level": 15,
-     "hosted": 4
+     "species": "Weavile",
+     "level": 56,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 175,
@@ -4675,9 +4676,9 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": "Yamper",
-     "level": 18,
-     "hosted": 2
+     "species": "Wynaut",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 232,
