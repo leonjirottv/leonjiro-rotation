@@ -332,15 +332,14 @@ window.ROTATION = {
      "slot": 22,
      "species": "Bounsweet",
      "level": 26,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
      "slot": 23,
      "species": "Braviary",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -455,15 +454,15 @@ window.ROTATION = {
     },
     {
      "slot": 32,
-     "species": null
-    },
-    {
-     "slot": 33,
      "species": "Chewtle",
      "level": 28,
      "hosted": 4,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 33,
+     "species": null
     },
     {
      "slot": 34,
@@ -741,14 +740,14 @@ window.ROTATION = {
     },
     {
      "slot": 51,
-     "species": null
-    },
-    {
-     "slot": 52,
      "species": "Drifloon",
      "level": 38,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 52,
+     "species": null
     },
     {
      "slot": 53,
@@ -975,14 +974,14 @@ window.ROTATION = {
     },
     {
      "slot": 70,
-     "species": null
-    },
-    {
-     "slot": 71,
      "species": "Frillish",
      "level": 25,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 71,
+     "species": null
     },
     {
      "slot": 72,
@@ -1457,10 +1456,6 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": null
-    },
-    {
-     "slot": 110,
      "species": "Meowstic",
      "level": 47,
      "hosted": 2,
@@ -1482,6 +1477,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 110,
+     "species": null
     },
     {
      "slot": 111,
@@ -1710,14 +1709,14 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": null
-    },
-    {
-     "slot": 129,
      "species": "Petilil",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 129,
+     "species": null
     },
     {
      "slot": 130,
@@ -2958,7 +2957,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Dewpider",
      "level": 29,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 45,
