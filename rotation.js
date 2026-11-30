@@ -368,8 +368,8 @@ window.ROTATION = {
     {
      "slot": 25,
      "species": "Buneary",
-     "level": null,
-     "hosted": 6,
+     "level": 36,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
