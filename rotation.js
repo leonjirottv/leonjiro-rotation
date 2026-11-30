@@ -2508,7 +2508,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Carbink",
      "level": 59,
-     "hosted": 2,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
