@@ -1584,27 +1584,9 @@ window.ROTATION = {
     },
     {
      "slot": 126,
-     "species": "Omastar",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Swift Swim",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Petilil",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 127,
@@ -2417,7 +2399,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 83,
+   "known": 84,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3491,7 +3473,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Mienfoo",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -3512,7 +3494,26 @@ window.ROTATION = {
     },
     {
      "slot": 129,
-     "species": null
+     "species": "Mienshao",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Reckless",
+      "abilityHidden": true,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 130,
