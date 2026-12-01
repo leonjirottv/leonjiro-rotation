@@ -1837,7 +1837,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Elgyem",
      "level": 26,
-     "hosted": 1
+     "hosted": 3
     },
     {
      "slot": 153,
@@ -3859,10 +3859,9 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": "Psyduck",
-     "level": 38,
-     "hosted": 2,
-     "statsVariants": 2
+     "species": "Smoochum",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 160,
