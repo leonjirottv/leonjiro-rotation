@@ -1702,10 +1702,9 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": "Roggenrola",
-     "level": 18,
-     "hosted": 2,
-     "approx": true,
+     "species": "Rufflet",
+     "level": 38,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -2372,7 +2371,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 97,
+   "known": 98,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3625,7 +3624,9 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": null
+     "species": "Octillery",
+     "level": 47,
+     "hosted": 1
     },
     {
      "slot": 145,
