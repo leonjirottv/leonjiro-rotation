@@ -1299,7 +1299,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Machamp",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -2384,7 +2384,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 59,
+   "known": 60,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3232,7 +3232,9 @@ window.ROTATION = {
     },
     {
      "slot": 105,
-     "species": null
+     "species": "Klefki",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 106,
