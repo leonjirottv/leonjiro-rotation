@@ -1899,7 +1899,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Impidimp",
      "level": 36,
-     "hosted": 5,
+     "hosted": 7,
      "statsVariants": 2
     },
     {
@@ -2517,7 +2517,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 100,
+   "known": 101,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3826,7 +3826,9 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": null
+     "species": "Pancham",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 149,
