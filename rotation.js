@@ -972,7 +972,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Gothorita",
      "level": 47,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -993,11 +993,9 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": "Gothitelle",
+     "species": "Gourgeist",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 1
     },
     {
      "slot": 76,
@@ -2427,7 +2425,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 30,
+   "known": 31,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2911,7 +2909,9 @@ window.ROTATION = {
     },
     {
      "slot": 76,
-     "species": null
+     "species": "Foongus",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 77,
