@@ -1764,7 +1764,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Seaking",
      "level": 57,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 147,
@@ -3701,7 +3701,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Phantump",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 151,
