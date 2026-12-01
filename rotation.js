@@ -1313,7 +1313,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Magnezone",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -2398,7 +2398,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 61,
+   "known": 62,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3275,7 +3275,26 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": null
+     "species": "Krabby",
+     "level": 18,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Hyper Cutter",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 108,
