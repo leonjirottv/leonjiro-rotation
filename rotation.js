@@ -705,14 +705,13 @@ window.ROTATION = {
      "slot": 50,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 51,
-     "species": "Dreepy",
-     "level": 39,
-     "hosted": 4,
-     "approx": true
+     "species": "Drifloon",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 52,
@@ -2446,7 +2445,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 7,
+   "known": 8,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2673,7 +2672,9 @@ window.ROTATION = {
     },
     {
      "slot": 53,
-     "species": null
+     "species": "Dreepy",
+     "level": 39,
+     "hosted": 2
     },
     {
      "slot": 54,
