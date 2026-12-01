@@ -1382,27 +1382,9 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": "Meowstic",
-     "level": 47,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Infiltrator",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       9,
-       10,
-       31,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Milcery",
+     "level": 18,
+     "hosted": 1
     },
     {
      "slot": 111,
@@ -3322,7 +3304,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Litwick",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 113,
