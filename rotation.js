@@ -674,10 +674,9 @@ window.ROTATION = {
     },
     {
      "slot": 48,
-     "species": "Dracovish",
+     "species": "Dracozolt",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -2466,7 +2465,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 6,
+   "known": 7,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2687,7 +2686,9 @@ window.ROTATION = {
     },
     {
      "slot": 52,
-     "species": null
+     "species": "Dratini",
+     "level": 46,
+     "hosted": 2
     },
     {
      "slot": 53,
