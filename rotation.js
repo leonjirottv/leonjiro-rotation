@@ -1469,10 +1469,26 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "NidoranM",
-     "level": 39,
+     "species": "Obstagoon",
+     "level": null,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Defiant",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 122,
@@ -3412,7 +3428,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Mamoswine",
      "level": 56,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 124,
