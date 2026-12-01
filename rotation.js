@@ -1837,7 +1837,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Wailmer",
      "level": 47,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -3878,7 +3878,7 @@ window.ROTATION = {
      "slot": 159,
      "species": "Smoochum",
      "level": null,
-     "hosted": 5
+     "hosted": 7
     },
     {
      "slot": 160,
