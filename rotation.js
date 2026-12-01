@@ -1800,7 +1800,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Machop",
      "level": null,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 150,
@@ -2399,7 +2399,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 106,
+   "known": 107,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3778,7 +3778,26 @@ window.ROTATION = {
     },
     {
      "slot": 154,
-     "species": null
+     "species": "Politoed",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Drizzle",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 155,
