@@ -1867,7 +1867,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 155,
@@ -3950,10 +3950,9 @@ window.ROTATION = {
     },
     {
      "slot": 160,
-     "species": "Smoochum",
-     "level": null,
-     "hosted": 11,
-     "approx": true
+     "species": "Pumpkaboo",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 161,
