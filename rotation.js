@@ -2373,7 +2373,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 91,
+   "known": 92,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3572,7 +3572,10 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": null
+     "species": "Munna",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 139,
