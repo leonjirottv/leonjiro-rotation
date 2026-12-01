@@ -786,11 +786,9 @@ window.ROTATION = {
     },
     {
      "slot": 58,
-     "species": "Eevee",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Elgyem",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 59,
@@ -2716,7 +2714,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Duraludon",
      "level": 56,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 59,
