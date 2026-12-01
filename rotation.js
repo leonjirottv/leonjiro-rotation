@@ -1800,7 +1800,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Machop",
      "level": null,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 150,
@@ -3757,7 +3757,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
