@@ -588,7 +588,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -611,8 +611,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Darmanitan",
      "level": 56,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -2668,7 +2667,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Drampa",
      "level": null,
-     "hosted": 7
+     "hosted": 9
     },
     {
      "slot": 52,
