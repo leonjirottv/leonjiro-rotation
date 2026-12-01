@@ -1644,7 +1644,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Pikachu",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2412,7 +2412,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 86,
+   "known": 87,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3559,7 +3559,9 @@ window.ROTATION = {
     },
     {
      "slot": 132,
-     "species": null
+     "species": "Miltank",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 133,
