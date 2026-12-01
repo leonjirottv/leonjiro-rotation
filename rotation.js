@@ -906,7 +906,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Goldeen",
      "level": 37,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 70,
@@ -2413,7 +2413,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 24,
+   "known": 25,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2844,7 +2844,26 @@ window.ROTATION = {
     },
     {
      "slot": 70,
-     "species": null
+     "species": "Espurr",
+     "level": 27,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       22,
+       31,
+       22,
+       30,
+       11
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 71,
