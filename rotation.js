@@ -647,14 +647,30 @@ window.ROTATION = {
      "slot": 46,
      "species": "Dewpider",
      "level": 25,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 47,
-     "species": "Dewpider",
-     "level": 25,
-     "hosted": 4,
-     "approx": true
+     "species": "Dracovish",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Naive",
+      "ability": "Sand Rush",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 48,
@@ -2667,7 +2683,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Drampa",
      "level": null,
-     "hosted": 15
+     "hosted": 17
     },
     {
      "slot": 52,
