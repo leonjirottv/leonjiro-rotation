@@ -442,7 +442,7 @@ window.ROTATION = {
      "slot": 31,
      "species": "Charmander",
      "level": 27,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 32,
@@ -2955,7 +2955,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 38,
-     "hosted": 102
+     "hosted": 104
     },
     {
      "slot": 46,
