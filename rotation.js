@@ -1232,27 +1232,9 @@ window.ROTATION = {
     },
     {
      "slot": 97,
-     "species": "Liepard",
+     "species": "Lillipup",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Unburden",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       20,
-       27,
-       31,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 2
     },
     {
      "slot": 98,
@@ -2406,7 +2388,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 54,
+   "known": 55,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3173,7 +3155,26 @@ window.ROTATION = {
     },
     {
      "slot": 100,
-     "species": null
+     "species": "Kabutops",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 101,
