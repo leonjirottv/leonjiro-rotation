@@ -1336,31 +1336,13 @@ window.ROTATION = {
      "slot": 105,
      "species": "Mantyke",
      "level": 18,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 106,
-     "species": "Magnezone",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Analytic",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Mareanie",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 107,
@@ -3302,7 +3284,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Larvesta",
      "level": 49,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 109,
