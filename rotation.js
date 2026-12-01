@@ -1042,14 +1042,13 @@ window.ROTATION = {
      "slot": 80,
      "species": "Hatenna",
      "level": 38,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 81,
      "species": "Helioptile",
      "level": 29,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 82,
@@ -2402,7 +2401,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 37,
+   "known": 38,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2945,7 +2944,9 @@ window.ROTATION = {
     },
     {
      "slot": 83,
-     "species": null
+     "species": "Goomy",
+     "level": 25,
+     "hosted": 1
     },
     {
      "slot": 84,
