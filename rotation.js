@@ -2373,7 +2373,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 90,
+   "known": 91,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3566,7 +3566,9 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": null
+     "species": "Munchlax",
+     "level": 37,
+     "hosted": 2
     },
     {
      "slot": 138,
