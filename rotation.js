@@ -1515,15 +1515,14 @@ window.ROTATION = {
     },
     {
      "slot": 123,
-     "species": "Obstagoon",
-     "level": null,
+     "species": "Omastar",
+     "level": 59,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -3456,7 +3455,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Mantyke",
      "level": 15,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 126,
