@@ -744,14 +744,13 @@ window.ROTATION = {
     },
     {
      "slot": 54,
-     "species": "Dubwool",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Dunsparce",
+     "level": 59,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Fluffy",
+      "nature": "Hardy",
+      "ability": "Run Away",
       "abilityHidden": false,
       "ivs": [
        31,
@@ -2460,7 +2459,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 9,
+   "known": 10,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2699,7 +2698,9 @@ window.ROTATION = {
     },
     {
      "slot": 55,
-     "species": null
+     "species": "Druddigon",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 56,
