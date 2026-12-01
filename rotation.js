@@ -1190,27 +1190,10 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": "Krabby",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Mild",
-      "ability": "Shell Armor",
-      "abilityHidden": false,
-      "ivs": [
-       14,
-       31,
-       21,
-       31,
-       24,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Lapras",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 94,
@@ -2410,7 +2393,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 49,
+   "known": 50,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3113,7 +3096,26 @@ window.ROTATION = {
     },
     {
      "slot": 95,
-     "species": null
+     "species": "Honedge",
+     "level": 20,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "No Guard",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 96,
