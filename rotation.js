@@ -1001,31 +1001,13 @@ window.ROTATION = {
      "slot": 76,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 77,
-     "species": "Gothorita",
-     "level": 47,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Brave",
-      "ability": "Competitive",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       9,
-       10,
-       31,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Gourgeist",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 78,
@@ -2921,7 +2903,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Gastly",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 79,
