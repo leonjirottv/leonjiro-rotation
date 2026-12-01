@@ -1290,10 +1290,10 @@ window.ROTATION = {
     },
     {
      "slot": 101,
-     "species": "Lucario",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Lycanroc",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 102,
@@ -2385,7 +2385,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 58,
+   "known": 59,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3206,7 +3206,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Karrablast",
      "level": 39,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -3227,7 +3227,9 @@ window.ROTATION = {
     },
     {
      "slot": 104,
-     "species": null
+     "species": "Kingdra",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 105,
