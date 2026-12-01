@@ -1685,7 +1685,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Remoraid",
      "level": 18,
-     "hosted": 16
+     "hosted": 18
     },
     {
      "slot": 135,
@@ -2373,7 +2373,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 93,
+   "known": 94,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3585,7 +3585,26 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": null
+     "species": "Nickit",
+     "level": 18,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       0,
+       31,
+       31,
+       31,
+       8
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 141,
