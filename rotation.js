@@ -1800,7 +1800,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Lycanroc",
      "level": 56,
-     "hosted": 7,
+     "hosted": 8,
      "statsVariants": 2
     },
     {
@@ -3833,7 +3833,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
