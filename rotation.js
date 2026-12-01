@@ -1830,7 +1830,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Shellos",
      "level": 15,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2418,7 +2418,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 110,
+   "known": 111,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3855,7 +3855,9 @@ window.ROTATION = {
     },
     {
      "slot": 158,
-     "species": null
+     "species": "Ponyta",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 159,
