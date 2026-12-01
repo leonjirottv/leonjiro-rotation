@@ -392,8 +392,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Bunnelby",
      "level": 20,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -752,10 +751,6 @@ window.ROTATION = {
     },
     {
      "slot": 53,
-     "species": null
-    },
-    {
-     "slot": 54,
      "species": "Dubwool",
      "level": null,
      "hosted": 4,
@@ -777,6 +772,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 54,
+     "species": null
     },
     {
      "slot": 55,
@@ -1224,10 +1223,6 @@ window.ROTATION = {
     },
     {
      "slot": 91,
-     "species": null
-    },
-    {
-     "slot": 92,
      "species": "Koffing",
      "level": null,
      "hosted": 2,
@@ -1249,6 +1244,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 92,
+     "species": null
     },
     {
      "slot": 93,
@@ -1714,14 +1713,14 @@ window.ROTATION = {
     },
     {
      "slot": 129,
-     "species": null
-    },
-    {
-     "slot": 130,
      "species": "Pichu",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 130,
+     "species": null
     },
     {
      "slot": 131,
@@ -2159,15 +2158,15 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": null
-    },
-    {
-     "slot": 168,
      "species": "Thievul",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 168,
+     "species": null
     },
     {
      "slot": 169,
@@ -2961,7 +2960,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 38,
-     "hosted": 90
+     "hosted": 92
     },
     {
      "slot": 46,
