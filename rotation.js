@@ -1800,7 +1800,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Lycanroc",
      "level": 56,
-     "hosted": 4,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -3833,7 +3833,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Ponyta",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 158,
