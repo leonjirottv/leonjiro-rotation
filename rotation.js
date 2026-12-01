@@ -1007,7 +1007,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 78,
@@ -2405,7 +2405,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 33,
+   "known": 34,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2907,7 +2907,26 @@ window.ROTATION = {
     },
     {
      "slot": 79,
-     "species": null
+     "species": "Gible",
+     "level": 36,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 80,
