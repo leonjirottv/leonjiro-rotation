@@ -446,11 +446,9 @@ window.ROTATION = {
     },
     {
      "slot": 32,
-     "species": "Chewtle",
-     "level": 28,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Cherubi",
+     "level": 35,
+     "hosted": 2
     },
     {
      "slot": 33,
@@ -2955,7 +2953,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 38,
-     "hosted": 104
+     "hosted": 106
     },
     {
      "slot": 46,
