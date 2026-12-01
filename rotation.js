@@ -811,11 +811,26 @@ window.ROTATION = {
     },
     {
      "slot": 62,
-     "species": "Exeggcute",
-     "level": 45,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Farfetchd",
+     "level": 39,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 63,
@@ -2753,7 +2768,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Eevee",
      "level": 55,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 63,
