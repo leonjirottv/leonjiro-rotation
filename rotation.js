@@ -1342,7 +1342,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Mareanie",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 107,
@@ -2382,7 +2382,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 63,
+   "known": 64,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3288,7 +3288,9 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": null
+     "species": "Larvitar",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 110,
