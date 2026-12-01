@@ -1103,8 +1103,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Indeedee",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 3
     },
     {
@@ -1762,15 +1761,15 @@ window.ROTATION = {
     },
     {
      "slot": 141,
-     "species": null
-    },
-    {
-     "slot": 142,
      "species": "Sandygast",
      "level": 35,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 142,
+     "species": null
     },
     {
      "slot": 143,
@@ -2400,7 +2399,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 43,
+   "known": 44,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3048,7 +3047,26 @@ window.ROTATION = {
     },
     {
      "slot": 89,
-     "species": null
+     "species": "Grubbin",
+     "level": 19,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       19,
+       31,
+       24,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 90,
