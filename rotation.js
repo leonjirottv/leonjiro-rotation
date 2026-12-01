@@ -1096,7 +1096,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Indeedee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -3043,7 +3043,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Growlithe",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
