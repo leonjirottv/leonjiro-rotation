@@ -995,7 +995,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Gourgeist",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 76,
@@ -2425,7 +2425,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 31,
+   "known": 32,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2915,7 +2915,9 @@ window.ROTATION = {
     },
     {
      "slot": 77,
-     "species": null
+     "species": "Frillish",
+     "level": 27,
+     "hosted": 1
     },
     {
      "slot": 78,
