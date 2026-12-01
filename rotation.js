@@ -767,27 +767,9 @@ window.ROTATION = {
     },
     {
      "slot": 55,
-     "species": "Dunsparce",
+     "species": "Durant",
      "level": 56,
-     "hosted": 69,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Run Away",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 2
     },
     {
      "slot": 56,
@@ -2459,7 +2441,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 10,
+   "known": 11,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2700,11 +2682,30 @@ window.ROTATION = {
      "slot": 55,
      "species": "Druddigon",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 56,
-     "species": null
+     "species": "Dunsparce",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 57,
