@@ -622,10 +622,26 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": "Darumaka",
+     "species": "Deino",
      "level": 29,
-     "hosted": 4,
-     "approx": true
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       27,
+       31,
+       26,
+       21,
+       24
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 46,
@@ -2669,7 +2685,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Drampa",
      "level": null,
-     "hosted": 12
+     "hosted": 13
     },
     {
      "slot": 52,
