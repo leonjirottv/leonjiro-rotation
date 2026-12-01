@@ -1948,11 +1948,26 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": "Lycanroc",
-     "level": 56,
-     "hosted": 11,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Sharpedo",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Speed Boost",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 151,
@@ -3984,7 +3999,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Jynx",
      "level": null,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 158,
