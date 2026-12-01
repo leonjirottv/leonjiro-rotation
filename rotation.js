@@ -892,10 +892,9 @@ window.ROTATION = {
     },
     {
      "slot": 67,
-     "species": "Flapple",
-     "level": 58,
-     "hosted": 2,
-     "approx": true
+     "species": "Frillish",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 68,
@@ -2837,7 +2836,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Escavalier",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 69,
