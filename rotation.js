@@ -1463,10 +1463,9 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": "NidoranF",
-     "level": 39,
-     "hosted": 2,
-     "approx": true
+     "species": "Noibat",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 121,
@@ -3407,7 +3406,7 @@ window.ROTATION = {
      "slot": 122,
      "species": "Magnemite",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 123,
