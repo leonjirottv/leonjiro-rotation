@@ -1042,8 +1042,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Hatenna",
      "level": 38,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 81,
@@ -1741,15 +1740,15 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": null
-    },
-    {
-     "slot": 139,
      "species": "Rufflet",
      "level": 38,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 139,
+     "species": null
     },
     {
      "slot": 140,
@@ -2403,7 +2402,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 36,
+   "known": 37,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2940,7 +2939,9 @@ window.ROTATION = {
     },
     {
      "slot": 82,
-     "species": null
+     "species": "Golett",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 83,
