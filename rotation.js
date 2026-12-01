@@ -898,10 +898,9 @@ window.ROTATION = {
     },
     {
      "slot": 68,
-     "species": "Fletchling",
-     "level": 29,
-     "hosted": 2,
-     "approx": true
+     "species": "Frillish",
+     "level": 25,
+     "hosted": 1
     },
     {
      "slot": 69,
@@ -2432,7 +2431,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 23,
+   "known": 24,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2840,7 +2839,26 @@ window.ROTATION = {
     },
     {
      "slot": 69,
-     "species": null
+     "species": "Espeon",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Magic Bounce",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 70,
