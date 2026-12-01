@@ -552,7 +552,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -575,8 +575,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Cramorant",
      "level": 57,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 41,
@@ -1532,15 +1531,15 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": null
-    },
-    {
-     "slot": 119,
      "species": "Munna",
      "level": 18,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 119,
+     "species": null
     },
     {
      "slot": 120,
@@ -2454,7 +2453,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 5,
+   "known": 6,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2669,7 +2668,9 @@ window.ROTATION = {
     },
     {
      "slot": 51,
-     "species": null
+     "species": "Drampa",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 52,
