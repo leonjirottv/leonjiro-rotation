@@ -869,24 +869,23 @@ window.ROTATION = {
     },
     {
      "slot": 66,
-     "species": "Feebas",
-     "level": 38,
-     "hosted": 2,
-     "approx": true,
+     "species": "Fomantis",
+     "level": 37,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Swift Swim",
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Leaf Guard",
       "abilityHidden": false,
       "ivs": [
-       13,
-       22,
-       14,
-       24,
-       17,
+       29,
+       31,
+       20,
+       27,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": 3,
       "shiny": "square",
       "gmax": false
      }
@@ -2434,7 +2433,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 21,
+   "known": 22,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2813,7 +2812,26 @@ window.ROTATION = {
     },
     {
      "slot": 67,
-     "species": null
+     "species": "Emolga",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 68,
