@@ -1103,7 +1103,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Indeedee",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
@@ -2399,7 +2399,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 44,
+   "known": 45,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3049,7 +3049,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Grubbin",
      "level": 19,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -3070,7 +3070,9 @@ window.ROTATION = {
     },
     {
      "slot": 90,
-     "species": null
+     "species": "Heatmor",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 91,
