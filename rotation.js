@@ -1899,7 +1899,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Impidimp",
      "level": 36,
-     "hosted": 8,
+     "hosted": 10,
      "statsVariants": 2
     },
     {
@@ -3834,7 +3834,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Pawniard",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 150,
