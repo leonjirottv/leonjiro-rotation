@@ -2373,7 +2373,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 89,
+   "known": 90,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3555,7 +3555,10 @@ window.ROTATION = {
     },
     {
      "slot": 135,
-     "species": null
+     "species": "Morpeko",
+     "level": 59,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 136,
