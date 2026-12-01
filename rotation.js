@@ -575,7 +575,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Cramorant",
      "level": 57,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 41,
@@ -2669,8 +2669,8 @@ window.ROTATION = {
     {
      "slot": 51,
      "species": "Drampa",
-     "level": 59,
-     "hosted": 1
+     "level": null,
+     "hosted": 3
     },
     {
      "slot": 52,
