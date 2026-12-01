@@ -1353,10 +1353,26 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": "Mareanie",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Meowstic",
+     "level": 47,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       9,
+       10,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 109,
@@ -3296,7 +3312,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Leafeon",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 111,
