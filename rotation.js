@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 196,
-   "known": 190,
+   "known": 191,
    "listChanged": "2026-11-30 21:31:53",
    "slots": [
     {
@@ -1561,7 +1561,26 @@ window.ROTATION = {
     },
     {
      "slot": 125,
-     "species": null
+     "species": "Passimian",
+     "level": 49,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Defiant",
+      "abilityHidden": true,
+      "ivs": [
+       4,
+       11,
+       31,
+       31,
+       31,
+       5
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 126,
@@ -3466,7 +3485,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Mareanie",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 128,
