@@ -1376,11 +1376,9 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": "Mawile",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Metagross",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 110,
@@ -2398,7 +2396,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 66,
+   "known": 67,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3322,7 +3320,9 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": null
+     "species": "Litwick",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 113,
