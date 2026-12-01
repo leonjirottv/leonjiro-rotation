@@ -581,8 +581,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cubone",
      "level": 39,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -2670,7 +2669,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Drampa",
      "level": null,
-     "hosted": 3
+     "hosted": 5
     },
     {
      "slot": 52,
