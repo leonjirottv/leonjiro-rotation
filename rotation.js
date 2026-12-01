@@ -792,10 +792,9 @@ window.ROTATION = {
     },
     {
      "slot": 59,
-     "species": "Electrike",
-     "level": 18,
-     "hosted": 2,
-     "approx": true
+     "species": "Escavalier",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 60,
@@ -2421,7 +2420,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 13,
+   "known": 14,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2718,7 +2717,26 @@ window.ROTATION = {
     },
     {
      "slot": 59,
-     "species": null
+     "species": "Duskull",
+     "level": 18,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       22,
+       30,
+       22,
+       20,
+       30,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 60,
