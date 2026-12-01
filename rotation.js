@@ -3581,7 +3581,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Natu",
      "level": null,
-     "hosted": 4
+     "hosted": 5
     },
     {
      "slot": 140,
