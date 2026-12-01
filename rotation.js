@@ -1192,16 +1192,14 @@ window.ROTATION = {
      "slot": 93,
      "species": "Lapras",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
      "slot": 94,
-     "species": "Lapras",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Larvesta",
+     "level": 48,
+     "hosted": 1
     },
     {
      "slot": 95,
@@ -2393,7 +2391,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 50,
+   "known": 51,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3098,7 +3096,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Honedge",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3119,7 +3117,26 @@ window.ROTATION = {
     },
     {
      "slot": 96,
-     "species": null
+     "species": "Horsea",
+     "level": 16,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Damp",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       27,
+       13,
+       31,
+       29,
+       1
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 97,
