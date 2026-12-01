@@ -1711,7 +1711,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Sandile",
      "level": 29,
-     "hosted": 7,
+     "hosted": 8,
      "statsVariants": 2
     },
     {
