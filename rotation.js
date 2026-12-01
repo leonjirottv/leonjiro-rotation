@@ -1073,7 +1073,7 @@ window.ROTATION = {
      "slot": 85,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -1094,27 +1094,10 @@ window.ROTATION = {
     },
     {
      "slot": 86,
-     "species": "Hydreigon",
+     "species": "Indeedee",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Levitate",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 87,
@@ -2417,7 +2400,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 42,
+   "known": 43,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3037,7 +3020,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3058,7 +3041,10 @@ window.ROTATION = {
     },
     {
      "slot": 88,
-     "species": null
+     "species": "Growlithe",
+     "level": 15,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 89,
