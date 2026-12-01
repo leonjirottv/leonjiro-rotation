@@ -956,10 +956,10 @@ window.ROTATION = {
     },
     {
      "slot": 72,
-     "species": "Goldeen",
-     "level": 37,
+     "species": "Gothitelle",
+     "level": 59,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 2
     },
     {
      "slot": 73,
@@ -2445,7 +2445,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 27,
+   "known": 28,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2911,7 +2911,9 @@ window.ROTATION = {
     },
     {
      "slot": 73,
-     "species": null
+     "species": "Feebas",
+     "level": 36,
+     "hosted": 2
     },
     {
      "slot": 74,
