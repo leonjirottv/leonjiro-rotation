@@ -1388,10 +1388,9 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": "Metagross",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Miltank",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 112,
@@ -2378,7 +2377,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 68,
+   "known": 69,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3314,7 +3313,9 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": null
+     "species": "Lucario",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 115,
