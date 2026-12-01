@@ -1144,10 +1144,26 @@ window.ROTATION = {
     },
     {
      "slot": 91,
-     "species": "Klink",
-     "level": 16,
-     "hosted": 2,
-     "approx": true
+     "species": "Koffing",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Neutralizing Gas",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 92,
@@ -2395,7 +2411,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 47,
+   "known": 48,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3085,7 +3101,10 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": null
+     "species": "Heracross",
+     "level": 57,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 94,
