@@ -1897,10 +1897,10 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": "Scyther",
-     "level": 59,
+     "species": "Impidimp",
+     "level": 36,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 2
     },
     {
      "slot": 146,
