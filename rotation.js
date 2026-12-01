@@ -871,7 +871,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Fomantis",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2433,7 +2433,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 22,
+   "known": 23,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2814,7 +2814,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Emolga",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -2835,7 +2835,9 @@ window.ROTATION = {
     },
     {
      "slot": 68,
-     "species": null
+     "species": "Escavalier",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 69,
