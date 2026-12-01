@@ -1402,7 +1402,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Morelull",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -2392,7 +2392,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 70,
+   "known": 71,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3340,7 +3340,26 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": null
+     "species": "Lunatone",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Lax",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       21,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 117,
