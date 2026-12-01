@@ -1592,7 +1592,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Pichu",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 128,
@@ -2381,7 +2381,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 84,
+   "known": 85,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3499,7 +3499,26 @@ window.ROTATION = {
     },
     {
      "slot": 130,
-     "species": null
+     "species": "Milotic",
+     "level": 55,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Marvel Scale",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 131,
