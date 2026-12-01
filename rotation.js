@@ -415,14 +415,13 @@ window.ROTATION = {
      "slot": 27,
      "species": "Tangela",
      "level": 37,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 28,
      "species": "Carbink",
      "level": 55,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -530,10 +529,6 @@ window.ROTATION = {
     },
     {
      "slot": 36,
-     "species": null
-    },
-    {
-     "slot": 37,
      "species": "Comfey",
      "level": 55,
      "hosted": 4,
@@ -555,6 +550,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 37,
+     "species": null
     },
     {
      "slot": 38,
@@ -798,10 +797,6 @@ window.ROTATION = {
     },
     {
      "slot": 55,
-     "species": null
-    },
-    {
-     "slot": 56,
      "species": "Dunsparce",
      "level": 59,
      "hosted": 2,
@@ -823,6 +818,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 56,
+     "species": null
     },
     {
      "slot": 57,
@@ -1032,15 +1031,15 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": null
-    },
-    {
-     "slot": 75,
      "species": "Gothitelle",
      "level": 57,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 75,
+     "species": null
     },
     {
      "slot": 76,
@@ -1719,10 +1718,6 @@ window.ROTATION = {
     },
     {
      "slot": 130,
-     "species": null
-    },
-    {
-     "slot": 131,
      "species": "Pidove",
      "level": 20,
      "hosted": 2,
@@ -1744,6 +1739,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 131,
+     "species": null
     },
     {
      "slot": 132,
@@ -2959,7 +2958,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 38,
-     "hosted": 94
+     "hosted": 96
     },
     {
      "slot": 46,
