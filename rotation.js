@@ -1685,7 +1685,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Remoraid",
      "level": 18,
-     "hosted": 18
+     "hosted": 19
     },
     {
      "slot": 135,
@@ -3587,7 +3587,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Nickit",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
