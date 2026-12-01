@@ -1444,10 +1444,9 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": "Mudbray",
-     "level": 15,
+     "species": "Nickit",
+     "level": 20,
      "hosted": 2,
-     "approx": true,
      "statsVariants": 2
     },
     {
@@ -2374,7 +2373,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 74,
+   "known": 75,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3397,7 +3396,9 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": null
+     "species": "Magby",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 121,
