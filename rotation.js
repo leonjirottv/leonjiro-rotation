@@ -1800,7 +1800,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Lycanroc",
      "level": 56,
-     "hosted": 5,
+     "hosted": 7,
      "statsVariants": 2
     },
     {
@@ -3831,9 +3831,26 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": "Ponyta",
-     "level": 26,
-     "hosted": 2
+     "species": "Gourgeist",
+     "level": 58,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 158,
