@@ -1394,10 +1394,9 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": "Milcery",
-     "level": 18,
-     "hosted": 2,
-     "approx": true
+     "species": "Mimikyu",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 113,
@@ -3315,7 +3314,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Lucario",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 115,
