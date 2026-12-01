@@ -552,8 +552,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -2455,7 +2454,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 4,
+   "known": 5,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2664,7 +2663,9 @@ window.ROTATION = {
     },
     {
      "slot": 50,
-     "species": null
+     "species": "Drakloak",
+     "level": 48,
+     "hosted": 2
     },
     {
      "slot": 51,
