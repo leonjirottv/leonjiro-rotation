@@ -1284,27 +1284,9 @@ window.ROTATION = {
     },
     {
      "slot": 100,
-     "species": "Lopunny",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Limber",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Lucario",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 101,
@@ -3201,7 +3183,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
