@@ -523,7 +523,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Comfey",
      "level": 55,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -2456,7 +2456,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 3,
+   "known": 4,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2655,11 +2655,13 @@ window.ROTATION = {
      "slot": 48,
      "species": "Dragapult",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 49,
-     "species": null
+     "species": "Dragonite",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 50,
