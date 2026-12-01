@@ -1453,7 +1453,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "NidoranF",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 119,
@@ -2371,7 +2371,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 75,
+   "known": 76,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3400,7 +3400,10 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": null
+     "species": "Magikarp",
+     "level": 28,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 122,
