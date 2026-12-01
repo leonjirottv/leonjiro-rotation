@@ -1240,7 +1240,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Linoone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2404,7 +2404,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 55,
+   "known": 56,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3194,7 +3194,9 @@ window.ROTATION = {
     },
     {
      "slot": 101,
-     "species": null
+     "species": "Kabuto",
+     "level": 16,
+     "hosted": 2
     },
     {
      "slot": 102,
