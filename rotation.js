@@ -1286,7 +1286,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Lucario",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 101,
@@ -2385,7 +2385,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 57,
+   "known": 58,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3204,7 +3204,26 @@ window.ROTATION = {
     },
     {
      "slot": 103,
-     "species": null
+     "species": "Karrablast",
+     "level": 39,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       30,
+       22,
+       26
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
