@@ -1590,27 +1590,9 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": "Pangoro",
+     "species": "Pichu",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Timid",
-      "ability": "Mold Breaker",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1
     },
     {
      "slot": 128,
@@ -3496,7 +3478,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Mienshao",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
