@@ -859,7 +859,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Flapple",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 65,
@@ -2804,7 +2804,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Elekid",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
