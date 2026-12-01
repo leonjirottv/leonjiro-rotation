@@ -3533,8 +3533,8 @@ window.ROTATION = {
     {
      "slot": 134,
      "species": "Morelull",
-     "level": 19,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
