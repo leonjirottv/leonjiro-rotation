@@ -1494,7 +1494,7 @@ window.ROTATION = {
      "slot": 122,
      "species": "Oddish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -2400,7 +2400,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 79,
+   "known": 80,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3454,7 +3454,9 @@ window.ROTATION = {
     },
     {
      "slot": 125,
-     "species": null
+     "species": "Mantyke",
+     "level": 15,
+     "hosted": 1
     },
     {
      "slot": 126,
