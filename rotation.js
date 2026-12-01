@@ -1060,8 +1060,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Hitmonlee",
      "level": 48,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 84,
@@ -2400,7 +2399,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 39,
+   "known": 40,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2972,7 +2971,26 @@ window.ROTATION = {
     },
     {
      "slot": 85,
-     "species": null
+     "species": "Gourgeist",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 86,
