@@ -834,10 +834,26 @@ window.ROTATION = {
     },
     {
      "slot": 63,
-     "species": "Falinks",
-     "level": 48,
+     "species": "Feebas",
+     "level": 38,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       13,
+       22,
+       14,
+       24,
+       17,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 64,
@@ -2434,7 +2450,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 18,
+   "known": 19,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2778,7 +2794,9 @@ window.ROTATION = {
     },
     {
      "slot": 64,
-     "species": null
+     "species": "Electivire",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 65,
