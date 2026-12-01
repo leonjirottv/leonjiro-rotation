@@ -1777,7 +1777,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Sharpedo",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -3732,7 +3732,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Pikachu",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
