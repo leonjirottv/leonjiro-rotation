@@ -1899,7 +1899,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Impidimp",
      "level": 36,
-     "hosted": 3,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
