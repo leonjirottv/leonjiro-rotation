@@ -813,7 +813,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Farfetchd",
      "level": 39,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2434,7 +2434,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 17,
+   "known": 18,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2772,7 +2772,9 @@ window.ROTATION = {
     },
     {
      "slot": 63,
-     "species": null
+     "species": "Eiscue",
+     "level": 35,
+     "hosted": 2
     },
     {
      "slot": 64,
