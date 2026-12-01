@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 196,
-   "known": 187,
+   "known": 188,
    "listChanged": "2026-11-30 21:31:53",
    "slots": [
     {
@@ -857,7 +857,9 @@ window.ROTATION = {
     },
     {
      "slot": 64,
-     "species": null
+     "species": "Flapple",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 65,
@@ -2450,7 +2452,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 19,
+   "known": 20,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2796,11 +2798,30 @@ window.ROTATION = {
      "slot": 64,
      "species": "Electivire",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 65,
-     "species": null
+     "species": "Elekid",
+     "level": 38,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 66,
