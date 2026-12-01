@@ -963,27 +963,10 @@ window.ROTATION = {
     },
     {
      "slot": 73,
-     "species": "Gothita",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Competitive",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       5,
-       5,
-       8,
-       24
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Gothitelle",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 74,
@@ -2445,7 +2428,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 28,
+   "known": 29,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2917,7 +2900,9 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": null
+     "species": "Ferroseed",
+     "level": 46,
+     "hosted": 2
     },
     {
      "slot": 75,
