@@ -415,8 +415,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Tangela",
      "level": 37,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 28,
@@ -507,10 +506,6 @@ window.ROTATION = {
     },
     {
      "slot": 35,
-     "species": null
-    },
-    {
-     "slot": 36,
      "species": "Cleffa",
      "level": 20,
      "hosted": 4,
@@ -532,6 +527,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 36,
+     "species": null
     },
     {
      "slot": 37,
@@ -775,10 +774,6 @@ window.ROTATION = {
     },
     {
      "slot": 54,
-     "species": null
-    },
-    {
-     "slot": 55,
      "species": "Dunsparce",
      "level": 56,
      "hosted": 69,
@@ -800,6 +795,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 55,
+     "species": null
     },
     {
      "slot": 56,
@@ -1009,10 +1008,6 @@ window.ROTATION = {
     },
     {
      "slot": 73,
-     "species": null
-    },
-    {
-     "slot": 74,
      "species": "Gothita",
      "level": 25,
      "hosted": 2,
@@ -1034,6 +1029,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 74,
+     "species": null
     },
     {
      "slot": 75,
@@ -1247,10 +1246,6 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": null
-    },
-    {
-     "slot": 93,
      "species": "Krabby",
      "level": 20,
      "hosted": 2,
@@ -1272,6 +1267,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 93,
+     "species": null
     },
     {
      "slot": 94,
@@ -1484,14 +1483,14 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": null
-    },
-    {
-     "slot": 112,
      "species": "Milcery",
      "level": 18,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 112,
+     "species": null
     },
     {
      "slot": 113,
@@ -2960,7 +2959,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 38,
-     "hosted": 92
+     "hosted": 94
     },
     {
      "slot": 46,
