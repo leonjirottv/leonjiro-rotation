@@ -1665,27 +1665,9 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": "Pidove",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Super Luck",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       18,
-       4,
-       11,
-       31,
-       5
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Relicanth",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 132,
@@ -2412,7 +2394,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 87,
+   "known": 88,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3565,7 +3547,26 @@ window.ROTATION = {
     },
     {
      "slot": 133,
-     "species": null
+     "species": "Minccino",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 134,
