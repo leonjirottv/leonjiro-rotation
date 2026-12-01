@@ -435,8 +435,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Chansey",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -559,10 +558,6 @@ window.ROTATION = {
     },
     {
      "slot": 38,
-     "species": null
-    },
-    {
-     "slot": 39,
      "species": "Armaldo",
      "level": 58,
      "hosted": 4,
@@ -584,6 +579,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 39,
+     "species": null
     },
     {
      "slot": 40,
@@ -827,15 +826,15 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": null
-    },
-    {
-     "slot": 58,
      "species": "Eevee",
      "level": 58,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 58,
+     "species": null
     },
     {
      "slot": 59,
@@ -1038,15 +1037,15 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": null
-    },
-    {
-     "slot": 76,
      "species": "Gothitelle",
      "level": 59,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 76,
+     "species": null
     },
     {
      "slot": 77,
@@ -1276,14 +1275,14 @@ window.ROTATION = {
     },
     {
      "slot": 94,
-     "species": null
-    },
-    {
-     "slot": 95,
      "species": "Larvesta",
      "level": 48,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 95,
+     "species": null
     },
     {
      "slot": 96,
@@ -2957,7 +2956,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 38,
-     "hosted": 100
+     "hosted": 101
     },
     {
      "slot": 46,
