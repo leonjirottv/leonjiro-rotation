@@ -3539,7 +3539,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Miltank",
      "level": 57,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 132,
