@@ -1066,8 +1066,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Hoothoot",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -1753,15 +1752,15 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": null
-    },
-    {
-     "slot": 141,
      "species": "Sandshrew",
      "level": 36,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 141,
+     "species": null
     },
     {
      "slot": 142,
@@ -2399,7 +2398,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 40,
+   "known": 41,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2994,7 +2993,26 @@ window.ROTATION = {
     },
     {
      "slot": 86,
-     "species": null
+     "species": "Gourgeist",
+     "level": 58,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 87,
