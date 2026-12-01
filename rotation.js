@@ -697,27 +697,9 @@ window.ROTATION = {
     },
     {
      "slot": 49,
-     "species": "Dracozolt",
-     "level": 58,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Sand Rush",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Dratini",
+     "level": 47,
+     "hosted": 1
     },
     {
      "slot": 50,
@@ -2688,7 +2670,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Dratini",
      "level": 46,
-     "hosted": 6
+     "hosted": 8
     },
     {
      "slot": 53,
