@@ -1169,7 +1169,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Krabby",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -3109,7 +3109,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Hitmonchan",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 95,
