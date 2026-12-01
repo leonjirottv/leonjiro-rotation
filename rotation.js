@@ -1563,7 +1563,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Passimian",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2417,7 +2417,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 82,
+   "known": 83,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3489,7 +3489,26 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": null
+     "species": "Mienfoo",
+     "level": 38,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Reckless",
+      "abilityHidden": true,
+      "ivs": [
+       17,
+       3,
+       17,
+       21,
+       31,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 129,
