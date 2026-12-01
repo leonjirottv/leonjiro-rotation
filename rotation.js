@@ -800,7 +800,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Exeggcute",
      "level": 45,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -2420,7 +2420,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 15,
+   "known": 16,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2746,7 +2746,9 @@ window.ROTATION = {
     },
     {
      "slot": 61,
-     "species": null
+     "species": "Eevee",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 62,
