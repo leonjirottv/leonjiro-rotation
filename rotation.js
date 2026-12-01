@@ -1596,24 +1596,23 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": "Passimian",
-     "level": 49,
+     "species": "Pidove",
+     "level": 20,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "ability": "Super Luck",
+      "abilityHidden": false,
       "ivs": [
+       3,
+       18,
        4,
        11,
        31,
-       31,
-       31,
        5
       ],
-      "stars": 4,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -3501,7 +3500,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Milotic",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
