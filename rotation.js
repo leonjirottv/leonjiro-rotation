@@ -1384,7 +1384,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Milcery",
      "level": 18,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 111,
@@ -2378,7 +2378,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 67,
+   "known": 68,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3308,7 +3308,9 @@ window.ROTATION = {
     },
     {
      "slot": 113,
-     "species": null
+     "species": "Lotad",
+     "level": 20,
+     "hosted": 2
     },
     {
      "slot": 114,
