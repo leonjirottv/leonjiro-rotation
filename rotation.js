@@ -421,7 +421,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Carbink",
      "level": 55,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -2958,7 +2958,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 38,
-     "hosted": 96
+     "hosted": 98
     },
     {
      "slot": 46,
