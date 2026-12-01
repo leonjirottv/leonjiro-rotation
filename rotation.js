@@ -794,14 +794,14 @@ window.ROTATION = {
      "slot": 59,
      "species": "Escavalier",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 60,
-     "species": "Elgyem",
-     "level": 26,
-     "hosted": 2,
-     "approx": true
+     "species": "Exeggcute",
+     "level": 45,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 61,
@@ -2420,7 +2420,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 14,
+   "known": 15,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2740,7 +2740,9 @@ window.ROTATION = {
     },
     {
      "slot": 60,
-     "species": null
+     "species": "Dwebble",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 61,
