@@ -900,31 +900,13 @@ window.ROTATION = {
      "slot": 68,
      "species": "Frillish",
      "level": 25,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 69,
-     "species": "Fomantis",
+     "species": "Goldeen",
      "level": 37,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Leaf Guard",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       20,
-       27,
-       31,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1
     },
     {
      "slot": 70,
@@ -2841,7 +2823,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Espeon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
