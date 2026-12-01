@@ -500,8 +500,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Cleffa",
      "level": 20,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -1520,15 +1519,15 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": null
-    },
-    {
-     "slot": 117,
      "species": "Morpeko",
      "level": 59,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 117,
+     "species": null
     },
     {
      "slot": 118,
@@ -2651,7 +2650,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Dragalge",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 48,
