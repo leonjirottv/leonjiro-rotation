@@ -2380,7 +2380,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 85,
+   "known": 86,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3521,7 +3521,9 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": null
+     "species": "Miltank",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 132,
