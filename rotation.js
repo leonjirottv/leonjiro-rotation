@@ -1304,11 +1304,10 @@ window.ROTATION = {
     },
     {
      "slot": 103,
-     "species": "Machamp",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Magikarp",
+     "level": 26,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 104,
@@ -2384,7 +2383,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 60,
+   "known": 61,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3234,11 +3233,30 @@ window.ROTATION = {
      "slot": 105,
      "species": "Klefki",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 106,
-     "species": null
+     "species": "Koffing",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Neutralizing Gas",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 107,
