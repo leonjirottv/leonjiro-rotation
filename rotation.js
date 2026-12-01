@@ -1684,8 +1684,8 @@ window.ROTATION = {
     {
      "slot": 134,
      "species": "Remoraid",
-     "level": 27,
-     "hosted": 2
+     "level": 57,
+     "hosted": 4
     },
     {
      "slot": 135,
@@ -2373,7 +2373,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 88,
+   "known": 89,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3532,7 +3532,26 @@ window.ROTATION = {
     },
     {
      "slot": 134,
-     "species": null
+     "species": "Morelull",
+     "level": 19,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Effect Spore",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       16,
+       9,
+       31,
+       29
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 135,
