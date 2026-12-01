@@ -863,27 +863,9 @@ window.ROTATION = {
     },
     {
      "slot": 65,
-     "species": "Farfetchd",
-     "level": 39,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Steadfast",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       29,
-       20,
-       27,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Fletchling",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 66,
@@ -2452,7 +2434,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 20,
+   "known": 21,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2825,7 +2807,9 @@ window.ROTATION = {
     },
     {
      "slot": 66,
-     "species": null
+     "species": "Elgyem",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 67,
