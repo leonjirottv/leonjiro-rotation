@@ -1679,7 +1679,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Rockruff",
      "level": 59,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 134,
@@ -3527,26 +3527,9 @@ window.ROTATION = {
     },
     {
      "slot": 133,
-     "species": "Minccino",
+     "species": "Pyukumuku",
      "level": null,
-     "hosted": 6,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Technician",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       18,
-       4,
-       11,
-       31,
-       5
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1
     },
     {
      "slot": 134,
