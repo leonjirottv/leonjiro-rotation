@@ -588,8 +588,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -1538,15 +1537,15 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": null
-    },
-    {
-     "slot": 120,
      "species": "Nickit",
      "level": 20,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 120,
+     "species": null
     },
     {
      "slot": 121,
@@ -2669,7 +2668,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Drampa",
      "level": null,
-     "hosted": 5
+     "hosted": 7
     },
     {
      "slot": 52,
