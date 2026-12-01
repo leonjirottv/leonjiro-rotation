@@ -1306,16 +1306,31 @@ window.ROTATION = {
      "slot": 103,
      "species": "Magikarp",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
      "slot": 104,
-     "species": "Magikarp",
-     "level": 26,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Magnezone",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Naive",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 105,
@@ -3239,7 +3254,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Koffing",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
