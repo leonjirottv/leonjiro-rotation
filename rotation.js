@@ -3622,7 +3622,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Koffing",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
