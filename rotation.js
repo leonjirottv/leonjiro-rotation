@@ -1108,11 +1108,10 @@ window.ROTATION = {
     },
     {
      "slot": 88,
-     "species": "Indeedee",
-     "level": null,
+     "species": "Jangmoo",
+     "level": 18,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "statsVariants": 2
     },
     {
      "slot": 89,
@@ -3072,7 +3071,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Heatmor",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 91,
