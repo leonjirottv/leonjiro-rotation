@@ -1689,10 +1689,9 @@ window.ROTATION = {
     },
     {
      "slot": 135,
-     "species": "Remoraid",
-     "level": 27,
-     "hosted": 2,
-     "approx": true
+     "species": "Rockruff",
+     "level": 37,
+     "hosted": 1
     },
     {
      "slot": 136,
@@ -2373,7 +2372,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 94,
+   "known": 95,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3608,7 +3607,9 @@ window.ROTATION = {
     },
     {
      "slot": 141,
-     "species": null
+     "species": "Nidoking",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 142,
