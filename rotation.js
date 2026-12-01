@@ -1540,7 +1540,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Pangoro",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -2398,7 +2398,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 81,
+   "known": 82,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3464,7 +3464,9 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": null
+     "species": "Mareanie",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 128,
