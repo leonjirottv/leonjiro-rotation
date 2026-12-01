@@ -1679,7 +1679,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Rockruff",
      "level": 59,
-     "hosted": 8
+     "hosted": 9
     },
     {
      "slot": 134,
@@ -3529,7 +3529,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 4
+     "hosted": 5
     },
     {
      "slot": 134,
