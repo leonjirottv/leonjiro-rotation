@@ -3756,9 +3756,26 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": "Pincurchin",
-     "level": 58,
-     "hosted": 1
+     "species": "Gourgeist",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 154,
