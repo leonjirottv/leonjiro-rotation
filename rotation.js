@@ -1873,7 +1873,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Sirfetchd",
      "level": 59,
-     "hosted": 2,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -2392,7 +2392,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 112,
+   "known": 113,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -3956,7 +3956,9 @@ window.ROTATION = {
     },
     {
      "slot": 161,
-     "species": null
+     "species": "Pumpkaboo",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 162,
