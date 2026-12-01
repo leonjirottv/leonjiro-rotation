@@ -780,10 +780,9 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": "Durant",
-     "level": 56,
-     "hosted": 2,
-     "approx": true
+     "species": "Electrike",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 58,
@@ -2424,7 +2423,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 12,
+   "known": 13,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2715,7 +2714,9 @@ window.ROTATION = {
     },
     {
      "slot": 58,
-     "species": null
+     "species": "Duraludon",
+     "level": 56,
+     "hosted": 1
     },
     {
      "slot": 59,
