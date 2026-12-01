@@ -805,10 +805,9 @@ window.ROTATION = {
     },
     {
      "slot": 61,
-     "species": "Escavalier",
-     "level": 58,
-     "hosted": 2,
-     "approx": true
+     "species": "Falinks",
+     "level": 48,
+     "hosted": 2
     },
     {
      "slot": 62,
@@ -2420,7 +2419,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 16,
+   "known": 17,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2748,11 +2747,13 @@ window.ROTATION = {
      "slot": 61,
      "species": "Eevee",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 62,
-     "species": null
+     "species": "Eevee",
+     "level": 55,
+     "hosted": 1
     },
     {
      "slot": 63,
