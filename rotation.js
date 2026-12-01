@@ -546,8 +546,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Corphish",
      "level": 26,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 39,
@@ -1526,15 +1525,15 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": null
-    },
-    {
-     "slot": 118,
      "species": "Mudbray",
      "level": 15,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 118,
+     "species": null
     },
     {
      "slot": 119,
@@ -2661,7 +2660,7 @@ window.ROTATION = {
      "slot": 49,
      "species": "Dragonite",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 50,
