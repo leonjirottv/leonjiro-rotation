@@ -711,7 +711,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Drifloon",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 52,
@@ -2674,7 +2674,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 54,
