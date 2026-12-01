@@ -721,10 +721,26 @@ window.ROTATION = {
     },
     {
      "slot": 53,
-     "species": "Druddigon",
-     "level": 59,
-     "hosted": 4,
-     "approx": true
+     "species": "Dubwool",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 54,
@@ -2673,7 +2689,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 6
+     "hosted": 7
     },
     {
      "slot": 54,
