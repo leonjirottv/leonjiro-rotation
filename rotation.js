@@ -1209,10 +1209,26 @@ window.ROTATION = {
     },
     {
      "slot": 96,
-     "species": "Lickitung",
-     "level": 49,
-     "hosted": 2,
-     "approx": true
+     "species": "Liepard",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       20,
+       27,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 97,
@@ -2390,7 +2406,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 53,
+   "known": 54,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3147,11 +3163,13 @@ window.ROTATION = {
      "slot": 98,
      "species": "Jellicent",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 99,
-     "species": null
+     "species": "Jolteon",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 100,
