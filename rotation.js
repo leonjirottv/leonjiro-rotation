@@ -1800,7 +1800,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Machop",
      "level": null,
-     "hosted": 8
+     "hosted": 10
     },
     {
      "slot": 150,
@@ -2399,7 +2399,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 107,
+   "known": 108,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3801,7 +3801,26 @@ window.ROTATION = {
     },
     {
      "slot": 155,
-     "species": null
+     "species": "Poliwag",
+     "level": 27,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       29,
+       31,
+       20,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 156,
