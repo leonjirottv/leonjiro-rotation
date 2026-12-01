@@ -428,8 +428,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Carvanha",
      "level": 38,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -553,14 +552,14 @@ window.ROTATION = {
     },
     {
      "slot": 37,
-     "species": null
-    },
-    {
-     "slot": 38,
      "species": "Corphish",
      "level": 26,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 38,
+     "species": null
     },
     {
      "slot": 39,
@@ -821,14 +820,14 @@ window.ROTATION = {
     },
     {
      "slot": 56,
-     "species": null
-    },
-    {
-     "slot": 57,
      "species": "Durant",
      "level": 56,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 57,
+     "species": null
     },
     {
      "slot": 58,
@@ -1269,15 +1268,15 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": null
-    },
-    {
-     "slot": 94,
      "species": "Lapras",
      "level": 57,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 94,
+     "species": null
     },
     {
      "slot": 95,
@@ -1489,14 +1488,14 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": null
-    },
-    {
-     "slot": 113,
      "species": "Miltank",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 113,
+     "species": null
     },
     {
      "slot": 114,
@@ -1894,14 +1893,14 @@ window.ROTATION = {
     },
     {
      "slot": 149,
-     "species": null
-    },
-    {
-     "slot": 150,
      "species": "Sinistea",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 150,
+     "species": null
     },
     {
      "slot": 151,
@@ -2958,7 +2957,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 38,
-     "hosted": 98
+     "hosted": 100
     },
     {
      "slot": 46,
