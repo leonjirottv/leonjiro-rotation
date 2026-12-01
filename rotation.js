@@ -611,7 +611,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Darmanitan",
      "level": 56,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -2667,7 +2667,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Drampa",
      "level": null,
-     "hosted": 9
+     "hosted": 10
     },
     {
      "slot": 52,
