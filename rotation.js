@@ -1798,9 +1798,10 @@ window.ROTATION = {
     },
     {
      "slot": 149,
-     "species": "Machop",
-     "level": null,
-     "hosted": 11
+     "species": "Lycanroc",
+     "level": 56,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 150,
@@ -2399,7 +2400,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 108,
+   "known": 109,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3824,7 +3825,9 @@ window.ROTATION = {
     },
     {
      "slot": 156,
-     "species": null
+     "species": "Poliwrath",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 157,
