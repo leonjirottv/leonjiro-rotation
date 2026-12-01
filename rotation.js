@@ -1685,7 +1685,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Remoraid",
      "level": 18,
-     "hosted": 13
+     "hosted": 14
     },
     {
      "slot": 135,
@@ -3581,7 +3581,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Natu",
      "level": null,
-     "hosted": 13
+     "hosted": 15
     },
     {
      "slot": 140,
