@@ -1835,9 +1835,26 @@ window.ROTATION = {
     },
     {
      "slot": 152,
-     "species": "Elgyem",
-     "level": 26,
-     "hosted": 4
+     "species": "Wailmer",
+     "level": 47,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Pressure",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       5,
+       8,
+       24,
+       23,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 153,
@@ -3861,7 +3878,7 @@ window.ROTATION = {
      "slot": 159,
      "species": "Smoochum",
      "level": null,
-     "hosted": 3
+     "hosted": 5
     },
     {
      "slot": 160,
