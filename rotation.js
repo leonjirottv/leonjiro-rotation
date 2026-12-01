@@ -1800,7 +1800,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Machop",
      "level": null,
-     "hosted": 10
+     "hosted": 11
     },
     {
      "slot": 150,
@@ -3803,7 +3803,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Poliwag",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
