@@ -1437,10 +1437,9 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Morpeko",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "species": "Munna",
+     "level": 18,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -3354,7 +3353,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Luxio",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
