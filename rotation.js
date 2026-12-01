@@ -1739,7 +1739,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Scrafty",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -3625,7 +3625,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 9
+     "hosted": 11
     },
     {
      "slot": 145,
