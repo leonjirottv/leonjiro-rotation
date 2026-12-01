@@ -1203,10 +1203,9 @@ window.ROTATION = {
     },
     {
      "slot": 95,
-     "species": "Larvesta",
-     "level": 48,
-     "hosted": 2,
-     "approx": true
+     "species": "Lickitung",
+     "level": 49,
+     "hosted": 1
     },
     {
      "slot": 96,
@@ -2391,7 +2390,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 51,
+   "known": 52,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3140,7 +3139,9 @@ window.ROTATION = {
     },
     {
      "slot": 97,
-     "species": null
+     "species": "Igglybuff",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 98,
