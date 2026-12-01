@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 196,
-   "known": 188,
+   "known": 189,
    "listChanged": "2026-11-30 21:31:53",
    "slots": [
     {
@@ -1071,7 +1071,26 @@ window.ROTATION = {
     },
     {
      "slot": 85,
-     "species": null
+     "species": "Hydreigon",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 86,
@@ -2398,7 +2417,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 41,
+   "known": 42,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3016,7 +3035,26 @@ window.ROTATION = {
     },
     {
      "slot": 87,
-     "species": null
+     "species": "Gourgeist",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 88,
