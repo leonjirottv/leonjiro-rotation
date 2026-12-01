@@ -699,14 +699,13 @@ window.ROTATION = {
      "slot": 49,
      "species": "Dratini",
      "level": 47,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 50,
-     "species": "Dratini",
-     "level": 47,
-     "hosted": 4,
-     "approx": true
+     "species": "Dreepy",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 51,
@@ -2670,7 +2669,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Dratini",
      "level": 46,
-     "hosted": 8
+     "hosted": 9
     },
     {
      "slot": 53,
