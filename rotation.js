@@ -1261,24 +1261,23 @@ window.ROTATION = {
     },
     {
      "slot": 99,
-     "species": "Linoone",
-     "level": null,
+     "species": "Lopunny",
+     "level": 58,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
-      "ability": "Gluttony",
-      "abilityHidden": false,
+      "ability": "Limber",
+      "abilityHidden": true,
       "ivs": [
-       29,
        31,
-       20,
-       27,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -2404,7 +2403,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 56,
+   "known": 57,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3200,7 +3199,26 @@ window.ROTATION = {
     },
     {
      "slot": 102,
-     "species": null
+     "species": "Kangaskhan",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 103,
