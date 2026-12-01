@@ -3574,7 +3574,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Munna",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
