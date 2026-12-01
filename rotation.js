@@ -1673,7 +1673,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Remoraid",
      "level": 27,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 133,
@@ -3531,7 +3531,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Minccino",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
