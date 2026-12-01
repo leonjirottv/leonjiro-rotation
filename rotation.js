@@ -1205,7 +1205,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Lickitung",
      "level": 49,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 96,
@@ -2390,7 +2390,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 52,
+   "known": 53,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3145,7 +3145,9 @@ window.ROTATION = {
     },
     {
      "slot": 98,
-     "species": null
+     "species": "Jellicent",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 99,
