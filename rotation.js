@@ -1146,7 +1146,7 @@ window.ROTATION = {
      "slot": 91,
      "species": "Koffing",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -1167,24 +1167,23 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": "Koffing",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
+     "species": "Krabby",
+     "level": 20,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Sassy",
-      "ability": "Neutralizing Gas",
+      "nature": "Mild",
+      "ability": "Shell Armor",
       "abilityHidden": false,
       "ivs": [
+       14,
        31,
+       21,
        31,
-       31,
-       31,
-       28,
+       24,
        31
       ],
-      "stars": 4,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -2411,7 +2410,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 48,
+   "known": 49,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3108,7 +3107,9 @@ window.ROTATION = {
     },
     {
      "slot": 94,
-     "species": null
+     "species": "Hitmonchan",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 95,
