@@ -1012,9 +1012,8 @@ window.ROTATION = {
     {
      "slot": 78,
      "species": "Gourgeist",
-     "level": 56,
-     "hosted": 2,
-     "approx": true
+     "level": 58,
+     "hosted": 3
     },
     {
      "slot": 79,
@@ -1499,31 +1498,27 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": null
-    },
-    {
-     "slot": 121,
      "species": "NidoranF",
      "level": 39,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 122,
+     "slot": 121,
      "species": "NidoranM",
      "level": 39,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 123,
+     "slot": 122,
      "species": "Noibat",
      "level": 26,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 124,
+     "slot": 123,
      "species": "Obstagoon",
      "level": null,
      "hosted": 2,
@@ -1547,7 +1542,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 125,
+     "slot": 124,
      "species": "Oddish",
      "level": null,
      "hosted": 2,
@@ -1571,11 +1566,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 126,
+     "slot": 125,
      "species": null
     },
     {
-     "slot": 127,
+     "slot": 126,
      "species": "Omastar",
      "level": 59,
      "hosted": 2,
@@ -1599,7 +1594,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 128,
+     "slot": 127,
      "species": "Pangoro",
      "level": null,
      "hosted": 2,
@@ -1623,7 +1618,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 129,
+     "slot": 128,
      "species": "Passimian",
      "level": 49,
      "hosted": 2,
@@ -1647,21 +1642,21 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 130,
+     "slot": 129,
      "species": "Petilil",
      "level": null,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 131,
+     "slot": 130,
      "species": "Pichu",
      "level": null,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 132,
+     "slot": 131,
      "species": "Pidove",
      "level": 20,
      "hosted": 2,
@@ -1685,7 +1680,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 133,
+     "slot": 132,
      "species": "Pikachu",
      "level": 37,
      "hosted": 2,
@@ -1709,7 +1704,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 134,
+     "slot": 133,
      "species": "Pinsir",
      "level": 59,
      "hosted": 2,
@@ -1717,33 +1712,37 @@ window.ROTATION = {
      "statsVariants": 4
     },
     {
-     "slot": 135,
+     "slot": 134,
      "species": "Relicanth",
      "level": 58,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 136,
+     "slot": 135,
      "species": "Remoraid",
      "level": 27,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 137,
+     "slot": 136,
      "species": "Rockruff",
      "level": 37,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 138,
+     "slot": 137,
      "species": "Roggenrola",
      "level": 18,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 138,
+     "species": null
     },
     {
      "slot": 139,
@@ -2405,7 +2404,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 34,
+   "known": 35,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2930,7 +2929,9 @@ window.ROTATION = {
     },
     {
      "slot": 80,
-     "species": null
+     "species": "Glaceon",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 81,
