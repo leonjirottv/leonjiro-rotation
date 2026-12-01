@@ -1115,11 +1115,26 @@ window.ROTATION = {
     },
     {
      "slot": 89,
-     "species": "Jangmoo",
-     "level": 18,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Karrablast",
+     "level": 25,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Shed Skin",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       18,
+       30,
+       30,
+       30,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 90,
@@ -2398,7 +2413,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 45,
+   "known": 46,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3075,7 +3090,9 @@ window.ROTATION = {
     },
     {
      "slot": 91,
-     "species": null
+     "species": "Helioptile",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 92,
