@@ -1396,14 +1396,30 @@ window.ROTATION = {
      "slot": 112,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 113,
-     "species": "Miltank",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Morelull",
+     "level": 37,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Illuminate",
+      "abilityHidden": false,
+      "ivs": [
+       15,
+       1,
+       31,
+       31,
+       8,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 114,
@@ -2376,7 +2392,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 69,
+   "known": 70,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3318,7 +3334,9 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": null
+     "species": "Lotad",
+     "level": 20,
+     "hosted": 2
     },
     {
      "slot": 116,
