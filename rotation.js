@@ -1199,7 +1199,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Larvesta",
      "level": 48,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 95,
@@ -3119,7 +3119,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Horsea",
      "level": 16,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
