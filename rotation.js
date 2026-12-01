@@ -775,7 +775,7 @@ window.ROTATION = {
      "slot": 56,
      "species": "Eevee",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -2424,7 +2424,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 11,
+   "known": 12,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2692,7 +2692,26 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": null
+     "species": "Duosion",
+     "level": 49,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       27,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 58,
