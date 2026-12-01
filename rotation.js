@@ -1054,8 +1054,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Hippopotas",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 83,
@@ -1747,15 +1746,15 @@ window.ROTATION = {
     },
     {
      "slot": 139,
-     "species": null
-    },
-    {
-     "slot": 140,
      "species": "Sandile",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 140,
+     "species": null
     },
     {
      "slot": 141,
@@ -2952,7 +2951,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
