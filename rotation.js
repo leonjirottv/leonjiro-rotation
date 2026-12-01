@@ -369,7 +369,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Buneary",
      "level": 38,
-     "hosted": 26,
+     "hosted": 28,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -2961,7 +2961,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 38,
-     "hosted": 59
+     "hosted": 61
     },
     {
      "slot": 46,
