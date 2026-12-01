@@ -1723,11 +1723,10 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": "Sandshrew",
-     "level": 36,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Sandygast",
+     "level": 35,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 141,
@@ -3624,7 +3623,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 1
+     "hosted": 3
     },
     {
      "slot": 145,
