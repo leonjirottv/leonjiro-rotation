@@ -999,11 +999,9 @@ window.ROTATION = {
     },
     {
      "slot": 76,
-     "species": "Gothitelle",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Gourgeist",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 77,
@@ -2425,7 +2423,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 32,
+   "known": 33,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -2917,11 +2915,13 @@ window.ROTATION = {
      "slot": 77,
      "species": "Frillish",
      "level": 27,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 78,
-     "species": null
+     "species": "Gastly",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 79,
