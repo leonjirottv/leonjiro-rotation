@@ -1439,7 +1439,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Munna",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -2374,7 +2374,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 73,
+   "known": 74,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3374,7 +3374,26 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": null
+     "species": "Lycanroc",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Tough Claws",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 120,
