@@ -3622,9 +3622,26 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": "Dhelmise",
-     "level": 59,
-     "hosted": 13
+     "species": "Koffing",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Neutralizing Gas",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 145,
