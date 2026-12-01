@@ -1835,11 +1835,9 @@ window.ROTATION = {
     },
     {
      "slot": 152,
-     "species": "Silicobra",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Shelmet",
+     "level": 39,
+     "hosted": 2
     },
     {
      "slot": 153,
@@ -2418,7 +2416,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 111,
+   "known": 112,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3861,7 +3859,10 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": null
+     "species": "Psyduck",
+     "level": 38,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 160,
