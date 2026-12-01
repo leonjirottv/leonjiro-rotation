@@ -1704,7 +1704,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Rufflet",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -3626,7 +3626,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Octillery",
      "level": 47,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 145,
