@@ -1117,7 +1117,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Karrablast",
      "level": 25,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -1138,27 +1138,9 @@ window.ROTATION = {
     },
     {
      "slot": 90,
-     "species": "Karrablast",
-     "level": 25,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Shed Skin",
-      "abilityHidden": false,
-      "ivs": [
-       25,
-       18,
-       30,
-       30,
-       30,
-       31
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Klink",
+     "level": 16,
+     "hosted": 1
     },
     {
      "slot": 91,
@@ -2413,7 +2395,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 46,
+   "known": 47,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3092,11 +3074,14 @@ window.ROTATION = {
      "slot": 91,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 92,
-     "species": null
+     "species": "Heracross",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 93,
