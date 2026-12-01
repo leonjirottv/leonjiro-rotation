@@ -1683,10 +1683,9 @@ window.ROTATION = {
     },
     {
      "slot": 134,
-     "species": "Relicanth",
-     "level": 58,
-     "hosted": 2,
-     "approx": true
+     "species": "Remoraid",
+     "level": 27,
+     "hosted": 2
     },
     {
      "slot": 135,
@@ -3529,7 +3528,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 12
+     "hosted": 14
     },
     {
      "slot": 134,
