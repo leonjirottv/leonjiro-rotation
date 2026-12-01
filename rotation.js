@@ -1619,10 +1619,26 @@ window.ROTATION = {
     },
     {
      "slot": 129,
-     "species": "Petilil",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Pikachu",
+     "level": 37,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       5,
+       31,
+       1,
+       18,
+       27,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 130,
