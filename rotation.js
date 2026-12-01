@@ -1457,11 +1457,9 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": "Nickit",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "NidoranM",
+     "level": 39,
+     "hosted": 2
     },
     {
      "slot": 120,
@@ -2371,7 +2369,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 241,
-   "known": 76,
+   "known": 77,
    "listChanged": "2026-11-30 21:27:21",
    "slots": [
     {
@@ -3407,7 +3405,9 @@ window.ROTATION = {
     },
     {
      "slot": 122,
-     "species": null
+     "species": "Magnemite",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 123,
