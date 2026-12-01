@@ -435,15 +435,14 @@ window.ROTATION = {
      "slot": 30,
      "species": "Chansey",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
      "slot": 31,
      "species": "Charmander",
      "level": 27,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 32,
@@ -582,14 +581,14 @@ window.ROTATION = {
     },
     {
      "slot": 39,
-     "species": null
-    },
-    {
-     "slot": 40,
      "species": "Cramorant",
      "level": 57,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 40,
+     "species": null
     },
     {
      "slot": 41,
@@ -1045,10 +1044,6 @@ window.ROTATION = {
     },
     {
      "slot": 76,
-     "species": null
-    },
-    {
-     "slot": 77,
      "species": "Gothorita",
      "level": 47,
      "hosted": 2,
@@ -1070,6 +1065,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 77,
+     "species": null
     },
     {
      "slot": 78,
@@ -1494,14 +1493,14 @@ window.ROTATION = {
     },
     {
      "slot": 113,
-     "species": null
-    },
-    {
-     "slot": 114,
      "species": "Mimikyu",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 114,
+     "species": null
     },
     {
      "slot": 115,
@@ -1740,10 +1739,6 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": null
-    },
-    {
-     "slot": 132,
      "species": "Pikachu",
      "level": 37,
      "hosted": 2,
@@ -1765,6 +1760,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 132,
+     "species": null
     },
     {
      "slot": 133,
@@ -2956,7 +2955,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Dhelmise",
      "level": 38,
-     "hosted": 101
+     "hosted": 102
     },
     {
      "slot": 46,
