@@ -790,7 +790,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Electrike",
      "level": 18,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 59,
@@ -2813,26 +2813,9 @@ window.ROTATION = {
     },
     {
      "slot": 20,
-     "species": "Binacle",
-     "level": 15,
-     "hosted": 1,
-     "stats": {
-      "gender": "Male",
-      "nature": "Calm",
-      "ability": "Sniper",
-      "abilityHidden": false,
-      "ivs": [
-       30,
-       28,
-       8,
-       31,
-       21,
-       16
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Phantump",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 21,
