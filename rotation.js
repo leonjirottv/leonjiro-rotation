@@ -867,8 +867,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Flapple",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 66,
@@ -2809,7 +2808,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "statsVariants": 3
     },
     {
