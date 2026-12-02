@@ -617,10 +617,10 @@ window.ROTATION = {
     },
     {
      "slot": 44,
-     "species": "Darumaka",
-     "level": 29,
-     "hosted": 2,
-     "approx": true
+     "species": "Darmanitan",
+     "level": 56,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 45,
@@ -5101,10 +5101,9 @@ window.ROTATION = {
     },
     {
      "slot": 238,
-     "species": "Wimpod",
-     "level": 19,
-     "hosted": 2,
-     "approx": true
+     "species": "Wynaut",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 239,
