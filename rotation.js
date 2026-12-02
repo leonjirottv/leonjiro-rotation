@@ -1968,7 +1968,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Sneasel",
      "level": 16,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2392,7 +2392,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 119,
+   "known": 120,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -4015,7 +4015,9 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": null
+     "species": "Rhyhorn",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 169,
