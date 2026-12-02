@@ -2360,7 +2360,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Wooloo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4555,8 +4555,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 197,
@@ -4765,14 +4764,14 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": null
-    },
-    {
-     "slot": 220,
      "species": "Togedemaru",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 220,
+     "species": null
     },
     {
      "slot": 221,
