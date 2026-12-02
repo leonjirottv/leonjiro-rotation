@@ -2315,9 +2315,8 @@ window.ROTATION = {
     {
      "slot": 188,
      "species": "Weavile",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
+     "level": null,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -4469,8 +4468,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Shellder",
      "level": 38,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 191,
@@ -4706,10 +4704,6 @@ window.ROTATION = {
     },
     {
      "slot": 212,
-     "species": null
-    },
-    {
-     "slot": 213,
      "species": "Swablu",
      "level": 36,
      "hosted": 2,
@@ -4717,32 +4711,36 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 214,
+     "slot": 213,
      "species": "Swinub",
      "level": 27,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 215,
+     "slot": 214,
      "species": "Sylveon",
      "level": null,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 216,
+     "slot": 215,
      "species": "Tauros",
      "level": 58,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 217,
+     "slot": 216,
      "species": "Tentacool",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 217,
+     "species": null
     },
     {
      "slot": 218,
