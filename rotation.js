@@ -483,22 +483,21 @@ window.ROTATION = {
     },
     {
      "slot": 36,
-     "species": "Cleffa",
-     "level": 20,
-     "hosted": 6,
-     "approx": true,
+     "species": "Clauncher",
+     "level": 36,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Cute Charm",
-      "abilityHidden": false,
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Mega Launcher",
+      "abilityHidden": true,
       "ivs": [
-       3,
-       15,
        31,
-       1,
+       31,
+       5,
+       5,
        8,
-       31
+       24
       ],
       "stars": 1,
       "shiny": "square",
@@ -4996,7 +4995,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Venusaur",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
