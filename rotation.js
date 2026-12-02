@@ -278,7 +278,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Basculin",
      "level": 35,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -4911,7 +4911,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Tentacool",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 217,
