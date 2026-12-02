@@ -2662,13 +2662,13 @@ window.ROTATION = {
      "slot": 7,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 8,
      "species": "Aron",
      "level": 38,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
