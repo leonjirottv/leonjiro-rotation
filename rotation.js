@@ -1116,10 +1116,9 @@ window.ROTATION = {
     },
     {
      "slot": 89,
-     "species": "Indeedee",
-     "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "species": "Wishiwashi",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 90,
@@ -3069,9 +3068,9 @@ window.ROTATION = {
     },
     {
      "slot": 47,
-     "species": "Dragalge",
-     "level": 59,
-     "hosted": 4
+     "species": "Cherrim",
+     "level": 55,
+     "hosted": 2
     },
     {
      "slot": 48,
