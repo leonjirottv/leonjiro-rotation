@@ -2662,7 +2662,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 4
+     "hosted": 5
     },
     {
      "slot": 8,
