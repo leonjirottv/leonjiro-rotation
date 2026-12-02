@@ -880,8 +880,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Fomantis",
      "level": 37,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2819,10 +2818,9 @@ window.ROTATION = {
     },
     {
      "slot": 22,
-     "species": "Bouffalant",
-     "level": 57,
-     "hosted": 4,
-     "approx": true
+     "species": "Blipbug",
+     "level": 19,
+     "hosted": 2
     },
     {
      "slot": 23,
