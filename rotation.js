@@ -1177,7 +1177,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Umbreon",
      "level": 56,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -3065,9 +3065,26 @@ window.ROTATION = {
     },
     {
      "slot": 47,
-     "species": "Aromatisse",
+     "species": "Weavile",
      "level": 59,
-     "hosted": 9
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Pickpocket",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 48,
