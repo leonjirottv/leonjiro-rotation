@@ -981,8 +981,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Gothorita",
      "level": 47,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -2888,7 +2887,7 @@ window.ROTATION = {
      "slot": 31,
      "species": "Cloyster",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
