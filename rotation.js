@@ -974,7 +974,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Gothitelle",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2882,14 +2882,13 @@ window.ROTATION = {
      "slot": 30,
      "species": "Clobbopus",
      "level": 28,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 31,
      "species": "Cloyster",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
