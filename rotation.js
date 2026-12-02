@@ -1022,7 +1022,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 80,
@@ -2964,8 +2964,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Corsola",
      "level": 49,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 37,
