@@ -874,8 +874,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Fletchling",
      "level": 29,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 67,
@@ -2814,10 +2813,9 @@ window.ROTATION = {
     },
     {
      "slot": 21,
-     "species": "Blipbug",
-     "level": 19,
-     "hosted": 4,
-     "approx": true
+     "species": "Blastoise",
+     "level": 55,
+     "hosted": 2
     },
     {
      "slot": 22,
