@@ -880,7 +880,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Fomantis",
      "level": 37,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2601,7 +2601,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 241,
+   "known": 242,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -2824,7 +2824,9 @@ window.ROTATION = {
     },
     {
      "slot": 23,
-     "species": null
+     "species": "Bouffalant",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 24,
