@@ -879,7 +879,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Stunfisk",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -1028,7 +1028,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 123,
+   "known": 124,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -2675,7 +2675,9 @@ window.ROTATION = {
     },
     {
      "slot": 172,
-     "species": null
+     "species": "Rockruff",
+     "level": 49,
+     "hosted": 1
     },
     {
      "slot": 173,
