@@ -865,9 +865,9 @@ window.ROTATION = {
     },
     {
      "slot": 65,
-     "species": "Flapple",
-     "level": 58,
-     "hosted": 4
+     "species": "Minccino",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 66,
@@ -2806,10 +2806,10 @@ window.ROTATION = {
     },
     {
      "slot": 20,
-     "species": "Bounsweet",
-     "level": null,
-     "hosted": 10,
-     "statsVariants": 3
+     "species": "Heracross",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 21,
