@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 200,
-   "known": 29,
+   "known": 30,
    "listChanged": "2026-12-01 17:46:00",
    "slots": [
     {
@@ -1008,7 +1008,9 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": null
+     "species": "Tympole",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 180,
@@ -1100,7 +1102,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 132,
+   "known": 133,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -2802,7 +2804,9 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": null
+     "species": "Runerigus",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 182,
