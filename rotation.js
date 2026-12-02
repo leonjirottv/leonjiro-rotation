@@ -626,7 +626,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Darumaka",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 46,
@@ -5089,10 +5089,9 @@ window.ROTATION = {
     },
     {
      "slot": 239,
-     "species": "Wingull",
-     "level": 26,
-     "hosted": 2,
-     "approx": true
+     "species": "Yamask",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 240,
