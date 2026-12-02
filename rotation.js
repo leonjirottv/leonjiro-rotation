@@ -619,32 +619,14 @@ window.ROTATION = {
      "slot": 44,
      "species": "Darmanitan",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 45,
-     "species": "Deino",
+     "species": "Darumaka",
      "level": 29,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Rash",
-      "ability": "Hustle",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       27,
-       31,
-       26,
-       21,
-       24
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1
     },
     {
      "slot": 46,
@@ -5103,7 +5085,7 @@ window.ROTATION = {
      "slot": 238,
      "species": "Wynaut",
      "level": 20,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 239,
