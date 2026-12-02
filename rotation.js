@@ -1069,8 +1069,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Hitmonlee",
      "level": 48,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 85,
@@ -3001,8 +3000,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Croagunk",
      "level": 28,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
