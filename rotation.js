@@ -1004,8 +1004,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Gourgeist",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 77,
@@ -2909,9 +2908,8 @@ window.ROTATION = {
     {
      "slot": 32,
      "species": "Combee",
-     "level": 46,
-     "hosted": 40,
-     "approx": true
+     "level": 20,
+     "hosted": 42
     },
     {
      "slot": 33,
