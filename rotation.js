@@ -2445,10 +2445,26 @@ window.ROTATION = {
     },
     {
      "slot": 201,
-     "species": "Yamask",
-     "level": 29,
-     "hosted": 2,
-     "approx": true
+     "species": "Zorua",
+     "level": 38,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Illusion",
+      "abilityHidden": true,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 202,
@@ -4634,7 +4650,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 202,
