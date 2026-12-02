@@ -485,7 +485,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Clauncher",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -5016,27 +5016,9 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": "Venusaur",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Chlorophyll",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Vespiquen",
+     "level": 55,
+     "hosted": 2
     },
     {
      "slot": 232,
