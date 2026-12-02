@@ -2609,7 +2609,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 12
+     "hosted": 13
     },
     {
      "slot": 2,
