@@ -2464,7 +2464,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Wailmer",
      "level": 47,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -4639,10 +4639,9 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": "Seaking",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Seismitoad",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 189,
