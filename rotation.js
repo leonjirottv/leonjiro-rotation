@@ -2621,7 +2621,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": 58,
-     "hosted": 12
+     "hosted": 14
     },
     {
      "slot": 4,
