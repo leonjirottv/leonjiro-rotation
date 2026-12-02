@@ -1112,7 +1112,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Jynx",
      "level": 57,
-     "hosted": 8
+     "hosted": 10
     },
     {
      "slot": 89,
@@ -3066,7 +3066,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 112
+     "hosted": 113
     },
     {
      "slot": 47,
