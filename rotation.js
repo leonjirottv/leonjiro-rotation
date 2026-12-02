@@ -2358,10 +2358,26 @@ window.ROTATION = {
     },
     {
      "slot": 195,
-     "species": "Wishiwashi",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Wooloo",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 196,
@@ -4516,7 +4532,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Silicobra",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
