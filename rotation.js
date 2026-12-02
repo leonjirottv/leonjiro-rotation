@@ -2393,10 +2393,9 @@ window.ROTATION = {
     },
     {
      "slot": 198,
-     "species": "Wooper",
-     "level": 18,
-     "hosted": 2,
-     "approx": true
+     "species": "Yamask",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 199,
@@ -4571,8 +4570,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Skorupi",
      "level": 29,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
