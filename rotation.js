@@ -1016,8 +1016,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 79,
@@ -2937,7 +2936,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Conkeldurr",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
