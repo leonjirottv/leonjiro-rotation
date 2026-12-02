@@ -974,8 +974,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Gothitelle",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -2877,14 +2876,13 @@ window.ROTATION = {
      "slot": 29,
      "species": "Chinchou",
      "level": 25,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 30,
      "species": "Clobbopus",
      "level": 28,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 31,
