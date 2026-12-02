@@ -1103,11 +1103,10 @@ window.ROTATION = {
     },
     {
      "slot": 87,
-     "species": "Indeedee",
-     "level": null,
+     "species": "Impidimp",
+     "level": 36,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "statsVariants": 2
     },
     {
      "slot": 88,
@@ -3050,14 +3049,13 @@ window.ROTATION = {
      "slot": 43,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 44,
      "species": "Dedenne",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
