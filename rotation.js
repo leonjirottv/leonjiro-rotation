@@ -434,10 +434,10 @@ window.ROTATION = {
     },
     {
      "slot": 31,
-     "species": "Charmander",
-     "level": 27,
-     "hosted": 6,
-     "approx": true
+     "species": "Chansey",
+     "level": 59,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 32,
@@ -4982,8 +4982,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Vanillite",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
