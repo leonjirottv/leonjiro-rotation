@@ -1299,7 +1299,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Lapras",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
@@ -3285,14 +3285,13 @@ window.ROTATION = {
      "slot": 53,
      "species": "Dratini",
      "level": 46,
-     "hosted": 10
+     "hosted": 11
     },
     {
      "slot": 54,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 7,
-     "approx": true
+     "hosted": 8
     },
     {
      "slot": 55,
@@ -3541,14 +3540,14 @@ window.ROTATION = {
     },
     {
      "slot": 73,
-     "species": null
-    },
-    {
-     "slot": 74,
      "species": "Gurdurr",
      "level": 39,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 74,
+     "species": null
     },
     {
      "slot": 75,
@@ -4496,14 +4495,14 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": null
-    },
-    {
-     "slot": 152,
      "species": "Pancham",
      "level": 28,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 152,
+     "species": null
     },
     {
      "slot": 153,
@@ -5265,14 +5264,14 @@ window.ROTATION = {
     },
     {
      "slot": 229,
-     "species": null
-    },
-    {
-     "slot": 230,
      "species": "Tympole",
      "level": null,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 230,
+     "species": null
     },
     {
      "slot": 231,
