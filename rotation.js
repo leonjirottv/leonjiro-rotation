@@ -2639,7 +2639,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
