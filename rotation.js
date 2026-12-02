@@ -265,8 +265,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "statsVariants": 2
     },
     {
@@ -4902,7 +4901,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Sylveon",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 215,
