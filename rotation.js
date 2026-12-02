@@ -653,27 +653,9 @@ window.ROTATION = {
     },
     {
      "slot": 47,
-     "species": "Dracovish",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Sand Rush",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Dewpider",
+     "level": 25,
+     "hosted": 1
     },
     {
      "slot": 48,
@@ -2736,7 +2718,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Axew",
      "level": null,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 12,
