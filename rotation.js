@@ -5097,7 +5097,7 @@ window.ROTATION = {
      "slot": 240,
      "species": "Yamper",
      "level": 18,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 241,
