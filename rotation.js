@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 202,
-   "known": 200,
+   "known": 201,
    "listChanged": "2026-12-01 22:44:10",
    "slots": [
     {
@@ -50,7 +50,26 @@ window.ROTATION = {
     },
     {
      "slot": 5,
-     "species": null
+     "species": "Alcremie",
+     "level": 56,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Aroma Veil",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": true
+     }
     },
     {
      "slot": 6,
@@ -4846,10 +4865,9 @@ window.ROTATION = {
     },
     {
      "slot": 207,
-     "species": "Spheal",
-     "level": 37,
-     "hosted": 2,
-     "approx": true
+     "species": "Spritzee",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 208,
