@@ -2330,8 +2330,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Whismur",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 191,
@@ -2402,14 +2401,14 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": null
-    },
-    {
-     "slot": 200,
      "species": "Wynaut",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 200,
+     "species": null
     },
     {
      "slot": 201,
