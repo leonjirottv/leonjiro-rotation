@@ -833,7 +833,7 @@ window.ROTATION = {
      "slot": 167,
      "species": "Starmie",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Timid",
@@ -2627,7 +2627,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Riolu",
      "level": 20,
-     "hosted": 6
+     "hosted": 8
     },
     {
      "slot": 171,
