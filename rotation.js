@@ -915,8 +915,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Goldeen",
      "level": 37,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 71,
@@ -2837,8 +2836,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Carbink",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
