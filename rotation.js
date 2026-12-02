@@ -361,27 +361,10 @@ window.ROTATION = {
     },
     {
      "slot": 25,
-     "species": "Buneary",
-     "level": 57,
-     "hosted": 47,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Calm",
-      "ability": "Klutz",
-      "abilityHidden": false,
-      "ivs": [
-       18,
-       30,
-       30,
-       21,
-       31,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Bronzor",
+     "level": 36,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 26,
@@ -4941,8 +4924,7 @@ window.ROTATION = {
      "slot": 222,
      "species": "Trevenant",
      "level": 55,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 223,
@@ -5057,14 +5039,14 @@ window.ROTATION = {
     },
     {
      "slot": 232,
-     "species": null
-    },
-    {
-     "slot": 233,
      "species": "Vespiquen",
      "level": 55,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 233,
+     "species": null
     },
     {
      "slot": 234,
