@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 200,
-   "known": 27,
+   "known": 28,
    "listChanged": "2026-12-01 17:46:00",
    "slots": [
     {
@@ -979,7 +979,26 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": null
+     "species": "Trubbish",
+     "level": 26,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Aftermath",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       29,
+       27,
+       31,
+       16
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 178,
@@ -1079,7 +1098,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 130,
+   "known": 131,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -2769,7 +2788,9 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": null
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 180,
