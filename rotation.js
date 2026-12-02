@@ -2422,7 +2422,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 185,
@@ -4568,27 +4568,9 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": "Scizor",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Serious",
-      "ability": "Technician",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Scyther",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 187,
