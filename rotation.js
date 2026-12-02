@@ -754,8 +754,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Dunsparce",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -2811,27 +2810,9 @@ window.ROTATION = {
     },
     {
      "slot": 19,
-     "species": "Binacle",
-     "level": 15,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Calm",
-      "ability": "Sniper",
-      "abilityHidden": false,
-      "ivs": [
-       30,
-       28,
-       8,
-       31,
-       21,
-       16
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Bewear",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 20,
