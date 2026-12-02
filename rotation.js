@@ -4463,7 +4463,7 @@ window.ROTATION = {
      "slot": 189,
      "species": "Sharpedo",
      "level": 56,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 190,
