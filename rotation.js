@@ -144,8 +144,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Aron",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 10,
@@ -4876,14 +4875,13 @@ window.ROTATION = {
      "slot": 209,
      "species": "Staryu",
      "level": 39,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 210,
      "species": "Steelix",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 211,
@@ -5013,14 +5011,14 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": null
-    },
-    {
-     "slot": 227,
      "species": "Umbreon",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 227,
+     "species": null
     },
     {
      "slot": 228,
