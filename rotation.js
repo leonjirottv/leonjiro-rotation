@@ -272,14 +272,13 @@ window.ROTATION = {
      "slot": 16,
      "species": "Barboach",
      "level": 26,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 17,
      "species": "Basculin",
      "level": 35,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -4912,8 +4911,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Tentacool",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 217,
@@ -5034,14 +5032,14 @@ window.ROTATION = {
     },
     {
      "slot": 229,
-     "species": null
-    },
-    {
-     "slot": 230,
      "species": "Vaporeon",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 230,
+     "species": null
     },
     {
      "slot": 231,
