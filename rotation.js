@@ -2627,13 +2627,13 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aggron",
      "level": 59,
-     "hosted": 13
+     "hosted": 14
     },
     {
      "slot": 5,
      "species": "Altaria",
      "level": 57,
-     "hosted": 12
+     "hosted": 13
     },
     {
      "slot": 6,
