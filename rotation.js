@@ -2426,10 +2426,9 @@ window.ROTATION = {
     },
     {
      "slot": 185,
-     "species": "Vespiquen",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Vulpix",
+     "level": 19,
+     "hosted": 2
     },
     {
      "slot": 186,
@@ -4574,10 +4573,9 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": "Scyther",
-     "level": 58,
-     "hosted": 2,
-     "approx": true
+     "species": "Seaking",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 188,
