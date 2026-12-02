@@ -1175,9 +1175,9 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": "NidoranF",
+     "species": "NidoranM",
      "level": 39,
-     "hosted": 7
+     "hosted": 2
     },
     {
      "slot": 94,
@@ -3050,7 +3050,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Weavile",
      "level": 59,
-     "hosted": 9,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
