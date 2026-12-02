@@ -655,7 +655,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Dewpider",
      "level": 25,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 48,
@@ -2724,7 +2724,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Azurill",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
