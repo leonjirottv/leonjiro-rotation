@@ -506,24 +506,23 @@ window.ROTATION = {
     },
     {
      "slot": 37,
-     "species": "Comfey",
-     "level": 55,
-     "hosted": 6,
-     "approx": true,
+     "species": "Cleffa",
+     "level": 20,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Triage",
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Cute Charm",
       "abilityHidden": false,
       "ivs": [
-       30,
+       3,
+       15,
        31,
-       31,
-       31,
-       31,
+       1,
+       8,
        31
       ],
-      "stars": 5,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
