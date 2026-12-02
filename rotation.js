@@ -441,10 +441,9 @@ window.ROTATION = {
     },
     {
      "slot": 32,
-     "species": "Cherubi",
-     "level": 35,
-     "hosted": 2,
-     "approx": true
+     "species": "Charmander",
+     "level": 27,
+     "hosted": 2
     },
     {
      "slot": 33,
@@ -2633,7 +2632,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 239,
+   "known": 240,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -5003,7 +5002,9 @@ window.ROTATION = {
     },
     {
      "slot": 228,
-     "species": null
+     "species": "Vaporeon",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 229,
