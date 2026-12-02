@@ -1175,26 +1175,9 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": "Umbreon",
-     "level": 56,
-     "hosted": 11,
-     "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Synchronize",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       2,
-       31,
-       31,
-       30
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "NidoranF",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 94,
@@ -3067,7 +3050,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Weavile",
      "level": 59,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
