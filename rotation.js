@@ -1306,8 +1306,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Larvesta",
      "level": 48,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 98,
@@ -1955,15 +1954,15 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": null
-    },
-    {
-     "slot": 152,
      "species": "Lycanroc",
      "level": 56,
      "hosted": 11,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 152,
+     "species": null
     },
     {
      "slot": 153,
@@ -3291,7 +3290,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 8
+     "hosted": 9
     },
     {
      "slot": 55,
