@@ -1310,9 +1310,26 @@ window.ROTATION = {
     },
     {
      "slot": 98,
-     "species": "Lickitung",
-     "level": 49,
-     "hosted": 3
+     "species": "Slurpuff",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Unburden",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 99,
