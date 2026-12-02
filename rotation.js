@@ -581,11 +581,9 @@ window.ROTATION = {
     },
     {
      "slot": 41,
-     "species": "Cubone",
-     "level": 39,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Cramorant",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 42,
@@ -2624,7 +2622,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 240,
+   "known": 241,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -5070,7 +5068,26 @@ window.ROTATION = {
     },
     {
      "slot": 235,
-     "species": null
+     "species": "Whismur",
+     "level": 28,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       27,
+       30
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 236,
