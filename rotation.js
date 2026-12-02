@@ -2399,10 +2399,26 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": "Wynaut",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Yamper",
+     "level": 18,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Ball Fetch",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 200,
@@ -4570,7 +4586,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Skorupi",
      "level": 29,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
