@@ -1116,9 +1116,26 @@ window.ROTATION = {
     },
     {
      "slot": 89,
-     "species": "Wishiwashi",
-     "level": 59,
-     "hosted": 8
+     "species": "Shinx",
+     "level": 38,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Guts",
+      "abilityHidden": true,
+      "ivs": [
+       21,
+       31,
+       5,
+       1,
+       18,
+       27
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 90,
@@ -3070,7 +3087,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Cherrim",
      "level": 55,
-     "hosted": 8
+     "hosted": 10
     },
     {
      "slot": 48,
