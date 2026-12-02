@@ -1004,7 +1004,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Gourgeist",
      "level": 57,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 77,
@@ -2915,8 +2915,7 @@ window.ROTATION = {
      "slot": 33,
      "species": "Comfey",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
