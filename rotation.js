@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 200,
-   "known": 26,
+   "known": 27,
    "listChanged": "2026-12-01 17:46:00",
    "slots": [
     {
@@ -956,7 +956,26 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": null
+     "species": "Tranquill",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Super Luck",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 177,
@@ -2746,7 +2765,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Rotom",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 179,
