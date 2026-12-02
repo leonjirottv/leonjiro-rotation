@@ -4921,8 +4921,7 @@ window.ROTATION = {
      "slot": 218,
      "species": "Timburr",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 219,
@@ -5036,14 +5035,14 @@ window.ROTATION = {
     },
     {
      "slot": 230,
-     "species": null
-    },
-    {
-     "slot": 231,
      "species": "Venipede",
      "level": 26,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 231,
+     "species": null
     },
     {
      "slot": 232,
