@@ -1057,8 +1057,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Helioptile",
      "level": 29,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 83,
@@ -2974,7 +2973,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Cottonee",
      "level": 29,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 39,
