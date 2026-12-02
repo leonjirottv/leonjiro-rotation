@@ -1955,7 +1955,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Smoochum",
      "level": null,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 161,
@@ -2392,7 +2392,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 117,
+   "known": 118,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -3986,7 +3986,9 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": null
+     "species": "Remoraid",
+     "level": 15,
+     "hosted": 1
     },
     {
      "slot": 167,
