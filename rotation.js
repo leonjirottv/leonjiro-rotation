@@ -783,8 +783,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Eevee",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -2811,7 +2810,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 1
+     "hosted": 3
     },
     {
      "slot": 20,
