@@ -460,15 +460,14 @@ window.ROTATION = {
     },
     {
      "slot": 35,
-     "species": "Clauncher",
-     "level": 36,
-     "hosted": 6,
-     "approx": true,
+     "species": "Chinchou",
+     "level": 25,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Mega Launcher",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Illuminate",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4995,10 +4994,26 @@ window.ROTATION = {
     },
     {
      "slot": 230,
-     "species": "Venipede",
-     "level": 26,
-     "hosted": 2,
-     "approx": true
+     "species": "Venusaur",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 231,
