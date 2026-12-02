@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 202,
-   "known": 197,
+   "known": 198,
    "listChanged": "2026-12-01 22:44:10",
    "slots": [
     {
@@ -2334,7 +2334,9 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": null
+     "species": "Wimpod",
+     "level": 15,
+     "hosted": 1
     },
     {
      "slot": 192,
@@ -4479,8 +4481,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Shinx",
      "level": 36,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 193,
@@ -4737,14 +4738,14 @@ window.ROTATION = {
     },
     {
      "slot": 217,
-     "species": null
-    },
-    {
-     "slot": 218,
      "species": "Throh",
      "level": 56,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 218,
+     "species": null
     },
     {
      "slot": 219,
