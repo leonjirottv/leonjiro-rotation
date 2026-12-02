@@ -1909,7 +1909,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Skwovet",
      "level": 20,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2392,7 +2392,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 115,
+   "known": 116,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -3974,7 +3974,9 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": null
+     "species": "Ralts",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 165,
