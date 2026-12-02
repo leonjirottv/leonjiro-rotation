@@ -1175,9 +1175,26 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": "Accelgor",
-     "level": 59,
-     "hosted": 8
+     "species": "Umbreon",
+     "level": 56,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       2,
+       31,
+       31,
+       30
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 94,
@@ -3050,7 +3067,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Trapinch",
      "level": 37,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 48,
