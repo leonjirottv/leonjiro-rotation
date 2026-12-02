@@ -219,8 +219,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Bagon",
      "level": 36,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4898,8 +4897,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Swinub",
      "level": 27,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 214,
