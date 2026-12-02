@@ -2352,10 +2352,9 @@ window.ROTATION = {
     },
     {
      "slot": 194,
-     "species": "Wingull",
+     "species": "Woobat",
      "level": 25,
-     "hosted": 2,
-     "approx": true
+     "hosted": 2
     },
     {
      "slot": 195,
@@ -4517,8 +4516,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Silicobra",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
