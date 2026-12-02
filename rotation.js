@@ -40,7 +40,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 4,
@@ -4835,11 +4835,26 @@ window.ROTATION = {
     },
     {
      "slot": 205,
-     "species": "Snorunt",
-     "level": 39,
+     "species": "Solosis",
+     "level": 16,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       9,
+       11,
+       31,
+       9,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 206,
