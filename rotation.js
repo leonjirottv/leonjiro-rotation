@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 202,
-   "known": 199,
+   "known": 200,
    "listChanged": "2026-12-01 22:44:10",
    "slots": [
     {
@@ -2422,7 +2422,26 @@ window.ROTATION = {
     },
     {
      "slot": 200,
-     "species": null
+     "species": "Zigzagoon",
+     "level": 20,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Gluttony",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 201,
@@ -4613,10 +4632,9 @@ window.ROTATION = {
     },
     {
      "slot": 201,
-     "species": "Skrelp",
+     "species": "Slowpoke",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 1
     },
     {
      "slot": 202,
