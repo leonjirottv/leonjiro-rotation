@@ -2420,11 +2420,9 @@ window.ROTATION = {
     },
     {
      "slot": 184,
-     "species": "Venusaur",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 4
+     "species": "Vespiquen",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 185,
@@ -4549,7 +4547,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Scizor",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
