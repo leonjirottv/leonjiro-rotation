@@ -1075,8 +1075,7 @@ window.ROTATION = {
      "slot": 85,
      "species": "Hoothoot",
      "level": 18,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -3023,7 +3022,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Crustle",
      "level": 57,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 42,
