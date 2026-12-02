@@ -449,31 +449,14 @@ window.ROTATION = {
      "slot": 33,
      "species": "Cherubi",
      "level": 35,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 34,
-     "species": "Chinchou",
-     "level": 25,
-     "hosted": 6,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Illuminate",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       5,
-       5,
-       8,
-       24
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Chewtle",
+     "level": 28,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 35,
@@ -5006,10 +4989,9 @@ window.ROTATION = {
     },
     {
      "slot": 229,
-     "species": "Vaporeon",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Venipede",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 230,
