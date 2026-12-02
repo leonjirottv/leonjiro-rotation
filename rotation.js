@@ -844,7 +844,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Feebas",
      "level": 38,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -2809,7 +2809,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "statsVariants": 3
     },
     {
