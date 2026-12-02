@@ -1932,7 +1932,7 @@ window.ROTATION = {
      "slot": 159,
      "species": "Slurpuff",
      "level": 56,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -2392,7 +2392,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 116,
+   "known": 117,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -3980,7 +3980,9 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": null
+     "species": "Relicanth",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 166,
