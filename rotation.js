@@ -2390,22 +2390,21 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": "Umbreon",
-     "level": 58,
-     "hosted": 15,
-     "approx": true,
+     "species": "Unfezant",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Synchronize",
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Big Pecks",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       2,
        31,
        31,
-       30
+       31,
+       31
       ],
       "stars": 5,
       "shiny": "square",
@@ -4554,7 +4553,7 @@ window.ROTATION = {
      "slot": 183,
      "species": "Salandit",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 184,
