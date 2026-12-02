@@ -1112,8 +1112,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Indeedee",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "statsVariants": 3
     },
     {
@@ -3060,10 +3059,9 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": "Dewpider",
-     "level": 29,
-     "hosted": 4,
-     "approx": true
+     "species": "Vanilluxe",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 46,
