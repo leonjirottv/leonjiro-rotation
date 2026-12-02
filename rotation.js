@@ -2027,7 +2027,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Spheal",
      "level": 39,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 167,
@@ -4029,7 +4029,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Riolu",
      "level": 20,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 171,
