@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 200,
-   "known": 18,
+   "known": 19,
    "listChanged": "2026-12-01 17:46:00",
    "slots": [
     {
@@ -854,7 +854,26 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": null
+     "species": "Stonjourner",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Power Spot",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 169,
@@ -990,7 +1009,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 122,
+   "known": 123,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -2631,7 +2650,9 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": null
+     "species": "Rockruff",
+     "level": 46,
+     "hosted": 1
     },
     {
      "slot": 172,
