@@ -867,7 +867,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Minccino",
      "level": null,
-     "hosted": 1
+     "hosted": 3
     },
     {
      "slot": 66,
@@ -2808,7 +2808,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Heracross",
      "level": 57,
-     "hosted": 1,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
