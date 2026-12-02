@@ -331,27 +331,10 @@ window.ROTATION = {
     },
     {
      "slot": 23,
-     "species": "Braviary",
-     "level": null,
-     "hosted": 6,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Defiant",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Bounsweet",
+     "level": 26,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 24,
