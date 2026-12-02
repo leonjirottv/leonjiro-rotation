@@ -416,7 +416,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Tangela",
      "level": 37,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 29,
@@ -4972,8 +4972,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Tyrogue",
      "level": 18,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 226,
