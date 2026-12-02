@@ -44,27 +44,9 @@ window.ROTATION = {
     },
     {
      "slot": 4,
-     "species": "Alcremie",
+     "species": "Alakazam",
      "level": 56,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Aroma Veil",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       0
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": true
-     }
+     "hosted": 1
     },
     {
      "slot": 5,
