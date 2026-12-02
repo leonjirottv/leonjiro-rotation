@@ -2381,10 +2381,9 @@ window.ROTATION = {
     },
     {
      "slot": 196,
-     "species": "Woobat",
-     "level": 29,
-     "hosted": 2,
-     "approx": true
+     "species": "Wooper",
+     "level": 18,
+     "hosted": 1
     },
     {
      "slot": 197,
@@ -4561,8 +4560,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Sizzlipede",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 198,
