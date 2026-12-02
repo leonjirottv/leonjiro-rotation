@@ -414,11 +414,9 @@ window.ROTATION = {
     },
     {
      "slot": 28,
-     "species": "Carbink",
-     "level": 55,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Tangela",
+     "level": 37,
+     "hosted": 1
     },
     {
      "slot": 29,
@@ -4968,7 +4966,7 @@ window.ROTATION = {
      "slot": 224,
      "species": "Tympole",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 225,
