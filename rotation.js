@@ -2413,27 +2413,10 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": "Unfezant",
+     "species": "Venusaur",
      "level": 57,
      "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Big Pecks",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 4
     },
     {
      "slot": 184,
@@ -4564,11 +4547,26 @@ window.ROTATION = {
     },
     {
      "slot": 185,
-     "species": "Sandygast",
-     "level": 35,
-     "hosted": 106,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Scizor",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 186,
