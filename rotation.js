@@ -150,8 +150,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Arrokuda",
      "level": 35,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -4881,7 +4880,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Steelix",
      "level": 57,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 211,
