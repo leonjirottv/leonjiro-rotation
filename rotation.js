@@ -3055,7 +3055,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Dedenne",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
