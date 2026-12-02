@@ -391,10 +391,26 @@ window.ROTATION = {
     },
     {
      "slot": 27,
-     "species": "Tangela",
-     "level": 37,
-     "hosted": 6,
-     "approx": true
+     "species": "Bunnelby",
+     "level": 20,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Cheek Pouch",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 28,
@@ -4952,8 +4968,7 @@ window.ROTATION = {
      "slot": 224,
      "species": "Tympole",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 225,
@@ -5044,14 +5059,14 @@ window.ROTATION = {
     },
     {
      "slot": 233,
-     "species": null
-    },
-    {
-     "slot": 234,
      "species": "Wailmer",
      "level": 46,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 234,
+     "species": null
     },
     {
      "slot": 235,
