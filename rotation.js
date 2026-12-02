@@ -326,7 +326,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Bonsly",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -4929,8 +4929,7 @@ window.ROTATION = {
      "slot": 220,
      "species": "Togepi",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
@@ -5037,10 +5036,6 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": null
-    },
-    {
-     "slot": 232,
      "species": "Venusaur",
      "level": 59,
      "hosted": 2,
@@ -5062,6 +5057,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 232,
+     "species": null
     },
     {
      "slot": 233,
