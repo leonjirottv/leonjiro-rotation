@@ -242,7 +242,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Baltoy",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -4902,8 +4902,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Sylveon",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 215,
