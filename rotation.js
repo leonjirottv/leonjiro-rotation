@@ -1981,7 +1981,7 @@ window.ROTATION = {
      "slot": 164,
      "species": "Snorlax",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2392,7 +2392,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 121,
+   "known": 122,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -4027,7 +4027,9 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": null
+     "species": "Riolu",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 171,
