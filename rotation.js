@@ -2468,27 +2468,9 @@ window.ROTATION = {
     },
     {
      "slot": 202,
-     "species": "Yamper",
-     "level": 18,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Mild",
-      "ability": "Ball Fetch",
-      "abilityHidden": false,
-      "ivs": [
-       21,
-       31,
-       17,
-       22,
-       17,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Zubat",
+     "level": 28,
+     "hosted": 2
     }
    ]
   },
@@ -4660,10 +4642,9 @@ window.ROTATION = {
     },
     {
      "slot": 203,
-     "species": "Smoochum",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Snom",
+     "level": 19,
+     "hosted": 1
     },
     {
      "slot": 204,
