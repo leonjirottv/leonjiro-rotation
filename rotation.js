@@ -1118,7 +1118,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Shinx",
      "level": 38,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -1139,27 +1139,10 @@ window.ROTATION = {
     },
     {
      "slot": 90,
-     "species": "Karrablast",
-     "level": 25,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Shed Skin",
-      "abilityHidden": false,
-      "ivs": [
-       25,
-       18,
-       30,
-       30,
-       30,
-       31
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Jangmoo",
+     "level": 18,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 91,
@@ -3087,7 +3070,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Eldegoss",
      "level": 55,
-     "hosted": 7
+     "hosted": 9
     },
     {
      "slot": 48,
