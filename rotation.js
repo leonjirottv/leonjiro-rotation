@@ -2691,7 +2691,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Arrokuda",
      "level": 15,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
