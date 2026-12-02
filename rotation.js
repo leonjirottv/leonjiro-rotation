@@ -815,8 +815,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Falinks",
      "level": 48,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 63,
@@ -2812,7 +2811,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
