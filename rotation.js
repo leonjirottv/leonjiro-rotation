@@ -1118,7 +1118,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Wishiwashi",
      "level": 59,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 90,
@@ -3070,7 +3070,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Cherrim",
      "level": 55,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 48,
