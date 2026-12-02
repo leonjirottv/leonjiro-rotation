@@ -2340,10 +2340,9 @@ window.ROTATION = {
     },
     {
      "slot": 192,
-     "species": "Wimpod",
-     "level": 15,
-     "hosted": 2,
-     "approx": true
+     "species": "Wingull",
+     "level": 25,
+     "hosted": 1
     },
     {
      "slot": 193,
@@ -4487,7 +4486,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Shuckle",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
