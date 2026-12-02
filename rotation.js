@@ -2383,31 +2383,13 @@ window.ROTATION = {
      "slot": 196,
      "species": "Wooper",
      "level": 18,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 197,
-     "species": "Wooloo",
+     "species": "Wynaut",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Run Away",
-      "abilityHidden": false,
-      "ivs": [
-       18,
-       4,
-       11,
-       31,
-       31,
-       5
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1
     },
     {
      "slot": 198,
@@ -4560,7 +4542,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Sizzlipede",
      "level": 28,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 198,
