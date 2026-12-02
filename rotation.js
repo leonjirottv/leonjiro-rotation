@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 202,
-   "known": 198,
+   "known": 199,
    "listChanged": "2026-12-01 22:44:10",
    "slots": [
     {
@@ -2342,11 +2342,13 @@ window.ROTATION = {
      "slot": 192,
      "species": "Wingull",
      "level": 25,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 193,
-     "species": null
+     "species": "Wishiwashi",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 194,
@@ -4509,8 +4511,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 195,
@@ -4743,14 +4744,14 @@ window.ROTATION = {
     },
     {
      "slot": 218,
-     "species": null
-    },
-    {
-     "slot": 219,
      "species": "Timburr",
      "level": 26,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 219,
+     "species": null
     },
     {
      "slot": 220,
