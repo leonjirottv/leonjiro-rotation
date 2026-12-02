@@ -5103,7 +5103,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Zorua",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
