@@ -1177,7 +1177,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Accelgor",
      "level": 59,
-     "hosted": 4
+     "hosted": 6
     },
     {
      "slot": 94,
@@ -3050,7 +3050,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Trapinch",
      "level": 37,
-     "hosted": 1
+     "hosted": 4
     },
     {
      "slot": 48,
