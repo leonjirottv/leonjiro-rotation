@@ -1960,8 +1960,8 @@ window.ROTATION = {
     {
      "slot": 161,
      "species": "Sneasel",
-     "level": 16,
-     "hosted": 2,
+     "level": 20,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -3988,7 +3988,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Remoraid",
      "level": 15,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 167,
