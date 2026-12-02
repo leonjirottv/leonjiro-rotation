@@ -981,7 +981,7 @@ window.ROTATION = {
      "slot": 177,
      "species": "Trubbish",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2790,7 +2790,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Rotom",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 180,
