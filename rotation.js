@@ -1082,7 +1082,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -3050,8 +3050,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 44,
