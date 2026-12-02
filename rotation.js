@@ -554,7 +554,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Corphish",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 40,
@@ -5027,7 +5027,7 @@ window.ROTATION = {
      "slot": 233,
      "species": "Walrein",
      "level": 55,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 234,
