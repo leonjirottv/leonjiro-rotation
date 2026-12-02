@@ -713,8 +713,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 52,
@@ -2776,7 +2775,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Barboach",
      "level": 26,
-     "hosted": 4
+     "hosted": 6
     },
     {
      "slot": 16,
