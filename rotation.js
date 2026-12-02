@@ -944,7 +944,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Gothita",
      "level": 25,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -2872,8 +2872,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Cherubi",
      "level": 20,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 29,
