@@ -1175,9 +1175,9 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": "Frillish",
-     "level": 28,
-     "hosted": 2
+     "species": "Accelgor",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 94,
@@ -3050,7 +3050,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Tangrowth",
      "level": 57,
-     "hosted": 7
+     "hosted": 9
     },
     {
      "slot": 48,
