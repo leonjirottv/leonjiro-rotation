@@ -1063,8 +1063,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Hippopotas",
      "level": 26,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 84,
@@ -2979,8 +2978,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Cradily",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
