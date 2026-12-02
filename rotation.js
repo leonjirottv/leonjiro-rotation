@@ -1177,7 +1177,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "NidoranM",
      "level": 39,
-     "hosted": 6
+     "hosted": 8
     },
     {
      "slot": 94,
@@ -3071,10 +3071,9 @@ window.ROTATION = {
     },
     {
      "slot": 48,
-     "species": "Dragapult",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Dragalge",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 49,
