@@ -594,11 +594,26 @@ window.ROTATION = {
     },
     {
      "slot": 43,
-     "species": "Darmanitan",
-     "level": 56,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Cutiefly",
+     "level": 25,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Honey Gather",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       15,
+       31,
+       1,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 44,
@@ -5080,27 +5095,9 @@ window.ROTATION = {
     },
     {
      "slot": 237,
-     "species": "Whismur",
-     "level": 28,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Soundproof",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       28,
-       27,
-       30
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Wingull",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 238,
