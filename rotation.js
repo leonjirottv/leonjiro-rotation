@@ -447,11 +447,9 @@ window.ROTATION = {
     },
     {
      "slot": 33,
-     "species": "Chewtle",
-     "level": 28,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Cherubi",
+     "level": 35,
+     "hosted": 1
     },
     {
      "slot": 34,
@@ -5004,7 +5002,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 229,
