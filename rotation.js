@@ -338,11 +338,26 @@ window.ROTATION = {
     },
     {
      "slot": 24,
-     "species": "Bronzor",
-     "level": 39,
-     "hosted": 36,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Braviary",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Defiant",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 25,
@@ -4919,8 +4934,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Toxel",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
