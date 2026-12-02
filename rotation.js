@@ -725,8 +725,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Druddigon",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 54,
@@ -2803,7 +2802,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Beartic",
      "level": 55,
-     "hosted": 4
+     "hosted": 6
     },
     {
      "slot": 18,
