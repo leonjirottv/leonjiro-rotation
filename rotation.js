@@ -1152,24 +1152,23 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": "Koffing",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
+     "species": "Karrablast",
+     "level": 25,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
-      "ability": "Neutralizing Gas",
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Shed Skin",
       "abilityHidden": false,
       "ivs": [
-       31,
-       31,
-       31,
-       31,
-       28,
+       25,
+       18,
+       30,
+       30,
+       30,
        31
       ],
-      "stars": 4,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
@@ -3069,7 +3068,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Tangrowth",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 48,
