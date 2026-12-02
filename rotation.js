@@ -2389,7 +2389,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Wynaut",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 198,
@@ -4548,8 +4548,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Skarmory",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -4751,15 +4750,15 @@ window.ROTATION = {
     },
     {
      "slot": 220,
-     "species": null
-    },
-    {
-     "slot": 221,
      "species": "Togepi",
      "level": 18,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 221,
+     "species": null
     },
     {
      "slot": 222,
