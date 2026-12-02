@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 200,
-   "known": 30,
+   "known": 31,
    "listChanged": "2026-12-01 17:46:00",
    "slots": [
     {
@@ -1014,7 +1014,9 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": null
+     "species": "Tyrantrum",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 181,
@@ -1102,7 +1104,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 133,
+   "known": 134,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -2810,7 +2812,26 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": null
+     "species": "Sableye",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Prankster",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 183,
