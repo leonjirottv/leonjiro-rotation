@@ -1903,7 +1903,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Skorupi",
      "level": 28,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 158,
@@ -2392,7 +2392,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 114,
+   "known": 115,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -3968,7 +3968,9 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": null
+     "species": "Qwilfish",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 164,
