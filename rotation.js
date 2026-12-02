@@ -272,8 +272,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Barboach",
      "level": 26,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 17,
@@ -4907,8 +4906,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Tauros",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 216,
