@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Slurpuff",
      "level": 56,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -3310,9 +3310,9 @@ window.ROTATION = {
     },
     {
      "slot": 55,
-     "species": "Drifloon",
-     "level": 28,
-     "hosted": 4
+     "species": "Aerodactyl",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 56,
