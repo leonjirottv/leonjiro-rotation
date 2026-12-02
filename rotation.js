@@ -5095,10 +5095,9 @@ window.ROTATION = {
     },
     {
      "slot": 240,
-     "species": "Wynaut",
-     "level": 20,
-     "hosted": 2,
-     "approx": true
+     "species": "Yamper",
+     "level": 18,
+     "hosted": 1
     },
     {
      "slot": 241,
