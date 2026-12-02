@@ -427,10 +427,9 @@ window.ROTATION = {
     },
     {
      "slot": 30,
-     "species": "Chansey",
-     "level": 59,
-     "hosted": 6,
-     "approx": true,
+     "species": "Carvanha",
+     "level": 38,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4977,8 +4976,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Umbreon",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 227,
@@ -5062,14 +5060,14 @@ window.ROTATION = {
     },
     {
      "slot": 234,
-     "species": null
-    },
-    {
-     "slot": 235,
      "species": "Walrein",
      "level": 55,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 235,
+     "species": null
     },
     {
      "slot": 236,
