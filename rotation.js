@@ -368,24 +368,23 @@ window.ROTATION = {
     },
     {
      "slot": 26,
-     "species": "Bunnelby",
-     "level": 20,
-     "hosted": 6,
-     "approx": true,
+     "species": "Buneary",
+     "level": null,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Cheek Pouch",
+      "nature": "Calm",
+      "ability": "Klutz",
       "abilityHidden": false,
       "ivs": [
-       3,
        18,
-       4,
-       11,
+       30,
+       30,
+       21,
        31,
-       5
+       31
       ],
-      "stars": 1,
+      "stars": 3,
       "shiny": "square",
       "gmax": false
      }
@@ -4930,8 +4929,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Trubbish",
      "level": 28,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
