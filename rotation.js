@@ -921,8 +921,7 @@ window.ROTATION = {
      "slot": 71,
      "species": "Gothita",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -2851,8 +2850,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Charizard",
      "level": 57,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
