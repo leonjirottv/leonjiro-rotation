@@ -98,8 +98,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Arctozolt",
      "level": 58,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -4870,10 +4869,9 @@ window.ROTATION = {
     },
     {
      "slot": 208,
-     "species": "Spritzee",
-     "level": 20,
-     "hosted": 2,
-     "approx": true
+     "species": "Starmie",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 209,
