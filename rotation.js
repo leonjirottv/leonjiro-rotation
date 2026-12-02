@@ -1146,10 +1146,9 @@ window.ROTATION = {
     },
     {
      "slot": 91,
-     "species": "Klink",
-     "level": 16,
-     "hosted": 2,
-     "approx": true
+     "species": "Jynx",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 92,
@@ -3070,7 +3069,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Eldegoss",
      "level": 55,
-     "hosted": 10
+     "hosted": 12
     },
     {
      "slot": 48,
