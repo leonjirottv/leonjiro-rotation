@@ -1312,8 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Lickitung",
      "level": 49,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 99,
@@ -3296,8 +3295,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Drifloon",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 56,
@@ -4033,14 +4031,14 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": null
-    },
-    {
-     "slot": 113,
      "species": "Leafeon",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 113,
+     "species": null
     },
     {
      "slot": 114,
@@ -4885,14 +4883,14 @@ window.ROTATION = {
     },
     {
      "slot": 190,
-     "species": null
-    },
-    {
-     "slot": 191,
      "species": "Scyther",
      "level": 58,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 191,
+     "species": null
     },
     {
      "slot": 192,
