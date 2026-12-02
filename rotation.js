@@ -583,7 +583,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cramorant",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 42,
@@ -5091,10 +5091,9 @@ window.ROTATION = {
     },
     {
      "slot": 236,
-     "species": "Weezing",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Wimpod",
+     "level": 19,
+     "hosted": 1
     },
     {
      "slot": 237,
