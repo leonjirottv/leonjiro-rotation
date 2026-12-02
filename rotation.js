@@ -951,7 +951,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Toxel",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -1060,7 +1060,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 129,
+   "known": 130,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -2744,7 +2744,9 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": null
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 179,
