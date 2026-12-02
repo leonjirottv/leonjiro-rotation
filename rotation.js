@@ -2401,7 +2401,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Yamper",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -2461,7 +2461,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 238,
+   "known": 239,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -4607,7 +4607,9 @@ window.ROTATION = {
     },
     {
      "slot": 200,
-     "species": null
+     "species": "Skrelp",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 201,
