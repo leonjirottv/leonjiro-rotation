@@ -790,8 +790,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Electrike",
      "level": 18,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 59,
@@ -2814,10 +2813,26 @@ window.ROTATION = {
     },
     {
      "slot": 20,
-     "species": "Blastoise",
-     "level": 55,
-     "hosted": 4,
-     "approx": true
+     "species": "Binacle",
+     "level": 15,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       28,
+       8,
+       31,
+       21,
+       16
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 21,
