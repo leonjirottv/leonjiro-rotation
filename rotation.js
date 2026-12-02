@@ -1975,7 +1975,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Snom",
      "level": 20,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 164,
@@ -4017,7 +4017,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Rhyhorn",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 169,
