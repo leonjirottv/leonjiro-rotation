@@ -1116,11 +1116,10 @@ window.ROTATION = {
     },
     {
      "slot": 89,
-     "species": "Jangmoo",
-     "level": 18,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Indeedee",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 90,
@@ -3066,14 +3065,13 @@ window.ROTATION = {
      "slot": 46,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 115
+     "hosted": 116
     },
     {
      "slot": 47,
      "species": "Dragalge",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 48,
