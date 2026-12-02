@@ -909,8 +909,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Frillish",
      "level": 25,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 70,
@@ -2831,7 +2830,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 3
     },
     {
