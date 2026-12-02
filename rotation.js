@@ -2627,7 +2627,7 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aggron",
      "level": 59,
-     "hosted": 12
+     "hosted": 13
     },
     {
      "slot": 5,
