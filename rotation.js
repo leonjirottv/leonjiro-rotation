@@ -1880,7 +1880,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Skarmory",
      "level": 59,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -2392,7 +2392,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 113,
+   "known": 114,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -3962,7 +3962,9 @@ window.ROTATION = {
     },
     {
      "slot": 162,
-     "species": null
+     "species": "Pyukumuku",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 163,
