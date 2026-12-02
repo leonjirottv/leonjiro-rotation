@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 200,
-   "known": 21,
+   "known": 22,
    "listChanged": "2026-12-01 17:46:00",
    "slots": [
     {
@@ -906,7 +906,26 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": null
+     "species": "Swirlix",
+     "level": 27,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       15,
+       31,
+       1,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 172,
@@ -1030,7 +1049,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 242,
-   "known": 125,
+   "known": 126,
    "listChanged": "2026-12-01 18:46:45",
    "slots": [
     {
@@ -2689,7 +2708,10 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": null
+     "species": "Roggenrola",
+     "level": 28,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 175,
