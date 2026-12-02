@@ -2615,7 +2615,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": 57,
-     "hosted": 12
+     "hosted": 13
     },
     {
      "slot": 3,
