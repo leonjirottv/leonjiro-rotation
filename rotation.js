@@ -529,10 +529,26 @@ window.ROTATION = {
     },
     {
      "slot": 38,
-     "species": "Corphish",
-     "level": 26,
-     "hosted": 6,
-     "approx": true
+     "species": "Comfey",
+     "level": 55,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Triage",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 39,
@@ -5021,10 +5037,9 @@ window.ROTATION = {
     },
     {
      "slot": 232,
-     "species": "Vespiquen",
-     "level": 55,
-     "hosted": 2,
-     "approx": true
+     "species": "Wailmer",
+     "level": 46,
+     "hosted": 2
     },
     {
      "slot": 233,
