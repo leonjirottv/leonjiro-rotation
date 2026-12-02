@@ -552,27 +552,9 @@ window.ROTATION = {
     },
     {
      "slot": 39,
-     "species": "Armaldo",
-     "level": 58,
-     "hosted": 6,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Battle Armor",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Corphish",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 40,
@@ -5043,10 +5025,9 @@ window.ROTATION = {
     },
     {
      "slot": 233,
-     "species": "Wailmer",
-     "level": 46,
-     "hosted": 2,
-     "approx": true
+     "species": "Walrein",
+     "level": 55,
+     "hosted": 1
     },
     {
      "slot": 234,
