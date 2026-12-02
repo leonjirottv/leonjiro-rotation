@@ -2392,7 +2392,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Unfezant",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -4557,10 +4557,10 @@ window.ROTATION = {
     },
     {
      "slot": 184,
-     "species": "Salandit",
-     "level": null,
+     "species": "Sandygast",
+     "level": 35,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 2
     },
     {
      "slot": 185,
