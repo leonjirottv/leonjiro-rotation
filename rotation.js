@@ -121,8 +121,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Cradily",
      "level": 58,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -4877,8 +4876,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Staryu",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 210,
@@ -4962,10 +4960,6 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": null
-    },
-    {
-     "slot": 222,
      "species": "Toxel",
      "level": 20,
      "hosted": 2,
@@ -4973,14 +4967,14 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 223,
+     "slot": 222,
      "species": "Trevenant",
      "level": 55,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 224,
+     "slot": 223,
      "species": "Trubbish",
      "level": 28,
      "hosted": 2,
@@ -5004,18 +4998,22 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 225,
+     "slot": 224,
      "species": "Tympole",
      "level": null,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 226,
+     "slot": 225,
      "species": "Tyrogue",
      "level": 18,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 226,
+     "species": null
     },
     {
      "slot": 227,
