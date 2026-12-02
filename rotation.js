@@ -630,10 +630,26 @@ window.ROTATION = {
     },
     {
      "slot": 46,
-     "species": "Dewpider",
-     "level": 25,
+     "species": "Deino",
+     "level": 29,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       27,
+       31,
+       26,
+       21,
+       24
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 47,
@@ -2714,13 +2730,13 @@ window.ROTATION = {
      "slot": 10,
      "species": "Aurorus",
      "level": 56,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 11,
      "species": "Axew",
      "level": null,
-     "hosted": 4
+     "hosted": 5
     },
     {
      "slot": 12,
