@@ -821,8 +821,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Farfetchd",
      "level": 39,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2811,7 +2810,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "statsVariants": 3
     },
     {
