@@ -796,8 +796,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Elgyem",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 60,
@@ -2815,7 +2814,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Phantump",
      "level": 29,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 21,
