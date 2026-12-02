@@ -5031,10 +5031,26 @@ window.ROTATION = {
     },
     {
      "slot": 234,
-     "species": "Walrein",
-     "level": 55,
-     "hosted": 2,
-     "approx": true
+     "species": "Lunatone",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Lax",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       21,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 235,
