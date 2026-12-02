@@ -1118,7 +1118,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Shinx",
      "level": 38,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3087,7 +3087,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Eldegoss",
      "level": 55,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 48,
