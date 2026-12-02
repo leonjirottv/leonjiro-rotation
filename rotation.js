@@ -719,8 +719,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Drifloon",
      "level": 38,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 53,
@@ -2781,7 +2780,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Basculin",
      "level": 59,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
