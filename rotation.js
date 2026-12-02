@@ -2004,7 +2004,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Solrock",
      "level": 57,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -4029,7 +4029,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Riolu",
      "level": 20,
-     "hosted": 1
+     "hosted": 3
     },
     {
      "slot": 171,
