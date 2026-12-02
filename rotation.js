@@ -1294,11 +1294,26 @@ window.ROTATION = {
     },
     {
      "slot": 95,
-     "species": "Lapras",
-     "level": 57,
+     "species": "Krabby",
+     "level": 20,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       14,
+       31,
+       21,
+       31,
+       24,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 96,
@@ -2926,31 +2941,27 @@ window.ROTATION = {
     },
     {
      "slot": 21,
-     "species": null
-    },
-    {
-     "slot": 22,
      "species": "Blastoise",
      "level": 55,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 23,
+     "slot": 22,
      "species": "Blipbug",
      "level": 19,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 24,
+     "slot": 23,
      "species": "Bouffalant",
      "level": 57,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 25,
+     "slot": 24,
      "species": "Bounsweet",
      "level": null,
      "hosted": 6,
@@ -2958,12 +2969,16 @@ window.ROTATION = {
      "statsVariants": 3
     },
     {
-     "slot": 26,
+     "slot": 25,
      "species": "Carbink",
      "level": 59,
      "hosted": 6,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 26,
+     "species": null
     },
     {
      "slot": 27,
@@ -3280,9 +3295,8 @@ window.ROTATION = {
     {
      "slot": 52,
      "species": "Drampa",
-     "level": null,
-     "hosted": 18,
-     "approx": true
+     "level": 59,
+     "hosted": 20
     },
     {
      "slot": 53,
@@ -3400,38 +3414,34 @@ window.ROTATION = {
     },
     {
      "slot": 62,
-     "species": null
-    },
-    {
-     "slot": 63,
      "species": "Eevee",
      "level": 58,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 64,
+     "slot": 63,
      "species": "Eevee",
      "level": 55,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 65,
+     "slot": 64,
      "species": "Eiscue",
      "level": 35,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 66,
+     "slot": 65,
      "species": "Electivire",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 67,
+     "slot": 66,
      "species": "Elekid",
      "level": 38,
      "hosted": 4,
@@ -3455,14 +3465,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 68,
+     "slot": 67,
      "species": "Elgyem",
      "level": 28,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 69,
+     "slot": 68,
      "species": "Emolga",
      "level": 59,
      "hosted": 4,
@@ -3486,14 +3496,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 70,
+     "slot": 69,
      "species": "Escavalier",
      "level": null,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 71,
+     "slot": 70,
      "species": "Espeon",
      "level": null,
      "hosted": 4,
@@ -3517,7 +3527,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 72,
+     "slot": 71,
      "species": "Espurr",
      "level": 27,
      "hosted": 4,
@@ -3539,6 +3549,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 72,
+     "species": null
     },
     {
      "slot": 73,
@@ -3915,10 +3929,6 @@ window.ROTATION = {
     },
     {
      "slot": 104,
-     "species": null
-    },
-    {
-     "slot": 105,
      "species": "Kangaskhan",
      "level": null,
      "hosted": 4,
@@ -3942,7 +3952,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 106,
+     "slot": 105,
      "species": "Karrablast",
      "level": 39,
      "hosted": 4,
@@ -3966,21 +3976,21 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 107,
+     "slot": 106,
      "species": "Kingdra",
      "level": 58,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 108,
+     "slot": 107,
      "species": "Klefki",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 109,
+     "slot": 108,
      "species": "Koffing",
      "level": null,
      "hosted": 2,
@@ -4004,7 +4014,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 110,
+     "slot": 109,
      "species": "Krabby",
      "level": 18,
      "hosted": 2,
@@ -4028,11 +4038,15 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 111,
+     "slot": 110,
      "species": "Larvesta",
      "level": 49,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 111,
+     "species": null
     },
     {
      "slot": 112,
@@ -4407,24 +4421,20 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": null
-    },
-    {
-     "slot": 146,
      "species": "Nidoqueen",
      "level": null,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 147,
+     "slot": 146,
      "species": "Ninetales",
      "level": 59,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 148,
+     "slot": 147,
      "species": "Koffing",
      "level": null,
      "hosted": 7,
@@ -4448,7 +4458,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 149,
+     "slot": 148,
      "species": "Oddish",
      "level": 16,
      "hosted": 2,
@@ -4472,14 +4482,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 150,
+     "slot": 149,
      "species": "Oranguru",
      "level": 57,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 151,
+     "slot": 150,
      "species": "Oddish",
      "level": 16,
      "hosted": 4,
@@ -4501,6 +4511,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 151,
+     "species": null
     },
     {
      "slot": 152,
@@ -4852,17 +4866,13 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": null
-    },
-    {
-     "slot": 188,
      "species": "Salandit",
      "level": null,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 189,
+     "slot": 188,
      "species": "Sandygast",
      "level": 35,
      "hosted": 2,
@@ -4870,7 +4880,7 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 190,
+     "slot": 189,
      "species": "Scizor",
      "level": 56,
      "hosted": 2,
@@ -4892,6 +4902,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 190,
+     "species": null
     },
     {
      "slot": 191,
@@ -5245,10 +5259,6 @@ window.ROTATION = {
     },
     {
      "slot": 228,
-     "species": null
-    },
-    {
-     "slot": 229,
      "species": "Trubbish",
      "level": 28,
      "hosted": 4,
@@ -5270,6 +5280,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 229,
+     "species": null
     },
     {
      "slot": 230,
