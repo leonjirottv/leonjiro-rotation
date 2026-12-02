@@ -196,8 +196,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Azurill",
      "level": 28,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -4892,8 +4891,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Swablu",
      "level": 36,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -5015,10 +5013,6 @@ window.ROTATION = {
     },
     {
      "slot": 227,
-     "species": null
-    },
-    {
-     "slot": 228,
      "species": "Vanillite",
      "level": 18,
      "hosted": 2,
@@ -5040,6 +5034,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 228,
+     "species": null
     },
     {
      "slot": 229,
