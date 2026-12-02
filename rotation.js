@@ -150,7 +150,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Arrokuda",
      "level": 35,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -173,8 +173,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Axew",
      "level": 29,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -4886,8 +4885,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Stufful",
      "level": 27,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
