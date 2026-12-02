@@ -2714,7 +2714,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Aurorus",
      "level": 56,
-     "hosted": 4
+     "hosted": 5
     },
     {
      "slot": 11,
