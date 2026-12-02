@@ -1175,27 +1175,9 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": "Krabby",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Mild",
-      "ability": "Shell Armor",
-      "abilityHidden": false,
-      "ivs": [
-       14,
-       31,
-       21,
-       31,
-       24,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Klink",
+     "level": 16,
+     "hosted": 2
     },
     {
      "slot": 94,
@@ -3068,7 +3050,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Tangrowth",
      "level": 57,
-     "hosted": 4
+     "hosted": 5
     },
     {
      "slot": 48,
