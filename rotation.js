@@ -2633,7 +2633,7 @@ window.ROTATION = {
      "slot": 5,
      "species": "Altaria",
      "level": 57,
-     "hosted": 13
+     "hosted": 14
     },
     {
      "slot": 6,
