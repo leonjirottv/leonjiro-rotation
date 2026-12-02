@@ -558,10 +558,26 @@ window.ROTATION = {
     },
     {
      "slot": 40,
-     "species": "Cramorant",
-     "level": 57,
-     "hosted": 6,
-     "approx": true
+     "species": "Armaldo",
+     "level": 58,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 41,
@@ -5033,7 +5049,7 @@ window.ROTATION = {
      "slot": 234,
      "species": "Lunatone",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
