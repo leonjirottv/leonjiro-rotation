@@ -1873,7 +1873,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Sirfetchd",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -3958,7 +3958,7 @@ window.ROTATION = {
      "slot": 161,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 162,
