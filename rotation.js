@@ -1602,27 +1602,9 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": "Passimian",
-     "level": 49,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
-      "ivs": [
-       4,
-       11,
-       31,
-       31,
-       31,
-       5
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Noibat",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 129,
@@ -4453,10 +4435,9 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": "Ponyta",
-     "level": 26,
-     "hosted": 4,
-     "approx": true
+     "species": "Pumpkaboo",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 164,
