@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 82
+     "hosted": 84
     },
     {
      "slot": 99,
@@ -3957,10 +3957,26 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": "Larvesta",
-     "level": 49,
-     "hosted": 2,
-     "approx": true
+     "species": "Krabby",
+     "level": 18,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Hyper Cutter",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 112,
