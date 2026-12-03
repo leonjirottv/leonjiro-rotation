@@ -1533,11 +1533,9 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": "Nickit",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Minccino",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 121,
