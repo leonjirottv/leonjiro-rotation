@@ -2183,10 +2183,10 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": "Snom",
-     "level": 20,
-     "hosted": 4,
-     "approx": true
+     "species": "Sneasel",
+     "level": 16,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 175,
@@ -4897,7 +4897,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Silicobra",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -4918,10 +4918,9 @@ window.ROTATION = {
     },
     {
      "slot": 203,
-     "species": "Sizzlipede",
-     "level": 28,
-     "hosted": 4,
-     "approx": true
+     "species": "Sinistea",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 204,
