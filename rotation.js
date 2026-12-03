@@ -1310,9 +1310,9 @@ window.ROTATION = {
     },
     {
      "slot": 98,
-     "species": "Alakazam",
-     "level": 56,
-     "hosted": 10
+     "species": "Heatmor",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 99,
@@ -3507,7 +3507,7 @@ window.ROTATION = {
      "slot": 73,
      "species": "Espurr",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
