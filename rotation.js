@@ -1511,7 +1511,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Metagross",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 117,
@@ -4399,8 +4399,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Pancham",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 153,
