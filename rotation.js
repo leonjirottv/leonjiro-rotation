@@ -1521,11 +1521,9 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": "Mudbray",
-     "level": 15,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Miltank",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 119,
@@ -2656,7 +2654,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 249,
-   "known": 244,
+   "known": 245,
    "listChanged": "2026-12-02 19:04:03",
    "slots": [
     {
@@ -4401,7 +4399,9 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": null
+     "species": "Pawniard",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 154,
