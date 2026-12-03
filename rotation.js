@@ -2242,27 +2242,9 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": "Starmie",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Timid",
-      "ability": "Analytic",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Spheal",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 179,
@@ -4950,10 +4932,26 @@ window.ROTATION = {
     },
     {
      "slot": 206,
-     "species": "Skrelp",
-     "level": null,
+     "species": "Skorupi",
+     "level": 29,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       12,
+       31,
+       28,
+       15,
+       24
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 207,
