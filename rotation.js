@@ -1869,11 +1869,10 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": "Sandygast",
-     "level": 35,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Sandile",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 145,
@@ -4648,10 +4647,10 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": "Rockruff",
-     "level": 49,
+     "species": "Roggenrola",
+     "level": 28,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 2
     },
     {
      "slot": 178,
