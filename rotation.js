@@ -1686,10 +1686,26 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": "Pichu",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Omastar",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 132,
@@ -4528,10 +4544,9 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": "Pumpkaboo",
+     "species": "Qwilfish",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 2
     },
     {
      "slot": 167,
