@@ -1849,11 +1849,9 @@ window.ROTATION = {
     },
     {
      "slot": 141,
-     "species": "Rufflet",
-     "level": 38,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Rockruff",
+     "level": 37,
+     "hosted": 1
     },
     {
      "slot": 142,
@@ -4648,7 +4646,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 3
+     "hosted": 5
     },
     {
      "slot": 177,
