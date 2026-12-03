@@ -2003,27 +2003,10 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": "Sharpedo",
-     "level": 59,
+     "species": "Seedot",
+     "level": 20,
      "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Speed Boost",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 160,
