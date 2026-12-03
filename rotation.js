@@ -2198,7 +2198,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Snorlax",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2219,10 +2219,26 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": "Spheal",
-     "level": 39,
-     "hosted": 4,
-     "approx": true
+     "species": "Solrock",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 178,
@@ -4911,24 +4927,23 @@ window.ROTATION = {
     },
     {
      "slot": 205,
-     "species": "Skorupi",
-     "level": 29,
-     "hosted": 4,
-     "approx": true,
+     "species": "Skarmory",
+     "level": 57,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Sniper",
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sturdy",
       "abilityHidden": false,
       "ivs": [
        31,
-       12,
        31,
-       28,
-       15,
-       24
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
