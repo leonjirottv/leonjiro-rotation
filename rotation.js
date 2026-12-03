@@ -1469,7 +1469,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Mantyke",
      "level": 18,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 113,
@@ -4331,7 +4331,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Nidoqueen",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 147,
