@@ -1310,26 +1310,9 @@ window.ROTATION = {
     },
     {
      "slot": 98,
-     "species": "Buneary",
-     "level": null,
-     "hosted": 4,
-     "stats": {
-      "gender": "Male",
-      "nature": "Calm",
-      "ability": "Klutz",
-      "abilityHidden": false,
-      "ivs": [
-       18,
-       30,
-       30,
-       21,
-       31,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Alakazam",
+     "level": 56,
+     "hosted": 2
     },
     {
      "slot": 99,
@@ -3464,27 +3447,9 @@ window.ROTATION = {
     },
     {
      "slot": 69,
-     "species": "Emolga",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Lax",
-      "ability": "Static",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Elgyem",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 70,
