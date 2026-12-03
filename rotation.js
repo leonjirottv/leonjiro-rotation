@@ -1527,11 +1527,9 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": "Munna",
-     "level": 18,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Mimikyu",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 120,
@@ -4407,7 +4405,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Phantump",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 155,
