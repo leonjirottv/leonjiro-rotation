@@ -1970,10 +1970,10 @@ window.ROTATION = {
     },
     {
      "slot": 154,
-     "species": "Seaking",
-     "level": 57,
-     "hosted": 4,
-     "approx": true
+     "species": "Sawk",
+     "level": 56,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 155,
@@ -4763,8 +4763,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Rotom",
      "level": 57,
-     "hosted": 12,
-     "approx": true
+     "hosted": 13
     },
     {
      "slot": 185,
