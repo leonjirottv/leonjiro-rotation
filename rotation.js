@@ -1479,10 +1479,10 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": "Miltank",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Mawile",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 115,
@@ -4340,27 +4340,9 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Koffing",
-     "level": null,
-     "hosted": 7,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
-      "ability": "Neutralizing Gas",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       28,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Octillery",
+     "level": 47,
+     "hosted": 1
     },
     {
      "slot": 149,
