@@ -2035,7 +2035,7 @@ window.ROTATION = {
      "slot": 161,
      "species": "Shellos",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4799,7 +4799,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Salazzle",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 191,
