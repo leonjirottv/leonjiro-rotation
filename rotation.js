@@ -1843,11 +1843,9 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": "Roggenrola",
-     "level": 18,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Remoraid",
+     "level": 27,
+     "hosted": 2
     },
     {
      "slot": 141,
@@ -4650,7 +4648,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 177,
