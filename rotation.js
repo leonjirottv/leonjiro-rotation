@@ -1403,10 +1403,9 @@ window.ROTATION = {
     },
     {
      "slot": 105,
-     "species": "Machamp",
-     "level": 58,
+     "species": "Lycanroc",
+     "level": 56,
      "hosted": 2,
-     "approx": true,
      "statsVariants": 2
     },
     {
