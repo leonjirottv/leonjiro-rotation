@@ -2089,27 +2089,9 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": "Skarmory",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Lax",
-      "ability": "Sturdy",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Sizzlipede",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 168,
@@ -4851,7 +4833,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Sharpedo",
      "level": 56,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 197,
