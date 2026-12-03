@@ -1896,13 +1896,13 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Solrock",
-     "level": 57,
-     "hosted": 6,
+     "species": "Stonjourner",
+     "level": 59,
+     "hosted": 2,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Brave",
-      "ability": "Levitate",
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Power Spot",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -4715,7 +4715,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Drampa",
      "level": 59,
-     "hosted": 5
+     "hosted": 7
     },
     {
      "slot": 179,
