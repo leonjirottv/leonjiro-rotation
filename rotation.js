@@ -4245,10 +4245,26 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": "Pyukumuku",
-     "level": null,
-     "hosted": 14,
-     "approx": true
+     "species": "Minccino",
+     "level": 28,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 138,
