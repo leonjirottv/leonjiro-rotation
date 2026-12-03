@@ -1424,10 +1424,9 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": "Mantyke",
-     "level": 18,
-     "hosted": 2,
-     "approx": true
+     "species": "Machop",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 109,
@@ -4300,8 +4299,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Natu",
      "level": null,
-     "hosted": 16,
-     "approx": true
+     "hosted": 17
     },
     {
      "slot": 144,
