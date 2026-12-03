@@ -4128,8 +4128,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Mareanie",
      "level": 29,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 132,
