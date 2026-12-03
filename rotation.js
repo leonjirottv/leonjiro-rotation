@@ -1761,10 +1761,9 @@ window.ROTATION = {
     },
     {
      "slot": 135,
-     "species": "Relicanth",
-     "level": 58,
-     "hosted": 2,
-     "approx": true
+     "species": "Pichu",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 136,
@@ -4548,10 +4547,26 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": "Relicanth",
-     "level": 57,
-     "hosted": 4,
-     "approx": true
+     "species": "Reuniclus",
+     "level": 56,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 171,
