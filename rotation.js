@@ -1984,27 +1984,10 @@ window.ROTATION = {
     },
     {
      "slot": 156,
-     "species": "Sharpedo",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Speed Boost",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Scraggy",
+     "level": 20,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 157,
@@ -4768,7 +4751,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Rotom",
      "level": 57,
-     "hosted": 13
+     "hosted": 14
     },
     {
      "slot": 186,
