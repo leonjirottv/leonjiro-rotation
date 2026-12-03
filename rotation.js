@@ -1813,10 +1813,10 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": "Remoraid",
-     "level": 18,
-     "hosted": 19,
-     "approx": true
+     "species": "Pinsir",
+     "level": 59,
+     "hosted": 1,
+     "statsVariants": 4
     },
     {
      "slot": 139,
@@ -4614,10 +4614,9 @@ window.ROTATION = {
     },
     {
      "slot": 173,
-     "species": "Rhyhorn",
-     "level": 38,
-     "hosted": 4,
-     "approx": true
+     "species": "Riolu",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 174,
