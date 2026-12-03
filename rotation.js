@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 214,
-   "known": 203,
+   "known": 204,
    "listChanged": "2026-12-03 11:21:58",
    "slots": [
     {
@@ -2012,7 +2012,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Sharpedo",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -2033,7 +2033,10 @@ window.ROTATION = {
     },
     {
      "slot": 161,
-     "species": null
+     "species": "Shellos",
+     "level": 15,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 162,
@@ -4794,27 +4797,9 @@ window.ROTATION = {
     },
     {
      "slot": 190,
-     "species": "Scizor",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Serious",
-      "ability": "Technician",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Salazzle",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 191,
