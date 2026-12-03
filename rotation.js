@@ -2046,11 +2046,26 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": "Silicobra",
-     "level": 20,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Shinx",
+     "level": 38,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Guts",
+      "abilityHidden": true,
+      "ivs": [
+       21,
+       31,
+       5,
+       1,
+       18,
+       27
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 164,
@@ -4794,7 +4809,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Scizor",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
