@@ -2118,27 +2118,9 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": "Skwovet",
-     "level": 20,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Cheek Pouch",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       18,
-       4,
-       11,
-       31,
-       5
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Skorupi",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 170,
@@ -4859,10 +4841,10 @@ window.ROTATION = {
     },
     {
      "slot": 198,
-     "species": "Shinx",
-     "level": 36,
-     "hosted": 4,
-     "approx": true
+     "species": "Shellos",
+     "level": 18,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 199,
