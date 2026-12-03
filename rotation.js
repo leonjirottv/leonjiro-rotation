@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Buneary",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -3441,10 +3441,26 @@ window.ROTATION = {
     },
     {
      "slot": 68,
-     "species": "Elgyem",
-     "level": 28,
-     "hosted": 4,
-     "approx": true
+     "species": "Elekid",
+     "level": 38,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 69,
