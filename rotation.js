@@ -1767,10 +1767,26 @@ window.ROTATION = {
     },
     {
      "slot": 136,
-     "species": "Remoraid",
-     "level": 27,
-     "hosted": 2,
-     "approx": true
+     "species": "Pidove",
+     "level": 20,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Super Luck",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 137,
@@ -4570,10 +4586,9 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": "Remoraid",
-     "level": 15,
-     "hosted": 4,
-     "approx": true
+     "species": "Rhyhorn",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 172,
