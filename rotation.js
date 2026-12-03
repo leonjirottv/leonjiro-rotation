@@ -1855,10 +1855,9 @@ window.ROTATION = {
     },
     {
      "slot": 142,
-     "species": "Sandile",
-     "level": 29,
-     "hosted": 8,
-     "approx": true,
+     "species": "Roggenrola",
+     "level": 18,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4646,7 +4645,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 7
+     "hosted": 9
     },
     {
      "slot": 177,
