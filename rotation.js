@@ -1928,7 +1928,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Deino",
      "level": 29,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
