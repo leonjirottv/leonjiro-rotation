@@ -1578,7 +1578,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Munna",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4464,24 +4464,23 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": "Politoed",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "species": "Poliwag",
+     "level": 27,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
-      "ability": "Drizzle",
-      "abilityHidden": true,
+      "ability": "Water Absorb",
+      "abilityHidden": false,
       "ivs": [
+       25,
+       29,
        31,
-       31,
-       31,
-       31,
+       20,
        31,
        31
       ],
-      "stars": 5,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
