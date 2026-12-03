@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Beldum",
      "level": 27,
-     "hosted": 19
+     "hosted": 21
     },
     {
      "slot": 99,
@@ -3390,7 +3390,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Dwebble",
      "level": 28,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 63,
