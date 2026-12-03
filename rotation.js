@@ -1926,23 +1926,23 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": "Koffing",
-     "level": null,
-     "hosted": 7,
+     "species": "Deino",
+     "level": 29,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
-      "ability": "Neutralizing Gas",
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Hustle",
       "abilityHidden": false,
       "ivs": [
        31,
+       27,
        31,
-       31,
-       31,
-       28,
-       31
+       26,
+       21,
+       24
       ],
-      "stars": 4,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
@@ -4729,7 +4729,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Drampa",
      "level": 59,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 179,
