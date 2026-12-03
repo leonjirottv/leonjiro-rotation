@@ -1596,27 +1596,9 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": "Pangoro",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Timid",
-      "ability": "Mold Breaker",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "NidoranM",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 128,
@@ -4460,7 +4442,7 @@ window.ROTATION = {
      "slot": 161,
      "species": "Ponyta",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 162,
