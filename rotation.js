@@ -4122,8 +4122,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Maractus",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 131,
