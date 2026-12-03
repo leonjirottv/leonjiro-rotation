@@ -1351,24 +1351,23 @@ window.ROTATION = {
     },
     {
      "slot": 102,
-     "species": "Lopunny",
-     "level": 58,
+     "species": "Linoone",
+     "level": null,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
-      "ability": "Limber",
-      "abilityHidden": true,
+      "ability": "Gluttony",
+      "abilityHidden": false,
       "ivs": [
+       29,
        31,
-       31,
-       31,
-       31,
+       20,
+       27,
        31,
        31
       ],
-      "stars": 5,
+      "stars": 3,
       "shiny": "square",
       "gmax": false
      }
@@ -4180,7 +4179,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Milotic",
      "level": 55,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
