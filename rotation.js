@@ -2196,14 +2196,13 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": "Solrock",
-     "level": 57,
-     "hosted": 4,
-     "approx": true,
+     "species": "Snorlax",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Brave",
-      "ability": "Levitate",
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Gluttony",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -4908,7 +4907,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Sizzlipede",
      "level": 28,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 205,
