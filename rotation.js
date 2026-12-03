@@ -1928,7 +1928,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Cottonee",
      "level": null,
-     "hosted": 5
+     "hosted": 7
     },
     {
      "slot": 151,
@@ -4725,8 +4725,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Rookidee",
      "level": 16,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 181,
