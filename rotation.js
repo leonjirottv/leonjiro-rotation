@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Alakazam",
      "level": 56,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 99,
@@ -3482,24 +3482,23 @@ window.ROTATION = {
     },
     {
      "slot": 72,
-     "species": "Espurr",
-     "level": 27,
-     "hosted": 4,
-     "approx": true,
+     "species": "Espeon",
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Infiltrator",
-      "abilityHidden": false,
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Magic Bounce",
+      "abilityHidden": true,
       "ivs": [
        31,
-       22,
        31,
-       22,
-       30,
-       11
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 2,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
