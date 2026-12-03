@@ -1419,7 +1419,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Machamp",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4293,8 +4293,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Munna",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
