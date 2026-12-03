@@ -1928,7 +1928,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Koffing",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -4729,7 +4729,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Rapidash",
      "level": 55,
-     "hosted": 8
+     "hosted": 10
     },
     {
      "slot": 179,
