@@ -1473,10 +1473,9 @@ window.ROTATION = {
     },
     {
      "slot": 113,
-     "species": "Milcery",
-     "level": 18,
-     "hosted": 2,
-     "approx": true
+     "species": "Mareanie",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 114,
@@ -4337,8 +4336,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Ninetales",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 148,
