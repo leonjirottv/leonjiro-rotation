@@ -1734,7 +1734,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Passimian",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4560,10 +4560,9 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": "Ralts",
-     "level": 38,
-     "hosted": 4,
-     "approx": true
+     "species": "Remoraid",
+     "level": 15,
+     "hosted": 1
     },
     {
      "slot": 170,
