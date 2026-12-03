@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 65
+     "hosted": 66
     },
     {
      "slot": 99,
@@ -3841,27 +3841,9 @@ window.ROTATION = {
     },
     {
      "slot": 103,
-     "species": "Kabutops",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Weak Armor",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Jynx",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 104,
