@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Alakazam",
      "level": 56,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 99,
@@ -3453,10 +3453,26 @@ window.ROTATION = {
     },
     {
      "slot": 70,
-     "species": "Escavalier",
-     "level": null,
-     "hosted": 4,
-     "approx": true
+     "species": "Emolga",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 71,
