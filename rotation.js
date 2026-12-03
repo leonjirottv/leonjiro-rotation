@@ -1642,7 +1642,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -4502,14 +4502,13 @@ window.ROTATION = {
      "slot": 164,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 165,
-     "species": "Pumpkaboo",
-     "level": 38,
-     "hosted": 12,
-     "approx": true
+     "species": "Pyukumuku",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 166,
