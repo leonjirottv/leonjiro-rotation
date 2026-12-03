@@ -2040,27 +2040,9 @@ window.ROTATION = {
     },
     {
      "slot": 162,
-     "species": "Wailmer",
-     "level": 47,
-     "hosted": 5,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Pressure",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       5,
-       8,
-       24,
-       23,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Shelmet",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 163,
@@ -4803,10 +4785,10 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": "Scyther",
-     "level": 58,
+     "species": "Sandygast",
+     "level": 35,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 2
     },
     {
      "slot": 192,
