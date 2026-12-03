@@ -1397,11 +1397,9 @@ window.ROTATION = {
     },
     {
      "slot": 104,
-     "species": "Lycanroc",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Lucario",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 105,
@@ -4269,9 +4267,8 @@ window.ROTATION = {
     {
      "slot": 138,
      "species": "Morelull",
-     "level": null,
-     "hosted": 3,
-     "approx": true,
+     "level": 19,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
