@@ -2244,18 +2244,17 @@ window.ROTATION = {
      "slot": 178,
      "species": "Spheal",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 179,
-     "species": "Stonjourner",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "species": "Starmie",
+     "level": 58,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Power Spot",
+      "gender": "Genderless",
+      "nature": "Timid",
+      "ability": "Analytic",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -4955,10 +4954,9 @@ window.ROTATION = {
     },
     {
      "slot": 207,
-     "species": "Slowpoke",
+     "species": "Skrelp",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 1
     },
     {
      "slot": 208,
