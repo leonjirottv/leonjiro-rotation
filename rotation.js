@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 89
+     "hosted": 90
     },
     {
      "slot": 99,
@@ -2691,7 +2691,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 249,
-   "known": 243,
+   "known": 244,
    "listChanged": "2026-12-02 19:04:03",
    "slots": [
     {
@@ -3992,7 +3992,9 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": null
+     "species": "Leafeon",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 115,
