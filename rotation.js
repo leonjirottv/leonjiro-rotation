@@ -1312,31 +1312,13 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 114
+     "hosted": 115
     },
     {
      "slot": 99,
-     "species": "Liepard",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Unburden",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       20,
-       27,
-       31,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Lickitung",
+     "level": 49,
+     "hosted": 1
     },
     {
      "slot": 100,
@@ -4111,8 +4093,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Magikarp",
      "level": 28,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
