@@ -2095,10 +2095,26 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": "Skorupi",
-     "level": 28,
-     "hosted": 4,
-     "approx": true
+     "species": "Skarmory",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 169,
@@ -4837,11 +4853,9 @@ window.ROTATION = {
     },
     {
      "slot": 197,
-     "species": "Shellos",
-     "level": 18,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Shellder",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 198,
