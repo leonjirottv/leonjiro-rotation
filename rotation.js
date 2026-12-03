@@ -1663,10 +1663,26 @@ window.ROTATION = {
     },
     {
      "slot": 130,
-     "species": "Petilil",
+     "species": "Oddish",
      "level": null,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       20,
+       30,
+       26,
+       31,
+       26,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 131,
@@ -4508,7 +4524,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 166,
