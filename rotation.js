@@ -1569,10 +1569,10 @@ window.ROTATION = {
     },
     {
      "slot": 123,
-     "species": "Noibat",
-     "level": 26,
-     "hosted": 2,
-     "approx": true
+     "species": "Mudbray",
+     "level": 15,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 124,
@@ -4458,19 +4458,18 @@ window.ROTATION = {
     },
     {
      "slot": 158,
-     "species": "Gourgeist",
-     "level": 58,
-     "hosted": 8,
-     "approx": true,
+     "species": "Politoed",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Insomnia",
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Drizzle",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
