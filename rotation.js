@@ -1926,10 +1926,26 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": "Munna",
-     "level": 18,
-     "hosted": 3,
-     "statsVariants": 2
+     "species": "Salazzle",
+     "level": 58,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Corrosion",
+      "abilityHidden": false,
+      "ivs": [
+       2,
+       13,
+       2,
+       23,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 151,
@@ -4726,7 +4742,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Magmortar",
      "level": 59,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 181,
