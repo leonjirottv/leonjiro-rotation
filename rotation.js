@@ -1965,7 +1965,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Sandygast",
      "level": 35,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -4757,8 +4757,7 @@ window.ROTATION = {
      "slot": 183,
      "species": "Rotom",
      "level": 57,
-     "hosted": 12,
-     "approx": true
+     "hosted": 14
     },
     {
      "slot": 184,
