@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 9
+     "hosted": 10
     },
     {
      "slot": 99,
@@ -3548,14 +3548,13 @@ window.ROTATION = {
      "slot": 77,
      "species": "Ferroseed",
      "level": 46,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 78,
      "species": "Flareon",
      "level": 55,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 79,
