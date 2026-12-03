@@ -4116,7 +4116,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Mantyke",
      "level": 15,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 130,
