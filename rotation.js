@@ -1928,7 +1928,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Salazzle",
      "level": 58,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -4742,7 +4742,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Magmortar",
      "level": 59,
-     "hosted": 6
+     "hosted": 7
     },
     {
      "slot": 181,
