@@ -2147,10 +2147,26 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": "Smoochum",
-     "level": null,
-     "hosted": 4,
-     "approx": true
+     "species": "Slurpuff",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Unburden",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 172,
@@ -4849,7 +4865,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Shinx",
      "level": 36,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 200,
