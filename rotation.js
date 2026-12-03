@@ -1928,7 +1928,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Cottonee",
      "level": null,
-     "hosted": 4
+     "hosted": 5
     },
     {
      "slot": 151,
@@ -4718,7 +4718,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Roggenrola",
      "level": 28,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
