@@ -1822,7 +1822,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Passimian",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4648,9 +4648,9 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": "Rockruff",
-     "level": 49,
-     "hosted": 14
+     "species": "Pyukumuku",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 177,
