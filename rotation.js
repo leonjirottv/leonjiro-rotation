@@ -1592,7 +1592,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "NidoranF",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 127,
@@ -4458,10 +4458,9 @@ window.ROTATION = {
     },
     {
      "slot": 161,
-     "species": "Poliwrath",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Ponyta",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 162,
