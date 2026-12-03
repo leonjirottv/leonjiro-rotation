@@ -1688,7 +1688,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Omastar",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -4550,10 +4550,9 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": "Pyukumuku",
-     "level": null,
-     "hosted": 4,
-     "approx": true
+     "species": "Ralts",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 168,
