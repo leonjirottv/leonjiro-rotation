@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 74
+     "hosted": 76
     },
     {
      "slot": 99,
@@ -3899,10 +3899,26 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": "Kingdra",
-     "level": 58,
-     "hosted": 4,
-     "approx": true
+     "species": "Karrablast",
+     "level": 39,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       30,
+       22,
+       26
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 108,
