@@ -1529,7 +1529,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 120,
@@ -4409,10 +4409,9 @@ window.ROTATION = {
     },
     {
      "slot": 155,
-     "species": "Phantump",
-     "level": 29,
-     "hosted": 2,
-     "approx": true
+     "species": "Pidove",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 156,
