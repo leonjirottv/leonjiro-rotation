@@ -1399,7 +1399,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Lucario",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 105,
@@ -4291,8 +4291,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Morpeko",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
