@@ -1926,26 +1926,9 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": "Deino",
-     "level": 29,
-     "hosted": 10,
-     "stats": {
-      "gender": "Male",
-      "nature": "Rash",
-      "ability": "Hustle",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       27,
-       31,
-       26,
-       21,
-       24
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Jolteon",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 151,
@@ -4727,9 +4710,10 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": "Drampa",
-     "level": 59,
-     "hosted": 9
+     "species": "Stufful",
+     "level": 27,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 179,
