@@ -1898,7 +1898,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Stonjourner",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -4713,9 +4713,9 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": "Drampa",
-     "level": 59,
-     "hosted": 8
+     "species": "Larvesta",
+     "level": 49,
+     "hosted": 2
     },
     {
      "slot": 179,
