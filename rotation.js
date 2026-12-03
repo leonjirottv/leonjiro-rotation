@@ -4712,7 +4712,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 8
+     "hosted": 10
     },
     {
      "slot": 179,
