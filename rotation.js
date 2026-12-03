@@ -1926,9 +1926,10 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": "Cottonee",
-     "level": null,
-     "hosted": 9
+     "species": "Munna",
+     "level": 18,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 151,
@@ -4723,9 +4724,9 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": "Staryu",
-     "level": 39,
-     "hosted": 2
+     "species": "Magmortar",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 181,
