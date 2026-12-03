@@ -2177,9 +2177,8 @@ window.ROTATION = {
     {
      "slot": 173,
      "species": "Sneasel",
-     "level": 16,
-     "hosted": 4,
-     "approx": true,
+     "level": 20,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -4892,7 +4891,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 202,
