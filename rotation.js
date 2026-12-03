@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 68
+     "hosted": 69
     },
     {
      "slot": 99,
@@ -3849,7 +3849,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Kabuto",
      "level": 16,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 105,
