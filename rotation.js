@@ -1604,7 +1604,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Noibat",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 129,
@@ -4435,9 +4435,26 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": "Pumpkaboo",
-     "level": 38,
-     "hosted": 1
+     "species": "Mienshao",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Reckless",
+      "abilityHidden": true,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 164,
