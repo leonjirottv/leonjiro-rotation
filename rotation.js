@@ -4180,8 +4180,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Milotic",
      "level": 55,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
