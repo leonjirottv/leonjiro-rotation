@@ -1972,16 +1972,15 @@ window.ROTATION = {
      "slot": 154,
      "species": "Sawk",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 155,
-     "species": "Seedot",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Scrafty",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 156,
@@ -4763,7 +4762,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Rotom",
      "level": 57,
-     "hosted": 13
+     "hosted": 14
     },
     {
      "slot": 185,
