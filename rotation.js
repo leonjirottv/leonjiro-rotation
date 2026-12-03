@@ -1585,32 +1585,14 @@ window.ROTATION = {
      "slot": 125,
      "species": "Nickit",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 126,
-     "species": "Omastar",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Swift Swim",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "NidoranF",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 127,
@@ -4470,27 +4452,9 @@ window.ROTATION = {
     },
     {
      "slot": 160,
-     "species": "Poliwag",
-     "level": 27,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Mild",
-      "ability": "Water Absorb",
-      "abilityHidden": false,
-      "ivs": [
-       25,
-       29,
-       31,
-       20,
-       31,
-       31
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Poliwrath",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 161,
