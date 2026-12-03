@@ -1604,7 +1604,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Togedemaru",
      "level": 57,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 129,
@@ -4437,7 +4437,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 3
+     "hosted": 5
     },
     {
      "slot": 164,
