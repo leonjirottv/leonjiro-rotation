@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 77
+     "hosted": 79
     },
     {
      "slot": 99,
@@ -3928,27 +3928,9 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": "Koffing",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
-      "ability": "Neutralizing Gas",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       28,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Klefki",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 110,
