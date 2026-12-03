@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 69
+     "hosted": 71
     },
     {
      "slot": 99,
@@ -3853,14 +3853,13 @@ window.ROTATION = {
     },
     {
      "slot": 105,
-     "species": "Kangaskhan",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Kabutops",
+     "level": 59,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Inner Focus",
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Weak Armor",
       "abilityHidden": true,
       "ivs": [
        31,
