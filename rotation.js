@@ -1322,10 +1322,26 @@ window.ROTATION = {
     },
     {
      "slot": 100,
-     "species": "Lillipup",
+     "species": "Liepard",
      "level": null,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       20,
+       27,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 101,
@@ -4100,7 +4116,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Magnemite",
      "level": 38,
-     "hosted": 96
+     "hosted": 97
     },
     {
      "slot": 127,
