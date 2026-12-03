@@ -1486,10 +1486,26 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": "Mimikyu",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Meowstic",
+     "level": 47,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       9,
+       10,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 116,
@@ -4348,8 +4364,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Oddish",
      "level": 16,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
