@@ -1564,7 +1564,7 @@ window.ROTATION = {
      "slot": 122,
      "species": "Morpeko",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4454,7 +4454,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Pincurchin",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 158,
