@@ -1769,7 +1769,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Pidove",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4588,31 +4588,13 @@ window.ROTATION = {
      "slot": 171,
      "species": "Rhyhorn",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 172,
-     "species": "Reuniclus",
-     "level": 56,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Magic Guard",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Riolu",
+     "level": 16,
+     "hosted": 1
     },
     {
      "slot": 173,
