@@ -1571,32 +1571,15 @@ window.ROTATION = {
      "slot": 123,
      "species": "Mudbray",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 124,
-     "species": "Obstagoon",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Defiant",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Munna",
+     "level": 18,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 125,
@@ -4460,7 +4443,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Politoed",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
