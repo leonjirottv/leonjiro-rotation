@@ -1820,10 +1820,26 @@ window.ROTATION = {
     },
     {
      "slot": 139,
-     "species": "Rockruff",
-     "level": 37,
-     "hosted": 4,
-     "approx": true
+     "species": "Passimian",
+     "level": 49,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Defiant",
+      "abilityHidden": true,
+      "ivs": [
+       4,
+       11,
+       31,
+       31,
+       31,
+       5
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 140,
@@ -4634,7 +4650,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Rockruff",
      "level": 49,
-     "hosted": 13
+     "hosted": 14
     },
     {
      "slot": 177,
