@@ -4626,10 +4626,9 @@ window.ROTATION = {
     },
     {
      "slot": 175,
-     "species": "Riolu",
-     "level": 20,
-     "hosted": 10,
-     "approx": true
+     "species": "Rockruff",
+     "level": 49,
+     "hosted": 2
     },
     {
      "slot": 176,
