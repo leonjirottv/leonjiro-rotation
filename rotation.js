@@ -2069,10 +2069,10 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": "Sinistea",
-     "level": 59,
-     "hosted": 4,
-     "approx": true
+     "species": "Silicobra",
+     "level": 20,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 165,
@@ -4830,10 +4830,9 @@ window.ROTATION = {
     },
     {
      "slot": 193,
-     "species": "Seaking",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Scyther",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 194,
