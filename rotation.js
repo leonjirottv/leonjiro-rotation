@@ -2178,7 +2178,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Sneasel",
      "level": 20,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -4895,10 +4895,26 @@ window.ROTATION = {
     },
     {
      "slot": 202,
-     "species": "Sinistea",
-     "level": 59,
-     "hosted": 4,
-     "approx": true
+     "species": "Silicobra",
+     "level": 20,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Sand Spit",
+      "abilityHidden": false,
+      "ivs": [
+       16,
+       31,
+       29,
+       31,
+       19,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 203,
