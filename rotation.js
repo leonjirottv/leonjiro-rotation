@@ -2124,24 +2124,23 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": "Slurpuff",
-     "level": 56,
-     "hosted": 4,
-     "approx": true,
+     "species": "Skwovet",
+     "level": 20,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Unburden",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Cheek Pouch",
+      "abilityHidden": false,
       "ivs": [
+       3,
+       18,
+       4,
+       11,
        31,
-       31,
-       31,
-       31,
-       31,
-       0
+       5
       ],
-      "stars": 5,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -4848,27 +4847,9 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": "Shuckle",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Shinx",
+     "level": 36,
+     "hosted": 1
     },
     {
      "slot": 200,
