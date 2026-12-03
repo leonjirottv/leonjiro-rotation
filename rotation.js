@@ -2084,7 +2084,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Sirfetchd",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -4845,14 +4845,13 @@ window.ROTATION = {
      "slot": 195,
      "species": "Seismitoad",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 196,
-     "species": "Shellder",
-     "level": 38,
-     "hosted": 4,
-     "approx": true
+     "species": "Sharpedo",
+     "level": 56,
+     "hosted": 1
     },
     {
      "slot": 197,
