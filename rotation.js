@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 76
+     "hosted": 77
     },
     {
      "slot": 99,
@@ -3922,10 +3922,9 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": "Klefki",
-     "level": 59,
-     "hosted": 4,
-     "approx": true
+     "species": "Kingdra",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 109,
