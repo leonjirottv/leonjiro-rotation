@@ -2010,11 +2010,26 @@ window.ROTATION = {
     },
     {
      "slot": 160,
-     "species": "Shellos",
-     "level": 15,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Sharpedo",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Speed Boost",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 161,
@@ -4773,11 +4788,9 @@ window.ROTATION = {
     },
     {
      "slot": 189,
-     "species": "Sandygast",
-     "level": 35,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Salandit",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 190,
