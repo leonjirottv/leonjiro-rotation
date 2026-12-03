@@ -1515,11 +1515,9 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": "Morpeko",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Milcery",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 118,
@@ -4399,7 +4397,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Pancham",
      "level": 28,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 153,
