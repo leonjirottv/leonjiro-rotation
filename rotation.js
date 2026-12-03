@@ -1310,9 +1310,26 @@ window.ROTATION = {
     },
     {
      "slot": 98,
-     "species": "Beldum",
-     "level": 27,
-     "hosted": 30
+     "species": "Buneary",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Klutz",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       30,
+       30,
+       21,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 99,
@@ -3418,27 +3435,9 @@ window.ROTATION = {
     },
     {
      "slot": 67,
-     "species": "Elekid",
-     "level": 38,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Static",
-      "abilityHidden": false,
-      "ivs": [
-       25,
-       31,
-       31,
-       31,
-       31,
-       29
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Electivire",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 68,
