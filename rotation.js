@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 53
+     "hosted": 55
     },
     {
      "slot": 99,
@@ -3773,14 +3773,13 @@ window.ROTATION = {
      "slot": 97,
      "species": "Hitmonchan",
      "level": 38,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 98,
      "species": "Honedge",
      "level": 20,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
