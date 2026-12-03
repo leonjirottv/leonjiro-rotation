@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 71
+     "hosted": 73
     },
     {
      "slot": 99,
@@ -3876,24 +3876,23 @@ window.ROTATION = {
     },
     {
      "slot": 106,
-     "species": "Karrablast",
-     "level": 39,
-     "hosted": 4,
-     "approx": true,
+     "species": "Kangaskhan",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Swarm",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       29,
-       30,
-       22,
-       26
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
