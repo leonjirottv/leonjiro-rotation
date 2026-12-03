@@ -1539,10 +1539,26 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "NidoranF",
-     "level": 39,
-     "hosted": 2,
-     "approx": true
+     "species": "Morelull",
+     "level": 37,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Illuminate",
+      "abilityHidden": false,
+      "ivs": [
+       15,
+       1,
+       31,
+       31,
+       8,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 122,
@@ -4413,10 +4429,26 @@ window.ROTATION = {
     },
     {
      "slot": 156,
-     "species": "Pidove",
-     "level": 26,
+     "species": "Pikachu",
+     "level": 37,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       5,
+       31,
+       1,
+       18,
+       27,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 157,
