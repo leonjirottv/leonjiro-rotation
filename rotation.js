@@ -1604,7 +1604,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 6
+     "hosted": 8
     },
     {
      "slot": 129,
@@ -4437,7 +4437,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Mienshao",
      "level": null,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
