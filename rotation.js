@@ -1979,7 +1979,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Scrafty",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -4768,8 +4768,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Rotom",
      "level": 57,
-     "hosted": 12,
-     "approx": true
+     "hosted": 13
     },
     {
      "slot": 186,
