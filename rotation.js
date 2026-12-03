@@ -1460,27 +1460,10 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": "Meowstic",
-     "level": 47,
+     "species": "Manectric",
+     "level": 57,
      "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Infiltrator",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       9,
-       10,
-       31,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 112,
@@ -4343,8 +4326,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Nidoking",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 146,
