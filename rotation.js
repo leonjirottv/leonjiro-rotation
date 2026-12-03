@@ -1523,7 +1523,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Miltank",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 119,
@@ -4405,10 +4405,9 @@ window.ROTATION = {
     },
     {
      "slot": 154,
-     "species": "Pawniard",
-     "level": 38,
-     "hosted": 2,
-     "approx": true
+     "species": "Phantump",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 155,
