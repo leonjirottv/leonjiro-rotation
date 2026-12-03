@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 35
+     "hosted": 36
     },
     {
      "slot": 99,
@@ -3671,8 +3671,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 12,
-     "approx": true,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
