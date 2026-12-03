@@ -1926,10 +1926,26 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": "Sandile",
+     "species": "Koffing",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Neutralizing Gas",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 151,
@@ -4713,7 +4729,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Rapidash",
      "level": 55,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 179,
