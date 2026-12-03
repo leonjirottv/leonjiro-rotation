@@ -1347,7 +1347,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Lillipup",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 102,
@@ -4110,8 +4110,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Mantine",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 129,
