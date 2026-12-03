@@ -4134,7 +4134,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Mienfoo",
      "level": 38,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
