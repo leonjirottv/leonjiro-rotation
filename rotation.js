@@ -1410,11 +1410,10 @@ window.ROTATION = {
     },
     {
      "slot": 106,
-     "species": "Magikarp",
-     "level": 26,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Lycanroc",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 107,
@@ -4305,8 +4304,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Munchlax",
      "level": 37,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 142,
