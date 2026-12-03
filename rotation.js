@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Alakazam",
      "level": 56,
-     "hosted": 4
+     "hosted": 5
     },
     {
      "slot": 99,
@@ -3455,7 +3455,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Emolga",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
