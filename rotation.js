@@ -1928,7 +1928,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Salazzle",
      "level": 58,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -1949,11 +1949,10 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": "Sandygast",
-     "level": 35,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Sandile",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 152,
@@ -4742,7 +4741,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Froslass",
      "level": 58,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 181,
