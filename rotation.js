@@ -2190,27 +2190,9 @@ window.ROTATION = {
     },
     {
      "slot": 175,
-     "species": "Snorlax",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Gluttony",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Snom",
+     "level": 20,
+     "hosted": 2
     },
     {
      "slot": 176,
@@ -4924,27 +4906,9 @@ window.ROTATION = {
     },
     {
      "slot": 204,
-     "species": "Skarmory",
-     "level": 57,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Sturdy",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Sizzlipede",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 205,
