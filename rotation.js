@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 81
+     "hosted": 82
     },
     {
      "slot": 99,
@@ -3934,24 +3934,23 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": "Krabby",
-     "level": 18,
+     "species": "Koffing",
+     "level": null,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Mild",
-      "ability": "Hyper Cutter",
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Neutralizing Gas",
       "abilityHidden": false,
       "ivs": [
-       21,
        31,
-       17,
-       22,
-       17,
+       31,
+       31,
+       31,
+       28,
        31
       ],
-      "stars": 1,
+      "stars": 4,
       "shiny": "square",
       "gmax": false
      }
