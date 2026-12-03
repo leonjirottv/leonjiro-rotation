@@ -4157,8 +4157,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Mienshao",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
