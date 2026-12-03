@@ -1862,10 +1862,9 @@ window.ROTATION = {
     },
     {
      "slot": 143,
-     "species": "Sandshrew",
-     "level": 36,
+     "species": "Rufflet",
+     "level": 38,
      "hosted": 2,
-     "approx": true,
      "statsVariants": 2
     },
     {
