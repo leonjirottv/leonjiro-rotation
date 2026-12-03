@@ -1602,9 +1602,9 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": "Sizzlipede",
-     "level": null,
-     "hosted": 9
+     "species": "Togedemaru",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 129,
@@ -4435,26 +4435,9 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": "Mienshao",
+     "species": "Pyukumuku",
      "level": null,
-     "hosted": 11,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Reckless",
-      "abilityHidden": true,
-      "ivs": [
-       18,
-       4,
-       11,
-       31,
-       31,
-       5
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1
     },
     {
      "slot": 164,
