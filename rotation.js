@@ -1986,16 +1986,14 @@ window.ROTATION = {
      "slot": 156,
      "species": "Scraggy",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 157,
-     "species": "Lycanroc",
-     "level": 56,
-     "hosted": 11,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Scyther",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 158,
@@ -4755,10 +4753,9 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": "Runerigus",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 187,
