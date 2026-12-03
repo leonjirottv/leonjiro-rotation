@@ -1928,7 +1928,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Jolteon",
      "level": null,
-     "hosted": 10
+     "hosted": 12
     },
     {
      "slot": 151,
@@ -4712,7 +4712,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 179,
