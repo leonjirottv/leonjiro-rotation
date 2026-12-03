@@ -1374,10 +1374,26 @@ window.ROTATION = {
     },
     {
      "slot": 103,
-     "species": "Lucario",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Lopunny",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Limber",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
@@ -4206,10 +4222,26 @@ window.ROTATION = {
     },
     {
      "slot": 136,
-     "species": "Miltank",
-     "level": 57,
-     "hosted": 6,
-     "approx": true
+     "species": "Mimikyu",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Disguise",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 137,
