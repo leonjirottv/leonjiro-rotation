@@ -1790,10 +1790,26 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": "Rockruff",
-     "level": 57,
-     "hosted": 18,
-     "approx": true
+     "species": "Pikachu",
+     "level": 37,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       5,
+       31,
+       1,
+       18,
+       27,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 138,
@@ -4594,7 +4610,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Riolu",
      "level": 16,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 173,
