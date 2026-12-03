@@ -1993,7 +1993,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Scyther",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 158,
@@ -4759,27 +4759,9 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": "Sableye",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Prankster",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Runerigus",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 188,
