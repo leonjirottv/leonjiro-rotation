@@ -1815,7 +1815,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Pinsir",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 4
     },
     {
@@ -4616,14 +4616,13 @@ window.ROTATION = {
      "slot": 173,
      "species": "Riolu",
      "level": 20,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 174,
-     "species": "Riolu",
-     "level": 16,
-     "hosted": 12,
-     "approx": true
+     "species": "Rockruff",
+     "level": 46,
+     "hosted": 1
     },
     {
      "slot": 175,
