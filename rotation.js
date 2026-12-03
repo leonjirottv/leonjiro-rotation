@@ -1509,27 +1509,9 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Morelull",
-     "level": 37,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Illuminate",
-      "abilityHidden": false,
-      "ivs": [
-       15,
-       1,
-       31,
-       31,
-       8,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Metagross",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 117,
@@ -4387,7 +4369,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Oranguru",
      "level": 57,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 151,
