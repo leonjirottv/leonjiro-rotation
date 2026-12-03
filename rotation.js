@@ -1896,10 +1896,26 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Rufflet",
-     "level": 38,
-     "hosted": 4,
-     "statsVariants": 2
+     "species": "Solrock",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 149,
@@ -4699,7 +4715,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Lunatone",
      "level": 57,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
