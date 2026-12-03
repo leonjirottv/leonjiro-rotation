@@ -1467,10 +1467,9 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": "Metagross",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Mantyke",
+     "level": 18,
+     "hosted": 1
     },
     {
      "slot": 113,
@@ -4332,8 +4331,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Nidoqueen",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 147,
