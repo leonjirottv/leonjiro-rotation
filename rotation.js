@@ -2042,7 +2042,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Shelmet",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 163,
@@ -2724,7 +2724,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 249,
-   "known": 245,
+   "known": 246,
    "listChanged": "2026-12-02 19:04:03",
    "slots": [
     {
@@ -4792,7 +4792,26 @@ window.ROTATION = {
     },
     {
      "slot": 192,
-     "species": null
+     "species": "Scizor",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 193,
