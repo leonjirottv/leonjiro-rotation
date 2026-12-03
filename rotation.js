@@ -1312,7 +1312,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 105
+     "hosted": 106
     },
     {
      "slot": 99,
@@ -4030,7 +4030,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Lunatone",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
