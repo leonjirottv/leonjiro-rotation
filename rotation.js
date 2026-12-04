@@ -40,8 +40,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 4,
@@ -5503,8 +5502,7 @@ window.ROTATION = {
      "slot": 249,
      "species": "Wingull",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 250,
@@ -5522,14 +5520,14 @@ window.ROTATION = {
     },
     {
      "slot": 252,
-     "species": null
-    },
-    {
-     "slot": 253,
      "species": "Yamper",
      "level": 18,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 253,
+     "species": null
     },
     {
      "slot": 254,
