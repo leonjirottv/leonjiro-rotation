@@ -2374,7 +2374,7 @@ window.ROTATION = {
      "slot": 188,
      "species": "Togepi",
      "level": 16,
-     "hosted": 3,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -5021,7 +5021,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Woobat",
      "level": 25,
-     "hosted": 1
+     "hosted": 3
     },
     {
      "slot": 220,
