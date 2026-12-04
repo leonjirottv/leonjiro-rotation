@@ -52,7 +52,7 @@ window.ROTATION = {
      "slot": 5,
      "species": "Alcremie",
      "level": 56,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -2740,7 +2740,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 255,
-   "known": 250,
+   "known": 251,
    "listChanged": "2026-12-03 22:13:02",
    "slots": [
     {
@@ -5510,28 +5510,27 @@ window.ROTATION = {
     },
     {
      "slot": 251,
-     "species": "Yamask",
-     "level": 18,
-     "hosted": 2,
-     "approx": true
+     "species": "Wynaut",
+     "level": 20,
+     "hosted": 3
     },
     {
      "slot": 252,
-     "species": "Yamper",
+     "species": "Yamask",
      "level": 18,
-     "hosted": 2,
-     "approx": true
+     "hosted": 2
     },
     {
      "slot": 253,
-     "species": null
+     "species": "Yamper",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 254,
      "species": "Zorua",
      "level": 36,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -5554,8 +5553,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Zubat",
      "level": 27,
-     "hosted": 2,
-     "approx": true
+     "hosted": 2
     }
    ]
   }
