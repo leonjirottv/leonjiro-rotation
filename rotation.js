@@ -462,7 +462,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Chinchou",
      "level": 25,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -2984,14 +2984,13 @@ window.ROTATION = {
      "slot": 24,
      "species": "Bouffalant",
      "level": 57,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 25,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "statsVariants": 3
     },
     {
@@ -4168,10 +4167,6 @@ window.ROTATION = {
     },
     {
      "slot": 123,
-     "species": null
-    },
-    {
-     "slot": 124,
      "species": "Luxio",
      "level": null,
      "hosted": 6,
@@ -4193,6 +4188,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 124,
+     "species": null
     },
     {
      "slot": 125,
