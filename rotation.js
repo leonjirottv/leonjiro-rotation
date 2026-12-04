@@ -688,24 +688,23 @@ window.ROTATION = {
     },
     {
      "slot": 50,
-     "species": "Deino",
-     "level": 29,
-     "hosted": 2,
-     "approx": true,
+     "species": "Dracozolt",
+     "level": 58,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Rash",
-      "ability": "Hustle",
-      "abilityHidden": false,
+      "gender": "Genderless",
+      "nature": "Naive",
+      "ability": "Sand Rush",
+      "abilityHidden": true,
       "ivs": [
        31,
-       27,
        31,
-       26,
-       21,
-       24
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 2,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -3146,9 +3145,8 @@ window.ROTATION = {
     {
      "slot": 39,
      "species": "Corsola",
-     "level": 49,
-     "hosted": 6,
-     "approx": true
+     "level": 38,
+     "hosted": 8
     },
     {
      "slot": 40,
@@ -4186,10 +4184,6 @@ window.ROTATION = {
     },
     {
      "slot": 124,
-     "species": null
-    },
-    {
-     "slot": 125,
      "species": "Lycanroc",
      "level": 57,
      "hosted": 6,
@@ -4213,14 +4207,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 126,
+     "slot": 125,
      "species": "Magby",
      "level": null,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 127,
+     "slot": 126,
      "species": "Magikarp",
      "level": 28,
      "hosted": 6,
@@ -4228,32 +4222,36 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 128,
+     "slot": 127,
      "species": "Magnemite",
      "level": 38,
      "hosted": 97,
      "approx": true
     },
     {
-     "slot": 129,
+     "slot": 128,
      "species": "Mamoswine",
      "level": 56,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 130,
+     "slot": 129,
      "species": "Mantine",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 131,
+     "slot": 130,
      "species": "Mantyke",
      "level": 15,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 131,
+     "species": null
     },
     {
      "slot": 132,
