@@ -2411,16 +2411,31 @@ window.ROTATION = {
      "slot": 189,
      "species": "Toxel",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 190,
-     "species": "Togepi",
-     "level": 16,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Tranquill",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Super Luck",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 191,
@@ -5231,10 +5246,9 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": "Staryu",
-     "level": 39,
-     "hosted": 2,
-     "approx": true
+     "species": "Swinub",
+     "level": 27,
+     "hosted": 2
     },
     {
      "slot": 222,
