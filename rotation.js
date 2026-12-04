@@ -1360,7 +1360,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Liepard",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3940,8 +3940,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8
     },
     {
      "slot": 105,
@@ -4839,15 +4838,15 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": null
-    },
-    {
-     "slot": 182,
      "species": "Roggenrola",
      "level": 28,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 182,
+     "species": null
     },
     {
      "slot": 183,
