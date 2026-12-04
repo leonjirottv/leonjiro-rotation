@@ -2372,27 +2372,10 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": "Trubbish",
-     "level": 26,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Aftermath",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       29,
-       27,
-       31,
-       16
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Togepi",
+     "level": 16,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 189,
@@ -5038,7 +5021,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Swablu",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
