@@ -333,7 +333,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Bounsweet",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -2856,8 +2856,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Azurill",
      "level": null,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -4094,14 +4093,14 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": null
-    },
-    {
-     "slot": 118,
      "species": "Litwick",
      "level": 29,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 118,
+     "species": null
     },
     {
      "slot": 119,
