@@ -2626,8 +2626,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Wooloo",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -5407,8 +5406,7 @@ window.ROTATION = {
      "slot": 240,
      "species": "Venipede",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 241,
@@ -5443,14 +5441,14 @@ window.ROTATION = {
     },
     {
      "slot": 243,
-     "species": null
-    },
-    {
-     "slot": 244,
      "species": "Wailmer",
      "level": 46,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 244,
+     "species": null
     },
     {
      "slot": 245,
