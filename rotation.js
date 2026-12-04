@@ -3494,9 +3494,26 @@ window.ROTATION = {
     },
     {
      "slot": 76,
-     "species": "Feebas",
-     "level": 36,
-     "hosted": 1
+     "species": "Sableye",
+     "level": 58,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Prankster",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 77,
