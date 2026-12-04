@@ -630,11 +630,9 @@ window.ROTATION = {
     },
     {
      "slot": 46,
-     "species": "Cubone",
-     "level": 39,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Darumaka",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 47,
@@ -3078,7 +3076,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Comfey",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -3099,22 +3097,21 @@ window.ROTATION = {
     },
     {
      "slot": 36,
-     "species": "Comfey",
-     "level": null,
-     "hosted": 6,
-     "approx": true,
+     "species": "Conkeldurr",
+     "level": 58,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Flower Veil",
-      "abilityHidden": false,
+      "nature": "Brave",
+      "ability": "Iron Fist",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       30,
        31,
        31,
-       31
+       31,
+       0
       ],
       "stars": 5,
       "shiny": "square",
