@@ -835,10 +835,10 @@ window.ROTATION = {
     },
     {
      "slot": 63,
-     "species": "Electrike",
-     "level": 18,
-     "hosted": 4,
-     "approx": true
+     "species": "Exeggcute",
+     "level": 45,
+     "hosted": 2,
+     "statsVariants": 3
     },
     {
      "slot": 64,
@@ -3254,10 +3254,9 @@ window.ROTATION = {
     },
     {
      "slot": 53,
-     "species": "Drakloak",
-     "level": 48,
-     "hosted": 2,
-     "approx": true
+     "species": "Drampa",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 54,
