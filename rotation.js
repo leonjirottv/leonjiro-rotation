@@ -2354,7 +2354,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Thievul",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -5024,10 +5024,9 @@ window.ROTATION = {
     },
     {
      "slot": 214,
-     "species": "Starmie",
-     "level": 58,
-     "hosted": 2,
-     "approx": true
+     "species": "Spritzee",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 215,
