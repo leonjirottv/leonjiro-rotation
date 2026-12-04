@@ -2553,7 +2553,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Wailmer",
      "level": 47,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -2576,8 +2576,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Wailord",
      "level": 57,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 203,
@@ -2760,7 +2759,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 255,
-   "known": 247,
+   "known": 248,
    "listChanged": "2026-12-03 22:13:02",
    "slots": [
     {
@@ -5331,6 +5330,12 @@ window.ROTATION = {
     },
     {
      "slot": 232,
+     "species": "Trevenant",
+     "level": 55,
+     "hosted": 5
+    },
+    {
+     "slot": 233,
      "species": "Trubbish",
      "level": 28,
      "hosted": 4,
@@ -5354,15 +5359,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 233,
+     "slot": 234,
      "species": "Tympole",
      "level": null,
      "hosted": 4,
      "approx": true
-    },
-    {
-     "slot": 234,
-     "species": null
     },
     {
      "slot": 235,
@@ -5384,6 +5385,10 @@ window.ROTATION = {
     },
     {
      "slot": 238,
+     "species": null
+    },
+    {
+     "slot": 239,
      "species": "Vanillite",
      "level": 18,
      "hosted": 4,
@@ -5407,21 +5412,21 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 239,
+     "slot": 240,
      "species": "Vaporeon",
      "level": null,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 240,
+     "slot": 241,
      "species": "Venipede",
      "level": 26,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 241,
+     "slot": 242,
      "species": "Venusaur",
      "level": 59,
      "hosted": 2,
@@ -5445,15 +5450,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 242,
+     "slot": 243,
      "species": "Vespiquen",
      "level": 55,
      "hosted": 2,
      "approx": true
-    },
-    {
-     "slot": 243,
-     "species": null
     },
     {
      "slot": 244,
@@ -5533,21 +5534,21 @@ window.ROTATION = {
     },
     {
      "slot": 250,
+     "species": null
+    },
+    {
+     "slot": 251,
      "species": "Wynaut",
      "level": 20,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 251,
+     "slot": 252,
      "species": "Yamask",
      "level": 18,
      "hosted": 2,
      "approx": true
-    },
-    {
-     "slot": 252,
-     "species": null
     },
     {
      "slot": 253,
