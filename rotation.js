@@ -3611,7 +3611,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Goomy",
      "level": 25,
-     "hosted": 4
+     "hosted": 6
     },
     {
      "slot": 89,
