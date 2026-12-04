@@ -1167,7 +1167,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Cubchoo",
      "level": null,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 93,
@@ -3598,7 +3598,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Hitmontop",
      "level": 56,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 87,
