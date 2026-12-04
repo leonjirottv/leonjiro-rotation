@@ -305,10 +305,9 @@ window.ROTATION = {
     },
     {
      "slot": 19,
-     "species": "Beldum",
-     "level": 27,
-     "hosted": 8,
-     "approx": true
+     "species": "Bewear",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 20,
@@ -2796,14 +2795,13 @@ window.ROTATION = {
      "slot": 8,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 9,
      "species": "Aron",
      "level": 38,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -4088,14 +4086,14 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": null
-    },
-    {
-     "slot": 116,
      "species": "Leafeon",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 116,
+     "species": null
     },
     {
      "slot": 117,
