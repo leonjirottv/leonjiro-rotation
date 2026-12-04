@@ -270,11 +270,9 @@ window.ROTATION = {
     },
     {
      "slot": 16,
-     "species": "Barbaracle",
-     "level": null,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Barboach",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 17,
@@ -2765,14 +2763,13 @@ window.ROTATION = {
      "slot": 5,
      "species": "Aggron",
      "level": 59,
-     "hosted": 15
+     "hosted": 16
     },
     {
      "slot": 6,
      "species": "Altaria",
      "level": 57,
-     "hosted": 14,
-     "approx": true
+     "hosted": 15
     },
     {
      "slot": 7,
