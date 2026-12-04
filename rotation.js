@@ -636,24 +636,23 @@ window.ROTATION = {
     },
     {
      "slot": 47,
-     "species": "Cutiefly",
-     "level": 25,
-     "hosted": 2,
-     "approx": true,
+     "species": "Deino",
+     "level": 29,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Honey Gather",
+      "nature": "Rash",
+      "ability": "Hustle",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
-       31
+       27,
+       31,
+       26,
+       21,
+       24
       ],
-      "stars": 1,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
@@ -3099,7 +3098,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Conkeldurr",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
