@@ -2596,8 +2596,7 @@ window.ROTATION = {
      "slot": 205,
      "species": "Whismur",
      "level": 28,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 206,
@@ -2757,7 +2756,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 255,
-   "known": 248,
+   "known": 249,
    "listChanged": "2026-12-03 22:13:02",
    "slots": [
     {
@@ -5363,7 +5362,9 @@ window.ROTATION = {
     },
     {
      "slot": 235,
-     "species": null
+     "species": "Tyrogue",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 236,
