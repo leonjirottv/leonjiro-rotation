@@ -1318,7 +1318,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Lapras",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -3883,8 +3883,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Hitmonchan",
      "level": 38,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8
     },
     {
      "slot": 101,
@@ -4376,10 +4375,6 @@ window.ROTATION = {
     },
     {
      "slot": 139,
-     "species": null
-    },
-    {
-     "slot": 140,
      "species": "Mimikyu",
      "level": 59,
      "hosted": 2,
@@ -4401,6 +4396,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 140,
+     "species": null
     },
     {
      "slot": 141,
