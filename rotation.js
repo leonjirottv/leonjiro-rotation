@@ -1235,27 +1235,9 @@ window.ROTATION = {
     },
     {
      "slot": 100,
-     "species": "Koffing",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
-      "ability": "Neutralizing Gas",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       28,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Jynx",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 101,
@@ -3823,7 +3805,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Grubbin",
      "level": 19,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
