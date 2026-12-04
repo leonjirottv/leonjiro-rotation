@@ -2608,8 +2608,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Wingull",
      "level": 25,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 208,
@@ -5373,10 +5372,26 @@ window.ROTATION = {
     },
     {
      "slot": 237,
-     "species": "Umbreon",
-     "level": null,
-     "hosted": 4,
-     "approx": true
+     "species": "Vanillite",
+     "level": 18,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Ice Body",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       31,
+       13,
+       2,
+       31,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 238,
