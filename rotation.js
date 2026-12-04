@@ -1111,10 +1111,9 @@ window.ROTATION = {
     },
     {
      "slot": 86,
-     "species": "Gourgeist",
+     "species": "Heatmor",
      "level": 58,
-     "hosted": 6,
-     "approx": true
+     "hosted": 1
     },
     {
      "slot": 87,
@@ -3546,7 +3545,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Foongus",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 80,
