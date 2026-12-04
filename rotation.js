@@ -453,11 +453,10 @@ window.ROTATION = {
     },
     {
      "slot": 34,
-     "species": "Chansey",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Chewtle",
+     "level": 28,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 35,
@@ -2963,8 +2962,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Blipbug",
      "level": 19,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 24,
@@ -4148,14 +4146,14 @@ window.ROTATION = {
     },
     {
      "slot": 122,
-     "species": null
-    },
-    {
-     "slot": 123,
      "species": "Lurantis",
      "level": 57,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 123,
+     "species": null
     },
     {
      "slot": 124,
