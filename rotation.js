@@ -1142,10 +1142,26 @@ window.ROTATION = {
     },
     {
      "slot": 91,
-     "species": "Hitmonlee",
-     "level": 48,
-     "hosted": 6,
-     "approx": true
+     "species": "Hydreigon",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 92,
@@ -3572,7 +3588,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Glaceon",
      "level": null,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 85,
