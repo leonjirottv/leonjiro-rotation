@@ -842,10 +842,9 @@ window.ROTATION = {
     },
     {
      "slot": 64,
-     "species": "Elgyem",
-     "level": 26,
-     "hosted": 4,
-     "approx": true
+     "species": "Falinks",
+     "level": 48,
+     "hosted": 1
     },
     {
      "slot": 65,
@@ -3256,7 +3255,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Drampa",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 54,
