@@ -737,7 +737,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Dubwool",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -3212,27 +3212,9 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": "Cryogonal",
-     "level": 49,
-     "hosted": 6,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Modest",
-      "ability": "Levitate",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       23,
-       31,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Cutiefly",
+     "level": 25,
+     "hosted": 1
     },
     {
      "slot": 46,
