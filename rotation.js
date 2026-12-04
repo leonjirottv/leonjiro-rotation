@@ -564,17 +564,16 @@ window.ROTATION = {
     },
     {
      "slot": 41,
-     "species": "Comfey",
-     "level": 55,
+     "species": "Armaldo",
+     "level": 58,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Triage",
+      "nature": "Hardy",
+      "ability": "Battle Armor",
       "abilityHidden": false,
       "ivs": [
-       30,
+       31,
        31,
        31,
        31,
@@ -3035,10 +3034,9 @@ window.ROTATION = {
     },
     {
      "slot": 31,
-     "species": "Cherubi",
-     "level": 20,
-     "hosted": 6,
-     "approx": true
+     "species": "Chinchou",
+     "level": 25,
+     "hosted": 2
     },
     {
      "slot": 32,
