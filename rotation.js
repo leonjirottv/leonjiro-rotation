@@ -802,7 +802,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Elgyem",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 61,
@@ -3222,27 +3222,9 @@ window.ROTATION = {
     },
     {
      "slot": 50,
-     "species": "Weavile",
-     "level": 59,
-     "hosted": 14,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Pickpocket",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Dragapult",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 51,
