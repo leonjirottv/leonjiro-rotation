@@ -2667,8 +2667,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Yamper",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
