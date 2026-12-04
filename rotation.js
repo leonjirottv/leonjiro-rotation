@@ -11,7 +11,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Absol",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -34,8 +34,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Accelgor",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 3,
@@ -5498,8 +5497,7 @@ window.ROTATION = {
      "slot": 248,
      "species": "Wimpod",
      "level": 19,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 249,
