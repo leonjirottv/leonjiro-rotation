@@ -1007,7 +1007,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Arctozolt",
      "level": 58,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -3436,10 +3436,26 @@ window.ROTATION = {
     },
     {
      "slot": 68,
-     "species": "Electivire",
-     "level": 59,
+     "species": "Elekid",
+     "level": 38,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 69,
