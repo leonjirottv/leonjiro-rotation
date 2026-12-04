@@ -508,7 +508,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Cleffa",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -529,24 +529,23 @@ window.ROTATION = {
     },
     {
      "slot": 38,
-     "species": "Chinchou",
-     "level": 25,
-     "hosted": 2,
-     "approx": true,
+     "species": "Comfey",
+     "level": 55,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Illuminate",
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Triage",
       "abilityHidden": false,
       "ivs": [
+       30,
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -3028,7 +3027,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Carbink",
      "level": 59,
-     "hosted": 7,
+     "hosted": 8,
      "statsVariants": 2
     },
     {
