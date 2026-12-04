@@ -725,7 +725,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Drifloon",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 54,
@@ -3165,27 +3165,9 @@ window.ROTATION = {
     },
     {
      "slot": 43,
-     "species": "Croagunk",
-     "level": 28,
-     "hosted": 6,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Impish",
-      "ability": "Dry Skin",
-      "abilityHidden": false,
-      "ivs": [
-       9,
-       11,
-       31,
-       9,
-       8,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Crustle",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 44,
