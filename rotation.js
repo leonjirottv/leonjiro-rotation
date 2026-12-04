@@ -5036,10 +5036,10 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": "Swinub",
-     "level": 27,
-     "hosted": 4,
-     "approx": true
+     "species": "Swablu",
+     "level": 36,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 220,
