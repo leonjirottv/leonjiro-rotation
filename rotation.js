@@ -2736,7 +2736,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Sandshrew",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     }
    ]
@@ -2745,7 +2745,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 255,
-   "known": 249,
+   "known": 250,
    "listChanged": "2026-12-03 22:13:02",
    "slots": [
     {
@@ -5474,7 +5474,26 @@ window.ROTATION = {
     },
     {
      "slot": 247,
-     "species": null
+     "species": "Whismur",
+     "level": 28,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       27,
+       30
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 248,
@@ -5506,14 +5525,14 @@ window.ROTATION = {
     },
     {
      "slot": 252,
+     "species": null
+    },
+    {
+     "slot": 253,
      "species": "Yamper",
      "level": 18,
      "hosted": 2,
      "approx": true
-    },
-    {
-     "slot": 253,
-     "species": null
     },
     {
      "slot": 254,
