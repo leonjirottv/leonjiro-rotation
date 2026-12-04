@@ -1441,7 +1441,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -3882,8 +3882,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Kabutops",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
