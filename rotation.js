@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 217,
-   "known": 210,
+   "known": 211,
    "listChanged": "2026-12-03 22:17:24",
    "slots": [
     {
@@ -735,7 +735,26 @@ window.ROTATION = {
     },
     {
      "slot": 55,
-     "species": null
+     "species": "Dubwool",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 56,
@@ -3170,10 +3189,26 @@ window.ROTATION = {
     },
     {
      "slot": 44,
-     "species": "Crustle",
-     "level": 57,
-     "hosted": 6,
-     "approx": true
+     "species": "Cryogonal",
+     "level": 49,
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Modest",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       23,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 45,
