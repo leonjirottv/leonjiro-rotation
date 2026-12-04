@@ -1295,7 +1295,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Krabby",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -1316,10 +1316,10 @@ window.ROTATION = {
     },
     {
      "slot": 105,
-     "species": "Lickitung",
-     "level": 49,
-     "hosted": 2,
-     "approx": true
+     "species": "Lapras",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 106,
@@ -3876,7 +3876,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Heracross",
      "level": 57,
-     "hosted": 7,
+     "hosted": 8,
      "statsVariants": 2
     },
     {
