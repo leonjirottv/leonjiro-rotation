@@ -552,27 +552,9 @@ window.ROTATION = {
     },
     {
      "slot": 39,
-     "species": "Clauncher",
-     "level": 36,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Mega Launcher",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       5,
-       5,
-       8,
-       24
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Corphish",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 40,
@@ -3059,27 +3041,9 @@ window.ROTATION = {
     },
     {
      "slot": 29,
-     "species": "Charizard",
-     "level": 57,
-     "hosted": 6,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Solar Power",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Cherrim",
+     "level": 55,
+     "hosted": 1
     },
     {
      "slot": 30,
