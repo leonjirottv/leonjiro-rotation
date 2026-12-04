@@ -2361,7 +2361,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Togedemaru",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 187,
@@ -5028,10 +5028,9 @@ window.ROTATION = {
     },
     {
      "slot": 215,
-     "species": "Staryu",
-     "level": 39,
-     "hosted": 4,
-     "approx": true
+     "species": "Starmie",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 216,
