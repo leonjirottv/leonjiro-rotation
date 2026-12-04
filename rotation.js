@@ -173,8 +173,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Axew",
      "level": 29,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -2742,8 +2741,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 14,
-     "approx": true
+     "hosted": 16
     },
     {
      "slot": 2,
@@ -4715,14 +4713,14 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": null
-    },
-    {
-     "slot": 167,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 167,
+     "species": null
     },
     {
      "slot": 168,
