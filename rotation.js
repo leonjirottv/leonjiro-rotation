@@ -2476,7 +2476,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Tyrantrum",
      "level": 59,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 195,
@@ -5265,7 +5265,7 @@ window.ROTATION = {
      "slot": 224,
      "species": "Tauros",
      "level": 58,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 225,
