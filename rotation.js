@@ -1105,10 +1105,9 @@ window.ROTATION = {
     },
     {
      "slot": 85,
-     "species": "Gourgeist",
-     "level": 58,
-     "hosted": 4,
-     "approx": true
+     "species": "Hatenna",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 86,
@@ -3545,10 +3544,9 @@ window.ROTATION = {
     },
     {
      "slot": 79,
-     "species": "Flareon",
-     "level": 55,
-     "hosted": 4,
-     "approx": true
+     "species": "Foongus",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 80,
