@@ -2374,7 +2374,7 @@ window.ROTATION = {
      "slot": 188,
      "species": "Onix",
      "level": 59,
-     "hosted": 5,
+     "hosted": 7,
      "statsVariants": 2
     },
     {
@@ -5021,7 +5021,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Larvitar",
      "level": 38,
-     "hosted": 9
+     "hosted": 10
     },
     {
      "slot": 220,
