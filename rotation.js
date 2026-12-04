@@ -806,10 +806,9 @@ window.ROTATION = {
     },
     {
      "slot": 61,
-     "species": "Durant",
-     "level": 56,
-     "hosted": 4,
-     "approx": true
+     "species": "Escavalier",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 62,
@@ -3224,7 +3223,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Dragapult",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 51,
