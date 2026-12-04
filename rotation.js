@@ -455,15 +455,31 @@ window.ROTATION = {
      "slot": 34,
      "species": "Chewtle",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
      "slot": 35,
-     "species": "Charmander",
-     "level": 27,
-     "hosted": 2,
-     "approx": true
+     "species": "Chinchou",
+     "level": 25,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Illuminate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       5,
+       5,
+       8,
+       24
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 36,
@@ -2968,8 +2984,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Bouffalant",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 25,
