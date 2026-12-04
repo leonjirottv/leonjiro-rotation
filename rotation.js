@@ -600,10 +600,26 @@ window.ROTATION = {
     },
     {
      "slot": 44,
-     "species": "Cramorant",
-     "level": 57,
+     "species": "Cutiefly",
+     "level": 25,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Honey Gather",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       15,
+       31,
+       1,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 45,
@@ -3051,27 +3067,9 @@ window.ROTATION = {
     },
     {
      "slot": 34,
-     "species": "Cloyster",
-     "level": 58,
-     "hosted": 6,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Skill Link",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Combee",
+     "level": 20,
+     "hosted": 2
     },
     {
      "slot": 35,
