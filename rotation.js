@@ -1165,9 +1165,26 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": "Cubchoo",
-     "level": null,
-     "hosted": 4
+     "species": "Bunnelby",
+     "level": 20,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Cheek Pouch",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 93,
@@ -3596,9 +3613,10 @@ window.ROTATION = {
     },
     {
      "slot": 86,
-     "species": "Hitmontop",
-     "level": 56,
-     "hosted": 8
+     "species": "Chansey",
+     "level": 58,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 87,
