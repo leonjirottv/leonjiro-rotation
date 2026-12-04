@@ -2649,7 +2649,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Wooper",
      "level": 18,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 212,
@@ -5411,7 +5411,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Venusaur",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
