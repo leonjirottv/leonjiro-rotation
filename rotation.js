@@ -1264,11 +1264,9 @@ window.ROTATION = {
     },
     {
      "slot": 102,
-     "species": "Lapras",
-     "level": 57,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Klink",
+     "level": 16,
+     "hosted": 2
     },
     {
      "slot": 103,
@@ -3833,7 +3831,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 98,
