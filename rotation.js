@@ -5019,7 +5019,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Staryu",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 217,
