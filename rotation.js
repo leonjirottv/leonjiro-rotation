@@ -1293,10 +1293,26 @@ window.ROTATION = {
     },
     {
      "slot": 104,
-     "species": "Heatmor",
-     "level": 58,
-     "hosted": 115,
-     "approx": true
+     "species": "Krabby",
+     "level": 20,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       14,
+       31,
+       21,
+       31,
+       24,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 105,
@@ -3859,9 +3875,8 @@ window.ROTATION = {
     {
      "slot": 99,
      "species": "Heracross",
-     "level": null,
-     "hosted": 6,
-     "approx": true,
+     "level": 57,
+     "hosted": 7,
      "statsVariants": 2
     },
     {
@@ -4354,14 +4369,14 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": null
-    },
-    {
-     "slot": 139,
      "species": "Miltank",
      "level": 57,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 139,
+     "species": null
     },
     {
      "slot": 140,
