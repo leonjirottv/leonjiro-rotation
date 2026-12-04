@@ -416,31 +416,14 @@ window.ROTATION = {
      "slot": 28,
      "species": "Tangela",
      "level": 37,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 29,
-     "species": "Bunnelby",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Cheek Pouch",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       18,
-       4,
-       11,
-       31,
-       5
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Carbink",
+     "level": 55,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 30,
@@ -2934,7 +2917,7 @@ window.ROTATION = {
      "slot": 18,
      "species": "Beartic",
      "level": 55,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 19,
