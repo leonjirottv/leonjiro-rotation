@@ -2372,26 +2372,10 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": "Stunfisk",
+     "species": "Onix",
      "level": 59,
-     "hosted": 6,
-     "stats": {
-      "gender": "Female",
-      "nature": "Hardy",
-      "ability": "Mimicry",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       21
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 189,
@@ -5037,7 +5021,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Larvitar",
      "level": 38,
-     "hosted": 3
+     "hosted": 5
     },
     {
      "slot": 220,
