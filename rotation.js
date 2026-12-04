@@ -1035,24 +1035,23 @@ window.ROTATION = {
     },
     {
      "slot": 79,
-     "species": "Gothita",
-     "level": 25,
-     "hosted": 4,
-     "approx": true,
+     "species": "Gothorita",
+     "level": 47,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
+      "nature": "Brave",
       "ability": "Competitive",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       9,
+       10,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": 4,
       "shiny": "square",
       "gmax": false
      }
@@ -3444,7 +3443,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Elgyem",
      "level": 28,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 70,
