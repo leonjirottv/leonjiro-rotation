@@ -2661,7 +2661,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Yamask",
      "level": 29,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 214,
@@ -5438,8 +5438,7 @@ window.ROTATION = {
      "slot": 243,
      "species": "Wailmer",
      "level": 46,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 244,
@@ -5530,14 +5529,14 @@ window.ROTATION = {
     },
     {
      "slot": 252,
-     "species": null
-    },
-    {
-     "slot": 253,
      "species": "Yamper",
      "level": 18,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 253,
+     "species": null
     },
     {
      "slot": 254,
