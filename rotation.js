@@ -2325,7 +2325,7 @@ window.ROTATION = {
      "slot": 183,
      "species": "Swirlix",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -4997,10 +4997,26 @@ window.ROTATION = {
     },
     {
      "slot": 212,
-     "species": "Spheal",
-     "level": 37,
-     "hosted": 2,
-     "approx": true
+     "species": "Solosis",
+     "level": 16,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       9,
+       11,
+       31,
+       9,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 213,
