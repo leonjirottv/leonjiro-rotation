@@ -3539,10 +3539,9 @@ window.ROTATION = {
     },
     {
      "slot": 78,
-     "species": "Ferroseed",
-     "level": 46,
-     "hosted": 4,
-     "approx": true
+     "species": "Flareon",
+     "level": 55,
+     "hosted": 2
     },
     {
      "slot": 79,
