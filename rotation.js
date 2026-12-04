@@ -272,14 +272,30 @@ window.ROTATION = {
      "slot": 16,
      "species": "Barboach",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 17,
-     "species": "Barboach",
-     "level": 26,
-     "hosted": 8,
-     "approx": true
+     "species": "Basculin",
+     "level": 35,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Adaptability",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       12,
+       21,
+       0
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 18,
@@ -2769,7 +2785,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Altaria",
      "level": 57,
-     "hosted": 15
+     "hosted": 16
     },
     {
      "slot": 7,
