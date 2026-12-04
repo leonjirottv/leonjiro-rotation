@@ -1064,11 +1064,9 @@ window.ROTATION = {
     },
     {
      "slot": 81,
-     "species": "Gothitelle",
-     "level": 57,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Gourgeist",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 82,
@@ -3470,7 +3468,7 @@ window.ROTATION = {
      "slot": 71,
      "species": "Escavalier",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 72,
