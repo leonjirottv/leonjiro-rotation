@@ -2620,8 +2620,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Woobat",
      "level": 25,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 210,
@@ -5402,22 +5401,17 @@ window.ROTATION = {
      "slot": 239,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 240,
-     "species": null
-    },
-    {
-     "slot": 241,
      "species": "Venipede",
      "level": 26,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 242,
+     "slot": 241,
      "species": "Venusaur",
      "level": 59,
      "hosted": 2,
@@ -5441,11 +5435,15 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 243,
+     "slot": 242,
      "species": "Vespiquen",
      "level": 55,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 243,
+     "species": null
     },
     {
      "slot": 244,
@@ -5525,21 +5523,21 @@ window.ROTATION = {
     },
     {
      "slot": 250,
-     "species": null
-    },
-    {
-     "slot": 251,
      "species": "Wynaut",
      "level": 20,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 252,
+     "slot": 251,
      "species": "Yamask",
      "level": 18,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 252,
+     "species": null
     },
     {
      "slot": 253,
