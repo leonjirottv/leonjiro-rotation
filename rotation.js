@@ -1554,11 +1554,9 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": "Magikarp",
-     "level": 26,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Machop",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 118,
@@ -4123,7 +4121,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Karrablast",
      "level": 39,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
