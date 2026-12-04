@@ -1358,14 +1358,13 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": "Linoone",
+     "species": "Liepard",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
-      "ability": "Gluttony",
+      "ability": "Unburden",
       "abilityHidden": false,
       "ivs": [
        29,
@@ -3918,7 +3917,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Horsea",
      "level": 16,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
