@@ -150,7 +150,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Arrokuda",
      "level": 35,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -5548,7 +5548,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Zubat",
      "level": 27,
-     "hosted": 3
+     "hosted": 4
     }
    ]
   }
