@@ -2541,31 +2541,13 @@ window.ROTATION = {
      "slot": 199,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 200,
-     "species": "Wailmer",
-     "level": 47,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Pressure",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       5,
-       8,
-       24,
-       23,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Vulpix",
+     "level": 19,
+     "hosted": 1
     },
     {
      "slot": 201,
@@ -5319,8 +5301,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Toxel",
      "level": 20,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -5447,14 +5428,14 @@ window.ROTATION = {
     },
     {
      "slot": 242,
-     "species": null
-    },
-    {
-     "slot": 243,
      "species": "Vespiquen",
      "level": 55,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 243,
+     "species": null
     },
     {
      "slot": 244,
