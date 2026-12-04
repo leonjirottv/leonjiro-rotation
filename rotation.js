@@ -307,14 +307,14 @@ window.ROTATION = {
      "slot": 19,
      "species": "Bewear",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 20,
-     "species": "Bewear",
-     "level": 38,
-     "hosted": 8,
-     "approx": true
+     "species": "Roggenrola",
+     "level": 15,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 21,
@@ -2801,7 +2801,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Aron",
      "level": 38,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
