@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 217,
-   "known": 209,
+   "known": 210,
    "listChanged": "2026-12-03 22:17:24",
    "slots": [
     {
@@ -623,7 +623,10 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": null
+     "species": "Darmanitan",
+     "level": 56,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 46,
@@ -3073,10 +3076,26 @@ window.ROTATION = {
     },
     {
      "slot": 35,
-     "species": "Combee",
-     "level": 20,
-     "hosted": 42,
-     "approx": true
+     "species": "Comfey",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Flower Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 36,
