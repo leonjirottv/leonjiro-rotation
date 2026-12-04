@@ -2596,7 +2596,7 @@ window.ROTATION = {
      "slot": 205,
      "species": "Whismur",
      "level": 28,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 206,
@@ -5368,10 +5368,9 @@ window.ROTATION = {
     },
     {
      "slot": 236,
-     "species": "Tyrogue",
-     "level": 18,
-     "hosted": 4,
-     "approx": true
+     "species": "Umbreon",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 237,
