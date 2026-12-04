@@ -2505,7 +2505,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Unfezant",
      "level": 57,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -5277,8 +5277,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Throh",
      "level": 56,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 227,
@@ -5304,15 +5303,15 @@ window.ROTATION = {
     },
     {
      "slot": 230,
-     "species": null
-    },
-    {
-     "slot": 231,
      "species": "Toxel",
      "level": 20,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 231,
+     "species": null
     },
     {
      "slot": 232,
@@ -5403,14 +5402,14 @@ window.ROTATION = {
     },
     {
      "slot": 240,
-     "species": null
-    },
-    {
-     "slot": 241,
      "species": "Venipede",
      "level": 26,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 241,
+     "species": null
     },
     {
      "slot": 242,
