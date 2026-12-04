@@ -844,14 +844,30 @@ window.ROTATION = {
      "slot": 64,
      "species": "Falinks",
      "level": 48,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 65,
-     "species": "Escavalier",
-     "level": 58,
-     "hosted": 4,
-     "approx": true
+     "species": "Farfetchd",
+     "level": 39,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 66,
@@ -3259,10 +3275,9 @@ window.ROTATION = {
     },
     {
      "slot": 54,
-     "species": "Drampa",
-     "level": 59,
-     "hosted": 20,
-     "approx": true
+     "species": "Dratini",
+     "level": 46,
+     "hosted": 2
     },
     {
      "slot": 55,
