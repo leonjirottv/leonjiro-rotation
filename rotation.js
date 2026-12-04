@@ -1113,31 +1113,13 @@ window.ROTATION = {
      "slot": 86,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 87,
-     "species": "Grubbin",
-     "level": 19,
-     "hosted": 6,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Quirky",
-      "ability": "Swarm",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       28,
-       19,
-       31,
-       24,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Helioptile",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 88,
@@ -3549,10 +3531,9 @@ window.ROTATION = {
     },
     {
      "slot": 80,
-     "species": "Foongus",
-     "level": 26,
-     "hosted": 4,
-     "approx": true
+     "species": "Frillish",
+     "level": 27,
+     "hosted": 2
     },
     {
      "slot": 81,
