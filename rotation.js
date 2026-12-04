@@ -443,7 +443,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Charmander",
      "level": 27,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 33,
@@ -2959,8 +2959,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Blastoise",
      "level": 55,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 23,
@@ -4127,10 +4126,6 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": null
-    },
-    {
-     "slot": 122,
      "species": "Lunatone",
      "level": 57,
      "hosted": 4,
@@ -4152,6 +4147,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 122,
+     "species": null
     },
     {
      "slot": 123,
