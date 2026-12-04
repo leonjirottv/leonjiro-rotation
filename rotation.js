@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 217,
-   "known": 211,
+   "known": 212,
    "listChanged": "2026-12-03 22:17:24",
    "slots": [
     {
@@ -959,7 +959,26 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": null
+     "species": "Gothita",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Competitive",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       5,
+       5,
+       8,
+       24
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 76,
@@ -3360,14 +3379,13 @@ window.ROTATION = {
      "slot": 64,
      "species": "Eevee",
      "level": 55,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 65,
-     "species": "Eevee",
-     "level": 55,
-     "hosted": 6,
-     "approx": true
+     "species": "Eiscue",
+     "level": 35,
+     "hosted": 1
     },
     {
      "slot": 66,
