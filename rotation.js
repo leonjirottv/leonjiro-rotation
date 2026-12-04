@@ -326,16 +326,15 @@ window.ROTATION = {
      "slot": 22,
      "species": "Bonsly",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
      "slot": 23,
-     "species": "Bonsly",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Bounsweet",
+     "level": 26,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 24,
@@ -2851,8 +2850,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Axew",
      "level": null,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8
     },
     {
      "slot": 13,
