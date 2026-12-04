@@ -2582,7 +2582,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Weavile",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -5360,8 +5360,7 @@ window.ROTATION = {
      "slot": 234,
      "species": "Tympole",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 235,
@@ -5407,14 +5406,14 @@ window.ROTATION = {
     },
     {
      "slot": 239,
-     "species": null
-    },
-    {
-     "slot": 240,
      "species": "Vaporeon",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 240,
+     "species": null
     },
     {
      "slot": 241,
