@@ -1165,10 +1165,9 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": "Hoothoot",
-     "level": 18,
-     "hosted": 6,
-     "approx": true,
+     "species": "Impidimp",
+     "level": 36,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -3594,8 +3593,7 @@ window.ROTATION = {
      "slot": 85,
      "species": "Goldeen",
      "level": 39,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 86,
@@ -4483,14 +4481,14 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": null
-    },
-    {
-     "slot": 154,
      "species": "Pancham",
      "level": 28,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 154,
+     "species": null
     },
     {
      "slot": 155,
