@@ -5023,11 +5023,9 @@ window.ROTATION = {
     },
     {
      "slot": 217,
-     "species": "Stufful",
-     "level": 27,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Steelix",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 218,
