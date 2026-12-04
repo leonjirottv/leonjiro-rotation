@@ -1028,27 +1028,10 @@ window.ROTATION = {
     },
     {
      "slot": 78,
-     "species": "Gothita",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Competitive",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       5,
-       5,
-       8,
-       24
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Gothitelle",
+     "level": 59,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 79,
@@ -3459,27 +3442,9 @@ window.ROTATION = {
     },
     {
      "slot": 69,
-     "species": "Elekid",
-     "level": 38,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Static",
-      "abilityHidden": false,
-      "ivs": [
-       25,
-       31,
-       31,
-       31,
-       31,
-       29
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Elgyem",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 70,
