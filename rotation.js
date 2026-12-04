@@ -949,7 +949,7 @@ window.ROTATION = {
      "slot": 73,
      "species": "Glaceon",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 74,
@@ -3353,10 +3353,9 @@ window.ROTATION = {
     },
     {
      "slot": 63,
-     "species": "Dwebble",
-     "level": 28,
-     "hosted": 4,
-     "approx": true
+     "species": "Eevee",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 64,
