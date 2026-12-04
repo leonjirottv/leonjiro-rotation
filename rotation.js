@@ -2365,27 +2365,10 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": "Tranquill",
-     "level": null,
+     "species": "Togepi",
+     "level": 16,
      "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Super Luck",
-      "abilityHidden": false,
-      "ivs": [
-       18,
-       4,
-       11,
-       31,
-       31,
-       5
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 188,
@@ -5034,10 +5017,9 @@ window.ROTATION = {
     },
     {
      "slot": 216,
-     "species": "Steelix",
-     "level": 57,
-     "hosted": 4,
-     "approx": true
+     "species": "Staryu",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 217,
