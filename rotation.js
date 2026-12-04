@@ -2348,14 +2348,13 @@ window.ROTATION = {
      "slot": 184,
      "species": "Sylveon",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 185,
-     "species": "Togepi",
-     "level": 16,
-     "hosted": 2,
-     "approx": true,
+     "species": "Thievul",
+     "level": null,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -5019,10 +5018,9 @@ window.ROTATION = {
     },
     {
      "slot": 213,
-     "species": "Spritzee",
-     "level": 20,
-     "hosted": 2,
-     "approx": true
+     "species": "Spheal",
+     "level": 37,
+     "hosted": 2
     },
     {
      "slot": 214,
