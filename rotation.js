@@ -5025,7 +5025,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Steelix",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 218,
