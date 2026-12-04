@@ -506,11 +506,26 @@ window.ROTATION = {
     },
     {
      "slot": 37,
-     "species": "Chewtle",
-     "level": 28,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Cleffa",
+     "level": 20,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Cute Charm",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       15,
+       31,
+       1,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 38,
@@ -3013,8 +3028,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Carbink",
      "level": 59,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "statsVariants": 2
     },
     {
