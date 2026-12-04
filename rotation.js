@@ -278,7 +278,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Basculin",
      "level": 35,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -2791,8 +2791,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -4101,14 +4100,14 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": null
-    },
-    {
-     "slot": 115,
      "species": "Larvitar",
      "level": 38,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 115,
+     "species": null
     },
     {
      "slot": 116,
