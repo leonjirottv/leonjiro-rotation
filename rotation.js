@@ -1433,11 +1433,9 @@ window.ROTATION = {
     },
     {
      "slot": 113,
-     "species": "Lycanroc",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Lucario",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 114,
@@ -3971,7 +3969,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Jynx",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 108,
