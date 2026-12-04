@@ -982,10 +982,26 @@ window.ROTATION = {
     },
     {
      "slot": 76,
-     "species": "Goldeen",
-     "level": 37,
-     "hosted": 4,
-     "approx": true
+     "species": "Gothita",
+     "level": 25,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Competitive",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       5,
+       5,
+       8,
+       24
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 77,
@@ -3389,10 +3405,9 @@ window.ROTATION = {
     },
     {
      "slot": 66,
-     "species": "Eiscue",
-     "level": 35,
-     "hosted": 6,
-     "approx": true
+     "species": "Eldegoss",
+     "level": 55,
+     "hosted": 1
     },
     {
      "slot": 67,
