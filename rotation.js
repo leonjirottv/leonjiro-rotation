@@ -2655,8 +2655,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Wynaut",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 213,
@@ -5434,8 +5433,7 @@ window.ROTATION = {
      "slot": 242,
      "species": "Vespiquen",
      "level": 55,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 243,
@@ -5453,10 +5451,6 @@ window.ROTATION = {
     },
     {
      "slot": 245,
-     "species": null
-    },
-    {
-     "slot": 246,
      "species": "Lunatone",
      "level": 57,
      "hosted": 2,
@@ -5478,6 +5472,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 246,
+     "species": null
     },
     {
      "slot": 247,
