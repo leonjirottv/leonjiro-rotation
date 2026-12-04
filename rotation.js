@@ -1243,7 +1243,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Karrablast",
      "level": 25,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -3827,14 +3827,13 @@ window.ROTATION = {
      "slot": 96,
      "species": "Heatmor",
      "level": 59,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 97,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 98,
@@ -4318,10 +4317,6 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": null
-    },
-    {
-     "slot": 138,
      "species": "Milotic",
      "level": 55,
      "hosted": 4,
@@ -4343,6 +4338,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 138,
+     "species": null
     },
     {
      "slot": 139,
