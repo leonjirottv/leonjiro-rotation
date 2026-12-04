@@ -1037,7 +1037,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Gothorita",
      "level": 47,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -3447,10 +3447,26 @@ window.ROTATION = {
     },
     {
      "slot": 70,
-     "species": "Elgyem",
-     "level": 28,
+     "species": "Emolga",
+     "level": 59,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 71,
