@@ -75,7 +75,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Arctovish",
      "level": 58,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -5517,7 +5517,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Yamask",
      "level": 18,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 253,
