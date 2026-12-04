@@ -1270,10 +1270,26 @@ window.ROTATION = {
     },
     {
      "slot": 103,
-     "species": "Larvesta",
-     "level": 48,
-     "hosted": 4,
-     "approx": true
+     "species": "Koffing",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Neutralizing Gas",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
@@ -3836,9 +3852,8 @@ window.ROTATION = {
     {
      "slot": 98,
      "species": "Heracross",
-     "level": 57,
-     "hosted": 6,
-     "approx": true,
+     "level": null,
+     "hosted": 8,
      "statsVariants": 2
     },
     {
@@ -5194,14 +5209,14 @@ window.ROTATION = {
     },
     {
      "slot": 218,
-     "species": null
-    },
-    {
-     "slot": 219,
      "species": "Spritzee",
      "level": 20,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 219,
+     "species": null
     },
     {
      "slot": 220,
