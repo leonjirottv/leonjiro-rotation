@@ -554,31 +554,13 @@ window.ROTATION = {
      "slot": 39,
      "species": "Corphish",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 40,
-     "species": "Cleffa",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Cute Charm",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       15,
-       31,
-       1,
-       8,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Cottonee",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 41,
@@ -2749,7 +2731,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 255,
-   "known": 252,
+   "known": 253,
    "listChanged": "2026-12-03 22:13:02",
    "slots": [
     {
@@ -3043,11 +3025,13 @@ window.ROTATION = {
      "slot": 29,
      "species": "Cherrim",
      "level": 55,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 30,
-     "species": null
+     "species": "Cherubi",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 31,
