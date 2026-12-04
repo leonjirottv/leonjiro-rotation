@@ -2532,10 +2532,10 @@ window.ROTATION = {
     },
     {
      "slot": 198,
-     "species": "Vespiquen",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Venusaur",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 4
     },
     {
      "slot": 199,
@@ -5307,8 +5307,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Togedemaru",
      "level": 59,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 229,
@@ -5335,10 +5334,6 @@ window.ROTATION = {
     },
     {
      "slot": 232,
-     "species": null
-    },
-    {
-     "slot": 233,
      "species": "Trubbish",
      "level": 28,
      "hosted": 4,
@@ -5360,6 +5355,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 233,
+     "species": null
     },
     {
      "slot": 234,
@@ -5426,10 +5425,6 @@ window.ROTATION = {
     },
     {
      "slot": 241,
-     "species": null
-    },
-    {
-     "slot": 242,
      "species": "Venusaur",
      "level": 59,
      "hosted": 2,
@@ -5451,6 +5446,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 242,
+     "species": null
     },
     {
      "slot": 243,
