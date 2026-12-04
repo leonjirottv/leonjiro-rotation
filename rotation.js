@@ -1066,7 +1066,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 82,
@@ -3472,10 +3472,26 @@ window.ROTATION = {
     },
     {
      "slot": 72,
-     "species": "Escavalier",
+     "species": "Espeon",
      "level": null,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Magic Bounce",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 73,
