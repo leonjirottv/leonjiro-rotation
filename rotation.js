@@ -2359,11 +2359,9 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": "Toxel",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Togedemaru",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 187,
@@ -5026,7 +5024,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Spritzee",
      "level": 20,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 215,
