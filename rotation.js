@@ -318,11 +318,9 @@ window.ROTATION = {
     },
     {
      "slot": 21,
-     "species": "Roggenrola",
-     "level": 15,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Boltund",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 22,
@@ -2847,8 +2845,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Aurorus",
      "level": 56,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 12,
@@ -4092,14 +4089,14 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": null
-    },
-    {
-     "slot": 117,
      "species": "Lillipup",
      "level": 29,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 117,
+     "species": null
     },
     {
      "slot": 118,
