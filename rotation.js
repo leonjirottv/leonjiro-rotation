@@ -717,27 +717,9 @@ window.ROTATION = {
     },
     {
      "slot": 52,
-     "species": "Dracovish",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Sand Rush",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Dreepy",
+     "level": 39,
+     "hosted": 1
     },
     {
      "slot": 53,
@@ -3157,7 +3139,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cradily",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
