@@ -914,7 +914,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Fomantis",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3318,15 +3318,29 @@ window.ROTATION = {
      "species": "Duosion",
      "level": 49,
      "hosted": 2,
-     "statsVariants": 5
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       27,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 60,
-     "species": "Duosion",
-     "level": 49,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 5
+     "species": "Duraludon",
+     "level": 56,
+     "hosted": 2
     },
     {
      "slot": 61,
