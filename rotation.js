@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 217,
-   "known": 205,
+   "known": 206,
    "listChanged": "2026-12-03 22:17:24",
    "slots": [
     {
@@ -2551,7 +2551,26 @@ window.ROTATION = {
     },
     {
      "slot": 201,
-     "species": null
+     "species": "Wailmer",
+     "level": 47,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Pressure",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       5,
+       8,
+       24,
+       23,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 202,
@@ -5306,10 +5325,9 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": "Trevenant",
-     "level": 55,
-     "hosted": 4,
-     "approx": true
+     "species": "Trapinch",
+     "level": 37,
+     "hosted": 2
     },
     {
      "slot": 232,
