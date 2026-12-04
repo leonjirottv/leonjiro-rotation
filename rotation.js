@@ -434,10 +434,9 @@ window.ROTATION = {
     },
     {
      "slot": 31,
-     "species": "Carbink",
-     "level": 55,
-     "hosted": 2,
-     "approx": true,
+     "species": "Chansey",
+     "level": 59,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -2929,7 +2928,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bewear",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 21,
