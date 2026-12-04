@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 218,
-   "known": 214,
+   "known": 215,
    "listChanged": "2026-12-04 16:09:57",
    "slots": [
     {
@@ -1323,7 +1323,9 @@ window.ROTATION = {
     },
     {
      "slot": 106,
-     "species": null
+     "species": "Larvesta",
+     "level": 48,
+     "hosted": 2
     },
     {
      "slot": 107,
@@ -3887,27 +3889,9 @@ window.ROTATION = {
     },
     {
      "slot": 101,
-     "species": "Honedge",
-     "level": 20,
-     "hosted": 6,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "No Guard",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       29,
-       20,
-       27,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Hitmontop",
+     "level": 56,
+     "hosted": 1
     },
     {
      "slot": 102,
