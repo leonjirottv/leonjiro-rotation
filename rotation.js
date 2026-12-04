@@ -2608,7 +2608,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Wingull",
      "level": 25,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 208,
@@ -5395,27 +5395,9 @@ window.ROTATION = {
     },
     {
      "slot": 238,
-     "species": "Vanillite",
-     "level": 18,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Ice Body",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       31,
-       13,
-       2,
-       31,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Vanilluxe",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 239,
