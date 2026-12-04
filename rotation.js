@@ -2713,7 +2713,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Zorua",
      "level": 38,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2734,10 +2734,10 @@ window.ROTATION = {
     },
     {
      "slot": 217,
-     "species": "Zubat",
-     "level": 28,
-     "hosted": 2,
-     "approx": true
+     "species": "Sandshrew",
+     "level": 36,
+     "hosted": 1,
+     "statsVariants": 2
     }
    ]
   },
@@ -5468,27 +5468,9 @@ window.ROTATION = {
     },
     {
      "slot": 246,
-     "species": "Whismur",
-     "level": 28,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Soundproof",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       28,
-       27,
-       30
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Weezing",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 247,
