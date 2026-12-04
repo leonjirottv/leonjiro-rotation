@@ -2614,8 +2614,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Wishiwashi",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 209,
@@ -5397,7 +5396,7 @@ window.ROTATION = {
      "slot": 238,
      "species": "Vanilluxe",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 239,
