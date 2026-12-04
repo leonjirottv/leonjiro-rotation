@@ -953,10 +953,9 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": "Frillish",
-     "level": 25,
-     "hosted": 4,
-     "approx": true
+     "species": "Goldeen",
+     "level": 37,
+     "hosted": 2
     },
     {
      "slot": 75,
@@ -3360,9 +3359,8 @@ window.ROTATION = {
     {
      "slot": 64,
      "species": "Eevee",
-     "level": 58,
-     "hosted": 6,
-     "approx": true
+     "level": 55,
+     "hosted": 7
     },
     {
      "slot": 65,
@@ -4172,24 +4170,20 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": null
-    },
-    {
-     "slot": 132,
      "species": "Maractus",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 133,
+     "slot": 132,
      "species": "Mareanie",
      "level": 29,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 134,
+     "slot": 133,
      "species": "Mienfoo",
      "level": 38,
      "hosted": 4,
@@ -4213,7 +4207,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 135,
+     "slot": 134,
      "species": "Mienshao",
      "level": null,
      "hosted": 4,
@@ -4237,7 +4231,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 136,
+     "slot": 135,
      "species": "Milotic",
      "level": 55,
      "hosted": 4,
@@ -4261,14 +4255,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 137,
+     "slot": 136,
      "species": "Miltank",
      "level": 57,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 138,
+     "slot": 137,
      "species": "Mimikyu",
      "level": 59,
      "hosted": 2,
@@ -4292,7 +4286,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 139,
+     "slot": 138,
      "species": "Minccino",
      "level": 28,
      "hosted": 2,
@@ -4316,7 +4310,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 140,
+     "slot": 139,
      "species": "Morelull",
      "level": 19,
      "hosted": 5,
@@ -4340,6 +4334,14 @@ window.ROTATION = {
      }
     },
     {
+     "slot": 140,
+     "species": "Morpeko",
+     "level": 59,
+     "hosted": 4,
+     "approx": true,
+     "statsVariants": 2
+    },
+    {
      "slot": 141,
      "species": "Morpeko",
      "level": 59,
@@ -4349,18 +4351,14 @@ window.ROTATION = {
     },
     {
      "slot": 142,
-     "species": "Morpeko",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
-    },
-    {
-     "slot": 143,
      "species": "Munchlax",
      "level": 37,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 143,
+     "species": null
     },
     {
      "slot": 144,
