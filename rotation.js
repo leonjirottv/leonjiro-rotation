@@ -46,8 +46,7 @@ window.ROTATION = {
      "slot": 4,
      "species": "Alakazam",
      "level": 56,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 5,
@@ -5506,10 +5505,9 @@ window.ROTATION = {
     },
     {
      "slot": 250,
-     "species": "Wynaut",
-     "level": 20,
-     "hosted": 2,
-     "approx": true
+     "species": "Woobat",
+     "level": 25,
+     "hosted": 1
     },
     {
      "slot": 251,
