@@ -196,8 +196,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Azurill",
      "level": 28,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -2747,8 +2746,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": 57,
-     "hosted": 14,
-     "approx": true
+     "hosted": 16
     },
     {
      "slot": 3,
@@ -3343,14 +3341,14 @@ window.ROTATION = {
     },
     {
      "slot": 56,
-     "species": null
-    },
-    {
-     "slot": 57,
      "species": "Drifloon",
      "level": 28,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 57,
+     "species": null
     },
     {
      "slot": 58,
