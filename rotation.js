@@ -299,27 +299,9 @@ window.ROTATION = {
     },
     {
      "slot": 18,
-     "species": "Basculin",
-     "level": 35,
-     "hosted": 8,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Bold",
-      "ability": "Adaptability",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       29,
-       12,
-       21,
-       0
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Beldum",
+     "level": 27,
+     "hosted": 2
     },
     {
      "slot": 19,
@@ -2814,8 +2796,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 9,
