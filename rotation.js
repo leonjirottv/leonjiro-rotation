@@ -2482,7 +2482,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Umbreon",
      "level": 56,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -5271,7 +5271,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Tentacool",
      "level": null,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 226,
