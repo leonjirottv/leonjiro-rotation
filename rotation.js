@@ -3638,7 +3638,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Dragapult",
      "level": 57,
-     "hosted": 11
+     "hosted": 13
     },
     {
      "slot": 91,
