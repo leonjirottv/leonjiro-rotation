@@ -2273,7 +2273,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Stonjourner",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2294,10 +2294,26 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": "Stunky",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Stunfisk",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Mimicry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       21
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 182,
@@ -4965,10 +4981,9 @@ window.ROTATION = {
     },
     {
      "slot": 209,
-     "species": "Snom",
-     "level": 19,
-     "hosted": 2,
-     "approx": true
+     "species": "Smoochum",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 210,
