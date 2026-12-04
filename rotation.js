@@ -3484,7 +3484,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Exploud",
      "level": 55,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 75,
