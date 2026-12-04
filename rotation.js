@@ -812,11 +812,26 @@ window.ROTATION = {
     },
     {
      "slot": 62,
-     "species": "Eevee",
-     "level": 58,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Espeon",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Magic Bounce",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 63,
@@ -3227,10 +3242,9 @@ window.ROTATION = {
     },
     {
      "slot": 51,
-     "species": "Dragalge",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Dragonite",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 52,
