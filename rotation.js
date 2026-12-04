@@ -363,29 +363,28 @@ window.ROTATION = {
      "slot": 25,
      "species": "Bronzor",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 26,
-     "species": "Braviary",
+     "species": "Buneary",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "nature": "Calm",
+      "ability": "Klutz",
+      "abilityHidden": false,
       "ivs": [
-       31,
-       31,
-       31,
-       31,
+       18,
+       30,
+       30,
+       21,
        31,
        31
       ],
-      "stars": 5,
+      "stars": 3,
       "shiny": "square",
       "gmax": false
      }
@@ -2903,7 +2902,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 16,
