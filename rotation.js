@@ -1547,10 +1547,10 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Machop",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Machamp",
+     "level": 58,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 117,
@@ -4100,8 +4100,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -4963,14 +4962,14 @@ window.ROTATION = {
     },
     {
      "slot": 184,
-     "species": null
-    },
-    {
-     "slot": 185,
      "species": "Froslass",
      "level": 58,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 185,
+     "species": null
     },
     {
      "slot": 186,
