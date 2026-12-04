@@ -1123,10 +1123,9 @@ window.ROTATION = {
     },
     {
      "slot": 88,
-     "species": "Hatenna",
-     "level": 38,
-     "hosted": 6,
-     "approx": true
+     "species": "Hippopotas",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 89,
@@ -3539,14 +3538,13 @@ window.ROTATION = {
      "slot": 81,
      "species": "Froslass",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 82,
      "species": "Gastly",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 83,
@@ -4350,10 +4348,6 @@ window.ROTATION = {
     },
     {
      "slot": 143,
-     "species": null
-    },
-    {
-     "slot": 144,
      "species": "Munna",
      "level": null,
      "hosted": 4,
@@ -4361,14 +4355,14 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 145,
+     "slot": 144,
      "species": "Natu",
      "level": null,
      "hosted": 18,
      "approx": true
     },
     {
-     "slot": 146,
+     "slot": 145,
      "species": "Nickit",
      "level": 18,
      "hosted": 4,
@@ -4392,35 +4386,35 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 147,
+     "slot": 146,
      "species": "Nidoking",
      "level": null,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 148,
+     "slot": 147,
      "species": "Nidoqueen",
      "level": null,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 149,
+     "slot": 148,
      "species": "Ninetales",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 150,
+     "slot": 149,
      "species": "Octillery",
      "level": 47,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 151,
+     "slot": 150,
      "species": "Oddish",
      "level": 16,
      "hosted": 4,
@@ -4444,11 +4438,15 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 152,
+     "slot": 151,
      "species": "Oranguru",
      "level": 57,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 152,
+     "species": null
     },
     {
      "slot": 153,
