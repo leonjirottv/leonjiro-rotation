@@ -935,10 +935,9 @@ window.ROTATION = {
     },
     {
      "slot": 71,
-     "species": "Fletchling",
-     "level": 29,
-     "hosted": 4,
-     "approx": true
+     "species": "Frillish",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 72,
@@ -3344,10 +3343,26 @@ window.ROTATION = {
     },
     {
      "slot": 61,
-     "species": "Duraludon",
-     "level": 56,
-     "hosted": 4,
-     "approx": true
+     "species": "Duskull",
+     "level": 18,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       22,
+       30,
+       22,
+       20,
+       30,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 62,
