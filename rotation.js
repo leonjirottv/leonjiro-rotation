@@ -2547,7 +2547,7 @@ window.ROTATION = {
      "slot": 200,
      "species": "Vulpix",
      "level": 19,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 201,
@@ -5301,7 +5301,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Toxel",
      "level": 20,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
