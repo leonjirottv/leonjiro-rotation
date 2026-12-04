@@ -1549,7 +1549,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Machamp",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4123,8 +4123,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Karrablast",
      "level": 39,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
