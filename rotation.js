@@ -3494,10 +3494,9 @@ window.ROTATION = {
     },
     {
      "slot": 76,
-     "species": "Gurdurr",
-     "level": 39,
-     "hosted": 2,
-     "approx": true
+     "species": "Feebas",
+     "level": 36,
+     "hosted": 1
     },
     {
      "slot": 77,
