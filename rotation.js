@@ -447,11 +447,9 @@ window.ROTATION = {
     },
     {
      "slot": 33,
-     "species": "Carvanha",
-     "level": 38,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Cherubi",
+     "level": 35,
+     "hosted": 2
     },
     {
      "slot": 34,
@@ -2959,7 +2957,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Blastoise",
      "level": 55,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 23,
