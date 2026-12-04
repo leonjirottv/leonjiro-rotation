@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 217,
-   "known": 208,
+   "known": 209,
    "listChanged": "2026-12-03 22:17:24",
    "slots": [
     {
@@ -436,12 +436,14 @@ window.ROTATION = {
      "slot": 31,
      "species": "Chansey",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 32,
-     "species": null
+     "species": "Charmander",
+     "level": 27,
+     "hosted": 1
     },
     {
      "slot": 33,
@@ -2932,11 +2934,26 @@ window.ROTATION = {
     },
     {
      "slot": 21,
-     "species": "Heracross",
-     "level": 57,
-     "hosted": 12,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Binacle",
+     "level": 15,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       28,
+       8,
+       31,
+       21,
+       16
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 22,
