@@ -908,15 +908,30 @@ window.ROTATION = {
      "slot": 69,
      "species": "Fletchling",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 70,
-     "species": "Pinsir",
-     "level": 59,
-     "hosted": 9,
-     "approx": true,
-     "statsVariants": 4
+     "species": "Fomantis",
+     "level": 37,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       20,
+       27,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 71,
@@ -3302,7 +3317,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Duosion",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 5
     },
     {
