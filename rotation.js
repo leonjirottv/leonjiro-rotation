@@ -391,11 +391,26 @@ window.ROTATION = {
     },
     {
      "slot": 27,
-     "species": "Bronzor",
-     "level": 36,
+     "species": "Bunnelby",
+     "level": 20,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Cheek Pouch",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 28,
@@ -2914,8 +2929,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Basculin",
      "level": 59,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -4121,14 +4135,14 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": null
-    },
-    {
-     "slot": 120,
      "species": "Lucario",
      "level": null,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 120,
+     "species": null
     },
     {
      "slot": 121,
