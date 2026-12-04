@@ -313,7 +313,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Roggenrola",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -2824,8 +2824,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Arrokuda",
      "level": 15,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
