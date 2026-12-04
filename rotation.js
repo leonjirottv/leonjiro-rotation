@@ -483,10 +483,26 @@ window.ROTATION = {
     },
     {
      "slot": 36,
-     "species": "Cherubi",
-     "level": 35,
+     "species": "Clauncher",
+     "level": 36,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Mega Launcher",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       5,
+       5,
+       8,
+       24
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 37,
@@ -2990,7 +3006,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "statsVariants": 3
     },
     {
