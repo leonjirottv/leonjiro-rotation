@@ -1381,27 +1381,9 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": "Lopunny",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Limber",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Lillipup",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 111,
@@ -3946,8 +3928,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Jellicent",
      "level": null,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 106,
