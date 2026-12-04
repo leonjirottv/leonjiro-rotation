@@ -794,27 +794,9 @@ window.ROTATION = {
     },
     {
      "slot": 59,
-     "species": "Dubwool",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Fluffy",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Electrike",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 60,
@@ -3248,7 +3230,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 49,
