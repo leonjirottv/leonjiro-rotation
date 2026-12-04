@@ -1309,27 +1309,10 @@ window.ROTATION = {
     },
     {
      "slot": 97,
-     "species": "Shinx",
-     "level": 38,
-     "hosted": 9,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Guts",
-      "abilityHidden": true,
-      "ivs": [
-       21,
-       31,
-       5,
-       1,
-       18,
-       27
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Indeedee",
+     "level": 59,
+     "hosted": 1,
+     "statsVariants": 3
     },
     {
      "slot": 98,
@@ -3883,7 +3866,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
