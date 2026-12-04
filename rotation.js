@@ -1058,11 +1058,9 @@ window.ROTATION = {
     },
     {
      "slot": 80,
-     "species": "Gothitelle",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Gourgeist",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 81,
@@ -3470,27 +3468,9 @@ window.ROTATION = {
     },
     {
      "slot": 71,
-     "species": "Emolga",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Lax",
-      "ability": "Static",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Escavalier",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 72,
