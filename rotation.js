@@ -2439,11 +2439,26 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": "Carvanha",
-     "level": 38,
-     "hosted": 9,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Trubbish",
+     "level": 26,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Aftermath",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       29,
+       27,
+       31,
+       16
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 192,
@@ -5263,7 +5278,7 @@ window.ROTATION = {
      "slot": 222,
      "species": "Sylveon",
      "level": null,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 223,
