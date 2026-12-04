@@ -814,7 +814,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Espeon",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -3248,10 +3248,9 @@ window.ROTATION = {
     },
     {
      "slot": 52,
-     "species": "Dragapult",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Drakloak",
+     "level": 48,
+     "hosted": 2
     },
     {
      "slot": 53,
