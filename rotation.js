@@ -2620,7 +2620,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Woobat",
      "level": 25,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 210,
@@ -5401,7 +5401,7 @@ window.ROTATION = {
      "slot": 239,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 240,
