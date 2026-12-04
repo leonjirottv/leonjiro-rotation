@@ -665,10 +665,26 @@ window.ROTATION = {
     },
     {
      "slot": 49,
-     "species": "Darumaka",
-     "level": 29,
+     "species": "Dracovish",
+     "level": 58,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Naive",
+      "ability": "Sand Rush",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 50,
@@ -3125,7 +3141,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Corsola",
      "level": 49,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 39,
