@@ -659,11 +659,9 @@ window.ROTATION = {
     },
     {
      "slot": 48,
-     "species": "Darmanitan",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Dewpider",
+     "level": 25,
+     "hosted": 2
     },
     {
      "slot": 49,
@@ -3121,14 +3119,13 @@ window.ROTATION = {
      "slot": 37,
      "species": "Corphish",
      "level": 25,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 38,
-     "species": "Corphish",
-     "level": 25,
-     "hosted": 6,
-     "approx": true
+     "species": "Corsola",
+     "level": 49,
+     "hosted": 1
     },
     {
      "slot": 39,
