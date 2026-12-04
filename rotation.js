@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 217,
-   "known": 212,
+   "known": 213,
    "listChanged": "2026-12-03 22:17:24",
    "slots": [
     {
@@ -1005,7 +1005,10 @@ window.ROTATION = {
     },
     {
      "slot": 77,
-     "species": null
+     "species": "Gothitelle",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 78,
@@ -3407,14 +3410,13 @@ window.ROTATION = {
      "slot": 66,
      "species": "Eldegoss",
      "level": 55,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 67,
-     "species": "Eldegoss",
-     "level": 55,
-     "hosted": 2,
-     "approx": true
+     "species": "Electivire",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 68,
