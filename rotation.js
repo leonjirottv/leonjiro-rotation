@@ -900,27 +900,9 @@ window.ROTATION = {
     },
     {
      "slot": 68,
-     "species": "Farfetchd",
-     "level": 39,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Steadfast",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       29,
-       20,
-       27,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Flareon",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 69,
@@ -3313,10 +3295,26 @@ window.ROTATION = {
     },
     {
      "slot": 58,
-     "species": "Druddigon",
-     "level": 59,
-     "hosted": 4,
-     "approx": true
+     "species": "Dunsparce",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 59,
