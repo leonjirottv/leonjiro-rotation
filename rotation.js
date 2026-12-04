@@ -800,27 +800,9 @@ window.ROTATION = {
     },
     {
      "slot": 60,
-     "species": "Dunsparce",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Run Away",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Elgyem",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 61,
@@ -3234,10 +3216,9 @@ window.ROTATION = {
     },
     {
      "slot": 49,
-     "species": "Dhelmise",
+     "species": "Dragalge",
      "level": 59,
-     "hosted": 116,
-     "approx": true
+     "hosted": 2
     },
     {
      "slot": 50,
