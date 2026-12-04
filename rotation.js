@@ -1195,26 +1195,9 @@ window.ROTATION = {
     },
     {
      "slot": 94,
-     "species": "Zorua",
-     "level": 38,
-     "hosted": 8,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Illusion",
-      "abilityHidden": true,
-      "ivs": [
-       3,
-       18,
-       4,
-       11,
-       31,
-       5
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Aegislash",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 95,
@@ -3655,7 +3638,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Dragapult",
      "level": 57,
-     "hosted": 9
+     "hosted": 11
     },
     {
      "slot": 91,
