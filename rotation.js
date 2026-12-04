@@ -941,27 +941,9 @@ window.ROTATION = {
     },
     {
      "slot": 72,
-     "species": "Fomantis",
-     "level": 37,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Leaf Guard",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       20,
-       27,
-       31,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Frillish",
+     "level": 25,
+     "hosted": 2
     },
     {
      "slot": 73,
@@ -3345,7 +3327,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Duskull",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -3366,27 +3348,9 @@ window.ROTATION = {
     },
     {
      "slot": 62,
-     "species": "Duskull",
-     "level": 18,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Brave",
-      "ability": "Levitate",
-      "abilityHidden": false,
-      "ivs": [
-       22,
-       30,
-       22,
-       20,
-       30,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Dwebble",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 63,
