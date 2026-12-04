@@ -1229,10 +1229,9 @@ window.ROTATION = {
     },
     {
      "slot": 99,
-     "species": "Frillish",
-     "level": 28,
-     "hosted": 1,
-     "approx": true
+     "species": "Jolteon",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 100,
@@ -3241,17 +3240,13 @@ window.ROTATION = {
     },
     {
      "slot": 43,
-     "species": null
-    },
-    {
-     "slot": 44,
      "species": "Crustle",
      "level": 57,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 45,
+     "slot": 44,
      "species": "Cryogonal",
      "level": 49,
      "hosted": 2,
@@ -3275,19 +3270,23 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 46,
+     "slot": 45,
      "species": "Cutiefly",
      "level": 25,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 47,
+     "slot": 46,
      "species": "Dedenne",
      "level": 58,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 47,
+     "species": null
     },
     {
      "slot": 48,
@@ -3817,8 +3816,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Growlithe",
      "level": 15,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -4251,49 +4249,49 @@ window.ROTATION = {
     },
     {
      "slot": 129,
-     "species": null
-    },
-    {
-     "slot": 130,
      "species": "Magnemite",
      "level": 38,
      "hosted": 97,
      "approx": true
     },
     {
-     "slot": 131,
+     "slot": 130,
      "species": "Mamoswine",
      "level": 56,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 132,
+     "slot": 131,
      "species": "Mantine",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 133,
+     "slot": 132,
      "species": "Mantyke",
      "level": 15,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 134,
+     "slot": 133,
      "species": "Maractus",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 135,
+     "slot": 134,
      "species": "Mareanie",
      "level": 29,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 135,
+     "species": null
     },
     {
      "slot": 136,
@@ -5189,10 +5187,6 @@ window.ROTATION = {
     },
     {
      "slot": 216,
-     "species": null
-    },
-    {
-     "slot": 217,
      "species": "Solosis",
      "level": 16,
      "hosted": 2,
@@ -5216,11 +5210,15 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 218,
+     "slot": 217,
      "species": "Spheal",
      "level": 37,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 218,
+     "species": null
     },
     {
      "slot": 219,
