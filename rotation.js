@@ -1389,7 +1389,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Linoone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -1410,11 +1410,26 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": "Lycanroc",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Lopunny",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Limber",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 113,
@@ -3950,8 +3965,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Jolteon",
      "level": null,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8
     },
     {
      "slot": 107,
@@ -4843,14 +4857,14 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": null
-    },
-    {
-     "slot": 183,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 12,
      "approx": true
+    },
+    {
+     "slot": 183,
+     "species": null
     },
     {
      "slot": 184,
