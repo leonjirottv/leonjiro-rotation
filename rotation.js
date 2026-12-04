@@ -781,10 +781,9 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": "Drifloon",
-     "level": 38,
-     "hosted": 4,
-     "approx": true
+     "species": "Durant",
+     "level": 56,
+     "hosted": 1
     },
     {
      "slot": 58,
@@ -3236,7 +3235,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Dedenne",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
