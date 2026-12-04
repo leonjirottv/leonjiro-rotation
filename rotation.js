@@ -1070,27 +1070,9 @@ window.ROTATION = {
     },
     {
      "slot": 82,
-     "species": "Gothorita",
-     "level": 47,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Brave",
-      "ability": "Competitive",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       9,
-       10,
-       31,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Gourgeist",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 83,
@@ -3495,24 +3477,23 @@ window.ROTATION = {
     },
     {
      "slot": 73,
-     "species": "Espeon",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
+     "species": "Espurr",
+     "level": 27,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Magic Bounce",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
       "ivs": [
        31,
+       22,
        31,
-       31,
-       31,
-       31,
-       31
+       22,
+       30,
+       11
       ],
-      "stars": 5,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
