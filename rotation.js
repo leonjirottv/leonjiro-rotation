@@ -2690,8 +2690,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Zigzagoon",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -5443,8 +5442,7 @@ window.ROTATION = {
      "slot": 244,
      "species": "Walrein",
      "level": 55,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 245,
@@ -5472,10 +5470,6 @@ window.ROTATION = {
     },
     {
      "slot": 246,
-     "species": null
-    },
-    {
-     "slot": 247,
      "species": "Whismur",
      "level": 28,
      "hosted": 2,
@@ -5497,6 +5491,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 247,
+     "species": null
     },
     {
      "slot": 248,
