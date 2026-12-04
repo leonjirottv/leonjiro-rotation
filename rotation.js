@@ -1231,7 +1231,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Jolteon",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 100,
@@ -3823,8 +3823,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Grubbin",
      "level": 19,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -4291,10 +4290,6 @@ window.ROTATION = {
     },
     {
      "slot": 135,
-     "species": null
-    },
-    {
-     "slot": 136,
      "species": "Mienfoo",
      "level": 38,
      "hosted": 4,
@@ -4316,6 +4311,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 136,
+     "species": null
     },
     {
      "slot": 137,
