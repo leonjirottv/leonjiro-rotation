@@ -1197,7 +1197,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Honedge",
      "level": 36,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 95,
@@ -3638,7 +3638,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Palossand",
      "level": 58,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 91,
