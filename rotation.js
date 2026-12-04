@@ -1165,10 +1165,9 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": "Impidimp",
-     "level": 36,
-     "hosted": 1,
-     "statsVariants": 2
+     "species": "Electrike",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 93,
