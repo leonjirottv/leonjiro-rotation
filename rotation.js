@@ -531,7 +531,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Comfey",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -3036,11 +3036,26 @@ window.ROTATION = {
     },
     {
      "slot": 28,
-     "species": "Carbink",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Charizard",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 29,
