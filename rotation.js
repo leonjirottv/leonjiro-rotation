@@ -2649,8 +2649,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Wooper",
      "level": 18,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 212,
@@ -5412,8 +5411,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Venusaur",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -5448,14 +5446,14 @@ window.ROTATION = {
     },
     {
      "slot": 244,
-     "species": null
-    },
-    {
-     "slot": 245,
      "species": "Walrein",
      "level": 55,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 245,
+     "species": null
     },
     {
      "slot": 246,
