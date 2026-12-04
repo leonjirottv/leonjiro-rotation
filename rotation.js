@@ -2372,10 +2372,26 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": "Togepi",
-     "level": 16,
-     "hosted": 7,
-     "statsVariants": 2
+     "species": "Stunfisk",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Mimicry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       21
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 189,
@@ -5021,7 +5037,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Woobat",
      "level": 25,
-     "hosted": 6
+     "hosted": 7
     },
     {
      "slot": 220,
