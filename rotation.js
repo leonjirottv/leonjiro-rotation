@@ -1165,9 +1165,9 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": "Electrike",
-     "level": 18,
-     "hosted": 3
+     "species": "Turtonator",
+     "level": 56,
+     "hosted": 1
     },
     {
      "slot": 93,
@@ -3598,7 +3598,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 1
+     "hosted": 3
     },
     {
      "slot": 87,
