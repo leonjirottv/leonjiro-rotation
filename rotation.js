@@ -638,7 +638,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Deino",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -3119,27 +3119,9 @@ window.ROTATION = {
     },
     {
      "slot": 37,
-     "species": "Conkeldurr",
-     "level": 58,
-     "hosted": 6,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Iron Fist",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       0
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Corphish",
+     "level": 25,
+     "hosted": 1
     },
     {
      "slot": 38,
