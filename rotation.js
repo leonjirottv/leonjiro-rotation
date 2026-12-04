@@ -2539,10 +2539,9 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": "Vulpix",
-     "level": 19,
-     "hosted": 2,
-     "approx": true
+     "species": "Vespiquen",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 200,
@@ -5313,8 +5312,7 @@ window.ROTATION = {
      "slot": 229,
      "species": "Togepi",
      "level": 18,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "statsVariants": 3
     },
     {
@@ -5358,14 +5356,14 @@ window.ROTATION = {
     },
     {
      "slot": 233,
-     "species": null
-    },
-    {
-     "slot": 234,
      "species": "Tympole",
      "level": null,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 234,
+     "species": null
     },
     {
      "slot": 235,
@@ -5543,14 +5541,14 @@ window.ROTATION = {
     },
     {
      "slot": 251,
-     "species": null
-    },
-    {
-     "slot": 252,
      "species": "Yamask",
      "level": 18,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 252,
+     "species": null
     },
     {
      "slot": 253,
