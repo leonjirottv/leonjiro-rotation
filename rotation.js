@@ -2470,7 +2470,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Tympole",
      "level": 26,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 194,
@@ -2742,7 +2742,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 255,
-   "known": 246,
+   "known": 247,
    "listChanged": "2026-12-03 22:13:02",
    "slots": [
     {
@@ -5263,21 +5263,23 @@ window.ROTATION = {
     },
     {
      "slot": 224,
+     "species": "Tauros",
+     "level": 58,
+     "hosted": 5
+    },
+    {
+     "slot": 225,
      "species": "Tentacool",
      "level": null,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 225,
+     "slot": 226,
      "species": "Throh",
      "level": 56,
      "hosted": 4,
      "approx": true
-    },
-    {
-     "slot": 226,
-     "species": null
     },
     {
      "slot": 227,
@@ -5295,6 +5297,10 @@ window.ROTATION = {
     },
     {
      "slot": 229,
+     "species": null
+    },
+    {
+     "slot": 230,
      "species": "Togepi",
      "level": 18,
      "hosted": 4,
@@ -5302,7 +5308,7 @@ window.ROTATION = {
      "statsVariants": 3
     },
     {
-     "slot": 230,
+     "slot": 231,
      "species": "Toxel",
      "level": 20,
      "hosted": 4,
@@ -5310,14 +5316,14 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 231,
+     "slot": 232,
      "species": "Trevenant",
      "level": 55,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 232,
+     "slot": 233,
      "species": "Trubbish",
      "level": 28,
      "hosted": 4,
@@ -5341,15 +5347,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 233,
+     "slot": 234,
      "species": "Tympole",
      "level": null,
      "hosted": 4,
      "approx": true
-    },
-    {
-     "slot": 234,
-     "species": null
     },
     {
      "slot": 235,
@@ -5402,13 +5404,17 @@ window.ROTATION = {
     },
     {
      "slot": 240,
+     "species": null
+    },
+    {
+     "slot": 241,
      "species": "Venipede",
      "level": 26,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 241,
+     "slot": 242,
      "species": "Venusaur",
      "level": 59,
      "hosted": 2,
@@ -5432,15 +5438,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 242,
+     "slot": 243,
      "species": "Vespiquen",
      "level": 55,
      "hosted": 2,
      "approx": true
-    },
-    {
-     "slot": 243,
-     "species": null
     },
     {
      "slot": 244,
@@ -5527,14 +5529,14 @@ window.ROTATION = {
     },
     {
      "slot": 251,
+     "species": null
+    },
+    {
+     "slot": 252,
      "species": "Yamask",
      "level": 18,
      "hosted": 2,
      "approx": true
-    },
-    {
-     "slot": 252,
-     "species": null
     },
     {
      "slot": 253,
