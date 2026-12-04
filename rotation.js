@@ -2323,11 +2323,26 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": "Thievul",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Swirlix",
+     "level": 27,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       15,
+       31,
+       1,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 184,
@@ -4975,27 +4990,10 @@ window.ROTATION = {
     },
     {
      "slot": 211,
-     "species": "Solosis",
-     "level": 16,
+     "species": "Snorunt",
+     "level": 39,
      "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Impish",
-      "ability": "Magic Guard",
-      "abilityHidden": false,
-      "ivs": [
-       9,
-       11,
-       31,
-       9,
-       8,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 212,
