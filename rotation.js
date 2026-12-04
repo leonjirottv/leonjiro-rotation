@@ -5021,7 +5021,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Woobat",
      "level": 25,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 220,
