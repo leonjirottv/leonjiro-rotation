@@ -1082,10 +1082,26 @@ window.ROTATION = {
     },
     {
      "slot": 84,
-     "species": "Gourgeist",
-     "level": 58,
-     "hosted": 4,
-     "approx": true
+     "species": "Wooloo",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 85,
@@ -3496,7 +3512,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Sableye",
      "level": 58,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
