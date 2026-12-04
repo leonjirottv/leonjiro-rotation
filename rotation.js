@@ -1084,7 +1084,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Wooloo",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3535,7 +3535,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Ferroseed",
      "level": 46,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 78,
