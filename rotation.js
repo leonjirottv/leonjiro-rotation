@@ -2372,26 +2372,10 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": "Arctozolt",
-     "level": 58,
-     "hosted": 3,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Calm",
-      "ability": "Slush Rush",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Carvanha",
+     "level": 38,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 189,
@@ -5035,9 +5019,9 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": "Swinub",
-     "level": 27,
-     "hosted": 6
+     "species": "Bewear",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 220,
