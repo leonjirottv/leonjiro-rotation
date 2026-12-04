@@ -1167,7 +1167,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Bunnelby",
      "level": 20,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3615,7 +3615,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Chansey",
      "level": 58,
-     "hosted": 2,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
