@@ -758,10 +758,26 @@ window.ROTATION = {
     },
     {
      "slot": 56,
-     "species": "Dreepy",
-     "level": 39,
-     "hosted": 4,
-     "approx": true
+     "species": "Dunsparce",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 57,
@@ -3214,14 +3230,14 @@ window.ROTATION = {
      "slot": 45,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 46,
-     "species": "Cutiefly",
-     "level": 25,
-     "hosted": 6,
-     "approx": true
+     "species": "Dedenne",
+     "level": 58,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 47,
