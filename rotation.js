@@ -2317,27 +2317,9 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": "Swirlix",
-     "level": 27,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Sweet Veil",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       15,
-       31,
-       1,
-       8,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Stunky",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 183,
@@ -4989,7 +4971,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Snom",
      "level": 19,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 211,
