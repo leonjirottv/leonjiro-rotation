@@ -2346,10 +2346,9 @@ window.ROTATION = {
     },
     {
      "slot": 184,
-     "species": "Togedemaru",
-     "level": 57,
-     "hosted": 4,
-     "approx": true
+     "species": "Sylveon",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 185,
@@ -4999,7 +4998,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Solosis",
      "level": 16,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
