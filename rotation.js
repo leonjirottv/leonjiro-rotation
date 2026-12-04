@@ -2534,7 +2534,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Venusaur",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 4
     },
     {
@@ -5307,7 +5307,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Togedemaru",
      "level": 59,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 229,
