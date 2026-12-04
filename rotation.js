@@ -2582,8 +2582,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Weavile",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -5338,8 +5337,7 @@ window.ROTATION = {
      "slot": 233,
      "species": "Trubbish",
      "level": 28,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -5385,10 +5383,6 @@ window.ROTATION = {
     },
     {
      "slot": 238,
-     "species": null
-    },
-    {
-     "slot": 239,
      "species": "Vanillite",
      "level": 18,
      "hosted": 4,
@@ -5410,6 +5404,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 239,
+     "species": null
     },
     {
      "slot": 240,
