@@ -196,7 +196,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Azurill",
      "level": 28,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -219,8 +219,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Bagon",
      "level": 36,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2752,8 +2751,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": 58,
-     "hosted": 14,
-     "approx": true
+     "hosted": 15
     },
     {
      "slot": 4,
@@ -3348,14 +3346,14 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": null
-    },
-    {
-     "slot": 58,
      "species": "Druddigon",
      "level": 59,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 58,
+     "species": null
     },
     {
      "slot": 59,
