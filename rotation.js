@@ -2713,8 +2713,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Zorua",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -5448,7 +5447,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "Weavile",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
