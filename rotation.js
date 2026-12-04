@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 217,
-   "known": 207,
+   "known": 208,
    "listChanged": "2026-12-03 22:17:24",
    "slots": [
     {
@@ -361,7 +361,10 @@ window.ROTATION = {
     },
     {
      "slot": 25,
-     "species": null
+     "species": "Bronzor",
+     "level": 36,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 26,
@@ -2900,8 +2903,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 16,
@@ -4114,14 +4116,14 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": null
-    },
-    {
-     "slot": 119,
      "species": "Lotad",
      "level": 20,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 119,
+     "species": null
     },
     {
      "slot": 120,
