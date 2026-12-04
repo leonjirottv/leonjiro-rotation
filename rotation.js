@@ -2476,7 +2476,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Tyrantrum",
      "level": 59,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 195,
@@ -5271,8 +5271,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Tentacool",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 226,
@@ -5297,15 +5296,15 @@ window.ROTATION = {
     },
     {
      "slot": 229,
-     "species": null
-    },
-    {
-     "slot": 230,
      "species": "Togepi",
      "level": 18,
      "hosted": 4,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 230,
+     "species": null
     },
     {
      "slot": 231,
