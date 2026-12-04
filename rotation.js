@@ -1297,7 +1297,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Impidimp",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -3855,10 +3855,26 @@ window.ROTATION = {
     },
     {
      "slot": 91,
-     "species": "Palossand",
+     "species": "Gourgeist",
      "level": 58,
-     "hosted": 9,
-     "approx": true
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 92,
