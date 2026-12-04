@@ -338,11 +338,26 @@ window.ROTATION = {
     },
     {
      "slot": 24,
-     "species": "Bounsweet",
-     "level": 26,
+     "species": "Braviary",
+     "level": null,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Defiant",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 25,
@@ -2879,8 +2894,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Baltoy",
      "level": 28,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8
     },
     {
      "slot": 15,
