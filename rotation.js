@@ -1131,14 +1131,14 @@ window.ROTATION = {
      "slot": 89,
      "species": "Hitmonlee",
      "level": 48,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 90,
-     "species": "Hippopotas",
-     "level": 26,
-     "hosted": 6,
-     "approx": true
+     "species": "Hoothoot",
+     "level": 18,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 91,
@@ -3549,8 +3549,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Gible",
      "level": 36,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4445,10 +4444,6 @@ window.ROTATION = {
     },
     {
      "slot": 152,
-     "species": null
-    },
-    {
-     "slot": 153,
      "species": "Oddish",
      "level": 16,
      "hosted": 4,
@@ -4470,6 +4465,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 153,
+     "species": null
     },
     {
      "slot": 154,
