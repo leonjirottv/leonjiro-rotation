@@ -414,27 +414,9 @@ window.ROTATION = {
     },
     {
      "slot": 28,
-     "species": "Buneary",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Calm",
-      "ability": "Klutz",
-      "abilityHidden": false,
-      "ivs": [
-       18,
-       30,
-       30,
-       21,
-       31,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Tangela",
+     "level": 37,
+     "hosted": 1
     },
     {
      "slot": 29,
@@ -2952,8 +2934,7 @@ window.ROTATION = {
      "slot": 18,
      "species": "Beartic",
      "level": 55,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 19,
