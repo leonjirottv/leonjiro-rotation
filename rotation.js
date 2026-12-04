@@ -1119,7 +1119,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Helioptile",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 88,
@@ -3537,10 +3537,9 @@ window.ROTATION = {
     },
     {
      "slot": 81,
-     "species": "Frillish",
-     "level": 27,
-     "hosted": 4,
-     "approx": true
+     "species": "Froslass",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 82,
