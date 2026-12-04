@@ -719,31 +719,13 @@ window.ROTATION = {
      "slot": 52,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 53,
-     "species": "Dracozolt",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Sand Rush",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Drifloon",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 54,
@@ -3160,24 +3142,23 @@ window.ROTATION = {
     },
     {
      "slot": 42,
-     "species": "Cradily",
-     "level": 58,
-     "hosted": 6,
-     "approx": true,
+     "species": "Croagunk",
+     "level": 28,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Storm Drain",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Dry Skin",
+      "abilityHidden": false,
       "ivs": [
+       9,
+       11,
        31,
-       31,
-       31,
-       31,
-       31,
+       9,
+       8,
        31
       ],
-      "stars": 5,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
