@@ -587,10 +587,9 @@ window.ROTATION = {
     },
     {
      "slot": 42,
-     "species": "Corphish",
-     "level": 26,
-     "hosted": 2,
-     "approx": true
+     "species": "Cramorant",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 43,
@@ -3040,10 +3039,9 @@ window.ROTATION = {
     },
     {
      "slot": 32,
-     "species": "Chinchou",
-     "level": 25,
-     "hosted": 6,
-     "approx": true
+     "species": "Clobbopus",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 33,
