@@ -906,27 +906,9 @@ window.ROTATION = {
     },
     {
      "slot": 69,
-     "species": "Feebas",
-     "level": 38,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Swift Swim",
-      "abilityHidden": false,
-      "ivs": [
-       13,
-       22,
-       14,
-       24,
-       17,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Fletchling",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 70,
@@ -3297,7 +3279,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Dunsparce",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -3318,27 +3300,10 @@ window.ROTATION = {
     },
     {
      "slot": 59,
-     "species": "Dunsparce",
-     "level": 58,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Docile",
-      "ability": "Serene Grace",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Duosion",
+     "level": 49,
+     "hosted": 1,
+     "statsVariants": 5
     },
     {
      "slot": 60,
@@ -3346,23 +3311,7 @@ window.ROTATION = {
      "level": 49,
      "hosted": 4,
      "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Bold",
-      "ability": "Magic Guard",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       27,
-       31,
-       31,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 5
     },
     {
      "slot": 61,
