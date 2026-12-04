@@ -1078,7 +1078,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 84,
@@ -3482,27 +3482,9 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": "Espurr",
-     "level": 27,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Infiltrator",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       22,
-       31,
-       22,
-       30,
-       11
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Exploud",
+     "level": 55,
+     "hosted": 1
     },
     {
      "slot": 75,
