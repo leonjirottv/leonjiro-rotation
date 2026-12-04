@@ -1352,10 +1352,9 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": "Lillipup",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Lickitung",
+     "level": 49,
+     "hosted": 2
     },
     {
      "slot": 109,
@@ -3919,8 +3918,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Horsea",
      "level": 16,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
