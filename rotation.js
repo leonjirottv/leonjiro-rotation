@@ -46,14 +46,13 @@ window.ROTATION = {
      "slot": 4,
      "species": "Alakazam",
      "level": 56,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 5,
      "species": "Alcremie",
      "level": 56,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -5507,7 +5506,7 @@ window.ROTATION = {
      "slot": 250,
      "species": "Woobat",
      "level": 25,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 251,
