@@ -589,31 +589,14 @@ window.ROTATION = {
      "slot": 42,
      "species": "Cramorant",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 43,
-     "species": "Armaldo",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Battle Armor",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Cubone",
+     "level": 39,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 44,
@@ -3041,14 +3024,30 @@ window.ROTATION = {
      "slot": 32,
      "species": "Clobbopus",
      "level": 28,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 33,
-     "species": "Clobbopus",
-     "level": 28,
-     "hosted": 6,
-     "approx": true
+     "species": "Cloyster",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Skill Link",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 34,
