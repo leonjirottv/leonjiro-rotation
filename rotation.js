@@ -1311,7 +1311,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Indeedee",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -3888,9 +3888,8 @@ window.ROTATION = {
     {
      "slot": 93,
      "species": "Gourgeist",
-     "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "level": null,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
