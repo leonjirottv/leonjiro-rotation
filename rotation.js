@@ -1241,24 +1241,23 @@ window.ROTATION = {
     },
     {
      "slot": 101,
-     "species": "Krabby",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "species": "Karrablast",
+     "level": 25,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Mild",
-      "ability": "Shell Armor",
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Shed Skin",
       "abilityHidden": false,
       "ivs": [
-       14,
-       31,
-       21,
-       31,
-       24,
+       25,
+       18,
+       30,
+       30,
+       30,
        31
       ],
-      "stars": 1,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
@@ -3828,8 +3827,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Heatmor",
      "level": 59,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 97,
@@ -4296,10 +4294,6 @@ window.ROTATION = {
     },
     {
      "slot": 136,
-     "species": null
-    },
-    {
-     "slot": 137,
      "species": "Mienshao",
      "level": null,
      "hosted": 4,
@@ -4321,6 +4315,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 137,
+     "species": null
     },
     {
      "slot": 138,
