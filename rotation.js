@@ -1329,24 +1329,23 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": "Liepard",
+     "species": "Leafeon",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Unburden",
+      "nature": "Careful",
+      "ability": "Leaf Guard",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       20,
-       27,
        31,
-       31
+       2,
+       31,
+       31,
+       30
       ],
-      "stars": 3,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -3891,7 +3890,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Hitmontop",
      "level": 56,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 102,
