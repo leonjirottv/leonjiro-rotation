@@ -422,7 +422,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Carbink",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -2923,8 +2923,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Beldum",
      "level": 38,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 20,
@@ -4106,14 +4105,14 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": null
-    },
-    {
-     "slot": 121,
      "species": "Lotad",
      "level": 20,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 121,
+     "species": null
     },
     {
      "slot": 122,
