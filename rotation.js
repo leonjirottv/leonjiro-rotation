@@ -2505,7 +2505,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Unfezant",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
