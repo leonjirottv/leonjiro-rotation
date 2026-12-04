@@ -871,11 +871,26 @@ window.ROTATION = {
     },
     {
      "slot": 66,
-     "species": "Exeggcute",
-     "level": 45,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Feebas",
+     "level": 38,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       13,
+       22,
+       14,
+       24,
+       17,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 67,
@@ -3283,14 +3298,13 @@ window.ROTATION = {
      "slot": 55,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 56,
-     "species": "Dreepy",
-     "level": 39,
-     "hosted": 9,
-     "approx": true
+     "species": "Drifloon",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 57,
