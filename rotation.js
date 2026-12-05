@@ -2551,8 +2551,7 @@ window.ROTATION = {
      "slot": 205,
      "species": "Unfezant",
      "level": 57,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -5150,10 +5149,26 @@ window.ROTATION = {
     },
     {
      "slot": 213,
-     "species": "Sizzlipede",
-     "level": 28,
-     "hosted": 2,
-     "approx": true
+     "species": "Skorupi",
+     "level": 29,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       12,
+       31,
+       28,
+       15,
+       24
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 214,
