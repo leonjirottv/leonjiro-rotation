@@ -2783,10 +2783,9 @@ window.ROTATION = {
     },
     {
      "slot": 223,
-     "species": "Wynaut",
+     "species": "Sizzlipede",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 2
     },
     {
      "slot": 224,
@@ -5345,9 +5344,9 @@ window.ROTATION = {
     },
     {
      "slot": 228,
-     "species": "Swinub",
-     "level": 27,
-     "hosted": 4
+     "species": "Cursola",
+     "level": 55,
+     "hosted": 1
     },
     {
      "slot": 229,
