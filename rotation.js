@@ -271,15 +271,14 @@ window.ROTATION = {
      "slot": 16,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 17,
      "species": "Barboach",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 18,
@@ -5583,8 +5582,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Wingull",
      "level": 26,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 257,
