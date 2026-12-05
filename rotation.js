@@ -2516,8 +2516,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Tympole",
      "level": 26,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 203,
@@ -5097,7 +5096,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Silicobra",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
