@@ -2759,38 +2759,23 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": "Kangaskhan",
-     "level": 57,
-     "hosted": 5,
-     "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Inner Focus",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Wishiwashi",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 220,
      "species": "Woobat",
      "level": 25,
-     "hosted": 4
+     "hosted": 4,
+     "approx": true
     },
     {
      "slot": 221,
      "species": "Wooloo",
      "level": null,
      "hosted": 4,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2813,25 +2798,29 @@ window.ROTATION = {
      "slot": 222,
      "species": "Wooper",
      "level": 18,
-     "hosted": 4
+     "hosted": 4,
+     "approx": true
     },
     {
      "slot": 223,
      "species": "Wynaut",
      "level": null,
-     "hosted": 4
+     "hosted": 4,
+     "approx": true
     },
     {
      "slot": 224,
      "species": "Yamask",
      "level": 29,
-     "hosted": 4
+     "hosted": 4,
+     "approx": true
     },
     {
      "slot": 225,
      "species": "Yamper",
      "level": 18,
      "hosted": 4,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -2855,6 +2844,7 @@ window.ROTATION = {
      "species": "Zigzagoon",
      "level": 20,
      "hosted": 4,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2878,6 +2868,7 @@ window.ROTATION = {
      "species": "Zorua",
      "level": 38,
      "hosted": 4,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2901,6 +2892,7 @@ window.ROTATION = {
      "species": "Sandshrew",
      "level": 36,
      "hosted": 2,
+     "approx": true,
      "statsVariants": 2
     }
    ]
@@ -5355,7 +5347,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Cursola",
      "level": 55,
-     "hosted": 10
+     "hosted": 12
     },
     {
      "slot": 226,
