@@ -2005,7 +2005,7 @@ window.ROTATION = {
      "slot": 159,
      "species": "Salazzle",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -4812,10 +4812,26 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": "Poliwrath",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Poliwag",
+     "level": 27,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       29,
+       31,
+       20,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 169,
