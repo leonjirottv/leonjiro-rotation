@@ -4300,8 +4300,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Lurantis",
      "level": 57,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 127,
@@ -4592,14 +4591,14 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": null
-    },
-    {
-     "slot": 149,
      "species": "Natu",
      "level": null,
      "hosted": 18,
      "approx": true
+    },
+    {
+     "slot": 149,
+     "species": null
     },
     {
      "slot": 150,
