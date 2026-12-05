@@ -1996,27 +1996,10 @@ window.ROTATION = {
     },
     {
      "slot": 158,
-     "species": "Stonjourner",
-     "level": 59,
-     "hosted": 7,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Power Spot",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Rufflet",
+     "level": 38,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 159,
@@ -4787,7 +4770,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Pincurchin",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 167,
