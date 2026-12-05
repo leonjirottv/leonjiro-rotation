@@ -2080,10 +2080,10 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": "Scyther",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Seedot",
+     "level": 20,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 169,
