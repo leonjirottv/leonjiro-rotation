@@ -5501,7 +5501,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Walrein",
      "level": 55,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 252,
