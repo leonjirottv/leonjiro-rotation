@@ -1734,8 +1734,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Morpeko",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -2276,10 +2275,6 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": null
-    },
-    {
-     "slot": 181,
      "species": "Skwovet",
      "level": 20,
      "hosted": 2,
@@ -2301,6 +2296,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 181,
+     "species": null
     },
     {
      "slot": 182,
@@ -4532,7 +4531,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
