@@ -2153,10 +2153,9 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": "Shelmet",
-     "level": 39,
-     "hosted": 2,
-     "approx": true
+     "species": "Sinistea",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 175,
@@ -4926,7 +4925,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Riolu",
      "level": 20,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 183,
