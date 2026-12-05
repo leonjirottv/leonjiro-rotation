@@ -1590,10 +1590,10 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": "Mantyke",
-     "level": 18,
-     "hosted": 2,
-     "approx": true
+     "species": "Manectric",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 121,
@@ -4154,8 +4154,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Koffing",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -4969,14 +4968,14 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": null
-    },
-    {
-     "slot": 187,
      "species": "Rotom",
      "level": 57,
      "hosted": 14,
      "approx": true
+    },
+    {
+     "slot": 187,
+     "species": null
     },
     {
      "slot": 188,
