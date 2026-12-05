@@ -1914,8 +1914,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Pichu",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 151,
@@ -2377,10 +2376,6 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": null
-    },
-    {
-     "slot": 189,
      "species": "Solrock",
      "level": 57,
      "hosted": 2,
@@ -2402,6 +2397,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 189,
+     "species": null
     },
     {
      "slot": 190,
@@ -4703,10 +4702,26 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": "Oranguru",
-     "level": 57,
-     "hosted": 4,
-     "approx": true
+     "species": "Onix",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       15,
+       6,
+       11,
+       15
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 158,
