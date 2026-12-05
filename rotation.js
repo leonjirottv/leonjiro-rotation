@@ -2423,27 +2423,9 @@ window.ROTATION = {
     },
     {
      "slot": 193,
-     "species": "Stunfisk",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Hardy",
-      "ability": "Mimicry",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       21
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Sylveon",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 194,
@@ -5071,27 +5053,9 @@ window.ROTATION = {
     },
     {
      "slot": 201,
-     "species": "Scizor",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Serious",
-      "ability": "Technician",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Seaking",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 202,
