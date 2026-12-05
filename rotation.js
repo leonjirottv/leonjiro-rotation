@@ -1651,7 +1651,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Mawile",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4432,8 +4432,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Maractus",
      "level": 59,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 137,
@@ -4854,14 +4853,14 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": null
-    },
-    {
-     "slot": 168,
      "species": "Ponyta",
      "level": 26,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 168,
+     "species": null
     },
     {
      "slot": 169,
