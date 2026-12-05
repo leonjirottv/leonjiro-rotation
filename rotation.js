@@ -2593,8 +2593,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Vulpix",
      "level": 19,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 210,
@@ -5187,10 +5186,9 @@ window.ROTATION = {
     },
     {
      "slot": 217,
-     "species": "Slowpoke",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Snom",
+     "level": 19,
+     "hosted": 1
     },
     {
      "slot": 218,
