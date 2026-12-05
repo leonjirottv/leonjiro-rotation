@@ -1597,10 +1597,9 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Sawk",
-     "level": 56,
-     "hosted": 2,
-     "statsVariants": 2
+     "species": "Cufant",
+     "level": 36,
+     "hosted": 1
     },
     {
      "slot": 122,
@@ -4198,9 +4197,9 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Venipede",
-     "level": 26,
-     "hosted": 5
+     "species": "Absol",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 117,
