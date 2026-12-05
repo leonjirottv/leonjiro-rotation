@@ -1597,9 +1597,26 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Kirlia",
-     "level": 48,
-     "hosted": 4
+     "species": "Stonjourner",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Power Spot",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 122,
@@ -4199,7 +4216,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Larvitar",
      "level": 38,
-     "hosted": 12
+     "hosted": 14
     },
     {
      "slot": 117,
