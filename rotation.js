@@ -2451,7 +2451,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Torkoal",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 198,
@@ -5057,10 +5057,10 @@ window.ROTATION = {
     },
     {
      "slot": 205,
-     "species": "Sharpedo",
-     "level": 56,
+     "species": "Shellos",
+     "level": 18,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 2
     },
     {
      "slot": 206,
