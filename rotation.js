@@ -2325,14 +2325,13 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": "Snorlax",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
+     "species": "Starmie",
+     "level": 58,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Gluttony",
+      "gender": "Genderless",
+      "nature": "Timid",
+      "ability": "Analytic",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -5028,10 +5027,9 @@ window.ROTATION = {
     },
     {
      "slot": 196,
-     "species": "Runerigus",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Salandit",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 197,
