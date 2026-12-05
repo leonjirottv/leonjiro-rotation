@@ -11,8 +11,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Absol",
      "level": null,
-     "hosted": 10,
-     "approx": true,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -5409,8 +5408,7 @@ window.ROTATION = {
      "slot": 239,
      "species": "Trevenant",
      "level": 55,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 240,
