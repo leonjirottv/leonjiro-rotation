@@ -1885,7 +1885,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Passimian",
      "level": 49,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4683,8 +4683,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Oddish",
      "level": 16,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -5207,14 +5206,14 @@ window.ROTATION = {
     },
     {
      "slot": 209,
-     "species": null
-    },
-    {
-     "slot": 210,
      "species": "Sigilyph",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 210,
+     "species": null
     },
     {
      "slot": 211,
