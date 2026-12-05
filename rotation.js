@@ -313,7 +313,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bewear",
      "level": 38,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 21,
@@ -5597,8 +5597,7 @@ window.ROTATION = {
      "slot": 259,
      "species": "Yamask",
      "level": 18,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 260,
