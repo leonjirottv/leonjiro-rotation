@@ -2660,7 +2660,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Runerigus",
      "level": 59,
-     "hosted": 3
+     "hosted": 5
     },
     {
      "slot": 218,
@@ -5246,7 +5246,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Elekid",
      "level": 38,
-     "hosted": 6,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
