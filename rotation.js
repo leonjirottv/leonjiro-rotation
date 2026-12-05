@@ -1920,8 +1920,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Pidove",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4727,7 +4726,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Oranguru",
      "level": 57,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 159,
