@@ -2622,8 +2622,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Wailord",
      "level": 57,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8
     },
     {
      "slot": 212,
@@ -5198,10 +5197,9 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": "Snom",
-     "level": 19,
-     "hosted": 2,
-     "approx": true
+     "species": "Snover",
+     "level": 36,
+     "hosted": 1
     },
     {
      "slot": 220,
