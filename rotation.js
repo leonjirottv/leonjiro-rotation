@@ -1597,9 +1597,9 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Mantyke",
-     "level": 18,
-     "hosted": 2
+     "species": "Petilil",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 122,
@@ -4174,23 +4174,23 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": "Krabby",
-     "level": 18,
-     "hosted": 4,
+     "species": "Shuckle",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Mild",
-      "ability": "Hyper Cutter",
-      "abilityHidden": false,
+      "nature": "Jolly",
+      "ability": "Contrary",
+      "abilityHidden": true,
       "ivs": [
-       21,
        31,
-       17,
-       22,
-       17,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
