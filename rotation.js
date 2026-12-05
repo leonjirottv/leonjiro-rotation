@@ -200,24 +200,23 @@ window.ROTATION = {
     },
     {
      "slot": 13,
-     "species": "Bagon",
-     "level": 36,
-     "hosted": 10,
-     "approx": true,
+     "species": "Azurill",
+     "level": 28,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Rock Head",
+      "nature": "Gentle",
+      "ability": "Huge Power",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       24,
+       25,
        31,
-       31,
-       5
+       30,
+       7,
+       22
       ],
-      "stars": 3,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
@@ -5497,8 +5496,7 @@ window.ROTATION = {
      "slot": 250,
      "species": "Wailmer",
      "level": 46,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 251,
