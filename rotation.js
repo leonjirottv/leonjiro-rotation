@@ -1705,8 +1705,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Minccino",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 134,
@@ -1911,14 +1910,14 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": null
-    },
-    {
-     "slot": 149,
      "species": "Pichu",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 149,
+     "species": null
     },
     {
      "slot": 150,
@@ -2271,14 +2270,14 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": null
-    },
-    {
-     "slot": 180,
      "species": "Skorupi",
      "level": 28,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 180,
+     "species": null
     },
     {
      "slot": 181,
@@ -4528,8 +4527,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Miltank",
      "level": 57,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8
     },
     {
      "slot": 142,
@@ -4893,14 +4891,14 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": null
-    },
-    {
-     "slot": 172,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 172,
+     "species": null
     },
     {
      "slot": 173,
