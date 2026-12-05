@@ -1847,27 +1847,10 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": "Pangoro",
-     "level": null,
+     "species": "Onix",
+     "level": 59,
      "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Timid",
-      "ability": "Mold Breaker",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 146,
@@ -4656,7 +4639,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Nidoqueen",
      "level": null,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 153,
