@@ -2797,8 +2797,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Yamper",
      "level": 18,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -5381,7 +5380,7 @@ window.ROTATION = {
      "slot": 234,
      "species": "Timburr",
      "level": 26,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 235,
