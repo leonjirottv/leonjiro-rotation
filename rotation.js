@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 228,
-   "known": 222,
+   "known": 223,
    "listChanged": "2026-12-05 13:17:39",
    "slots": [
     {
@@ -246,7 +246,26 @@ window.ROTATION = {
     },
     {
      "slot": 15,
-     "species": null
+     "species": "Baltoy",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Bashful",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       25,
+       26,
+       7,
+       31,
+       20
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 16,
@@ -5530,8 +5549,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Weezing",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 254,
