@@ -2146,10 +2146,9 @@ window.ROTATION = {
     },
     {
      "slot": 173,
-     "species": "Shellos",
-     "level": 15,
+     "species": "Silicobra",
+     "level": 20,
      "hosted": 2,
-     "approx": true,
      "statsVariants": 2
     },
     {
@@ -4925,10 +4924,9 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": "Rockruff",
-     "level": 46,
-     "hosted": 2,
-     "approx": true
+     "species": "Riolu",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 183,
