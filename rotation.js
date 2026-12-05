@@ -4300,7 +4300,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Lurantis",
      "level": 57,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 127,
