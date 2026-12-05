@@ -2587,8 +2587,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 209,
@@ -5182,10 +5181,9 @@ window.ROTATION = {
     },
     {
      "slot": 216,
-     "species": "Skrelp",
+     "species": "Smoochum",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 2
     },
     {
      "slot": 217,
