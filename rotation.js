@@ -148,27 +148,9 @@ window.ROTATION = {
     },
     {
      "slot": 10,
-     "species": "Arrokuda",
-     "level": 35,
-     "hosted": 10,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Bashful",
-      "ability": "Swift Swim",
-      "abilityHidden": false,
-      "ivs": [
-       23,
-       31,
-       5,
-       22,
-       7,
-       23
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Aron",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 11,
@@ -5482,8 +5464,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Venipede",
      "level": 26,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 248,
