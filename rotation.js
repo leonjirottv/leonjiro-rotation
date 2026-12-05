@@ -1755,8 +1755,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Nickit",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -1969,10 +1968,6 @@ window.ROTATION = {
     },
     {
      "slot": 152,
-     "species": null
-    },
-    {
-     "slot": 153,
      "species": "Passimian",
      "level": 49,
      "hosted": 2,
@@ -1994,6 +1989,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 153,
+     "species": null
     },
     {
      "slot": 154,
@@ -4598,7 +4597,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Morpeko",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
