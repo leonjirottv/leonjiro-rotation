@@ -2327,7 +2327,7 @@ window.ROTATION = {
      "slot": 188,
      "species": "Starmie",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Timid",
@@ -5029,7 +5029,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Salandit",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 197,
