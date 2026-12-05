@@ -2660,8 +2660,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Wishiwashi",
      "level": 59,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 218,
@@ -5245,10 +5244,9 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": "Staryu",
-     "level": 39,
-     "hosted": 2,
-     "approx": true
+     "species": "Steelix",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 226,
