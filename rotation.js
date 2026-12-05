@@ -2635,8 +2635,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Weavile",
      "level": 56,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "statsVariants": 2
     },
     {
@@ -5225,27 +5224,9 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": "Solosis",
-     "level": 16,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Impish",
-      "ability": "Magic Guard",
-      "abilityHidden": false,
-      "ivs": [
-       9,
-       11,
-       31,
-       9,
-       8,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Spheal",
+     "level": 37,
+     "hosted": 1
     },
     {
      "slot": 222,
