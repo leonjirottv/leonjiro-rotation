@@ -125,10 +125,26 @@ window.ROTATION = {
     },
     {
      "slot": 9,
-     "species": "Aron",
-     "level": null,
-     "hosted": 6,
-     "approx": true
+     "species": "Cradily",
+     "level": 58,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Storm Drain",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 10,
@@ -5460,7 +5476,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 247,
