@@ -2224,22 +2224,21 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": "Skarmory",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "species": "Slurpuff",
+     "level": 56,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Lax",
-      "ability": "Sturdy",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Unburden",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       31
+       0
       ],
       "stars": 5,
       "shiny": "square",
@@ -4971,10 +4970,9 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": "Froslass",
-     "level": 58,
-     "hosted": 8,
-     "approx": true
+     "species": "Rookidee",
+     "level": 16,
+     "hosted": 2
     },
     {
      "slot": 189,
