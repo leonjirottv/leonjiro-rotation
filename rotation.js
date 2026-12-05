@@ -2660,7 +2660,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Runerigus",
      "level": 59,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 218,
@@ -5244,23 +5244,23 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": "Elekid",
-     "level": 38,
-     "hosted": 9,
+     "species": "Lunatone",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Static",
+      "gender": "Genderless",
+      "nature": "Lax",
+      "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
-       25,
+       31,
+       21,
        31,
        31,
        31,
-       31,
-       29
+       31
       ],
-      "stars": 3,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
