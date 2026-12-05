@@ -2528,7 +2528,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Umbreon",
      "level": 56,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -5127,10 +5127,26 @@ window.ROTATION = {
     },
     {
      "slot": 212,
-     "species": "Sinistea",
-     "level": 59,
+     "species": "Skarmory",
+     "level": 57,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 213,
