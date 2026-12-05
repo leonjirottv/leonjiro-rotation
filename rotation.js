@@ -2273,11 +2273,26 @@ window.ROTATION = {
     },
     {
      "slot": 185,
-     "species": "Sneasel",
-     "level": 20,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Snorlax",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Gluttony",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 186,
@@ -4966,7 +4981,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Rotom",
      "level": 57,
-     "hosted": 15
+     "hosted": 16
     },
     {
      "slot": 194,
