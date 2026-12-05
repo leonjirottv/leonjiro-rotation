@@ -1966,8 +1966,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Pinsir",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 4
     },
     {
@@ -4760,10 +4759,9 @@ window.ROTATION = {
     },
     {
      "slot": 161,
-     "species": "Pawniard",
-     "level": 38,
-     "hosted": 2,
-     "approx": true
+     "species": "Pancham",
+     "level": 28,
+     "hosted": 2
     },
     {
      "slot": 162,
