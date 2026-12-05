@@ -5375,14 +5375,13 @@ window.ROTATION = {
      "slot": 233,
      "species": "Throh",
      "level": 56,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 234,
      "species": "Timburr",
      "level": 26,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 235,
