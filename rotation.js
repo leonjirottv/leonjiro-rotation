@@ -2866,7 +2866,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Sandshrew",
      "level": 36,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     }
    ]
@@ -5403,8 +5403,7 @@ window.ROTATION = {
      "slot": 238,
      "species": "Trapinch",
      "level": 37,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 239,
