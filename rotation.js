@@ -1599,7 +1599,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Cufant",
      "level": 36,
-     "hosted": 8
+     "hosted": 9
     },
     {
      "slot": 122,
@@ -4199,7 +4199,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Absol",
      "level": 57,
-     "hosted": 7
+     "hosted": 9
     },
     {
      "slot": 117,
