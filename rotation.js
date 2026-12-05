@@ -1768,8 +1768,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "NidoranM",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 141,
@@ -1998,14 +1997,14 @@ window.ROTATION = {
     },
     {
      "slot": 154,
-     "species": null
-    },
-    {
-     "slot": 155,
      "species": "Rockruff",
      "level": 37,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 155,
+     "species": null
     },
     {
      "slot": 156,
@@ -2719,15 +2718,15 @@ window.ROTATION = {
     },
     {
      "slot": 212,
-     "species": null
-    },
-    {
-     "slot": 213,
      "species": "Weavile",
      "level": 56,
      "hosted": 6,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 213,
+     "species": null
     },
     {
      "slot": 214,
@@ -4616,8 +4615,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Munna",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -4914,10 +4912,6 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": null
-    },
-    {
-     "slot": 177,
      "species": "Reuniclus",
      "level": 56,
      "hosted": 2,
@@ -4939,6 +4933,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 177,
+     "species": null
     },
     {
      "slot": 178,
