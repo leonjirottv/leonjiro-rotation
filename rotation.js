@@ -2042,7 +2042,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Sandygast",
      "level": 35,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -4832,10 +4832,10 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": "Pyukumuku",
-     "level": null,
-     "hosted": 7,
-     "approx": true
+     "species": "Psyduck",
+     "level": 38,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 172,
