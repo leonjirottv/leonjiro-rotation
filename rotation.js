@@ -2449,11 +2449,9 @@ window.ROTATION = {
     },
     {
      "slot": 197,
-     "species": "Thievul",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Torkoal",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 198,
@@ -5055,7 +5053,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Shellder",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 205,
