@@ -2082,7 +2082,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Seedot",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4862,10 +4862,9 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": "Remoraid",
-     "level": 15,
-     "hosted": 2,
-     "approx": true
+     "species": "Rapidash",
+     "level": 55,
+     "hosted": 2
     },
     {
      "slot": 178,
