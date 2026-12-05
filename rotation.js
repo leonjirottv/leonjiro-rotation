@@ -1599,7 +1599,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Stonjourner",
      "level": 59,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -4214,9 +4214,9 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Larvitar",
-     "level": 38,
-     "hosted": 19
+     "species": "Nincada",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 117,
