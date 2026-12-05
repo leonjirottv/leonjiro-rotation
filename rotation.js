@@ -1637,10 +1637,9 @@ window.ROTATION = {
     },
     {
      "slot": 125,
-     "species": "Cufant",
-     "level": 36,
-     "hosted": 11,
-     "approx": true
+     "species": "Mantyke",
+     "level": 18,
+     "hosted": 1
     },
     {
      "slot": 126,
@@ -4434,8 +4433,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Mamoswine",
      "level": 56,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 134,
@@ -4846,10 +4844,6 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": null
-    },
-    {
-     "slot": 166,
      "species": "Poliwag",
      "level": 27,
      "hosted": 2,
@@ -4871,6 +4865,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 166,
+     "species": null
     },
     {
      "slot": 167,
