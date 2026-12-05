@@ -1979,7 +1979,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Remoraid",
      "level": 27,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 156,
@@ -4758,27 +4758,9 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": "Pikachu",
-     "level": 37,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Lightning Rod",
-      "abilityHidden": true,
-      "ivs": [
-       5,
-       31,
-       1,
-       18,
-       27,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Pidove",
+     "level": 26,
+     "hosted": 1
     },
     {
      "slot": 165,
