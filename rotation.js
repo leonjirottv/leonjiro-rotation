@@ -2843,8 +2843,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Zorua",
      "level": 38,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -5391,8 +5390,7 @@ window.ROTATION = {
      "slot": 236,
      "species": "Togepi",
      "level": 18,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "statsVariants": 3
     },
     {
