@@ -2771,26 +2771,9 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": "Wooloo",
+     "species": "Sizzlipede",
      "level": null,
-     "hosted": 6,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Run Away",
-      "abilityHidden": false,
-      "ivs": [
-       18,
-       4,
-       11,
-       31,
-       31,
-       5
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1
     },
     {
      "slot": 222,
@@ -5345,7 +5328,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Cursola",
      "level": 55,
-     "hosted": 15
+     "hosted": 16
     },
     {
      "slot": 226,
