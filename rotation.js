@@ -1971,27 +1971,9 @@ window.ROTATION = {
     },
     {
      "slot": 154,
-     "species": "Passimian",
-     "level": 49,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
-      "ivs": [
-       4,
-       11,
-       31,
-       31,
-       31,
-       5
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Relicanth",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 155,
@@ -4767,7 +4749,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Pawniard",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 163,
