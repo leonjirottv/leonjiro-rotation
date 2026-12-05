@@ -2112,7 +2112,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Shellos",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4893,10 +4893,9 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": "Rhyhorn",
-     "level": 38,
-     "hosted": 2,
-     "approx": true
+     "species": "Remoraid",
+     "level": 15,
+     "hosted": 2
     },
     {
      "slot": 180,
