@@ -1597,19 +1597,19 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Kangaskhan",
-     "level": 57,
-     "hosted": 6,
+     "species": "Hawlucha",
+     "level": 56,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Inner Focus",
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Mold Breaker",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       31,
-       31,
+       15,
+       16,
        31,
        31
       ],
@@ -4216,7 +4216,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Heatmor",
      "level": 59,
-     "hosted": 3
+     "hosted": 5
     },
     {
      "slot": 117,
