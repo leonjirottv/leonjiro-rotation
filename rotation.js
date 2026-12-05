@@ -2260,27 +2260,10 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": "Slurpuff",
-     "level": 56,
+     "species": "Sneasel",
+     "level": 20,
      "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Unburden",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       0
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 184,
@@ -4972,7 +4955,7 @@ window.ROTATION = {
      "slot": 191,
      "species": "Rotom",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 192,
