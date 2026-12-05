@@ -2429,10 +2429,10 @@ window.ROTATION = {
     },
     {
      "slot": 194,
-     "species": "Stunky",
+     "species": "Thievul",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 195,
@@ -5055,7 +5055,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Seaking",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 202,
