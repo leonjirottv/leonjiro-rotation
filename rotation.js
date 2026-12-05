@@ -1597,9 +1597,26 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Petilil",
-     "level": null,
-     "hosted": 3
+     "species": "Kangaskhan",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 122,
@@ -4199,7 +4216,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Shuckle",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
