@@ -154,24 +154,23 @@ window.ROTATION = {
     },
     {
      "slot": 11,
-     "species": "Axew",
-     "level": 29,
-     "hosted": 10,
-     "approx": true,
+     "species": "Arrokuda",
+     "level": 35,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
-      "ability": "Mold Breaker",
+      "nature": "Bashful",
+      "ability": "Swift Swim",
       "abilityHidden": false,
       "ivs": [
-       25,
-       31,
-       4,
-       16,
        23,
-       31
+       31,
+       5,
+       22,
+       7,
+       23
       ],
-      "stars": 2,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -5470,7 +5469,7 @@ window.ROTATION = {
      "slot": 248,
      "species": "Venusaur",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
