@@ -2123,24 +2123,23 @@ window.ROTATION = {
     },
     {
      "slot": 172,
-     "species": "Sharpedo",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "species": "Shinx",
+     "level": 38,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
-      "ability": "Speed Boost",
+      "nature": "Naive",
+      "ability": "Guts",
       "abilityHidden": true,
       "ivs": [
+       21,
        31,
-       31,
-       31,
-       31,
-       31,
-       31
+       5,
+       1,
+       18,
+       27
       ],
-      "stars": 5,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -4899,7 +4898,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Reuniclus",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
