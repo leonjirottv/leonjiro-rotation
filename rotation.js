@@ -2658,9 +2658,26 @@ window.ROTATION = {
     },
     {
      "slot": 217,
-     "species": "Togedemaru",
+     "species": "Kangaskhan",
      "level": 57,
-     "hosted": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 218,
@@ -5244,26 +5261,9 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": "Lunatone",
-     "level": 57,
-     "hosted": 6,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Lax",
-      "ability": "Levitate",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       21,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Cursola",
+     "level": 55,
+     "hosted": 2
     },
     {
      "slot": 226,
