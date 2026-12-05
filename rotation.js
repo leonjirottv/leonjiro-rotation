@@ -1693,8 +1693,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Miltank",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 132,
@@ -1882,10 +1881,6 @@ window.ROTATION = {
     },
     {
      "slot": 146,
-     "species": null
-    },
-    {
-     "slot": 147,
      "species": "Passimian",
      "level": 49,
      "hosted": 2,
@@ -1907,6 +1902,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 147,
+     "species": null
     },
     {
      "slot": 148,
@@ -2249,10 +2248,6 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": null
-    },
-    {
-     "slot": 179,
      "species": "Skarmory",
      "level": 59,
      "hosted": 2,
@@ -2274,6 +2269,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 179,
+     "species": null
     },
     {
      "slot": 180,
@@ -4484,8 +4483,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Mienshao",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4883,14 +4881,14 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": null
-    },
-    {
-     "slot": 170,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 7,
      "approx": true
+    },
+    {
+     "slot": 170,
+     "species": null
     },
     {
      "slot": 171,
