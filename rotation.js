@@ -1803,8 +1803,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Oddish",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -2013,10 +2012,6 @@ window.ROTATION = {
     },
     {
      "slot": 156,
-     "species": null
-    },
-    {
-     "slot": 157,
      "species": "Stonjourner",
      "level": 59,
      "hosted": 7,
@@ -2038,6 +2033,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 157,
+     "species": null
     },
     {
      "slot": 158,
@@ -2334,15 +2333,15 @@ window.ROTATION = {
     },
     {
      "slot": 184,
-     "species": null
-    },
-    {
-     "slot": 185,
      "species": "Sneasel",
      "level": 16,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 185,
+     "species": null
     },
     {
      "slot": 186,
@@ -4652,8 +4651,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Nidoking",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 152,
@@ -4942,14 +4940,14 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": null
-    },
-    {
-     "slot": 179,
      "species": "Riolu",
      "level": 16,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 179,
+     "species": null
     },
     {
      "slot": 180,
