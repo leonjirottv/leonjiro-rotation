@@ -1597,26 +1597,9 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Hawlucha",
-     "level": 56,
-     "hosted": 10,
-     "stats": {
-      "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Mold Breaker",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       15,
-       16,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Kirlia",
+     "level": 48,
+     "hosted": 2
     },
     {
      "slot": 122,
@@ -4216,7 +4199,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Larvitar",
      "level": 38,
-     "hosted": 8
+     "hosted": 11
     },
     {
      "slot": 117,
