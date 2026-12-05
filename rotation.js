@@ -40,7 +40,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Aegislash",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 4,
@@ -5435,8 +5435,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Tympole",
      "level": null,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 242,
