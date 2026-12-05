@@ -1748,7 +1748,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Munna",
      "level": 18,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -4598,8 +4598,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Morpeko",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
@@ -4905,14 +4904,14 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": null
-    },
-    {
-     "slot": 175,
      "species": "Relicanth",
      "level": 57,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 175,
+     "species": null
     },
     {
      "slot": 176,
