@@ -2394,27 +2394,9 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": "Starmie",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Timid",
-      "ability": "Analytic",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Stunky",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 192,
@@ -5061,10 +5043,26 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": "Salazzle",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Scizor",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 200,
