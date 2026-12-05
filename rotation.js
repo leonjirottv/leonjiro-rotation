@@ -2319,10 +2319,9 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": "Snom",
-     "level": 20,
-     "hosted": 2,
-     "approx": true
+     "species": "Spheal",
+     "level": 39,
+     "hosted": 2
     },
     {
      "slot": 188,
@@ -5006,10 +5005,26 @@ window.ROTATION = {
     },
     {
      "slot": 195,
-     "species": "Rotom",
-     "level": 57,
+     "species": "Sableye",
+     "level": 58,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Prankster",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 196,
