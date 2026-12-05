@@ -1597,9 +1597,10 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Torkoal",
-     "level": 58,
-     "hosted": 3
+     "species": "Sawk",
+     "level": 56,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 122,
@@ -4199,7 +4200,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Venipede",
      "level": 26,
-     "hosted": 4
+     "hosted": 5
     },
     {
      "slot": 117,
