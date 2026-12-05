@@ -284,8 +284,7 @@ window.ROTATION = {
      "slot": 18,
      "species": "Basculin",
      "level": 35,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -5588,8 +5587,7 @@ window.ROTATION = {
      "slot": 257,
      "species": "Woobat",
      "level": 25,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 258,
