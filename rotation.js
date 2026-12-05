@@ -104,7 +104,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Arctozolt",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -5460,8 +5460,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 247,
