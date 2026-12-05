@@ -52,18 +52,17 @@ window.ROTATION = {
      "slot": 5,
      "species": "Alakazam",
      "level": 56,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 6,
-     "species": "Arctovish",
-     "level": 58,
-     "hosted": 10,
-     "approx": true,
+     "species": "Alcremie",
+     "level": 56,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Calm",
-      "ability": "Slush Rush",
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Aroma Veil",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -71,11 +70,11 @@ window.ROTATION = {
        31,
        31,
        31,
-       31
+       0
       ],
       "stars": 5,
       "shiny": "square",
-      "gmax": false
+      "gmax": true
      }
     },
     {
@@ -5428,8 +5427,7 @@ window.ROTATION = {
      "slot": 243,
      "species": "Umbreon",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 244,
