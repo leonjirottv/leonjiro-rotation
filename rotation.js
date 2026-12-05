@@ -4241,7 +4241,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Leafeon",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 120,
