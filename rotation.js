@@ -2574,8 +2574,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 207,
@@ -5151,7 +5150,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Skorupi",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
