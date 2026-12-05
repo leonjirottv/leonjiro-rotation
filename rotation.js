@@ -2436,27 +2436,9 @@ window.ROTATION = {
     },
     {
      "slot": 195,
-     "species": "Swirlix",
-     "level": 27,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Sweet Veil",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       15,
-       31,
-       1,
-       8,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Togedemaru",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 196,
@@ -5061,7 +5043,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Seismitoad",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 203,
