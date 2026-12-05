@@ -2773,8 +2773,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Wooloo",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
