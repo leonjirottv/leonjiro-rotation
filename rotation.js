@@ -5178,7 +5178,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 216,
