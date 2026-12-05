@@ -2400,24 +2400,23 @@ window.ROTATION = {
     },
     {
      "slot": 192,
-     "species": "Stonjourner",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "species": "Swirlix",
+     "level": 27,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Power Spot",
-      "abilityHidden": true,
+      "nature": "Relaxed",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
+       3,
+       15,
        31,
-       31,
-       31,
-       31,
-       31,
+       1,
+       8,
        31
       ],
-      "stars": 5,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -5045,7 +5044,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Scizor",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
