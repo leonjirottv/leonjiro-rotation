@@ -1711,8 +1711,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Morelull",
      "level": 37,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -1917,10 +1916,6 @@ window.ROTATION = {
     },
     {
      "slot": 149,
-     "species": null
-    },
-    {
-     "slot": 150,
      "species": "Pidove",
      "level": 20,
      "hosted": 2,
@@ -1942,6 +1937,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 150,
+     "species": null
     },
     {
      "slot": 151,
@@ -2717,15 +2716,15 @@ window.ROTATION = {
     },
     {
      "slot": 211,
-     "species": null
-    },
-    {
-     "slot": 212,
      "species": "Weavile",
      "level": null,
      "hosted": 6,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 212,
+     "species": null
     },
     {
      "slot": 213,
@@ -4533,8 +4532,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -5454,14 +5452,14 @@ window.ROTATION = {
     },
     {
      "slot": 232,
-     "species": null
-    },
-    {
-     "slot": 233,
      "species": "Throh",
      "level": 56,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 233,
+     "species": null
     },
     {
      "slot": 234,
