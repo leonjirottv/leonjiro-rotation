@@ -1780,8 +1780,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -2006,15 +2005,15 @@ window.ROTATION = {
     },
     {
      "slot": 155,
-     "species": null
-    },
-    {
-     "slot": 156,
      "species": "Roggenrola",
      "level": 18,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 156,
+     "species": null
     },
     {
      "slot": 157,
@@ -2327,15 +2326,15 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": null
-    },
-    {
-     "slot": 184,
      "species": "Sneasel",
      "level": 20,
      "hosted": 6,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 184,
+     "species": null
     },
     {
      "slot": 185,
@@ -4624,14 +4623,13 @@ window.ROTATION = {
      "slot": 149,
      "species": "Natu",
      "level": null,
-     "hosted": 19
+     "hosted": 20
     },
     {
      "slot": 150,
      "species": "Nickit",
      "level": 18,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -5455,14 +5453,14 @@ window.ROTATION = {
     },
     {
      "slot": 234,
-     "species": null
-    },
-    {
-     "slot": 235,
      "species": "Togedemaru",
      "level": 59,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 235,
+     "species": null
     },
     {
      "slot": 236,
