@@ -1639,7 +1639,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Mantyke",
      "level": 18,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 126,
@@ -4439,8 +4439,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Mantine",
      "level": 59,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 135,
@@ -5453,14 +5452,14 @@ window.ROTATION = {
     },
     {
      "slot": 230,
-     "species": null
-    },
-    {
-     "slot": 231,
      "species": "Tauros",
      "level": 58,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 231,
+     "species": null
     },
     {
      "slot": 232,
