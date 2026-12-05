@@ -3197,10 +3197,6 @@ window.ROTATION = {
     },
     {
      "slot": 33,
-     "species": null
-    },
-    {
-     "slot": 34,
      "species": "Cloyster",
      "level": 58,
      "hosted": 2,
@@ -3224,14 +3220,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 35,
+     "slot": 34,
      "species": "Combee",
      "level": 20,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 36,
+     "slot": 35,
      "species": "Comfey",
      "level": null,
      "hosted": 2,
@@ -3255,7 +3251,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 37,
+     "slot": 36,
      "species": "Conkeldurr",
      "level": 58,
      "hosted": 2,
@@ -3279,35 +3275,35 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 38,
+     "slot": 37,
      "species": "Corphish",
      "level": 25,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 39,
+     "slot": 38,
      "species": "Corsola",
      "level": 49,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 40,
+     "slot": 39,
      "species": "Corsola",
      "level": 38,
      "hosted": 8,
      "approx": true
     },
     {
-     "slot": 41,
+     "slot": 40,
      "species": "Cottonee",
      "level": 29,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 42,
+     "slot": 41,
      "species": "Cradily",
      "level": 58,
      "hosted": 2,
@@ -3331,7 +3327,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 43,
+     "slot": 42,
      "species": "Croagunk",
      "level": 28,
      "hosted": 2,
@@ -3355,14 +3351,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 44,
+     "slot": 43,
      "species": "Crustle",
      "level": 57,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 45,
+     "slot": 44,
      "species": "Cryogonal",
      "level": 49,
      "hosted": 2,
@@ -3386,14 +3382,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 46,
+     "slot": 45,
      "species": "Cutiefly",
      "level": 25,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 47,
+     "slot": 46,
      "species": "Dedenne",
      "level": 58,
      "hosted": 2,
@@ -3401,88 +3397,88 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 48,
+     "slot": 47,
      "species": null
     },
     {
-     "slot": 49,
+     "slot": 48,
      "species": "Dewpider",
      "level": 29,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 50,
+     "slot": 49,
      "species": "Dhelmise",
      "level": 59,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 51,
+     "slot": 50,
      "species": "Dragalge",
      "level": 59,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 52,
+     "slot": 51,
      "species": "Dragapult",
      "level": 57,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 53,
+     "slot": 52,
      "species": "Dragonite",
      "level": 58,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 54,
+     "slot": 53,
      "species": "Drakloak",
      "level": 48,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 55,
+     "slot": 54,
      "species": "Drampa",
      "level": 59,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 56,
+     "slot": 55,
      "species": "Dratini",
      "level": 46,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 57,
+     "slot": 56,
      "species": "Dreepy",
      "level": 39,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 58,
+     "slot": 57,
      "species": "Drifloon",
      "level": 28,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 59,
+     "slot": 58,
      "species": "Druddigon",
      "level": 59,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 60,
+     "slot": 59,
      "species": "Dunsparce",
      "level": 58,
      "hosted": 2,
@@ -3504,6 +3500,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 60,
+     "species": null
     },
     {
      "slot": 61,
@@ -3979,10 +3979,6 @@ window.ROTATION = {
     },
     {
      "slot": 99,
-     "species": null
-    },
-    {
-     "slot": 100,
      "species": "Heracross",
      "level": null,
      "hosted": 8,
@@ -3990,7 +3986,7 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 101,
+     "slot": 100,
      "species": "Heracross",
      "level": 57,
      "hosted": 8,
@@ -3998,21 +3994,21 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 102,
+     "slot": 101,
      "species": "Hitmonchan",
      "level": 38,
      "hosted": 8,
      "approx": true
     },
     {
-     "slot": 103,
+     "slot": 102,
      "species": "Hitmontop",
      "level": 56,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 104,
+     "slot": 103,
      "species": "Honedge",
      "level": 20,
      "hosted": 8,
@@ -4036,7 +4032,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 105,
+     "slot": 104,
      "species": "Horsea",
      "level": 16,
      "hosted": 8,
@@ -4060,42 +4056,42 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 106,
+     "slot": 105,
      "species": "Igglybuff",
      "level": null,
      "hosted": 8,
      "approx": true
     },
     {
-     "slot": 107,
+     "slot": 106,
      "species": "Jellicent",
      "level": null,
      "hosted": 8,
      "approx": true
     },
     {
-     "slot": 108,
+     "slot": 107,
      "species": "Jolteon",
      "level": null,
      "hosted": 8,
      "approx": true
     },
     {
-     "slot": 109,
+     "slot": 108,
      "species": "Jynx",
      "level": null,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 110,
+     "slot": 109,
      "species": "Kabuto",
      "level": 16,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 111,
+     "slot": 110,
      "species": "Kabutops",
      "level": 59,
      "hosted": 4,
@@ -4119,7 +4115,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 112,
+     "slot": 111,
      "species": "Kangaskhan",
      "level": null,
      "hosted": 4,
@@ -4143,7 +4139,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 113,
+     "slot": 112,
      "species": "Karrablast",
      "level": 39,
      "hosted": 4,
@@ -4167,21 +4163,21 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 114,
+     "slot": 113,
      "species": "Kingdra",
      "level": 58,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 115,
+     "slot": 114,
      "species": "Klefki",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 116,
+     "slot": 115,
      "species": "Koffing",
      "level": null,
      "hosted": 4,
@@ -4205,7 +4201,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 117,
+     "slot": 116,
      "species": "Shuckle",
      "level": null,
      "hosted": 1,
@@ -4229,6 +4225,13 @@ window.ROTATION = {
      }
     },
     {
+     "slot": 117,
+     "species": "Absol",
+     "level": 57,
+     "hosted": 11,
+     "approx": true
+    },
+    {
      "slot": 118,
      "species": "Larvitar",
      "level": 38,
@@ -4236,55 +4239,47 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": "Larvesta",
-     "level": 49,
-     "hosted": 2,
-     "approx": true
+     "species": "Leafeon",
+     "level": null,
+     "hosted": 3
     },
     {
      "slot": 120,
-     "species": "Leafeon",
-     "level": null,
-     "hosted": 2,
-     "approx": true
-    },
-    {
-     "slot": 121,
      "species": "Lillipup",
      "level": 29,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 122,
+     "slot": 121,
      "species": "Litwick",
      "level": 29,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 123,
+     "slot": 122,
      "species": "Lotad",
      "level": 20,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 124,
+     "slot": 123,
      "species": "Lucario",
      "level": null,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 125,
+     "slot": 124,
      "species": "Lotad",
      "level": 20,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 126,
+     "slot": 125,
      "species": "Lunatone",
      "level": 57,
      "hosted": 4,
@@ -4308,14 +4303,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 127,
+     "slot": 126,
      "species": "Lurantis",
      "level": 57,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 128,
+     "slot": 127,
      "species": "Luxio",
      "level": null,
      "hosted": 6,
@@ -4339,7 +4334,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 129,
+     "slot": 128,
      "species": "Lycanroc",
      "level": 57,
      "hosted": 6,
@@ -4363,14 +4358,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 130,
+     "slot": 129,
      "species": "Magby",
      "level": null,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 131,
+     "slot": 130,
      "species": "Magikarp",
      "level": 28,
      "hosted": 6,
@@ -4378,49 +4373,49 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 132,
+     "slot": 131,
      "species": "Magnemite",
      "level": 38,
      "hosted": 97,
      "approx": true
     },
     {
-     "slot": 133,
+     "slot": 132,
      "species": "Mamoswine",
      "level": 56,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 134,
+     "slot": 133,
      "species": "Mantine",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 135,
+     "slot": 134,
      "species": "Mantyke",
      "level": 15,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 136,
+     "slot": 135,
      "species": "Maractus",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 137,
+     "slot": 136,
      "species": "Mareanie",
      "level": 29,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 138,
+     "slot": 137,
      "species": "Mienfoo",
      "level": 38,
      "hosted": 4,
@@ -4444,7 +4439,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 139,
+     "slot": 138,
      "species": "Mienshao",
      "level": null,
      "hosted": 4,
@@ -4468,7 +4463,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 140,
+     "slot": 139,
      "species": "Milotic",
      "level": 55,
      "hosted": 4,
@@ -4492,14 +4487,14 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 141,
+     "slot": 140,
      "species": "Miltank",
      "level": 57,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 142,
+     "slot": 141,
      "species": "Mimikyu",
      "level": 59,
      "hosted": 2,
@@ -4523,7 +4518,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 143,
+     "slot": 142,
      "species": "Minccino",
      "level": 28,
      "hosted": 2,
@@ -4545,6 +4540,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 143,
+     "species": null
     },
     {
      "slot": 144,
@@ -4776,10 +4775,6 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": null
-    },
-    {
-     "slot": 165,
      "species": "Politoed",
      "level": 57,
      "hosted": 2,
@@ -4803,7 +4798,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 166,
+     "slot": 165,
      "species": "Poliwag",
      "level": 27,
      "hosted": 2,
@@ -4827,21 +4822,21 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 167,
+     "slot": 166,
      "species": "Poliwrath",
      "level": 57,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 168,
+     "slot": 167,
      "species": "Ponyta",
      "level": 26,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 169,
+     "slot": 168,
      "species": "Psyduck",
      "level": 38,
      "hosted": 2,
@@ -4849,56 +4844,56 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 170,
+     "slot": 169,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 7,
      "approx": true
     },
     {
-     "slot": 171,
+     "slot": 170,
      "species": "Pumpkaboo",
      "level": null,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 172,
+     "slot": 171,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 173,
+     "slot": 172,
      "species": "Qwilfish",
      "level": null,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 174,
+     "slot": 173,
      "species": "Ralts",
      "level": 38,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 175,
+     "slot": 174,
      "species": "Relicanth",
      "level": 57,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 176,
+     "slot": 175,
      "species": "Remoraid",
      "level": 15,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 177,
+     "slot": 176,
      "species": "Reuniclus",
      "level": 56,
      "hosted": 2,
@@ -4922,49 +4917,49 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 178,
+     "slot": 177,
      "species": "Rhyhorn",
      "level": 38,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 179,
+     "slot": 178,
      "species": "Riolu",
      "level": 16,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 180,
+     "slot": 179,
      "species": "Riolu",
      "level": 20,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 181,
+     "slot": 180,
      "species": "Rockruff",
      "level": 46,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 182,
+     "slot": 181,
      "species": "Rockruff",
      "level": 49,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 183,
+     "slot": 182,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 9,
      "approx": true
     },
     {
-     "slot": 184,
+     "slot": 183,
      "species": "Roggenrola",
      "level": 28,
      "hosted": 2,
@@ -4972,14 +4967,14 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 185,
+     "slot": 184,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 12,
      "approx": true
     },
     {
-     "slot": 186,
+     "slot": 185,
      "species": "Roggenrola",
      "level": 28,
      "hosted": 4,
@@ -4987,36 +4982,40 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 187,
+     "slot": 186,
      "species": "Froslass",
      "level": 58,
      "hosted": 8,
      "approx": true
     },
     {
-     "slot": 188,
+     "slot": 187,
      "species": "Rookidee",
      "level": 16,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 189,
+     "slot": 188,
      "species": "Rotom",
      "level": 57,
      "hosted": 14,
      "approx": true
     },
     {
-     "slot": 190,
+     "slot": 189,
      "species": null
     },
     {
-     "slot": 191,
+     "slot": 190,
      "species": "Rotom",
      "level": 57,
      "hosted": 14,
      "approx": true
+    },
+    {
+     "slot": 191,
+     "species": null
     },
     {
      "slot": 192,
@@ -5409,45 +5408,41 @@ window.ROTATION = {
     },
     {
      "slot": 230,
-     "species": null
-    },
-    {
-     "slot": 231,
      "species": "Tauros",
      "level": 58,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 232,
+     "slot": 231,
      "species": "Tentacool",
      "level": null,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 233,
+     "slot": 232,
      "species": "Throh",
      "level": 56,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 234,
+     "slot": 233,
      "species": "Timburr",
      "level": 26,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 235,
+     "slot": 234,
      "species": "Togedemaru",
      "level": 59,
      "hosted": 6,
      "approx": true
     },
     {
-     "slot": 236,
+     "slot": 235,
      "species": "Togepi",
      "level": 18,
      "hosted": 6,
@@ -5455,7 +5450,7 @@ window.ROTATION = {
      "statsVariants": 3
     },
     {
-     "slot": 237,
+     "slot": 236,
      "species": "Toxel",
      "level": 20,
      "hosted": 6,
@@ -5463,18 +5458,22 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 238,
+     "slot": 237,
      "species": "Trapinch",
      "level": 37,
      "hosted": 2,
      "approx": true
     },
     {
-     "slot": 239,
+     "slot": 238,
      "species": "Trevenant",
      "level": 55,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 239,
+     "species": null
     },
     {
      "slot": 240,
