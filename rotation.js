@@ -2070,7 +2070,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Scyther",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 167,
@@ -4854,7 +4854,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 176,
