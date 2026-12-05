@@ -2777,10 +2777,9 @@ window.ROTATION = {
     },
     {
      "slot": 222,
-     "species": "Wooper",
-     "level": 18,
-     "hosted": 4,
-     "approx": true
+     "species": "Pyukumuku",
+     "level": 35,
+     "hosted": 1
     },
     {
      "slot": 223,
