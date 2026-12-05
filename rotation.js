@@ -1599,7 +1599,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Kirlia",
      "level": 48,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 122,
@@ -4199,7 +4199,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Nincada",
      "level": 29,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 117,
