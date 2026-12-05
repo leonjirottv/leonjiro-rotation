@@ -1748,8 +1748,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Munna",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -1962,15 +1961,15 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": null
-    },
-    {
-     "slot": 152,
      "species": "Pinsir",
      "level": 59,
      "hosted": 2,
      "approx": true,
      "statsVariants": 4
+    },
+    {
+     "slot": 152,
+     "species": null
     },
     {
      "slot": 153,
@@ -2298,10 +2297,6 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": null
-    },
-    {
-     "slot": 182,
      "species": "Slurpuff",
      "level": 56,
      "hosted": 2,
@@ -2323,6 +2318,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 182,
+     "species": null
     },
     {
      "slot": 183,
@@ -4576,8 +4575,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Morelull",
      "level": 19,
-     "hosted": 5,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -4900,14 +4898,14 @@ window.ROTATION = {
     },
     {
      "slot": 173,
-     "species": null
-    },
-    {
-     "slot": 174,
      "species": "Ralts",
      "level": 38,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 174,
+     "species": null
     },
     {
      "slot": 175,
