@@ -2654,7 +2654,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Wingull",
      "level": 25,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 217,
