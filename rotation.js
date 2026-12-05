@@ -2658,8 +2658,8 @@ window.ROTATION = {
     },
     {
      "slot": 217,
-     "species": "Pyukumuku",
-     "level": 35,
+     "species": "Togedemaru",
+     "level": 57,
      "hosted": 2
     },
     {
@@ -5246,7 +5246,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Lunatone",
      "level": 57,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
