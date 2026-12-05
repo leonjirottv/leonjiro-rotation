@@ -2348,14 +2348,13 @@ window.ROTATION = {
     },
     {
      "slot": 189,
-     "species": "Solrock",
-     "level": 57,
+     "species": "Stonjourner",
+     "level": 59,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Brave",
-      "ability": "Levitate",
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Power Spot",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -5033,27 +5032,9 @@ window.ROTATION = {
     },
     {
      "slot": 197,
-     "species": "Sableye",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Prankster",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Salazzle",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 198,
