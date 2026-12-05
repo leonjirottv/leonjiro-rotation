@@ -150,7 +150,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Aron",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 11,
@@ -5470,8 +5470,7 @@ window.ROTATION = {
      "slot": 248,
      "species": "Venusaur",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
