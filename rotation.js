@@ -2852,7 +2852,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 262,
-   "known": 258,
+   "known": 259,
    "listChanged": "2026-12-04 22:41:26",
    "slots": [
     {
@@ -4970,7 +4970,9 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": null
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 192,
