@@ -1991,8 +1991,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Roggenrola",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -4763,10 +4762,26 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": "Pincurchin",
-     "level": 58,
+     "species": "Pikachu",
+     "level": 37,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       5,
+       31,
+       1,
+       18,
+       27,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 166,
