@@ -2660,7 +2660,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Kangaskhan",
      "level": 57,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -5263,7 +5263,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Cursola",
      "level": 55,
-     "hosted": 4
+     "hosted": 6
     },
     {
      "slot": 226,
