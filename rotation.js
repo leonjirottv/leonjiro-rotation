@@ -34,14 +34,13 @@ window.ROTATION = {
      "slot": 2,
      "species": "Accelgor",
      "level": 59,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 3,
-     "species": "Aerodactyl",
+     "species": "Aegislash",
      "level": 58,
-     "hosted": 4,
-     "approx": true
+     "hosted": 1
     },
     {
      "slot": 4,
@@ -5413,8 +5412,7 @@ window.ROTATION = {
      "slot": 240,
      "species": "Trubbish",
      "level": 28,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
