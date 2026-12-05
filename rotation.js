@@ -4265,8 +4265,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Lucario",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 124,
@@ -5019,14 +5018,14 @@ window.ROTATION = {
     },
     {
      "slot": 192,
-     "species": null
-    },
-    {
-     "slot": 193,
      "species": "Rotom",
      "level": 57,
      "hosted": 14,
      "approx": true
+    },
+    {
+     "slot": 193,
+     "species": null
     },
     {
      "slot": 194,
