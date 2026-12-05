@@ -1597,10 +1597,9 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Mareanie",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Mantyke",
+     "level": 18,
+     "hosted": 2
     },
     {
      "slot": 122,
@@ -4177,7 +4176,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Krabby",
      "level": 18,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
