@@ -2296,11 +2296,26 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": "Sneasel",
-     "level": 16,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Solrock",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 187,
@@ -4985,10 +5000,9 @@ window.ROTATION = {
     },
     {
      "slot": 194,
-     "species": "Rotom",
-     "level": 57,
-     "hosted": 14,
-     "approx": true
+     "species": "Runerigus",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 195,
