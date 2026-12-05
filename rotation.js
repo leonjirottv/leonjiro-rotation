@@ -4203,10 +4203,9 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": "Larvitar",
-     "level": 38,
-     "hosted": 2,
-     "approx": true
+     "species": "Larvesta",
+     "level": 49,
+     "hosted": 1
     },
     {
      "slot": 118,
