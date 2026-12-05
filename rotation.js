@@ -2028,7 +2028,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Sandile",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -4773,10 +4773,9 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": "Ponyta",
-     "level": 26,
-     "hosted": 2,
-     "approx": true
+     "species": "Poliwrath",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 170,
