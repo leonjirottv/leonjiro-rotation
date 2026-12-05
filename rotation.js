@@ -1780,7 +1780,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -4629,7 +4629,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Nickit",
      "level": 18,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
