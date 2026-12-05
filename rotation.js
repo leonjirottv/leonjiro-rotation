@@ -2063,7 +2063,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Scraggy",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4848,10 +4848,9 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": "Qwilfish",
+     "species": "Pyukumuku",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 2
     },
     {
      "slot": 175,
