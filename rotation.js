@@ -4253,7 +4253,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Litwick",
      "level": 29,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 122,
