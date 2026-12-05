@@ -1599,7 +1599,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Petilil",
      "level": null,
-     "hosted": 1
+     "hosted": 3
     },
     {
      "slot": 122,
@@ -4199,8 +4199,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Larvesta",
      "level": 49,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 117,
