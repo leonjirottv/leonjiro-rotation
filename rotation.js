@@ -1854,27 +1854,9 @@ window.ROTATION = {
     },
     {
      "slot": 146,
-     "species": "Passimian",
-     "level": 49,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
-      "ivs": [
-       4,
-       11,
-       31,
-       31,
-       31,
-       5
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Palossand",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 147,
@@ -4643,10 +4625,9 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": "Ninetales",
-     "level": 59,
-     "hosted": 4,
-     "approx": true
+     "species": "Nincada",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 154,
