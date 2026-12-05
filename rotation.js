@@ -1643,11 +1643,9 @@ window.ROTATION = {
     },
     {
      "slot": 126,
-     "species": "Magikarp",
-     "level": 26,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Mareanie",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 127,
@@ -4439,7 +4437,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Mantine",
      "level": 59,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 135,
