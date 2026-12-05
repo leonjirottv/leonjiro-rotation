@@ -2125,7 +2125,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Shinx",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4919,10 +4919,9 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": "Riolu",
-     "level": 20,
-     "hosted": 2,
-     "approx": true
+     "species": "Rhyhorn",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 182,
