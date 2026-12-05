@@ -1762,8 +1762,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "NidoranF",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 140,
@@ -1992,14 +1991,14 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": null
-    },
-    {
-     "slot": 154,
      "species": "Remoraid",
      "level": 27,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 154,
+     "species": null
     },
     {
      "slot": 155,
@@ -2320,14 +2319,14 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": null
-    },
-    {
-     "slot": 183,
      "species": "Smoochum",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 183,
+     "species": null
     },
     {
      "slot": 184,
@@ -4605,15 +4604,13 @@ window.ROTATION = {
      "species": "Morpeko",
      "level": 59,
      "hosted": 4,
-     "approx": true,
      "statsVariants": 2
     },
     {
      "slot": 147,
      "species": "Munchlax",
      "level": 37,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 148,
@@ -4910,14 +4907,14 @@ window.ROTATION = {
     },
     {
      "slot": 175,
-     "species": null
-    },
-    {
-     "slot": 176,
      "species": "Remoraid",
      "level": 15,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 176,
+     "species": null
     },
     {
      "slot": 177,
@@ -5452,14 +5449,14 @@ window.ROTATION = {
     },
     {
      "slot": 233,
-     "species": null
-    },
-    {
-     "slot": 234,
      "species": "Timburr",
      "level": 26,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 234,
+     "species": null
     },
     {
      "slot": 235,
