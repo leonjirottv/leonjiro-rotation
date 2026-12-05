@@ -4271,8 +4271,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Lotad",
      "level": 20,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 125,
@@ -4579,14 +4578,14 @@ window.ROTATION = {
     },
     {
      "slot": 146,
-     "species": null
-    },
-    {
-     "slot": 147,
      "species": "Munchlax",
      "level": 37,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 147,
+     "species": null
     },
     {
      "slot": 148,
