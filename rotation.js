@@ -4277,8 +4277,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Lunatone",
      "level": 57,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -4585,15 +4584,15 @@ window.ROTATION = {
     },
     {
      "slot": 147,
-     "species": null
-    },
-    {
-     "slot": 148,
      "species": "Munna",
      "level": null,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 148,
+     "species": null
     },
     {
      "slot": 149,
@@ -5024,14 +5023,14 @@ window.ROTATION = {
     },
     {
      "slot": 193,
-     "species": null
-    },
-    {
-     "slot": 194,
      "species": "Rotom",
      "level": 57,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 194,
+     "species": null
     },
     {
      "slot": 195,
