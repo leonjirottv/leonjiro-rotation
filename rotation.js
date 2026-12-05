@@ -2402,7 +2402,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Swirlix",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -5065,11 +5065,9 @@ window.ROTATION = {
     },
     {
      "slot": 200,
-     "species": "Sandygast",
-     "level": 35,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Scyther",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 201,
