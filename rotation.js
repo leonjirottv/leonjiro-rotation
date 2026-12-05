@@ -5578,8 +5578,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Wimpod",
      "level": 19,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 256,
