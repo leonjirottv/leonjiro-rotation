@@ -2522,8 +2522,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Tyrantrum",
      "level": 59,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 204,
@@ -5123,27 +5122,9 @@ window.ROTATION = {
     },
     {
      "slot": 211,
-     "species": "Silicobra",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Lax",
-      "ability": "Sand Spit",
-      "abilityHidden": false,
-      "ivs": [
-       16,
-       31,
-       29,
-       31,
-       19,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Sizzlipede",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 212,
