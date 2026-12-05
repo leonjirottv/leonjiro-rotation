@@ -4230,10 +4230,9 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": "Absol",
-     "level": 57,
-     "hosted": 11,
-     "approx": true
+     "species": "Larvitar",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 119,
