@@ -1985,8 +1985,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Rockruff",
      "level": 37,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 157,
@@ -2409,10 +2408,6 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": null
-    },
-    {
-     "slot": 192,
      "species": "Stonjourner",
      "level": 59,
      "hosted": 2,
@@ -2434,6 +2429,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 192,
+     "species": null
     },
     {
      "slot": 193,
@@ -4760,7 +4759,7 @@ window.ROTATION = {
      "slot": 164,
      "species": "Pidove",
      "level": 26,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 165,
