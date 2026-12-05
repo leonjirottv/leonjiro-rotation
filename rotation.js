@@ -2197,7 +2197,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Skorupi",
      "level": 28,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 179,
@@ -4950,8 +4950,7 @@ window.ROTATION = {
      "slot": 187,
      "species": "Roggenrola",
      "level": 28,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
