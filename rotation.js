@@ -5386,8 +5386,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Togedemaru",
      "level": 59,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 236,
