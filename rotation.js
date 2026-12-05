@@ -1597,9 +1597,9 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Kirlia",
-     "level": 48,
-     "hosted": 4
+     "species": "Torkoal",
+     "level": 58,
+     "hosted": 2
     },
     {
      "slot": 122,
@@ -4197,8 +4197,8 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Drampa",
-     "level": 57,
+     "species": "Venipede",
+     "level": 26,
      "hosted": 2
     },
     {
