@@ -2464,8 +2464,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Tranquill",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -5065,7 +5064,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Shinx",
      "level": 36,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 207,
