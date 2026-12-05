@@ -2487,8 +2487,7 @@ window.ROTATION = {
      "slot": 200,
      "species": "Trubbish",
      "level": 26,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -5091,10 +5090,9 @@ window.ROTATION = {
     },
     {
      "slot": 208,
-     "species": "Shinx",
-     "level": 36,
-     "hosted": 2,
-     "approx": true
+     "species": "Sigilyph",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 209,
