@@ -2074,11 +2074,9 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": "Scraggy",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Seaking",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 168,
@@ -4858,10 +4856,9 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": "Relicanth",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Ralts",
+     "level": 38,
+     "hosted": 2
     },
     {
      "slot": 177,
