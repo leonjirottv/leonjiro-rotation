@@ -2628,8 +2628,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Weavile",
      "level": null,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "statsVariants": 2
     },
     {
@@ -5199,7 +5198,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Snover",
      "level": 36,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 220,
