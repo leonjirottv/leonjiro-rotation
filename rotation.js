@@ -1734,7 +1734,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Morpeko",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -4554,8 +4554,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Minccino",
      "level": 28,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4895,14 +4894,14 @@ window.ROTATION = {
     },
     {
      "slot": 172,
-     "species": null
-    },
-    {
-     "slot": 173,
      "species": "Qwilfish",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 173,
+     "species": null
     },
     {
      "slot": 174,
