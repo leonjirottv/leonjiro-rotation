@@ -2648,7 +2648,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Wimpod",
      "level": 15,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 216,
@@ -5236,7 +5236,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Starmie",
      "level": 58,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 224,
