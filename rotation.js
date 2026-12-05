@@ -58,7 +58,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alcremie",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -5427,7 +5427,7 @@ window.ROTATION = {
      "slot": 243,
      "species": "Umbreon",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 244,
