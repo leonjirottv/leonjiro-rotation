@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 226,
-   "known": 217,
+   "known": 218,
    "listChanged": "2026-12-05 00:17:47",
    "slots": [
     {
@@ -1772,7 +1772,9 @@ window.ROTATION = {
     },
     {
      "slot": 141,
-     "species": null
+     "species": "Noibat",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 142,
@@ -4622,8 +4624,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Natu",
      "level": null,
-     "hosted": 18,
-     "approx": true
+     "hosted": 19
     },
     {
      "slot": 150,
@@ -4936,14 +4937,14 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": null
-    },
-    {
-     "slot": 178,
      "species": "Rhyhorn",
      "level": 38,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 178,
+     "species": null
     },
     {
      "slot": 179,
