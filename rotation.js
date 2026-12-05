@@ -102,14 +102,13 @@ window.ROTATION = {
     },
     {
      "slot": 8,
-     "species": "Cradily",
+     "species": "Arctozolt",
      "level": 58,
-     "hosted": 10,
-     "approx": true,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Storm Drain",
+      "gender": "Genderless",
+      "nature": "Calm",
+      "ability": "Slush Rush",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -5455,7 +5454,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "Vanilluxe",
      "level": 59,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 246,
