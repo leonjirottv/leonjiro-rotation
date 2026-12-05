@@ -4259,8 +4259,7 @@ window.ROTATION = {
      "slot": 122,
      "species": "Lotad",
      "level": 20,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 123,
@@ -4573,15 +4572,15 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": null
-    },
-    {
-     "slot": 146,
      "species": "Morpeko",
      "level": 59,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 146,
+     "species": null
     },
     {
      "slot": 147,
@@ -5471,10 +5470,6 @@ window.ROTATION = {
     },
     {
      "slot": 239,
-     "species": null
-    },
-    {
-     "slot": 240,
      "species": "Trubbish",
      "level": 28,
      "hosted": 6,
@@ -5496,6 +5491,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 240,
+     "species": null
     },
     {
      "slot": 241,
