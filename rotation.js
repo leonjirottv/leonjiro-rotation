@@ -79,10 +79,9 @@ window.ROTATION = {
     },
     {
      "slot": 7,
-     "species": "Arctozolt",
+     "species": "Arctovish",
      "level": 58,
-     "hosted": 10,
-     "approx": true,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -5456,8 +5455,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "Vanilluxe",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 246,
