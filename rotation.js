@@ -2371,10 +2371,26 @@ window.ROTATION = {
     },
     {
      "slot": 190,
-     "species": "Spheal",
-     "level": 39,
-     "hosted": 2,
-     "approx": true
+     "species": "Stunfisk",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Mimicry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       21
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 191,
