@@ -2431,7 +2431,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Thievul",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -5059,10 +5059,9 @@ window.ROTATION = {
     },
     {
      "slot": 202,
-     "species": "Scyther",
-     "level": 58,
-     "hosted": 2,
-     "approx": true
+     "species": "Seismitoad",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 203,
