@@ -4265,7 +4265,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Lucario",
      "level": null,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 124,
