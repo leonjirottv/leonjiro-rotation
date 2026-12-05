@@ -2438,7 +2438,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Togedemaru",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 196,
@@ -5047,10 +5047,9 @@ window.ROTATION = {
     },
     {
      "slot": 203,
-     "species": "Seaking",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Sharpedo",
+     "level": 56,
+     "hosted": 2
     },
     {
      "slot": 204,
