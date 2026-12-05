@@ -1908,8 +1908,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Petilil",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 150,
@@ -4683,7 +4682,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Oddish",
      "level": 16,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
