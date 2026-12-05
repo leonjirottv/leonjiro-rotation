@@ -2068,11 +2068,9 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": "Scrafty",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Scyther",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 167,
@@ -4854,10 +4852,9 @@ window.ROTATION = {
     },
     {
      "slot": 175,
-     "species": "Ralts",
-     "level": 38,
-     "hosted": 2,
-     "approx": true
+     "species": "Qwilfish",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 176,
