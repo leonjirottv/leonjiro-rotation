@@ -2110,10 +2110,10 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": "Seaking",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Shellos",
+     "level": 15,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 171,
@@ -4889,7 +4889,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Relicanth",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 179,
