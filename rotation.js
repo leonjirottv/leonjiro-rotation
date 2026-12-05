@@ -2464,7 +2464,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Tranquill",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -5068,11 +5068,26 @@ window.ROTATION = {
     },
     {
      "slot": 207,
-     "species": "Shellos",
-     "level": 18,
+     "species": "Shuckle",
+     "level": null,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Contrary",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 208,
