@@ -34,8 +34,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Accelgor",
      "level": 59,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 3,
@@ -5408,7 +5407,7 @@ window.ROTATION = {
      "slot": 239,
      "species": "Trevenant",
      "level": 55,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 240,
