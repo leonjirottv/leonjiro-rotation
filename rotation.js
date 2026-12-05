@@ -1562,7 +1562,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Magikarp",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -4133,8 +4133,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Klefki",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 114,
