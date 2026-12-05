@@ -1649,27 +1649,10 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": "Meowstic",
-     "level": 47,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Infiltrator",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       9,
-       10,
-       31,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Mawile",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 128,
@@ -4443,8 +4426,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Mantyke",
      "level": 15,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 136,
@@ -4865,14 +4847,14 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": null
-    },
-    {
-     "slot": 167,
      "species": "Poliwrath",
      "level": 57,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 167,
+     "species": null
     },
     {
      "slot": 168,
