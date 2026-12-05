@@ -2785,7 +2785,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 5
+     "hosted": 7
     },
     {
      "slot": 224,
@@ -5358,8 +5358,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Tangrowth",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 231,
