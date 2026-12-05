@@ -1599,7 +1599,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Hawlucha",
      "level": 56,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -4216,7 +4216,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Heatmor",
      "level": 59,
-     "hosted": 8
+     "hosted": 9
     },
     {
      "slot": 117,
