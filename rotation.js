@@ -2117,11 +2117,9 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": "Seedot",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Shelmet",
+     "level": 39,
+     "hosted": 2
     },
     {
      "slot": 172,
@@ -4899,10 +4897,26 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": "Riolu",
-     "level": 16,
-     "hosted": 2,
-     "approx": true
+     "species": "Reuniclus",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 181,
