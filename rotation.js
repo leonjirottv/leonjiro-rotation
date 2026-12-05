@@ -2516,7 +2516,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Tympole",
      "level": 26,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 203,
@@ -5117,10 +5117,9 @@ window.ROTATION = {
     },
     {
      "slot": 210,
-     "species": "Sigilyph",
-     "level": null,
-     "hosted": 2,
-     "approx": true
+     "species": "Sinistea",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 211,
