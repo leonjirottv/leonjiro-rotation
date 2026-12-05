@@ -1991,7 +1991,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Roggenrola",
      "level": 18,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -4785,27 +4785,9 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": "Politoed",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Mild",
-      "ability": "Drizzle",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Pincurchin",
+     "level": 58,
+     "hosted": 1
     },
     {
      "slot": 167,
