@@ -5347,8 +5347,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Swinub",
      "level": 27,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 229,
