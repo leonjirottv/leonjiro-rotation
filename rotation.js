@@ -2755,7 +2755,7 @@ window.ROTATION = {
      "slot": 218,
      "species": "Wingull",
      "level": 25,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 219,
@@ -5355,7 +5355,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Cursola",
      "level": 55,
-     "hosted": 8
+     "hosted": 10
     },
     {
      "slot": 226,
