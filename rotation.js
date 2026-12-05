@@ -2510,7 +2510,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Turtonator",
      "level": 56,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 202,
@@ -5095,24 +5095,23 @@ window.ROTATION = {
     },
     {
      "slot": 209,
-     "species": "Shuckle",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
+     "species": "Silicobra",
+     "level": 20,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
+      "nature": "Lax",
+      "ability": "Sand Spit",
+      "abilityHidden": false,
       "ivs": [
+       16,
        31,
+       29,
        31,
-       31,
-       31,
-       31,
+       19,
        31
       ],
-      "stars": 5,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
