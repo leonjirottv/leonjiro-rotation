@@ -307,8 +307,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Beldum",
      "level": 27,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 20,
@@ -5593,8 +5592,7 @@ window.ROTATION = {
      "slot": 258,
      "species": "Wynaut",
      "level": 20,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 259,
