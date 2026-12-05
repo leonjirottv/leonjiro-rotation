@@ -1599,7 +1599,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Kangaskhan",
      "level": 57,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -4214,26 +4214,9 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Shuckle",
-     "level": null,
-     "hosted": 4,
-     "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Heatmor",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 117,
