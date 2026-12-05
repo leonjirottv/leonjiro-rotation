@@ -2442,10 +2442,10 @@ window.ROTATION = {
     },
     {
      "slot": 196,
-     "species": "Sylveon",
-     "level": null,
+     "species": "Togepi",
+     "level": 16,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 2
     },
     {
      "slot": 197,
@@ -5053,10 +5053,9 @@ window.ROTATION = {
     },
     {
      "slot": 204,
-     "species": "Seismitoad",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Shellder",
+     "level": 38,
+     "hosted": 1
     },
     {
      "slot": 205,
