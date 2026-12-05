@@ -4306,8 +4306,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Luxio",
      "level": null,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -4598,10 +4597,6 @@ window.ROTATION = {
     },
     {
      "slot": 149,
-     "species": null
-    },
-    {
-     "slot": 150,
      "species": "Nickit",
      "level": 18,
      "hosted": 4,
@@ -4623,6 +4618,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 150,
+     "species": null
     },
     {
      "slot": 151,
@@ -5029,14 +5028,14 @@ window.ROTATION = {
     },
     {
      "slot": 194,
-     "species": null
-    },
-    {
-     "slot": 195,
      "species": "Runerigus",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 195,
+     "species": null
     },
     {
      "slot": 196,
