@@ -1741,8 +1741,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Mudbray",
      "level": 15,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -1939,10 +1938,6 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": null
-    },
-    {
-     "slot": 151,
      "species": "Pikachu",
      "level": 37,
      "hosted": 2,
@@ -1964,6 +1959,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 151,
+     "species": null
     },
     {
      "slot": 152,
@@ -4554,7 +4553,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Minccino",
      "level": 28,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
