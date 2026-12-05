@@ -2201,10 +2201,26 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": "Sizzlipede",
-     "level": null,
+     "species": "Skwovet",
+     "level": 20,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Cheek Pouch",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 180,
@@ -4950,7 +4966,7 @@ window.ROTATION = {
      "slot": 187,
      "species": "Roggenrola",
      "level": 28,
-     "hosted": 5,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
