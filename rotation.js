@@ -2061,10 +2061,9 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": "Sawk",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
+     "species": "Scraggy",
+     "level": 20,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -4845,7 +4844,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 174,
