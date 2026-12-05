@@ -2574,7 +2574,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 207,
@@ -5171,27 +5171,9 @@ window.ROTATION = {
     },
     {
      "slot": 214,
-     "species": "Skarmory",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Sturdy",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Skrelp",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 215,
