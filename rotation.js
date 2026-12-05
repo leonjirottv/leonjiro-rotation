@@ -1699,8 +1699,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 133,
@@ -1905,14 +1904,14 @@ window.ROTATION = {
     },
     {
      "slot": 147,
-     "species": null
-    },
-    {
-     "slot": 148,
      "species": "Petilil",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 148,
+     "species": null
     },
     {
      "slot": 149,
@@ -4506,8 +4505,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Milotic",
      "level": 55,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -4888,14 +4886,14 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": null
-    },
-    {
-     "slot": 171,
      "species": "Pumpkaboo",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 171,
+     "species": null
     },
     {
      "slot": 172,
