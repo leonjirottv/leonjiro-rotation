@@ -1605,7 +1605,7 @@ window.ROTATION = {
      "slot": 122,
      "species": "Magikarp",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -4357,8 +4357,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Magikarp",
      "level": 28,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "statsVariants": 2
     },
     {
@@ -4625,14 +4624,14 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": null
-    },
-    {
-     "slot": 152,
      "species": "Nidoqueen",
      "level": null,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 152,
+     "species": null
     },
     {
      "slot": 153,
