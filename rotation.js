@@ -2457,8 +2457,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Toxel",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -5064,10 +5063,9 @@ window.ROTATION = {
     },
     {
      "slot": 206,
-     "species": "Shellder",
-     "level": 38,
-     "hosted": 2,
-     "approx": true
+     "species": "Shinx",
+     "level": 36,
+     "hosted": 1
     },
     {
      "slot": 207,
