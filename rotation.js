@@ -4247,8 +4247,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Lillipup",
      "level": 29,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 121,
@@ -4543,10 +4542,6 @@ window.ROTATION = {
     },
     {
      "slot": 143,
-     "species": null
-    },
-    {
-     "slot": 144,
      "species": "Morelull",
      "level": 19,
      "hosted": 5,
@@ -4568,6 +4563,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 144,
+     "species": null
     },
     {
      "slot": 145,
