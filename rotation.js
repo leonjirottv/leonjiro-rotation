@@ -1885,8 +1885,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Passimian",
      "level": 49,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2355,10 +2354,6 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": null
-    },
-    {
-     "slot": 188,
      "species": "Snorlax",
      "level": null,
      "hosted": 2,
@@ -2380,6 +2375,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 188,
+     "species": null
     },
     {
      "slot": 189,
@@ -4678,8 +4677,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Octillery",
      "level": 47,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 156,
