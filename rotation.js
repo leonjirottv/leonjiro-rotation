@@ -4329,8 +4329,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Lycanroc",
      "level": 57,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -4621,14 +4620,14 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": null
-    },
-    {
-     "slot": 151,
      "species": "Nidoking",
      "level": null,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 151,
+     "species": null
     },
     {
      "slot": 152,
@@ -5489,14 +5488,14 @@ window.ROTATION = {
     },
     {
      "slot": 240,
-     "species": null
-    },
-    {
-     "slot": 241,
      "species": "Tympole",
      "level": null,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 241,
+     "species": null
     },
     {
      "slot": 242,
