@@ -2159,27 +2159,10 @@ window.ROTATION = {
     },
     {
      "slot": 175,
-     "species": "Shinx",
-     "level": 38,
+     "species": "Sirfetchd",
+     "level": 59,
      "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Guts",
-      "abilityHidden": true,
-      "ivs": [
-       21,
-       31,
-       5,
-       1,
-       18,
-       27
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 176,
@@ -4931,7 +4914,7 @@ window.ROTATION = {
      "slot": 183,
      "species": "Riolu",
      "level": 16,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 184,
