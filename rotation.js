@@ -1699,7 +1699,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 133,
