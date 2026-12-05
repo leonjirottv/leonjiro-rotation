@@ -1979,8 +1979,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Remoraid",
      "level": 27,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 156,
@@ -2386,10 +2385,6 @@ window.ROTATION = {
     },
     {
      "slot": 190,
-     "species": null
-    },
-    {
-     "slot": 191,
      "species": "Starmie",
      "level": 58,
      "hosted": 2,
@@ -2411,6 +2406,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 191,
+     "species": null
     },
     {
      "slot": 192,
@@ -4753,10 +4752,9 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": "Pidove",
-     "level": 26,
-     "hosted": 2,
-     "approx": true
+     "species": "Phantump",
+     "level": 29,
+     "hosted": 2
     },
     {
      "slot": 164,
