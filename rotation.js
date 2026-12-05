@@ -2003,11 +2003,26 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": "Sandile",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Salazzle",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Corrosion",
+      "abilityHidden": false,
+      "ivs": [
+       2,
+       13,
+       2,
+       23,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 160,
@@ -4774,24 +4789,23 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": "Poliwag",
-     "level": 27,
+     "species": "Politoed",
+     "level": 57,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
-      "ability": "Water Absorb",
-      "abilityHidden": false,
+      "ability": "Drizzle",
+      "abilityHidden": true,
       "ivs": [
-       25,
-       29,
        31,
-       20,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 2,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
