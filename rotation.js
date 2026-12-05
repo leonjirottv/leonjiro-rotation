@@ -1681,8 +1681,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Metagross",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 130,
@@ -2244,14 +2243,14 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": null
-    },
-    {
-     "slot": 178,
      "species": "Sizzlipede",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 178,
+     "species": null
     },
     {
      "slot": 179,
@@ -4457,8 +4456,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Mareanie",
      "level": 29,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 138,
@@ -4879,15 +4877,15 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": null
-    },
-    {
-     "slot": 169,
      "species": "Psyduck",
      "level": 38,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 169,
+     "species": null
     },
     {
      "slot": 170,
