@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 226,
-   "known": 221,
+   "known": 222,
    "listChanged": "2026-12-05 00:17:47",
    "slots": [
     {
@@ -2087,7 +2087,26 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": null
+     "species": "Sharpedo",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Speed Boost",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 170,
@@ -4868,27 +4887,9 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": "Reuniclus",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Magic Guard",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Relicanth",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 179,
