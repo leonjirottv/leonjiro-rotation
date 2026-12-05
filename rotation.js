@@ -1687,8 +1687,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Milcery",
      "level": 18,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 131,
@@ -1859,10 +1858,6 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": null
-    },
-    {
-     "slot": 146,
      "species": "Pangoro",
      "level": null,
      "hosted": 2,
@@ -1884,6 +1879,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 146,
+     "species": null
     },
     {
      "slot": 147,
@@ -4462,8 +4461,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Mienfoo",
      "level": 38,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -5455,14 +5453,14 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": null
-    },
-    {
-     "slot": 232,
      "species": "Tentacool",
      "level": null,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 232,
+     "species": null
     },
     {
      "slot": 233,
