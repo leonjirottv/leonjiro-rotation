@@ -4352,8 +4352,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Magby",
      "level": null,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7
     },
     {
      "slot": 130,
@@ -5034,10 +5033,6 @@ window.ROTATION = {
     },
     {
      "slot": 195,
-     "species": null
-    },
-    {
-     "slot": 196,
      "species": "Sableye",
      "level": 58,
      "hosted": 2,
@@ -5059,6 +5054,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 196,
+     "species": null
     },
     {
      "slot": 197,
