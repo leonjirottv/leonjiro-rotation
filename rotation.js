@@ -5341,8 +5341,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Swablu",
      "level": 36,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
