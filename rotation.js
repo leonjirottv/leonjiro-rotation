@@ -2767,7 +2767,7 @@ window.ROTATION = {
      "slot": 220,
      "species": "Woobat",
      "level": 25,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 221,
@@ -5346,7 +5346,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Cursola",
      "level": 55,
-     "hosted": 13
+     "hosted": 15
     },
     {
      "slot": 226,
