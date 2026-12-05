@@ -2580,8 +2580,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Venusaur",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 4
     },
     {
@@ -5177,27 +5176,9 @@ window.ROTATION = {
     },
     {
      "slot": 215,
-     "species": "Skorupi",
-     "level": 29,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Sniper",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       12,
-       31,
-       28,
-       15,
-       24
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Slowpoke",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 216,
