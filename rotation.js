@@ -2172,10 +2172,26 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": "Sinistea",
+     "species": "Skarmory",
      "level": 59,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 178,
@@ -4924,7 +4940,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Rockruff",
      "level": 49,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 186,
