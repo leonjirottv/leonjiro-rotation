@@ -1826,8 +1826,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Omastar",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -2036,15 +2035,15 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": null
-    },
-    {
-     "slot": 158,
      "species": "Sandile",
      "level": null,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 158,
+     "species": null
     },
     {
      "slot": 159,
@@ -4651,14 +4650,13 @@ window.ROTATION = {
      "slot": 151,
      "species": "Nidoking",
      "level": null,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 152,
      "species": "Nidoqueen",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 153,
@@ -4947,14 +4945,14 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": null
-    },
-    {
-     "slot": 180,
      "species": "Riolu",
      "level": 20,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 180,
+     "species": null
     },
     {
      "slot": 181,
