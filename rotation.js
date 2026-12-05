@@ -1687,7 +1687,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Milcery",
      "level": 18,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 131,
@@ -4461,7 +4461,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Mienfoo",
      "level": 38,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
