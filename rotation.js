@@ -2654,8 +2654,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Wingull",
      "level": 25,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 217,
@@ -5240,10 +5239,9 @@ window.ROTATION = {
     },
     {
      "slot": 224,
-     "species": "Starmie",
-     "level": 58,
-     "hosted": 2,
-     "approx": true
+     "species": "Staryu",
+     "level": 39,
+     "hosted": 2
     },
     {
      "slot": 225,
