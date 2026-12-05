@@ -4253,8 +4253,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Litwick",
      "level": 29,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 122,
@@ -4566,15 +4565,15 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": null
-    },
-    {
-     "slot": 145,
      "species": "Morpeko",
      "level": 59,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 145,
+     "species": null
     },
     {
      "slot": 146,
@@ -5014,14 +5013,14 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": null
-    },
-    {
-     "slot": 192,
      "species": "Rotom",
      "level": 57,
      "hosted": 14,
      "approx": true
+    },
+    {
+     "slot": 192,
+     "species": null
     },
     {
      "slot": 193,
