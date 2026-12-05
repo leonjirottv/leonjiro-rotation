@@ -4197,9 +4197,26 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Larvesta",
-     "level": 49,
-     "hosted": 3
+     "species": "Shuckle",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Contrary",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 117,
