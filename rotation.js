@@ -177,22 +177,21 @@ window.ROTATION = {
     },
     {
      "slot": 12,
-     "species": "Azurill",
-     "level": 28,
-     "hosted": 10,
-     "approx": true,
+     "species": "Axew",
+     "level": 29,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Gentle",
-      "ability": "Huge Power",
+      "nature": "Modest",
+      "ability": "Mold Breaker",
       "abilityHidden": false,
       "ivs": [
-       24,
        25,
        31,
-       30,
-       7,
-       22
+       4,
+       16,
+       23,
+       31
       ],
       "stars": 2,
       "shiny": "square",
@@ -5492,8 +5491,7 @@ window.ROTATION = {
      "slot": 249,
      "species": "Vespiquen",
      "level": 55,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 250,
