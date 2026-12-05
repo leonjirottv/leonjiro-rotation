@@ -5334,7 +5334,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Stufful",
      "level": 27,
-     "hosted": 8,
+     "hosted": 9,
      "statsVariants": 2
     },
     {
