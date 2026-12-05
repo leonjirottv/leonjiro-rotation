@@ -5433,8 +5433,7 @@ window.ROTATION = {
      "slot": 244,
      "species": "Vanillite",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
