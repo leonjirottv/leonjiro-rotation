@@ -2510,8 +2510,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Turtonator",
      "level": 56,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 202,
@@ -5092,7 +5091,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 209,
