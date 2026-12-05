@@ -223,24 +223,23 @@ window.ROTATION = {
     },
     {
      "slot": 14,
-     "species": "Baltoy",
-     "level": null,
-     "hosted": 10,
-     "approx": true,
+     "species": "Bagon",
+     "level": 36,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Bashful",
-      "ability": "Levitate",
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
-       25,
-       25,
-       26,
-       7,
+       18,
+       4,
+       11,
        31,
-       20
+       31,
+       5
       ],
-      "stars": 1,
+      "stars": 3,
       "shiny": "square",
       "gmax": false
      }
@@ -5502,8 +5501,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Walrein",
      "level": 55,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 252,
