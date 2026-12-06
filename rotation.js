@@ -566,8 +566,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cottonee",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 42,
@@ -2992,7 +2991,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Basculin",
      "level": 59,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -3015,8 +3014,7 @@ window.ROTATION = {
      "slot": 18,
      "species": "Beartic",
      "level": 55,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9
     },
     {
      "slot": 19,
