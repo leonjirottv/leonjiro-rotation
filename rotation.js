@@ -442,8 +442,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Chansey",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -2919,7 +2918,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Aron",
      "level": 38,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
