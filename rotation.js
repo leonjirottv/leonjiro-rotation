@@ -1970,7 +1970,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 5,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -3872,10 +3872,10 @@ window.ROTATION = {
      "level": 28,
      "hosted": 10,
      "stats": {
-      "gender": "Female",
-      "nature": "Modest",
       "ability": "Dry Skin",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3884,9 +3884,9 @@ window.ROTATION = {
        18,
        31
       ],
-      "stars": null,
+      "nature": "Modest",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -4540,7 +4540,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
