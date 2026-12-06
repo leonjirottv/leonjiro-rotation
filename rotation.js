@@ -2016,7 +2016,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Remoraid",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -2037,11 +2037,26 @@ window.ROTATION = {
     },
     {
      "slot": 158,
-     "species": "Roggenrola",
-     "level": 18,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Rockruff",
+     "level": 37,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 159,
@@ -4741,7 +4756,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Nidoqueen",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
