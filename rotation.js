@@ -1032,7 +1032,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Gothitelle",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -3333,27 +3333,9 @@ window.ROTATION = {
     },
     {
      "slot": 59,
-     "species": "Dunsparce",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Docile",
-      "ability": "Serene Grace",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Drifloon",
+     "level": 28,
+     "hosted": 1
     },
     {
      "slot": 60,
