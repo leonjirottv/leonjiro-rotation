@@ -1587,10 +1587,9 @@ window.ROTATION = {
     },
     {
      "slot": 132,
-     "species": "Miltank",
-     "level": null,
-     "hosted": 4,
-     "approx": true
+     "species": "Mimikyu",
+     "level": 59,
+     "hosted": 2
     },
     {
      "slot": 133,
@@ -3948,8 +3947,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Koffing",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
