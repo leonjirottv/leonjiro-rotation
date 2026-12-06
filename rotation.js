@@ -1319,8 +1319,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Krabby",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -3640,7 +3639,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Golett",
      "level": null,
-     "hosted": 7
+     "hosted": 8
     },
     {
      "slot": 90,
