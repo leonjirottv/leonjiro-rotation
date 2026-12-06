@@ -1815,7 +1815,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Petilil",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -1836,24 +1836,23 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": "Petilil",
+     "species": "Pichu",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Quirky",
-      "ability": "Chlorophyll",
+      "nature": "Jolly",
+      "ability": "Static",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
+       22,
        31,
-       31,
+       22,
        30,
-       24
+       11
       ],
-      "stars": 3,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -1863,7 +1862,24 @@ window.ROTATION = {
      "species": "Pichu",
      "level": null,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       22,
+       31,
+       22,
+       30,
+       11
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 152,
@@ -4284,7 +4300,24 @@ window.ROTATION = {
      "slot": 137,
      "species": "Mareanie",
      "level": 29,
-     "hosted": 6
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Regenerator",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       19,
+       31,
+       23,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 138,
