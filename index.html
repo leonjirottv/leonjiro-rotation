@@ -137,6 +137,13 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 .watchbar .w{display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:3px 6px 3px 0}
 .watchbar .w button{border:0;background:none;color:var(--muted);cursor:pointer;margin-left:6px;font-size:.85rem}
 .watchbar .sub{color:var(--muted);font-size:.8rem;margin-top:4px}
+.alertbanner{position:fixed;left:50%;top:12px;transform:translateX(-50%);z-index:60;background:var(--now);color:#fff;border-radius:12px;padding:10px 14px;box-shadow:0 6px 24px rgba(0,0,0,.45);max-width:min(92vw,560px);font-weight:600;display:none;align-items:center;gap:12px}
+.alertbanner.show{display:flex}
+.alertbanner button{border:1px solid rgba(255,255,255,.7);background:transparent;color:#fff;border-radius:999px;padding:3px 10px;cursor:pointer;font:inherit;font-size:.85rem}
+.wctl{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:8px;font-size:.85rem}
+.wctl select{background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--text);padding:3px 8px;font:inherit}
+.wctl label{display:flex;align-items:center;gap:6px;color:var(--text)}
+.wctl button{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:999px;padding:3px 10px;cursor:pointer;font:inherit;font-size:.8rem}
 .sharebtn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer;margin-left:8px}
 .cadv{align-self:center}
 .cadv summary{cursor:pointer;color:var(--muted);font-size:.85rem;padding:6px 0}
@@ -156,6 +163,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
   <div class="tabs" role="tablist" id="tabs"></div>
   <div id="now"></div>
   <div id="watchbar"></div>
+  <div class="alertbanner" id="alertbanner" role="status" aria-live="polite"></div>
   <p class="disclaimer" id="disc"><b>Heads up:</b> nature, IVs, ability and gender are matched by Pokemon from my saved copies and may not be exact for every slot yet. Exact stats are being verified. If it matters, check the in-game raid screen.</p>
   <div class="tools">
     <input id="q" type="search" placeholder="Search a Pokemon…" aria-label="Search a Pokemon">
@@ -429,7 +437,55 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 
   // ---- Features: ETA, watch + notify, shareable links
   var tabCode = {};
-  var NOTIFY_AHEAD = 3;                        // notify when a watched Pokemon is this many slots away (or closer)
+  var NOTIFY_AHEAD = 3;                        // notify when a watched Pokemon is this many slots away (or closer); the viewer can change it
+  var AHEAD_CHOICES = [1, 2, 3, 5, 10], AHEAD_KEY = 'leonjiro-ahead-v1', SOUND_KEY = 'leonjiro-sound-v1';
+  var soundOn = true;
+  try {
+    var av = parseInt(localStorage.getItem(AHEAD_KEY), 10); if(AHEAD_CHOICES.indexOf(av) > -1) NOTIFY_AHEAD = av;
+    soundOn = localStorage.getItem(SOUND_KEY) !== '0';
+  } catch(e){}
+  // Sound: a short three-note chime made with the Web Audio API (no audio file). Browsers only allow sound after the
+  // viewer has clicked or tapped the page once, so the audio context is unlocked on the first interaction.
+  var audioCtx = null;
+  function unlockAudio(){
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext; if(!AC) return;
+      if(!audioCtx) audioCtx = new AC();
+      if(audioCtx.state === 'suspended') audioCtx.resume();
+    } catch(e){}
+  }
+  ['pointerdown','keydown','touchstart'].forEach(function(ev){ document.addEventListener(ev, unlockAudio, {passive:true}); });
+  function playChime(){
+    if(!soundOn || !audioCtx || audioCtx.state !== 'running') return false;
+    var t0 = audioCtx.currentTime;
+    [[880,0],[1175,0.18],[1568,0.36]].forEach(function(n){
+      var o = audioCtx.createOscillator(), g = audioCtx.createGain(), st = t0 + n[1];
+      o.type = 'sine'; o.frequency.value = n[0];
+      g.gain.setValueAtTime(0.0001, st); g.gain.exponentialRampToValueAtTime(0.25, st + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, st + 0.32);
+      o.connect(g); g.connect(audioCtx.destination); o.start(st); o.stop(st + 0.34);
+    });
+    return true;
+  }
+  // In-page banner (works even if browser notifications are blocked) + tab title flag for background tabs
+  var bannerTimer = null, baseTitle = document.title;
+  function showBanner(msg){
+    var b = el('alertbanner'); b.innerHTML = '';
+    b.appendChild(mk('span',null,msg));
+    var x = mk('button',null,'Dismiss'); x.type = 'button'; x.onclick = hideBanner; b.appendChild(x);
+    b.classList.add('show');
+    if(bannerTimer) clearTimeout(bannerTimer);
+    bannerTimer = setTimeout(hideBanner, 120000);
+    document.title = '(!) ' + msg;
+  }
+  function hideBanner(){ el('alertbanner').classList.remove('show'); document.title = baseTitle; }
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden && document.title !== baseTitle) document.title = baseTitle; });
+  function fireAlert(msg){
+    showBanner(msg);
+    playChime();
+    if(window.Notification && Notification.permission === 'granted'){
+      try { new Notification('Raid coming up', {body: msg}); } catch(err){}
+    }
+  }
   var WATCH_KEY = 'leonjiro-watch-v1';
   var watch = {}, notified = {};
   try { watch = JSON.parse(localStorage.getItem(WATCH_KEY) || '{}') || {}; } catch(e){ watch = {}; }
@@ -467,6 +523,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     return {text:t, soon:d <= NOTIFY_AHEAD};
   }
   function toggleWatch(sw, sp){
+    unlockAudio();
     var a = watch[sw] || (watch[sw] = []), i = a.indexOf(sp);
     if(i > -1){ a.splice(i,1); }
     else {
@@ -499,9 +556,23 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
         chip.appendChild(rm); wrap.appendChild(chip);
       });
     });
-    var note = 'Alerts fire when it is '+NOTIFY_AHEAD+' slots away or closer. They only work while this page stays open in a browser tab.';
+    var note = 'Alerts show a banner on this page, play a sound and send a browser notification when it is '+NOTIFY_AHEAD+' slot'+(NOTIFY_AHEAD===1?'':'s')+' away or closer. They only work while this page stays open in a browser tab, and browsers only allow sound after you have clicked on the page once.';
     if(window.Notification && Notification.permission === 'denied') note = 'Browser notifications are blocked for this site, so alerts will only show on this page. '+note;
     else if(!window.Notification) note = 'This browser does not support notifications, so alerts show on this page only. '+note;
+    var ctl = mk('div','wctl');
+    var la = mk('label',null,'Alert me when it is '); var sel = document.createElement('select'); sel.setAttribute('aria-label','Alert distance in slots');
+    AHEAD_CHOICES.forEach(function(n){
+      var o = document.createElement('option'); o.value = n; o.textContent = n+' slot'+(n===1?'':'s')+' away';
+      if(n === NOTIFY_AHEAD) o.selected = true; sel.appendChild(o);
+    });
+    sel.onchange = function(){ unlockAudio(); NOTIFY_AHEAD = +sel.value; try { localStorage.setItem(AHEAD_KEY, String(NOTIFY_AHEAD)); } catch(e){} notified = {}; render(); checkWatch(); };
+    la.appendChild(sel); ctl.appendChild(la);
+    var ls = mk('label'); var cbx = document.createElement('input'); cbx.type = 'checkbox'; cbx.checked = soundOn;
+    cbx.onchange = function(){ unlockAudio(); soundOn = cbx.checked; try { localStorage.setItem(SOUND_KEY, soundOn ? '1' : '0'); } catch(e){} };
+    ls.appendChild(cbx); ls.appendChild(document.createTextNode(' Play a sound')); ctl.appendChild(ls);
+    var tb = mk('button',null,'Test sound'); tb.type = 'button';
+    tb.onclick = function(){ unlockAudio(); setTimeout(function(){ if(!playChime()){ tb.textContent = soundOn ? 'Sound blocked by browser' : 'Sound is off'; setTimeout(function(){ tb.textContent = 'Test sound'; }, 2200); } }, 120); };
+    ctl.appendChild(tb); wrap.appendChild(ctl);
     wrap.appendChild(mk('div','sub',note));
     box.appendChild(wrap);
   }
@@ -514,9 +585,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
         if(notified[k]) return;
         notified[k] = 1;
         var e = etaText(s, sp), msg = sp+' on '+s.switch+' ('+s.game+'): '+e.text;
-        if(window.Notification && Notification.permission === 'granted'){
-          try { new Notification('Raid coming up', {body: msg}); } catch(err){}
-        }
+        fireAlert(msg);
       });
     });
   }
