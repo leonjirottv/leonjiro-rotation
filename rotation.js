@@ -641,10 +641,10 @@ window.ROTATION = {
     },
     {
      "slot": 48,
-     "species": "Darumaka",
-     "level": 29,
+     "species": "Darmanitan",
+     "level": 56,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 2
     },
     {
      "slot": 49,
@@ -3069,15 +3069,14 @@ window.ROTATION = {
      "slot": 25,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "statsVariants": 3
     },
     {
      "slot": 26,
      "species": "Carbink",
      "level": 59,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 9,
      "statsVariants": 2
     },
     {
