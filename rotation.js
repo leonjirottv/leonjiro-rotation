@@ -1378,7 +1378,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Lickitung",
      "level": 49,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 113,
@@ -3719,7 +3719,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
