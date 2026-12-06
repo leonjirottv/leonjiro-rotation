@@ -1882,24 +1882,23 @@ window.ROTATION = {
     },
     {
      "slot": 152,
-     "species": "Pidove",
-     "level": 20,
-     "hosted": 4,
-     "approx": true,
+     "species": "Pikachu",
+     "level": 37,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
-      "ability": "Super Luck",
-      "abilityHidden": false,
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
+       5,
        31,
-       5
+       1,
+       18,
+       27,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4368,7 +4367,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Milotic",
      "level": 55,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -4382,7 +4381,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
