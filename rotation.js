@@ -1459,14 +1459,14 @@ window.ROTATION = {
      "slot": 117,
      "species": "Lucario",
      "level": 57,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 118,
-     "species": "Lucario",
-     "level": 57,
-     "hosted": 2,
-     "approx": true
+     "species": "Lycanroc",
+     "level": null,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 119,
@@ -3779,7 +3779,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Heracross",
      "level": 57,
-     "hosted": 9,
+     "hosted": 10,
      "statsVariants": 2
     },
     {
