@@ -2395,7 +2395,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Passimian",
      "level": 49,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -3144,10 +3144,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 18,
      "stats": {
-      "gender": "Male",
-      "nature": "Lonely",
       "ability": "Synchronize",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        14,
        31,
@@ -3156,9 +3156,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "stars": 2,
+      "nature": "Lonely",
       "shiny": "square",
-      "gmax": false
+      "stars": 2
      }
     },
     {
@@ -5377,7 +5377,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Abra",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
