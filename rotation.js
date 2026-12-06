@@ -442,15 +442,14 @@ window.ROTATION = {
      "slot": 32,
      "species": "Chansey",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 33,
      "species": "Charmander",
      "level": 27,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 34,
@@ -2916,26 +2915,9 @@ window.ROTATION = {
     },
     {
      "slot": 9,
-     "species": "Aron",
-     "level": 38,
-     "hosted": 10,
-     "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Rock Head",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       8,
-       31,
-       28
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Drampa",
+     "level": 57,
+     "hosted": 2
     },
     {
      "slot": 10,
