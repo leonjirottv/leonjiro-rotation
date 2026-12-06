@@ -1746,9 +1746,24 @@ window.ROTATION = {
      "slot": 146,
      "species": "Onix",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 147,
@@ -4123,7 +4138,24 @@ window.ROTATION = {
      "slot": 132,
      "species": "Magnemite",
      "level": 38,
-     "hosted": 99
+     "hosted": 101,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Bold",
+      "ability": "Magnet Pull",
+      "abilityHidden": false,
+      "ivs": [
+       17,
+       31,
+       22,
+       17,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 133,
