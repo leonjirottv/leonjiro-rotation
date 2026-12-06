@@ -1859,26 +1859,25 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": "Pichu",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Pidove",
+     "level": 20,
+     "hosted": 1,
      "stats": {
-      "ability": "Static",
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Super Luck",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
+       3,
+       18,
+       4,
+       11,
        31,
-       22,
-       31,
-       22,
-       30,
-       11
+       5
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -4323,7 +4322,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Mienfoo",
      "level": 38,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
