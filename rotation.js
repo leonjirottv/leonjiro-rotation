@@ -4122,7 +4122,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Magby",
      "level": null,
-     "hosted": 8
+     "hosted": 9
     },
     {
      "slot": 130,
