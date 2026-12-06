@@ -1162,7 +1162,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Honedge",
      "level": 36,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 95,
@@ -3489,7 +3489,7 @@ window.ROTATION = {
      "slot": 73,
      "species": "Emolga",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
