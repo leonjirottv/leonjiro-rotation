@@ -1792,7 +1792,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Passimian",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -4222,7 +4222,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Mantyke",
      "level": 15,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -4245,7 +4245,24 @@ window.ROTATION = {
      "slot": 136,
      "species": "Maractus",
      "level": 59,
-     "hosted": 6
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       21
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 137,
