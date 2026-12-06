@@ -1629,10 +1629,9 @@ window.ROTATION = {
     },
     {
      "slot": 136,
-     "species": "Morpeko",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "species": "Mudbray",
+     "level": 15,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -4003,7 +4002,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Leafeon",
      "level": null,
-     "hosted": 4
+     "hosted": 5
     },
     {
      "slot": 120,
