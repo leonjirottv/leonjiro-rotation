@@ -595,15 +595,13 @@ window.ROTATION = {
      "slot": 43,
      "species": "Cramorant",
      "level": 57,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 44,
-     "species": "Cubone",
-     "level": 39,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Cubchoo",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 45,
@@ -3024,14 +3022,13 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bewear",
      "level": null,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 21,
      "species": "Binacle",
      "level": 15,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
