@@ -369,8 +369,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Bronzor",
      "level": 36,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2872,14 +2871,13 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": 58,
-     "hosted": 17
+     "hosted": 18
     },
     {
      "slot": 4,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 5,
