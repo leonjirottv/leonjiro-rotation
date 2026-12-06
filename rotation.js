@@ -399,8 +399,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Bunnelby",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2882,14 +2881,13 @@ window.ROTATION = {
      "slot": 5,
      "species": "Aggron",
      "level": 59,
-     "hosted": 17
+     "hosted": 18
     },
     {
      "slot": 6,
      "species": "Altaria",
      "level": 57,
-     "hosted": 16,
-     "approx": true
+     "hosted": 17
     },
     {
      "slot": 7,
