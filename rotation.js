@@ -1737,27 +1737,10 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": "Omastar",
+     "species": "Onix",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Swift Swim",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 146,
@@ -4134,7 +4117,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Magmortar",
      "level": 59,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 132,
