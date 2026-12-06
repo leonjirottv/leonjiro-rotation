@@ -1039,7 +1039,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Gothorita",
      "level": 47,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -3356,7 +3356,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Druddigon",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 61,
