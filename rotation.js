@@ -1581,10 +1581,9 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": "Milcery",
-     "level": 18,
-     "hosted": 4,
-     "approx": true
+     "species": "Miltank",
+     "level": null,
+     "hosted": 2
     },
     {
      "slot": 132,
@@ -3943,8 +3942,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Klefki",
      "level": 59,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     },
     {
      "slot": 115,
