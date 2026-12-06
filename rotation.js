@@ -2395,7 +2395,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Frillish",
      "level": 28,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -5360,7 +5360,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Oranguru",
      "level": 57,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
