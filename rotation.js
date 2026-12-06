@@ -1522,7 +1522,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Manectric",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -3863,8 +3863,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Jynx",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 109,
