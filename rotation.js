@@ -376,8 +376,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Buneary",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -2877,7 +2876,7 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 5,
