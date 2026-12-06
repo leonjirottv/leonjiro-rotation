@@ -1319,7 +1319,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Krabby",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -3645,8 +3645,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Goomy",
      "level": 25,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8
     },
     {
      "slot": 91,
