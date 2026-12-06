@@ -399,7 +399,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Bunnelby",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -422,8 +422,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Tangela",
      "level": 37,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 30,
@@ -2887,7 +2886,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Altaria",
      "level": 57,
-     "hosted": 17
+     "hosted": 18
     },
     {
      "slot": 7,
