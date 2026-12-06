@@ -770,6 +770,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
       tbl.appendChild(tr);
     });
     var mtr = document.createElement('tr'); mtr.appendChild(ballCell('Master Ball','')); mtr.appendChild(mk('td','pc','100%')); var mb = mk('td'); var md = mk('div','bar'); var mi = document.createElement('i'); mi.style.width='100%'; md.appendChild(mi); mb.appendChild(md); mtr.appendChild(mb); tbl.appendChild(mtr);
+    var ptr = document.createElement('tr'); ptr.className='premier'; ptr.appendChild(ballCell('Premier Ball (for the protesters)','a Poke Ball in a nicer outfit: same 1× odds')); ptr.appendChild(mk('td','pc',fmtPct(pctFor(rate,1)))); var pb = mk('td'); var pd = mk('div','bar'); var pi = document.createElement('i'); pi.style.width = Math.min(100,pctFor(rate,1))+'%'; pd.appendChild(pi); pb.appendChild(pd); ptr.appendChild(pb); tbl.appendChild(ptr);
     out.appendChild(tbl);
   }
   function renderCalc(){
