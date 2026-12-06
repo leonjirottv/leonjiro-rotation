@@ -468,8 +468,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Chinchou",
      "level": 25,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -2944,14 +2943,13 @@ window.ROTATION = {
      "slot": 11,
      "species": "Aurorus",
      "level": 56,
-     "hosted": 9
+     "hosted": 10
     },
     {
      "slot": 12,
      "species": "Axew",
      "level": null,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9
     },
     {
      "slot": 13,
