@@ -685,7 +685,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Dracovish",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -3073,7 +3073,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 1
+     "hosted": 3
     },
     {
      "slot": 30,
