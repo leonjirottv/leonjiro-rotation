@@ -683,10 +683,9 @@ window.ROTATION = {
     },
     {
      "slot": 52,
-     "species": "Dracozolt",
+     "species": "Dracovish",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -3072,26 +3071,9 @@ window.ROTATION = {
     },
     {
      "slot": 29,
-     "species": "Charizard",
-     "level": 57,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Solar Power",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Sinistea",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 30,
