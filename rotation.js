@@ -1413,7 +1413,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Linoone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3786,7 +3786,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Heatmor",
      "level": 59,
-     "hosted": 9
+     "hosted": 10
     },
     {
      "slot": 98,
