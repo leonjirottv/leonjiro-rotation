@@ -4027,7 +4027,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Lotad",
      "level": 20,
-     "hosted": 6
+     "hosted": 8
     },
     {
      "slot": 125,
