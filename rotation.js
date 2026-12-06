@@ -1484,11 +1484,9 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Machamp",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Machop",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 122,
@@ -3826,8 +3824,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Horsea",
      "level": 16,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
