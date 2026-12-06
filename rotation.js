@@ -1790,14 +1790,13 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Pangoro",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Passimian",
+     "level": 49,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Timid",
-      "ability": "Mold Breaker",
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Receiver",
       "abilityHidden": false,
       "ivs": [
        31,
@@ -1807,7 +1806,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4223,7 +4222,24 @@ window.ROTATION = {
      "slot": 135,
      "species": "Mantyke",
      "level": 15,
-     "hosted": 6
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       31,
+       5,
+       22,
+       7,
+       23
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 136,
