@@ -1601,7 +1601,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Morelull",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -4008,7 +4008,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Larvesta",
      "level": 49,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 118,
