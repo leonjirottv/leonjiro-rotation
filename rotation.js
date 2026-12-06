@@ -1150,8 +1150,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Hippopotas",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 93,
@@ -3458,7 +3457,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Electivire",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 71,
