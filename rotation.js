@@ -2269,7 +2269,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Scraggy",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -5172,7 +5172,7 @@ window.ROTATION = {
      "slot": 164,
      "species": "Pidove",
      "level": 26,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
