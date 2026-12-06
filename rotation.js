@@ -2290,10 +2290,26 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": "Seaking",
-     "level": 57,
+     "species": "Scyther",
+     "level": 59,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 170,
@@ -5195,7 +5211,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Pikachu",
      "level": 37,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -5209,7 +5225,7 @@ window.ROTATION = {
        27,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
