@@ -128,6 +128,9 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 .ctab .pc{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
 .ctab .na{color:var(--muted)}
 .cnote{color:var(--muted);font-size:.82rem;margin-top:12px}
+.cadv{align-self:center}
+.cadv summary{cursor:pointer;color:var(--muted);font-size:.85rem;padding:6px 0}
+.cadv label{margin-top:6px}
 .bn{display:flex;align-items:center;gap:10px}
 .bn img{width:30px;height:30px;flex:none;image-rendering:pixelated;background:rgba(255,255,255,.12);border-radius:50%}
 </style>
@@ -479,7 +482,8 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     l1.appendChild(cs.sw); f.appendChild(l1);
     var l2 = mk('label',null,'Pokemon'); cs.sp = document.createElement('input'); cs.sp.type='text'; cs.sp.setAttribute('list','calcdl'); cs.sp.placeholder='Start typing a name\u2026'; cs.sp.autocomplete='off'; cs.sp.setAttribute('aria-label','Pokemon');
     cs.dl = document.createElement('datalist'); cs.dl.id='calcdl'; l2.appendChild(cs.sp); l2.appendChild(cs.dl); f.appendChild(l2);
-    var l3 = mk('label',null,'Or enter a catch rate (3\u2013255)'); cs.rate = document.createElement('input'); cs.rate.type='number'; cs.rate.min=1; cs.rate.max=255; cs.rate.placeholder='e.g. 45'; l3.appendChild(cs.rate); f.appendChild(l3);
+    var l3 = mk('label',null,'Catch rate (1\u2013255)'); cs.rate = document.createElement('input'); cs.rate.type='number'; cs.rate.min=1; cs.rate.max=255; cs.rate.placeholder='e.g. 45'; l3.appendChild(cs.rate);
+    cs.adv = document.createElement('details'); cs.adv.className='cadv'; var sm = document.createElement('summary'); sm.textContent = 'Advanced: enter a catch rate'; cs.adv.appendChild(sm); cs.adv.appendChild(l3); f.appendChild(cs.adv);
     var l4 = mk('label','chk'); cs.night = document.createElement('input'); cs.night.type='checkbox'; cs.night.checked = true; l4.appendChild(cs.night); l4.appendChild(document.createTextNode(' It is night on the Switch clock (Dusk Ball works)')); f.appendChild(l4);
     w.appendChild(f);
     cs.out = mk('div'); w.appendChild(cs.out);

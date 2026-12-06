@@ -3099,10 +3099,9 @@ window.ROTATION = {
     },
     {
      "slot": 31,
-     "species": "Chinchou",
-     "level": 25,
-     "hosted": 2,
-     "approx": true
+     "species": "Cherubi",
+     "level": 20,
+     "hosted": 1
     },
     {
      "slot": 32,
