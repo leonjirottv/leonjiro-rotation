@@ -1970,7 +1970,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -4540,7 +4540,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
