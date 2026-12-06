@@ -605,27 +605,10 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": "Cutiefly",
-     "level": 25,
+     "species": "Cubone",
+     "level": 39,
      "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Honey Gather",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       15,
-       31,
-       1,
-       8,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 46,
@@ -3051,8 +3034,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Blastoise",
      "level": 55,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 23,
