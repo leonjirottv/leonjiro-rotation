@@ -2361,7 +2361,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -3752,10 +3752,10 @@ window.ROTATION = {
      "level": 35,
      "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Lax",
       "ability": "Ice Face",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        15,
        27,
@@ -3764,9 +3764,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Lax",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -5326,7 +5326,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Eiscue",
      "level": 35,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
