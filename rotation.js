@@ -2393,21 +2393,21 @@ window.ROTATION = {
     },
     {
      "slot": 172,
-     "species": "Frillish",
-     "level": 28,
-     "hosted": 8,
+     "species": "Passimian",
+     "level": 49,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Rash",
-      "ability": "Water Absorb",
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Receiver",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       27,
        31,
        31,
-       23
+       31,
+       31
       ],
       "stars": null,
       "shiny": "square",
@@ -3142,7 +3142,24 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 18
+     "hosted": 18,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       14,
+       31,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 2,
@@ -5358,23 +5375,23 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": "Oranguru",
-     "level": 57,
-     "hosted": 6,
+     "species": "Abra",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Careful",
-      "ability": "Symbiosis",
-      "abilityHidden": true,
+      "nature": "Lonely",
+      "ability": "Synchronize",
+      "abilityHidden": false,
       "ivs": [
+       14,
        31,
        31,
        31,
        31,
-       31,
-       31
+       28
       ],
-      "stars": null,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
