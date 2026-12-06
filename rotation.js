@@ -1970,7 +1970,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Farfetchd",
      "level": 39,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -4563,8 +4563,24 @@ window.ROTATION = {
      "slot": 145,
      "species": "Morpeko",
      "level": 59,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Hunger Switch",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 146,
