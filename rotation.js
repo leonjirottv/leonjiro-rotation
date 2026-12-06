@@ -461,7 +461,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Chewtle",
      "level": 28,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
@@ -2944,8 +2944,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Aurorus",
      "level": 56,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9
     },
     {
      "slot": 12,
