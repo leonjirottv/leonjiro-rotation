@@ -648,27 +648,9 @@ window.ROTATION = {
     },
     {
      "slot": 49,
-     "species": "Deino",
+     "species": "Darumaka",
      "level": 29,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Rash",
-      "ability": "Hustle",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       27,
-       31,
-       26,
-       21,
-       24
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 2
     },
     {
      "slot": 50,
@@ -3076,7 +3058,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Carbink",
      "level": 59,
-     "hosted": 9,
+     "hosted": 10,
      "statsVariants": 2
     },
     {
