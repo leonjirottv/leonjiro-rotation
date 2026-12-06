@@ -1457,27 +1457,9 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": "Lopunny",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Limber",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Lucario",
+     "level": 57,
+     "hosted": 1
     },
     {
      "slot": 118,
@@ -3796,9 +3778,8 @@ window.ROTATION = {
     {
      "slot": 99,
      "species": "Heracross",
-     "level": null,
-     "hosted": 8,
-     "approx": true,
+     "level": 57,
+     "hosted": 9,
      "statsVariants": 2
     },
     {
