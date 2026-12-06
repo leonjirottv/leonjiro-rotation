@@ -572,8 +572,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -3020,8 +3019,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Beldum",
      "level": 38,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 20,
