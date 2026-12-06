@@ -2361,7 +2361,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -5326,7 +5326,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Eiscue",
      "level": 35,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
