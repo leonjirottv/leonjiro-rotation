@@ -1376,27 +1376,9 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": "Leafeon",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Leaf Guard",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       2,
-       31,
-       31,
-       30
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Lickitung",
+     "level": 49,
+     "hosted": 1
     },
     {
      "slot": 113,
@@ -3737,8 +3719,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
