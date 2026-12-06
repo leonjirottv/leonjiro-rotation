@@ -560,8 +560,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Corphish",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 41,
@@ -2993,8 +2992,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Basculin",
      "level": 59,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
