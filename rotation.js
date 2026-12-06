@@ -1813,24 +1813,23 @@ window.ROTATION = {
     },
     {
      "slot": 149,
-     "species": "Passimian",
-     "level": 49,
-     "hosted": 4,
-     "approx": true,
+     "species": "Petilil",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
       "ivs": [
-       4,
-       11,
+       29,
        31,
        31,
        31,
-       5
+       30,
+       24
       ],
-      "stars": 4,
+      "stars": 3,
       "shiny": "square",
       "gmax": false
      }
@@ -1840,7 +1839,24 @@ window.ROTATION = {
      "species": "Petilil",
      "level": null,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       31,
+       31,
+       30,
+       24
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 151,
@@ -4245,7 +4261,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Maractus",
      "level": 59,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
