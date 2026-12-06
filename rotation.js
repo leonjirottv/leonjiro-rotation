@@ -2200,7 +2200,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Sandygast",
      "level": 35,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -5057,7 +5057,24 @@ window.ROTATION = {
      "slot": 161,
      "species": "Pancham",
      "level": 28,
-     "hosted": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       29,
+       31,
+       31,
+       23,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 162,
