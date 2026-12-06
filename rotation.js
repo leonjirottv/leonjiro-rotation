@@ -1907,7 +1907,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Pinsir",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -4412,10 +4412,10 @@ window.ROTATION = {
      "slot": 142,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Disguise",
       "abilityHidden": true,
       "ivs": [
@@ -4424,9 +4424,9 @@ window.ROTATION = {
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
