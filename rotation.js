@@ -1714,24 +1714,23 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": "Oddish",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Omastar",
+     "level": 59,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
-      "ability": "Chlorophyll",
+      "nature": "Hardy",
+      "ability": "Swift Swim",
       "abilityHidden": false,
       "ivs": [
-       20,
-       30,
-       26,
        31,
-       26,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 2,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -4122,7 +4121,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Magby",
      "level": null,
-     "hosted": 9
+     "hosted": 10
     },
     {
      "slot": 130,
