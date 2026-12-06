@@ -2129,11 +2129,26 @@ window.ROTATION = {
     },
     {
      "slot": 162,
-     "species": "Sandshrew",
-     "level": 36,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Salazzle",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Corrosion",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 163,
@@ -4877,7 +4892,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Oddish",
      "level": 16,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
