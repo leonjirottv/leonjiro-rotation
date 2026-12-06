@@ -2315,7 +2315,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Seaking",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -5249,7 +5249,24 @@ window.ROTATION = {
      "slot": 166,
      "species": "Pincurchin",
      "level": 58,
-     "hosted": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Electric Surge",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 167,
