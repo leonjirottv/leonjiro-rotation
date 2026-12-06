@@ -855,8 +855,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Exeggcute",
      "level": 45,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 3
     },
     {
@@ -3203,7 +3202,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cottonee",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 42,
