@@ -814,14 +814,13 @@ window.ROTATION = {
      "slot": 62,
      "species": "Electrike",
      "level": 18,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 63,
      "species": "Elgyem",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 64,
@@ -3186,10 +3185,9 @@ window.ROTATION = {
     },
     {
      "slot": 38,
-     "species": "Corsola",
-     "level": 49,
-     "hosted": 2,
-     "approx": true
+     "species": "Corphish",
+     "level": 25,
+     "hosted": 1
     },
     {
      "slot": 39,
