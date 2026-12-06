@@ -435,8 +435,7 @@ window.ROTATION = {
      "slot": 31,
      "species": "Carvanha",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2914,14 +2913,13 @@ window.ROTATION = {
      "slot": 8,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 9
+     "hosted": 10
     },
     {
      "slot": 9,
      "species": "Aron",
      "level": 38,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
