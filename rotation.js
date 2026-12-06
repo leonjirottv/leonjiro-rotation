@@ -1030,27 +1030,10 @@ window.ROTATION = {
     },
     {
      "slot": 81,
-     "species": "Arctozolt",
-     "level": 58,
-     "hosted": 3,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Calm",
-      "ability": "Slush Rush",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Gothitelle",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 82,
@@ -3344,10 +3327,9 @@ window.ROTATION = {
     },
     {
      "slot": 58,
-     "species": "Druddigon",
-     "level": 59,
-     "hosted": 2,
-     "approx": true
+     "species": "Dreepy",
+     "level": 39,
+     "hosted": 2
     },
     {
      "slot": 59,
