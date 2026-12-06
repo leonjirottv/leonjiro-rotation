@@ -926,14 +926,13 @@ window.ROTATION = {
      "slot": 72,
      "species": "Fletchling",
      "level": 29,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 73,
      "species": "Fomantis",
      "level": 37,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3296,7 +3295,7 @@ window.ROTATION = {
      "slot": 49,
      "species": "Dewpider",
      "level": 29,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 50,
