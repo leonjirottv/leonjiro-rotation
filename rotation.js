@@ -1290,8 +1290,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Klink",
      "level": 16,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 107,
@@ -3630,7 +3629,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Glaceon",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 88,
