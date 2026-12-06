@@ -332,8 +332,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Bonsly",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
@@ -5630,8 +5629,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Zubat",
      "level": 27,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5
     }
    ]
   }
