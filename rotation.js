@@ -1546,11 +1546,26 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": "Mawile",
-     "level": 57,
+     "species": "Meowstic",
+     "level": 47,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       9,
+       10,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 129,
@@ -3895,7 +3910,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
