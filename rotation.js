@@ -1490,10 +1490,10 @@ window.ROTATION = {
     },
     {
      "slot": 122,
-     "species": "Machop",
-     "level": null,
+     "species": "Magikarp",
+     "level": 26,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 3
     },
     {
      "slot": 123,
@@ -3847,8 +3847,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10
     },
     {
      "slot": 106,
