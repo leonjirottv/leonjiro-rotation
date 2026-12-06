@@ -1970,7 +1970,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -3870,7 +3870,24 @@ window.ROTATION = {
      "slot": 98,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 10
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Dry Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       18,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 99,
@@ -4521,21 +4538,21 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": "Morelull",
-     "level": 19,
-     "hosted": 9,
+     "species": "Helioptile",
+     "level": 28,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Bashful",
-      "ability": "Effect Spore",
+      "nature": "Modest",
+      "ability": "Dry Skin",
       "abilityHidden": false,
       "ivs": [
        31,
-       30,
-       16,
-       9,
        31,
-       29
+       31,
+       31,
+       18,
+       31
       ],
       "stars": null,
       "shiny": "square",
