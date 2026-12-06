@@ -2395,7 +2395,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Inkay",
      "level": 35,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -5377,7 +5377,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Lunatone",
      "level": 57,
-     "hosted": 11,
+     "hosted": 13,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
