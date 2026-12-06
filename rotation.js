@@ -2014,10 +2014,26 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": "Rockruff",
-     "level": 37,
-     "hosted": 4,
-     "approx": true
+     "species": "Remoraid",
+     "level": 27,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       26,
+       27,
+       16,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 158,
@@ -4725,7 +4741,24 @@ window.ROTATION = {
      "slot": 152,
      "species": "Nidoqueen",
      "level": null,
-     "hosted": 6
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Sheer Force",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 153,
