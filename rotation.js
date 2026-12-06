@@ -1716,7 +1716,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Omastar",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -4127,7 +4127,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Magikarp",
      "level": 28,
-     "hosted": 8,
+     "hosted": 10,
      "statsVariants": 2
     },
     {
