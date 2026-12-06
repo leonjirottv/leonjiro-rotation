@@ -1838,7 +1838,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Pichu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -1864,10 +1864,10 @@ window.ROTATION = {
      "hosted": 4,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
       "ability": "Static",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        22,
@@ -1876,9 +1876,9 @@ window.ROTATION = {
        30,
        11
       ],
-      "stars": 1,
+      "nature": "Jolly",
       "shiny": "square",
-      "gmax": false
+      "stars": 1
      }
     },
     {
@@ -4323,21 +4323,21 @@ window.ROTATION = {
      "slot": 138,
      "species": "Mienfoo",
      "level": 38,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
-      "gender": "Male",
-      "nature": "Bashful",
-      "ability": "Reckless",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Regenerator",
+      "abilityHidden": false,
       "ivs": [
-       17,
-       3,
-       17,
-       21,
        31,
+       31,
+       31,
+       31,
+       23,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
