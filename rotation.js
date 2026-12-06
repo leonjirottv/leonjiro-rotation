@@ -614,15 +614,30 @@ window.ROTATION = {
      "slot": 46,
      "species": "Cufant",
      "level": 36,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 47,
-     "species": "Darmanitan",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Cutiefly",
+     "level": 25,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Honey Gather",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       15,
+       31,
+       1,
+       8,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 48,
@@ -3048,8 +3063,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Bouffalant",
      "level": 57,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6
     },
     {
      "slot": 25,
