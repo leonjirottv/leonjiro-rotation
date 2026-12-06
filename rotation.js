@@ -2085,7 +2085,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Rufflet",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -4839,7 +4839,24 @@ window.ROTATION = {
      "slot": 155,
      "species": "Octillery",
      "level": 47,
-     "hosted": 4
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Suction Cups",
+      "abilityHidden": false,
+      "ivs": [
+       24,
+       31,
+       31,
+       31,
+       31,
+       27
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 156,
