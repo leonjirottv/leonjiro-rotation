@@ -346,8 +346,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Braviary",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -2867,8 +2866,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": 57,
-     "hosted": 16,
-     "approx": true
+     "hosted": 18
     },
     {
      "slot": 3,
