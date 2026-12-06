@@ -1465,7 +1465,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -3785,9 +3785,8 @@ window.ROTATION = {
     {
      "slot": 100,
      "species": "Heracross",
-     "level": 57,
-     "hosted": 8,
-     "approx": true,
+     "level": null,
+     "hosted": 10,
      "statsVariants": 2
     },
     {
