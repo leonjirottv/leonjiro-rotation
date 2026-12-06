@@ -957,10 +957,10 @@ window.ROTATION = {
      "level": 28,
      "hosted": 4,
      "stats": {
-      "gender": "Female",
-      "nature": "Rash",
       "ability": "Water Absorb",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -969,9 +969,9 @@ window.ROTATION = {
        31,
        23
       ],
-      "stars": null,
+      "nature": "Rash",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -980,10 +980,10 @@ window.ROTATION = {
      "level": 25,
      "hosted": 4,
      "stats": {
-      "gender": "Female",
-      "nature": "Rash",
       "ability": "Water Absorb",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -992,9 +992,9 @@ window.ROTATION = {
        31,
        23
       ],
-      "stars": null,
+      "nature": "Rash",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -2395,7 +2395,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Frillish",
      "level": 28,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -5360,7 +5360,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Oranguru",
      "level": 57,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
