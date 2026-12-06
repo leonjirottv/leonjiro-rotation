@@ -1970,7 +1970,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
