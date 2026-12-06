@@ -491,8 +491,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Clauncher",
      "level": 36,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -2949,7 +2948,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Axew",
      "level": null,
-     "hosted": 9
+     "hosted": 10
     },
     {
      "slot": 13,
