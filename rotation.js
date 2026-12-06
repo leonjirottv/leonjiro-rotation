@@ -1746,7 +1746,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Onix",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -4161,7 +4161,24 @@ window.ROTATION = {
      "slot": 133,
      "species": "Mamoswine",
      "level": 56,
-     "hosted": 6
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 134,
