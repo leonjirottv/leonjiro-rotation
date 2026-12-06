@@ -1284,7 +1284,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Kirlia",
      "level": 48,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 106,
@@ -3628,10 +3628,9 @@ window.ROTATION = {
     },
     {
      "slot": 87,
-     "species": "Goldeen",
-     "level": 39,
-     "hosted": 6,
-     "approx": true
+     "species": "Glaceon",
+     "level": null,
+     "hosted": 1
     },
     {
      "slot": 88,
