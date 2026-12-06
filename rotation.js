@@ -955,13 +955,47 @@ window.ROTATION = {
      "slot": 74,
      "species": "Frillish",
      "level": 28,
-     "hosted": 4
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       27,
+       31,
+       31,
+       23
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 75,
      "species": "Frillish",
      "level": 25,
-     "hosted": 4
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       27,
+       31,
+       31,
+       23
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 76,
@@ -2359,21 +2393,21 @@ window.ROTATION = {
     },
     {
      "slot": 172,
-     "species": "Mimikyu",
-     "level": 59,
-     "hosted": 5,
+     "species": "Frillish",
+     "level": 28,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Disguise",
-      "abilityHidden": true,
+      "nature": "Rash",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
+       27,
        31,
        31,
-       31,
-       31
+       23
       ],
       "stars": null,
       "shiny": "square",
@@ -5324,19 +5358,19 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": "Eiscue",
-     "level": 35,
-     "hosted": 6,
+     "species": "Oranguru",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Lax",
-      "ability": "Ice Face",
-      "abilityHidden": false,
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Symbiosis",
+      "abilityHidden": true,
       "ivs": [
-       15,
-       27,
-       27,
-       29,
+       31,
+       31,
+       31,
+       31,
        31,
        31
       ],
