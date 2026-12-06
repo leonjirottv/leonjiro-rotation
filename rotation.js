@@ -1347,11 +1347,9 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": "Lapras",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Larvesta",
+     "level": 48,
+     "hosted": 1
     },
     {
      "slot": 111,
@@ -3654,7 +3652,7 @@ window.ROTATION = {
      "slot": 91,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3677,8 +3675,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
