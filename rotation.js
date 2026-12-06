@@ -1569,27 +1569,9 @@ window.ROTATION = {
     },
     {
      "slot": 129,
-     "species": "Meowstic",
-     "level": 47,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Infiltrator",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       9,
-       10,
-       31,
-       31
-      ],
-      "stars": 4,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Metagross",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 130,
@@ -3933,8 +3915,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Karrablast",
      "level": 39,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
