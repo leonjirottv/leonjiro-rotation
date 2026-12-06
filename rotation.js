@@ -679,7 +679,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Dewpider",
      "level": 25,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 52,
@@ -3072,10 +3072,26 @@ window.ROTATION = {
     },
     {
      "slot": 29,
-     "species": "Cherrim",
-     "level": 55,
+     "species": "Charizard",
+     "level": 57,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 30,
