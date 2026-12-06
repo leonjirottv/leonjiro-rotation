@@ -1486,7 +1486,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Machop",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 122,
@@ -3824,7 +3824,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Horsea",
      "level": 16,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
