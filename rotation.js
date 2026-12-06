@@ -4076,7 +4076,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Luxio",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
