@@ -1636,10 +1636,9 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": "Mudbray",
-     "level": 15,
-     "hosted": 4,
-     "approx": true,
+     "species": "Munna",
+     "level": 18,
+     "hosted": 1,
      "statsVariants": 2
     },
     {
@@ -4008,7 +4007,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Lillipup",
      "level": 29,
-     "hosted": 6
+     "hosted": 8
     },
     {
      "slot": 121,
