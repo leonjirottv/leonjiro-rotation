@@ -832,8 +832,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Espeon",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -3198,31 +3197,13 @@ window.ROTATION = {
      "slot": 40,
      "species": "Corsola",
      "level": 38,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 41,
-     "species": "Cradily",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Storm Drain",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Cottonee",
+     "level": 29,
+     "hosted": 1
     },
     {
      "slot": 42,
