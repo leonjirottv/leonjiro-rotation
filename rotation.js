@@ -449,7 +449,7 @@ window.ROTATION = {
      "slot": 33,
      "species": "Charmander",
      "level": 27,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 34,
@@ -2917,7 +2917,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Drampa",
      "level": 57,
-     "hosted": 2
+     "hosted": 3
     },
     {
      "slot": 10,
