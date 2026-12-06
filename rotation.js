@@ -1595,7 +1595,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Minccino",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 134,
@@ -3967,24 +3967,23 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Shuckle",
-     "level": null,
-     "hosted": 1,
-     "approx": true,
+     "species": "Krabby",
+     "level": 18,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
+      "nature": "Mild",
+      "ability": "Hyper Cutter",
+      "abilityHidden": false,
       "ivs": [
+       21,
        31,
-       31,
-       31,
-       31,
-       31,
+       17,
+       22,
+       17,
        31
       ],
-      "stars": 5,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
