@@ -1662,10 +1662,9 @@ window.ROTATION = {
     },
     {
      "slot": 141,
-     "species": "NidoranM",
-     "level": 39,
-     "hosted": 4,
-     "approx": true
+     "species": "Noibat",
+     "level": 26,
+     "hosted": 2
     },
     {
      "slot": 142,
@@ -4033,7 +4032,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Lunatone",
      "level": 57,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
