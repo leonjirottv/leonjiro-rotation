@@ -461,8 +461,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Chewtle",
      "level": 28,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 3
     },
     {
@@ -2922,8 +2921,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Arrokuda",
      "level": 15,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
