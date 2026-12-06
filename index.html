@@ -128,6 +128,8 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 .ctab .pc{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
 .ctab .na{color:var(--muted)}
 .cnote{color:var(--muted);font-size:.82rem;margin-top:12px}
+.bn{display:flex;align-items:center;gap:10px}
+.bn img{width:30px;height:30px;flex:none;image-rendering:pixelated;background:rgba(255,255,255,.12);border-radius:50%}
 </style>
 </head>
 <body>
@@ -419,11 +421,36 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     {n:'Dusk Ball', m:3, night:true, note:'only works at night (set the Switch clock to 8 PM)'},
     {n:'Ultra Ball', m:2},
     {n:'Great Ball', m:1.5},
-    {n:'Poke Ball', m:1, note:'same as Premier, Luxury and Heal Ball'},
+    {n:'Poke Ball', m:1, note:'same as Friend, Premier, Luxury, Heal and Cherish Ball'},
     {n:'Beast Ball', m:0.1, note:'a poor choice for normal Pokemon'}
   ];
   var calcBuilt = false, cs = {};
-  function pctFor(rate, mult){ var a = Math.min(255, rate*mult); return Math.pow(a/255, 0.75)*100; }
+  var GUEST_D = 1;   // difficulty modifier: kept at 1 so numbers match the older catch tables
+  function pctFor(rate, mult){ var a = Math.min(255, rate*mult*GUEST_D); return Math.pow(a/255, 0.75)*100; }
+  // Balls whose bonus depends on the Pokemon (Gen 8 rules). Only balls that beat a plain Poke Ball are returned.
+  var NET_SKIP = {Corsola:1, Slowpoke:1};            // Galarian and regular forms differ in type, so we can't tell which one is hosted
+  var MOON = {Nidorina:1, Nidorino:1, Clefairy:1, Jigglypuff:1, Skitty:1, Munna:1};
+  function specialBalls(key, rate){
+    var inf = (window.CATCH_INFO || {})[key], out = [];
+    if(!inf) return out;
+    if(!NET_SKIP[key] && (inf.t.indexOf('Water')>-1 || inf.t.indexOf('Bug')>-1)) out.push({b:{n:'Net Ball', note:'x3.5 on Water and Bug types'}, p:pctFor(rate, 3.5), ok:true});
+    if(inf.s >= 100) out.push({b:{n:'Fast Ball', note:'x4 on Pokemon with base Speed 100 or more'}, p:pctFor(rate, 4), ok:true});
+    if(MOON[key]) out.push({b:{n:'Moon Ball', note:'x4 on Pokemon that evolve with a Moon Stone'}, p:pctFor(rate, 4), ok:true});
+    if(inf.w >= 200) out.push({b:{n:'Heavy Ball', note:'adds catch rate on heavy Pokemon ('+inf.w+' kg)'}, p:pctFor(rate + (inf.w >= 300 ? 30 : 20), 1), ok:true});
+    return out;
+  }
+  // Ball icon (PokeAPI item sprites); hides itself if it can't load
+  function ballCell(name, note){
+    var td = document.createElement('td'), wrap = mk('div','bn');
+    var im = new Image(); im.alt = ''; im.width = 30; im.height = 30; im.loading = 'lazy';
+    im.src = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/'+name.toLowerCase().replace(/ /g,'-')+'.png';
+    im.onerror = function(){ im.style.visibility = 'hidden'; };
+    wrap.appendChild(im);
+    var tx = mk('div'); tx.appendChild(mk('div',null,name));
+    if(note){ var s = mk('div','sub',note); s.style.fontSize = '.75rem'; s.style.margin = '0'; tx.appendChild(s); }
+    wrap.appendChild(tx); td.appendChild(wrap);
+    return td;
+  }
   function fmtPct(p){ if(p >= 99.5) return '100%'; if(p < 1) return p.toFixed(1)+'%'; return Math.round(p)+'%'; }
   function calcSpeciesList(){
     var sel = cs.sw.value, keys = [];
@@ -456,7 +483,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     var l4 = mk('label','chk'); cs.night = document.createElement('input'); cs.night.type='checkbox'; cs.night.checked = true; l4.appendChild(cs.night); l4.appendChild(document.createTextNode(' It is night on the Switch clock (Dusk Ball works)')); f.appendChild(l4);
     w.appendChild(f);
     cs.out = mk('div'); w.appendChild(cs.out);
-    w.appendChild(mk('p','cnote','Estimates, not guarantees. Based on each Pokemon\'s base catch rate and the ball bonus; level, type-based balls (Net, Dive, Nest) and bad luck are not included. Master Ball is always 100%. Dusk Ball needs night, so the host\'s clock tip applies. If a number looks off versus what you see in game, tell me.'));
+    w.appendChild(mk('p','cnote','Estimates, not guarantees. Based on each Pokemon\'s base catch rate and the ball bonus; level and bad luck are not included. Master Ball is always 100%. Dusk Ball needs night, so the host\'s clock tip applies. Not included: Love Ball (x8 only if your lead Pokemon is the same species and the opposite gender), Level, Nest, Timer, Quick, Dive, Lure and Dream Ball. If a number looks off versus what you see in game, tell me.'));
     box.appendChild(w);
     cs.sw.addEventListener('change', function(){ fillDatalist(); calcUpdate(); });
     cs.sp.addEventListener('input', function(){ cs.rate.value=''; calcUpdate(); });
@@ -487,17 +514,20 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
       if(b.night && !cs.night.checked){ useMult = 1; ok = false; }
       return {b:b, p:pctFor(rate, useMult), ok:ok};
     });
+    var sp = key ? specialBalls(key, rate) : [];
+    var firstSp = rows.length;
+    rows = rows.concat(sp);
     var bestP = Math.max.apply(null, rows.map(function(r){ return r.p; }));
-    rows.forEach(function(r){
+    rows.forEach(function(r, ri){
+      if(sp.length && ri === firstSp){ var hh = document.createElement('tr'); var hc = mk('td','na','Special balls that help with this Pokemon'); hc.colSpan = 3; hc.style.fontWeight = '600'; hh.appendChild(hc); tbl.appendChild(hh); }
       var tr = document.createElement('tr');
       if(r.p === bestP && r.p>0) tr.className='best';
-      var n = mk('td',null,r.b.n); if(r.b.note){ var s = mk('div','sub',r.ok? r.b.note : 'night only: shown at the daytime 1\u00d7 rate'); s.style.fontSize='.75rem'; s.style.margin='0'; n.appendChild(s); }
-      tr.appendChild(n);
+      tr.appendChild(ballCell(r.b.n, r.b.note ? (r.ok ? r.b.note : 'night only: shown at the daytime 1\u00d7 rate') : ''));
       tr.appendChild(mk('td','pc',fmtPct(r.p)));
       var bar = mk('td'); var bd = mk('div','bar'); var bi = document.createElement('i'); bi.style.width = Math.min(100,r.p)+'%'; bd.appendChild(bi); bar.appendChild(bd); tr.appendChild(bar);
       tbl.appendChild(tr);
     });
-    var mtr = document.createElement('tr'); mtr.appendChild(mk('td',null,'Master Ball')); mtr.appendChild(mk('td','pc','100%')); var mb = mk('td'); var md = mk('div','bar'); var mi = document.createElement('i'); mi.style.width='100%'; md.appendChild(mi); mb.appendChild(md); mtr.appendChild(mb); tbl.appendChild(mtr);
+    var mtr = document.createElement('tr'); mtr.appendChild(ballCell('Master Ball','')); mtr.appendChild(mk('td','pc','100%')); var mb = mk('td'); var md = mk('div','bar'); var mi = document.createElement('i'); mi.style.width='100%'; md.appendChild(mi); mb.appendChild(md); mtr.appendChild(mb); tbl.appendChild(mtr);
     out.appendChild(tbl);
   }
   function renderCalc(){
