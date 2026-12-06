@@ -1479,7 +1479,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Machamp",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -3803,8 +3803,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Honedge",
      "level": 20,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
