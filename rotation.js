@@ -2175,11 +2175,26 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": "Sandygast",
-     "level": 35,
+     "species": "Sandshrew",
+     "level": 36,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 165,
@@ -5004,7 +5019,24 @@ window.ROTATION = {
      "slot": 160,
      "species": "Palossand",
      "level": 58,
-     "hosted": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Water Compaction",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 161,
