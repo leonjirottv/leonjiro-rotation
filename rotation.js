@@ -1037,11 +1037,26 @@ window.ROTATION = {
     },
     {
      "slot": 82,
-     "species": "Gothitelle",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Gothorita",
+     "level": 47,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Competitive",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       9,
+       10,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 83,
@@ -2791,7 +2806,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 262,
-   "known": 260,
+   "known": 261,
    "listChanged": "2026-12-04 22:41:26",
    "slots": [
     {
@@ -3335,11 +3350,13 @@ window.ROTATION = {
      "slot": 59,
      "species": "Drifloon",
      "level": 28,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 60,
-     "species": null
+     "species": "Druddigon",
+     "level": 59,
+     "hosted": 1
     },
     {
      "slot": 61,
