@@ -1928,11 +1928,26 @@ window.ROTATION = {
     },
     {
      "slot": 154,
-     "species": "Pinsir",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 4
+     "species": "Pyukumuku",
+     "level": 35,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Innards Out",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       25,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 155,
@@ -2709,7 +2724,24 @@ window.ROTATION = {
      "slot": 222,
      "species": "Pyukumuku",
      "level": 35,
-     "hosted": 1
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Innards Out",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       25,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 223,
@@ -4412,7 +4444,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -4435,21 +4467,21 @@ window.ROTATION = {
      "slot": 143,
      "species": "Minccino",
      "level": 28,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Relaxed",
       "ability": "Technician",
       "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       31,
+       31,
+       31,
+       26,
+       27
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
