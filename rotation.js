@@ -1953,8 +1953,24 @@ window.ROTATION = {
      "slot": 155,
      "species": "Relicanth",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Sturdy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 156,
@@ -2726,10 +2742,10 @@ window.ROTATION = {
      "level": 35,
      "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
       "ability": "Innards Out",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        25,
@@ -2738,9 +2754,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Timid",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -4467,7 +4483,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Minccino",
      "level": 28,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
