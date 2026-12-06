@@ -1691,24 +1691,23 @@ window.ROTATION = {
     },
     {
      "slot": 143,
-     "species": "Obstagoon",
+     "species": "Oddish",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
       "ivs": [
+       20,
+       30,
+       26,
        31,
-       31,
-       31,
-       31,
-       31,
+       26,
        31
       ],
-      "stars": 5,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
@@ -4077,7 +4076,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Luxio",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
