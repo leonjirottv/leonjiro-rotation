@@ -232,6 +232,14 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
   var I4 = function(){ return I2() + (S2.length?1:0); };
   var cnt = function(a){ return a.reduce(function(s,x){return s+x.count;},0); };
   if(!D){ document.getElementById('grid').innerHTML='<div class="empty">Rotation data not found.</div>'; return; }
+  // S1/S2/S4: switch-like objects so the same watch/alert code works for them (one slot = one raid)
+  var SVR = window.SV_ROT || {};
+  var SVS = ['S1','S2','S4'].filter(function(k){ return SVR[k] && SVR[k].species && SVR[k].species.length; }).map(function(k){
+    return {switch:k, game:SVR[k].game, count:SVR[k].species.length, currentSlot:null, nowLabel:'', slotSec:null, isSV:true,
+            slots:SVR[k].species.map(function(sp,i){ return {slot:i+1, species:sp}; })};
+  });
+  var SVBY = {}; SVS.forEach(function(s){ SVBY[s.switch] = s; });
+  var WSW = function(){ return D.switches.concat(SVS); };
   var active = 0;
   var el = function(id){ return document.getElementById(id); };
   var mk = function(tag, cls, text){ var n=document.createElement(tag); if(cls) n.className=cls; if(text!=null) n.textContent=text; return n; };
@@ -265,6 +273,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
       var x = byName[s.switch]; if(!x) return;
       s.currentSlot = x.currentSlot; s.nowLabel = x.nowLabel; s.slotSec = x.slotSec || null;
     });
+    (st.sv||[]).forEach(function(x){ var s = SVBY[x.switch]; if(!s) return; s.currentSlot = x.currentSlot || null; s.slotSec = x.slotSec || null; });
     // Visit total fallback: carried in status.json so ad blockers can't hide it.
     if(st.visits && st.visits !== '0'){ el('socVisitsN').textContent = st.visits; el('socVisits').hidden = false; }
     statusAge = Math.max(0, (Date.now()/1000 - st.generatedEpoch)/60);
@@ -335,6 +344,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 
   var CRYS = {0:'', 1:'Black Crystal', 2:'Event', 3:'Mighty (7★)'};
   function renderSV(S1, sname, game){
+    var sv = SVBY[sname];
     var box = el('now'); box.innerHTML='';
     var total = S1.reduce(function(a,x){return a+x.count;},0);
     var nS = S1.filter(function(x){return x.shiny;}).reduce(function(a,x){return a+x.count;},0);
@@ -344,6 +354,21 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     var smin = Math.min.apply(null,S1.map(function(x){return x.stars;})), smax = Math.max.apply(null,S1.map(function(x){return x.stars;}));
     d.appendChild(mk('div','sub',nS+' shiny and '+(total-nS)+' non-shiny, '+(smin===smax?smin+'★':smin+'★ to '+smax+'★')+'. Each card shows the Tera type, nature, ability, IVs'+(anyMv||anyRw?', size, and the moves and rewards that are set for it.':' and size.')));
     d.appendChild(mk('div','sub','Cards are in the order the raids run. A Pokemon that runs more than once in a row shows a count in the corner.'));
+    if(sv){
+      if(sv.currentSlot){
+        var curSv = sv.slots[sv.currentSlot-1];
+        d.appendChild(mk('div','sub','Now hosting: '+curSv.species+' (raid '+sv.currentSlot+' of '+sv.count+')'));
+        var nxs = [];
+        for(var kk=1; kk<=4 && sv.count>1; kk++){ var nn = sv.slots[(sv.currentSlot-1+kk) % sv.count]; if(nn) nxs.push(nn.species); }
+        if(nxs.length){
+          d.appendChild(mk('div','sub','Up next:'));
+          var rowSv = mk('div','next'); nxs.forEach(function(n){ rowSv.appendChild(mk('span','chip',n)); }); d.appendChild(rowSv);
+        }
+      } else {
+        d.appendChild(mk('div','sub','Live position is not available right now, so countdowns are hidden.'));
+      }
+      d.appendChild(mk('div','sub','Tap the bell on a card to get an alert when that Pokemon is coming up. One slot here is one raid.'));
+    }
     box.appendChild(d);
     el('disc').style.display='none';
     var q = el('q').value.trim().toLowerCase();
@@ -356,6 +381,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
       if(x.shiny) c.appendChild(mk('span','sbadge','★'));
       c.appendChild(sprite(x.sprite, x.shiny));
       c.appendChild(mk('div','name',x.name));
+      if(sv) addWatchUI(c, sv, x);
       c.appendChild(mk('div','tera',(x.shiny?'Shiny · ':'')+x.stars+'★ · '+x.tera+' Tera'+(CRYS[x.crystal]?' · '+CRYS[x.crystal]:'')));
       c.appendChild(statBlock({nature:x.nature, gender:x.gender||'', ability:x.ability, ivs:x.ivs, stars:x.stars}));
       c.appendChild(mk('div','stats','Size: '+x.scale));
@@ -518,7 +544,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     if(d === null) return null;
     if(!isRotating(s)) return {text:'Rotation is paused on a request right now', soon:false};
     if(d === 0) return {text:'Hosting now!', soon:true};
-    var t = 'Next in '+d+' slot'+(d===1?'':'s');
+    var t = 'Next in '+d+' '+(s.isSV?'raid':'slot')+(d===1?'':'s');
     if(s.slotSec) t += ' (about '+fmtEta(d*s.slotSec/60)+')';
     return {text:t, soon:d <= NOTIFY_AHEAD};
   }
@@ -544,12 +570,12 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
   }
   function renderWatchbar(){
     var box = el('watchbar'); box.innerHTML = '';
-    var any = D.switches.some(function(s){ return (watch[s.switch]||[]).length; });
+    var any = WSW().some(function(s){ return (watch[s.switch]||[]).length; });
     if(!any || active === 'calc'){ box.style.display = 'none'; return; }
     box.style.display = '';
     var wrap = mk('div','watchbar');
     wrap.appendChild(mk('b',null,'\uD83D\uDD14 Watching'));
-    D.switches.forEach(function(s){
+    WSW().forEach(function(s){
       (watch[s.switch]||[]).forEach(function(sp){
         var e = etaText(s, sp), chip = mk('span','w', s.switch+' '+sp+(e ? ': '+e.text : ''));
         var rm = mk('button',null,'\u2715'); rm.type='button'; rm.title='Stop watching'; rm.onclick = function(){ toggleWatch(s.switch, sp); };
@@ -577,7 +603,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     box.appendChild(wrap);
   }
   function checkWatch(){
-    D.switches.forEach(function(s){
+    WSW().forEach(function(s){
       (watch[s.switch]||[]).forEach(function(sp){
         var k = s.switch+'|'+sp, d = slotsAway(s, sp);
         if(d === null || !isRotating(s)) return;
