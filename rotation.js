@@ -961,8 +961,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Frillish",
      "level": 25,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 76,
@@ -3306,7 +3305,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Dragalge",
      "level": 59,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 52,
