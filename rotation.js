@@ -428,7 +428,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Carbink",
      "level": 55,
-     "hosted": 3,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -2914,8 +2914,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9
     },
     {
      "slot": 9,
