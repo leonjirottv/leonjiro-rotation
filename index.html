@@ -128,6 +128,16 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 .ctab .pc{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
 .ctab .na{color:var(--muted)}
 .cnote{color:var(--muted);font-size:.82rem;margin-top:12px}
+.eta{margin-top:4px;font-size:.78rem;color:var(--accent2);font-weight:600}
+.eta.soon{color:var(--now)}
+.bell{position:absolute;right:6px;bottom:6px;border:1px solid var(--line);background:var(--panel2);color:var(--muted);border-radius:999px;font-size:.78rem;padding:2px 8px;cursor:pointer;line-height:1.3}
+.bell.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.watchbar{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:10px 14px;margin-bottom:12px;font-size:.9rem}
+.watchbar b{margin-right:6px}
+.watchbar .w{display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:3px 6px 3px 0}
+.watchbar .w button{border:0;background:none;color:var(--muted);cursor:pointer;margin-left:6px;font-size:.85rem}
+.watchbar .sub{color:var(--muted);font-size:.8rem;margin-top:4px}
+.sharebtn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer;margin-left:8px}
 .cadv{align-self:center}
 .cadv summary{cursor:pointer;color:var(--muted);font-size:.85rem;padding:6px 0}
 .cadv label{margin-top:6px}
@@ -145,10 +155,12 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 
   <div class="tabs" role="tablist" id="tabs"></div>
   <div id="now"></div>
+  <div id="watchbar"></div>
   <p class="disclaimer" id="disc"><b>Heads up:</b> nature, IVs, ability and gender are matched by Pokemon from my saved copies and may not be exact for every slot yet. Exact stats are being verified. If it matters, check the in-game raid screen.</p>
   <div class="tools">
     <input id="q" type="search" placeholder="Search a Pokemon…" aria-label="Search a Pokemon">
     <span class="count" id="count"></span>
+    <button class="sharebtn" id="copyLink" type="button">Copy link</button>
   </div>
   <div class="grid" id="grid"></div>
   <div id="calc" style="display:none"></div>
@@ -243,12 +255,12 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     var byName = {}; (st.switches||[]).forEach(function(x){ byName[x.switch]=x; });
     D.switches.forEach(function(s){
       var x = byName[s.switch]; if(!x) return;
-      s.currentSlot = x.currentSlot; s.nowLabel = x.nowLabel;
+      s.currentSlot = x.currentSlot; s.nowLabel = x.nowLabel; s.slotSec = x.slotSec || null;
     });
     // Visit total fallback: carried in status.json so ad blockers can't hide it.
     if(st.visits && st.visits !== '0'){ el('socVisitsN').textContent = st.visits; el('socVisits').hidden = false; }
     statusAge = Math.max(0, (Date.now()/1000 - st.generatedEpoch)/60);
-    showAge(); render();
+    showAge(); render(); checkWatch();
   }
   function loadStatus(i){
     if(i >= STATUS_URLS.length){ showAge(); return; }
@@ -307,6 +319,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
       var b = mk('button','tab', x.label);
       b.setAttribute('role','tab'); b.setAttribute('aria-selected', x.id===active);
       b.appendChild(mk('small',null,x.small));
+      tabCode[x.id] = (x.id==='calc') ? 'calc' : (/^S\d+/.exec(x.label)||['tab'])[0];
       b.onclick = function(){ active=x.id; render(); };
       t.appendChild(b);
     });
@@ -414,6 +427,134 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
   }
 
 
+  // ---- Features: ETA, watch + notify, shareable links
+  var tabCode = {};
+  var NOTIFY_AHEAD = 3;                        // notify when a watched Pokemon is this many slots away (or closer)
+  var WATCH_KEY = 'leonjiro-watch-v1';
+  var watch = {}, notified = {};
+  try { watch = JSON.parse(localStorage.getItem(WATCH_KEY) || '{}') || {}; } catch(e){ watch = {}; }
+  function saveWatch(){ try { localStorage.setItem(WATCH_KEY, JSON.stringify(watch)); } catch(e){} }
+  function isWatched(sw, sp){ return (watch[sw]||[]).indexOf(sp) > -1; }
+  function isRotating(s){
+    var label = (s.nowLabel||'').trim();
+    return !label || label.charAt(0)==='!' || /^rotating$/i.test(label);
+  }
+  // slots until this Pokemon is next hosted on switch s (0 = hosting now). null if unknown.
+  function slotsAway(s, sp){
+    if(!s.currentSlot || !s.count) return null;
+    var best = null;
+    s.slots.forEach(function(x){
+      if(x.species !== sp) return;
+      var d = (x.slot - s.currentSlot + s.count) % s.count;
+      if(best === null || d < best) best = d;
+    });
+    return best;
+  }
+  function fmtEta(min){
+    if(min < 1) return 'under a minute';
+    if(min < 60) return Math.round(min)+' min';
+    var h = Math.floor(min/60), m = Math.round(min - h*60);
+    if(m === 60){ h++; m = 0; }
+    return h+' h'+(m ? ' '+m+' min' : '');
+  }
+  function etaText(s, sp){
+    var d = slotsAway(s, sp);
+    if(d === null) return null;
+    if(!isRotating(s)) return {text:'Rotation is paused on a request right now', soon:false};
+    if(d === 0) return {text:'Hosting now!', soon:true};
+    var t = 'Next in '+d+' slot'+(d===1?'':'s');
+    if(s.slotSec) t += ' (about '+fmtEta(d*s.slotSec/60)+')';
+    return {text:t, soon:d <= NOTIFY_AHEAD};
+  }
+  function toggleWatch(sw, sp){
+    var a = watch[sw] || (watch[sw] = []), i = a.indexOf(sp);
+    if(i > -1){ a.splice(i,1); }
+    else {
+      a.push(sp);
+      if(window.Notification && Notification.permission === 'default'){ try { Notification.requestPermission(); } catch(e){} }
+    }
+    saveWatch(); render();
+  }
+  function addWatchUI(c, s, x){
+    var e = (el('q').value.trim() || isWatched(s.switch, x.species)) ? etaText(s, x.species) : null;
+    if(e) c.appendChild(mk('div','eta'+(e.soon?' soon':''), e.text));
+    var on = isWatched(s.switch, x.species);
+    var b = mk('button','bell'+(on?' on':''), on ? '\uD83D\uDD14 Watching' : '\uD83D\uDD14');
+    b.type = 'button'; b.title = on ? 'Stop watching' : 'Tell me when this is coming up';
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.onclick = function(ev){ ev.stopPropagation(); toggleWatch(s.switch, x.species); };
+    c.appendChild(b);
+  }
+  function renderWatchbar(){
+    var box = el('watchbar'); box.innerHTML = '';
+    var any = D.switches.some(function(s){ return (watch[s.switch]||[]).length; });
+    if(!any || active === 'calc'){ box.style.display = 'none'; return; }
+    box.style.display = '';
+    var wrap = mk('div','watchbar');
+    wrap.appendChild(mk('b',null,'\uD83D\uDD14 Watching'));
+    D.switches.forEach(function(s){
+      (watch[s.switch]||[]).forEach(function(sp){
+        var e = etaText(s, sp), chip = mk('span','w', s.switch+' '+sp+(e ? ': '+e.text : ''));
+        var rm = mk('button',null,'\u2715'); rm.type='button'; rm.title='Stop watching'; rm.onclick = function(){ toggleWatch(s.switch, sp); };
+        chip.appendChild(rm); wrap.appendChild(chip);
+      });
+    });
+    var note = 'Alerts fire when it is '+NOTIFY_AHEAD+' slots away or closer. They only work while this page stays open in a browser tab.';
+    if(window.Notification && Notification.permission === 'denied') note = 'Browser notifications are blocked for this site, so alerts will only show on this page. '+note;
+    else if(!window.Notification) note = 'This browser does not support notifications, so alerts show on this page only. '+note;
+    wrap.appendChild(mk('div','sub',note));
+    box.appendChild(wrap);
+  }
+  function checkWatch(){
+    D.switches.forEach(function(s){
+      (watch[s.switch]||[]).forEach(function(sp){
+        var k = s.switch+'|'+sp, d = slotsAway(s, sp);
+        if(d === null || !isRotating(s)) return;
+        if(d > NOTIFY_AHEAD){ delete notified[k]; return; }
+        if(notified[k]) return;
+        notified[k] = 1;
+        var e = etaText(s, sp), msg = sp+' on '+s.switch+' ('+s.game+'): '+e.text;
+        if(window.Notification && Notification.permission === 'granted'){
+          try { new Notification('Raid coming up', {body: msg}); } catch(err){}
+        }
+      });
+    });
+  }
+
+  // Shareable links: #S3/Dratini  #S6  #calc/Snorlax
+  var pendingCalc = '';
+  function hashFor(){
+    var code = tabCode[active] || '';
+    if(!code) return '';
+    var rest = '';
+    if(active === 'calc'){ rest = (cs && cs.sp) ? cs.sp.value.trim() : pendingCalc; }
+    else { rest = el('q').value.trim(); }
+    return '#'+code+(rest ? '/'+encodeURIComponent(rest) : '');
+  }
+  function writeHash(){
+    var h = hashFor();
+    if(h && h !== location.hash){ try { history.replaceState(null, '', h); } catch(e){} }
+  }
+  function applyHash(){
+    var h = location.hash.replace(/^#/, '');
+    if(!h) return;
+    var i = h.indexOf('/'), code = (i < 0 ? h : h.slice(0, i)).toUpperCase(), rest = '';
+    try { rest = i < 0 ? '' : decodeURIComponent(h.slice(i+1)); } catch(e){ rest = ''; }
+    drawTabs();
+    var id;
+    Object.keys(tabCode).forEach(function(k){ if(tabCode[k].toUpperCase() === code) id = (k === 'calc') ? 'calc' : +k; });
+    if(id === undefined) return;
+    active = id;
+    if(id === 'calc'){ pendingCalc = rest; if(calcBuilt){ cs.sp.value = rest; cs.rate.value = ''; } }
+    else { el('q').value = rest; }
+  }
+  function copyShare(btn){
+    var url = location.origin + location.pathname + hashFor();
+    var done = function(){ var o = btn.textContent; btn.textContent = 'Link copied!'; setTimeout(function(){ btn.textContent = o; }, 1600); };
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done, function(){ window.prompt('Copy this link:', url); }); }
+    else { window.prompt('Copy this link:', url); }
+  }
+
   // ---- Catch calculator (Sword/Shield raid dens). Formula: chance = (min(255, catch rate x ball bonus) / 255) ^ 0.75,
   // checked against the older hand-made catch tables. Estimates only.
   var CR = window.CATCH_RATES || {};
@@ -487,6 +628,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     var l4 = mk('label','chk'); cs.night = document.createElement('input'); cs.night.type='checkbox'; cs.night.checked = true; l4.appendChild(cs.night); l4.appendChild(document.createTextNode(' It is night on the Switch clock (Dusk Ball works)')); f.appendChild(l4);
     w.appendChild(f);
     cs.out = mk('div'); w.appendChild(cs.out);
+    var cb = mk('button','sharebtn','Copy link to this result'); cb.type='button'; cb.style.marginLeft='0'; cb.onclick = function(){ copyShare(cb); }; w.appendChild(cb);
     w.appendChild(mk('p','cnote','Estimates, not guarantees. Based on each Pokemon\'s base catch rate and the ball bonus; level and bad luck are not included. Master Ball is always 100%. Dusk Ball needs night, so the host\'s clock tip applies. Not included: Love Ball (x8 only if your lead Pokemon is the same species and the opposite gender), Level, Nest, Timer, Quick, Dive, Lure and Dream Ball. If a number looks off versus what you see in game, tell me.'));
     box.appendChild(w);
     cs.sw.addEventListener('change', function(){ fillDatalist(); calcUpdate(); });
@@ -496,6 +638,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     fillDatalist(); calcBuilt = true;
   }
   function calcUpdate(){
+    writeHash();
     var out = cs.out; out.innerHTML = '';
     var key = null, rate = null, label = '';
     var typed = cs.sp.value.trim().toLowerCase();
@@ -540,11 +683,15 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     el('now').innerHTML = '';
     el('calc').style.display = '';
     if(!calcBuilt) buildCalc();
+    if(pendingCalc){ cs.sp.value = pendingCalc; cs.rate.value = ''; pendingCalc = ''; }
     calcUpdate();
+    writeHash();
   }
 
   function render(){
     drawTabs();
+    renderWatchbar();
+    writeHash();
     var tl = document.querySelector('.tools');
     if(active === 'calc'){ renderCalc(); return; }
     tl.style.display = ''; el('grid').style.display = ''; el('note').style.display = ''; el('calc').style.display = 'none';
@@ -566,6 +713,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
         if(x.level) c.appendChild(mk('span','lv','Lv. '+x.level));
         c.appendChild(sprite(x.species));
         c.appendChild(mk('div','name',x.species));
+        addWatchUI(c, s, x);
         if(x.manual){ c.appendChild(mk('div','tag','Just added · not hosted yet')); }
         else if(x.approx){ c.appendChild(mk('div','tag','Slot # approximate · re-checking')); }
         if(x.stats){ c.appendChild(statBlock(x.stats)); }
@@ -588,6 +736,9 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
   }
 
   el('q').addEventListener('input', render);
+  el('copyLink').addEventListener('click', function(){ copyShare(el('copyLink')); });
+  window.addEventListener('hashchange', function(){ if(location.hash !== hashFor()){ applyHash(); render(); } });
+  applyHash();
   render();
   loadStatus(0);
 })();
