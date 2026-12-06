@@ -2359,11 +2359,26 @@ window.ROTATION = {
     },
     {
      "slot": 172,
-     "species": "Shellos",
-     "level": 15,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Sharpedo",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 173,
@@ -5271,7 +5286,7 @@ window.ROTATION = {
      "slot": 167,
      "species": "Politoed",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -5294,7 +5309,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Poliwag",
      "level": 27,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -5308,7 +5323,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
