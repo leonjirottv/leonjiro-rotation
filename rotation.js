@@ -601,7 +601,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Cubchoo",
      "level": null,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 45,
@@ -3028,7 +3028,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Binacle",
      "level": 15,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
