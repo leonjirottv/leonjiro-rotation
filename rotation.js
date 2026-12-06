@@ -914,7 +914,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Flapple",
      "level": 58,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 71,
@@ -3285,7 +3285,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 48,
