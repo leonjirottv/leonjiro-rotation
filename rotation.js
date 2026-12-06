@@ -620,7 +620,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -3069,8 +3069,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 9,
      "statsVariants": 3
     },
     {
