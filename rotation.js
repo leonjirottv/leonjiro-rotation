@@ -1767,10 +1767,26 @@ window.ROTATION = {
     },
     {
      "slot": 147,
-     "species": "Palossand",
-     "level": 58,
-     "hosted": 2,
-     "approx": true
+     "species": "Pangoro",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Mold Breaker",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 148,
@@ -4161,7 +4177,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Mamoswine",
      "level": 56,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
