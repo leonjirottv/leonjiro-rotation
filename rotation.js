@@ -537,7 +537,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Comfey",
      "level": 55,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -2987,8 +2987,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Barboach",
      "level": 26,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10
     },
     {
      "slot": 17,
