@@ -1970,7 +1970,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Golurk",
      "level": 59,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -4640,7 +4640,24 @@ window.ROTATION = {
      "slot": 149,
      "species": "Natu",
      "level": null,
-     "hosted": 20
+     "hosted": 21,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Early Bird",
+      "abilityHidden": false,
+      "ivs": [
+       26,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 150,
