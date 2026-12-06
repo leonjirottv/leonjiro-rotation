@@ -914,8 +914,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Flapple",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3
     },
     {
      "slot": 71,
@@ -2815,7 +2814,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 262,
-   "known": 259,
+   "known": 260,
    "listChanged": "2026-12-04 22:41:26",
    "slots": [
     {
@@ -3280,11 +3279,13 @@ window.ROTATION = {
      "slot": 46,
      "species": "Cursola",
      "level": 55,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 47,
-     "species": null
+     "species": "Cutiefly",
+     "level": 25,
+     "hosted": 1
     },
     {
      "slot": 48,
