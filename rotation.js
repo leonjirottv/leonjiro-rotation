@@ -1497,11 +1497,26 @@ window.ROTATION = {
     },
     {
      "slot": 123,
-     "species": "Magikarp",
-     "level": 26,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Magnezone",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Naive",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 124,
@@ -3853,8 +3868,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Jellicent",
      "level": null,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9
     },
     {
      "slot": 107,
