@@ -1599,10 +1599,26 @@ window.ROTATION = {
     },
     {
      "slot": 134,
-     "species": "Minccino",
-     "level": null,
-     "hosted": 4,
-     "approx": true
+     "species": "Morelull",
+     "level": 37,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Illuminate",
+      "abilityHidden": false,
+      "ivs": [
+       15,
+       1,
+       31,
+       31,
+       8,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 135,
@@ -3990,10 +4006,9 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": "Absol",
-     "level": 57,
-     "hosted": 11,
-     "approx": true
+     "species": "Larvesta",
+     "level": 49,
+     "hosted": 1
     },
     {
      "slot": 118,
