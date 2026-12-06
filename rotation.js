@@ -3942,7 +3942,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Klefki",
      "level": 59,
-     "hosted": 5
+     "hosted": 6
     },
     {
      "slot": 115,
