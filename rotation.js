@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 228,
-   "known": 225,
+   "known": 226,
    "listChanged": "2026-12-05 13:17:39",
    "slots": [
     {
@@ -973,11 +973,30 @@ window.ROTATION = {
      "slot": 77,
      "species": "Goldeen",
      "level": 37,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 78,
-     "species": null
+     "species": "Gothita",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Competitive",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       5,
+       5,
+       8,
+       24
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 79,
@@ -3321,7 +3340,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Drakloak",
      "level": 48,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 55,
