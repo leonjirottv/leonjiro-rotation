@@ -1905,24 +1905,23 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": "Pikachu",
-     "level": 37,
-     "hosted": 4,
-     "approx": true,
+     "species": "Pinsir",
+     "level": 59,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Lightning Rod",
-      "abilityHidden": true,
+      "nature": "Calm",
+      "ability": "Mold Breaker",
+      "abilityHidden": false,
       "ivs": [
-       5,
        31,
-       1,
-       18,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4390,7 +4389,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Miltank",
      "level": 57,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
