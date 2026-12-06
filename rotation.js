@@ -1991,10 +1991,26 @@ window.ROTATION = {
     },
     {
      "slot": 156,
-     "species": "Remoraid",
-     "level": 27,
-     "hosted": 4,
-     "approx": true
+     "species": "Relicanth",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Sturdy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 157,
@@ -4686,7 +4702,24 @@ window.ROTATION = {
      "slot": 151,
      "species": "Nidoking",
      "level": null,
-     "hosted": 6
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Sheer Force",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 152,
