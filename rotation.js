@@ -1349,7 +1349,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Larvesta",
      "level": 48,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 111,
@@ -3675,7 +3675,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
