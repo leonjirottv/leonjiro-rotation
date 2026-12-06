@@ -1539,10 +1539,10 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": "Mareanie",
-     "level": null,
+     "species": "Mawile",
+     "level": 57,
      "hosted": 2,
-     "approx": true
+     "statsVariants": 2
     },
     {
      "slot": 128,
@@ -3895,8 +3895,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
