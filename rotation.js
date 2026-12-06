@@ -2246,7 +2246,7 @@ window.ROTATION = {
      "slot": 167,
      "species": "Scrafty",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -5133,7 +5133,24 @@ window.ROTATION = {
      "slot": 163,
      "species": "Phantump",
      "level": 29,
-     "hosted": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       30,
+       31,
+       30,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 164,
