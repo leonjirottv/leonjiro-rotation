@@ -455,8 +455,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Cherubi",
      "level": 35,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4
     },
     {
      "slot": 35,
@@ -2917,7 +2916,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Drampa",
      "level": 57,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 10,
