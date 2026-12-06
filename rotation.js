@@ -820,7 +820,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Elgyem",
      "level": 26,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 64,
@@ -3187,7 +3187,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Corphish",
      "level": 25,
-     "hosted": 1
+     "hosted": 2
     },
     {
      "slot": 39,
