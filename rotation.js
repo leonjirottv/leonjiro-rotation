@@ -1168,7 +1168,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Hoothoot",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -3499,10 +3499,26 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": "Munchlax",
-     "level": 37,
-     "hosted": 1,
-     "approx": true
+     "species": "Espeon",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Magic Bounce",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 76,
