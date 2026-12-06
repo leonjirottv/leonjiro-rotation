@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 228,
-   "known": 226,
+   "known": 227,
    "listChanged": "2026-12-05 13:17:39",
    "slots": [
     {
@@ -1340,7 +1340,10 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": null
+     "species": "Lapras",
+     "level": 57,
+     "hosted": 2,
+     "statsVariants": 3
     },
     {
      "slot": 110,
@@ -3651,8 +3654,7 @@ window.ROTATION = {
      "slot": 91,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
