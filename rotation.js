@@ -1405,27 +1405,9 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": "Liepard",
+     "species": "Lillipup",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Unburden",
-      "abilityHidden": false,
-      "ivs": [
-       29,
-       31,
-       20,
-       27,
-       31,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "hosted": 1
     },
     {
      "slot": 115,
@@ -3765,8 +3747,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Grubbin",
      "level": 19,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
