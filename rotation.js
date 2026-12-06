@@ -1638,7 +1638,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Munna",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -4013,7 +4013,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Litwick",
      "level": 29,
-     "hosted": 6
+     "hosted": 7
     },
     {
      "slot": 122,
