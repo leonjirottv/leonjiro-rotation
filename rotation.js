@@ -1622,27 +1622,10 @@ window.ROTATION = {
     },
     {
      "slot": 135,
-     "species": "Morelull",
-     "level": 37,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Illuminate",
-      "abilityHidden": false,
-      "ivs": [
-       15,
-       1,
-       31,
-       31,
-       8,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Morpeko",
+     "level": 59,
+     "hosted": 2,
+     "statsVariants": 2
     },
     {
      "slot": 136,
@@ -4014,7 +3997,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Larvitar",
      "level": 38,
-     "hosted": 2
+     "hosted": 4
     },
     {
      "slot": 119,
