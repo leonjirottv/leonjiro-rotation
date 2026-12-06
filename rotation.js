@@ -422,14 +422,13 @@ window.ROTATION = {
      "slot": 29,
      "species": "Tangela",
      "level": 37,
-     "hosted": 3
+     "hosted": 4
     },
     {
      "slot": 30,
      "species": "Carbink",
      "level": 55,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "statsVariants": 2
     },
     {
@@ -2892,8 +2891,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
