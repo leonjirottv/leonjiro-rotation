@@ -1861,7 +1861,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Pidove",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4345,7 +4345,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Mienshao",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
