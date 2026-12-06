@@ -1589,7 +1589,24 @@ window.ROTATION = {
      "slot": 132,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Disguise",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 133,
@@ -1951,13 +1968,13 @@ window.ROTATION = {
     },
     {
      "slot": 155,
-     "species": "Relicanth",
-     "level": 58,
-     "hosted": 3,
+     "species": "Mimikyu",
+     "level": 59,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Docile",
-      "ability": "Sturdy",
+      "nature": "Adamant",
+      "ability": "Disguise",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -4506,7 +4523,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Morelull",
      "level": 19,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -4520,7 +4537,7 @@ window.ROTATION = {
        31,
        29
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
