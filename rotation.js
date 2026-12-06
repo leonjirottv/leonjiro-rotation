@@ -1993,7 +1993,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Relicanth",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -4702,7 +4702,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Nidoking",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
