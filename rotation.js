@@ -654,10 +654,26 @@ window.ROTATION = {
     },
     {
      "slot": 50,
-     "species": "Dewpider",
-     "level": 25,
+     "species": "Deino",
+     "level": 29,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       27,
+       31,
+       26,
+       21,
+       24
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 51,
@@ -3067,27 +3083,10 @@ window.ROTATION = {
     },
     {
      "slot": 28,
-     "species": "Charizard",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Solar Power",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Chansey",
+     "level": 58,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 29,
