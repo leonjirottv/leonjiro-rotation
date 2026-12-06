@@ -2039,7 +2039,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Rockruff",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -4779,7 +4779,24 @@ window.ROTATION = {
      "slot": 153,
      "species": "Nincada",
      "level": 29,
-     "hosted": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       17,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 154,
