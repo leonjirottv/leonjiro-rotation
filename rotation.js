@@ -1520,27 +1520,10 @@ window.ROTATION = {
     },
     {
      "slot": 124,
-     "species": "Magnezone",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Analytic",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": "Manectric",
+     "level": 57,
+     "hosted": 1,
+     "statsVariants": 2
     },
     {
      "slot": 125,
@@ -3874,8 +3857,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Jolteon",
      "level": null,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10
     },
     {
      "slot": 108,
