@@ -1296,8 +1296,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Koffing",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -3633,11 +3632,9 @@ window.ROTATION = {
     },
     {
      "slot": 88,
-     "species": "Chansey",
-     "level": 58,
-     "hosted": 5,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Goldeen",
+     "level": 39,
+     "hosted": 2
     },
     {
      "slot": 89,
