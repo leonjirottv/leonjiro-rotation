@@ -1968,20 +1968,20 @@ window.ROTATION = {
     },
     {
      "slot": 155,
-     "species": "Mimikyu",
-     "level": 59,
-     "hosted": 8,
+     "species": "Farfetchd",
+     "level": 39,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Disguise",
+      "nature": "Naive",
+      "ability": "Scrappy",
       "abilityHidden": true,
       "ivs": [
+       5,
        31,
+       20,
        31,
-       31,
-       31,
-       31,
+       18,
        31
       ],
       "stars": null,
@@ -4540,7 +4540,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
