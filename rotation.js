@@ -1970,7 +1970,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Farfetchd",
      "level": 39,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -4540,7 +4540,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
