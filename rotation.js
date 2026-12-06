@@ -1353,10 +1353,26 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": "Larvesta",
-     "level": 48,
+     "species": "Leafeon",
+     "level": null,
      "hosted": 2,
-     "approx": true
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       2,
+       31,
+       31,
+       30
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 112,
@@ -3698,8 +3714,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 16,
-     "approx": true,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
