@@ -2131,7 +2131,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Salazzle",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -4915,21 +4915,21 @@ window.ROTATION = {
      "slot": 157,
      "species": "Onix",
      "level": 59,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Rock Head",
+      "nature": "Lax",
+      "ability": "Sturdy",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       15,
-       6,
-       11,
-       15
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
