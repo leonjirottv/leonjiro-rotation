@@ -1668,10 +1668,26 @@ window.ROTATION = {
     },
     {
      "slot": 142,
-     "species": "Noibat",
-     "level": 26,
-     "hosted": 2,
-     "approx": true
+     "species": "Obstagoon",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Defiant",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 143,
@@ -4032,7 +4048,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Lunatone",
      "level": 57,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
