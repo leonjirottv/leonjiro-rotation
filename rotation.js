@@ -3455,8 +3455,24 @@ window.ROTATION = {
      "slot": 220,
      "species": "Wimpod",
      "level": 15,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Wimp Out",
+      "abilityHidden": false,
+      "ivs": [
+       15,
+       31,
+       31,
+       29,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 221,
@@ -3529,10 +3545,6 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": null
-    },
-    {
-     "slot": 227,
      "species": "Sizzlipede",
      "level": null,
      "hosted": 11,
@@ -3554,6 +3566,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 1
      }
+    },
+    {
+     "slot": 227,
+     "species": null
     },
     {
      "slot": 228,
@@ -6967,8 +6983,24 @@ window.ROTATION = {
      "slot": 215,
      "species": "Skrelp",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       26,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 216,
