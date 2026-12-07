@@ -425,8 +425,24 @@ window.ROTATION = {
      "slot": 19,
      "species": "Beldum",
      "level": 27,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Hardy",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       2,
+       31,
+       31,
+       9,
+       3,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 20,
@@ -903,14 +919,14 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": null
-    },
-    {
-     "slot": 58,
      "species": "Druddigon",
      "level": 59,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 58,
+     "species": null
     },
     {
      "slot": 59,
@@ -7819,8 +7835,24 @@ window.ROTATION = {
      "slot": 243,
      "species": "Tyrogue",
      "level": 18,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       0,
+       31,
+       31,
+       31,
+       8
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 244,
