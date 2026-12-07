@@ -3685,7 +3685,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Zigzagoon",
      "level": 20,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3699,7 +3699,7 @@ window.ROTATION = {
        27,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7289,8 +7289,24 @@ window.ROTATION = {
      "slot": 225,
      "species": "Staryu",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Mild",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       22,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 226,
