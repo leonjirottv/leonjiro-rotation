@@ -2673,8 +2673,24 @@ window.ROTATION = {
      "slot": 186,
      "species": "Smoochum",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Forewarn",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       23,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 187,
@@ -2973,10 +2989,6 @@ window.ROTATION = {
     },
     {
      "slot": 209,
-     "species": null
-    },
-    {
-     "slot": 210,
      "species": "Umbreon",
      "level": 56,
      "hosted": 6,
@@ -2998,6 +3010,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 210,
+     "species": null
     },
     {
      "slot": 211,
@@ -5819,8 +5835,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Reuniclus",
      "level": 56,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -5834,7 +5849,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
