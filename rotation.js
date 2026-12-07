@@ -103,8 +103,24 @@ window.ROTATION = {
      "slot": 5,
      "species": "Alakazam",
      "level": 56,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 6,
@@ -704,14 +720,14 @@ window.ROTATION = {
     },
     {
      "slot": 46,
-     "species": null
-    },
-    {
-     "slot": 47,
      "species": "Cufant",
      "level": 36,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 47,
+     "species": null
     },
     {
      "slot": 48,
@@ -7490,8 +7506,24 @@ window.ROTATION = {
      "slot": 231,
      "species": "Tangrowth",
      "level": 57,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Regenerator",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 232,
