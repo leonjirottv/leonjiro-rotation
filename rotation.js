@@ -1353,8 +1353,24 @@ window.ROTATION = {
      "slot": 68,
      "species": "Elgyem",
      "level": 26,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Telepathy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       25,
+       29,
+       26,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 69,
@@ -4621,23 +4637,23 @@ window.ROTATION = {
     },
     {
      "slot": 26,
-     "species": "Bouffalant",
-     "level": 57,
-     "hosted": 8,
+     "species": "Smoochum",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Soundproof",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Forewarn",
+      "abilityHidden": false,
       "ivs": [
+       21,
+       12,
+       3,
+       31,
        28,
-       31,
-       31,
-       31,
-       28,
-       31
+       10
       ],
-      "stars": null,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
