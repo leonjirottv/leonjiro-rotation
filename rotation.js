@@ -908,7 +908,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Corphish",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -934,10 +934,10 @@ window.ROTATION = {
      "hosted": 4,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Serious",
       "ability": "Hyper Cutter",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        26,
        27,
@@ -946,9 +946,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "stars": null,
+      "nature": "Serious",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -4101,7 +4101,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 264,
-   "known": 261,
+   "known": 262,
    "listChanged": "2026-12-06 20:19:36",
    "slots": [
     {
@@ -8476,21 +8476,38 @@ window.ROTATION = {
     },
     {
      "slot": 261,
-     "species": "Yamper",
+     "species": "Yamask",
      "level": 18,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Wandering Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       22,
+       30,
+       22,
+       20,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 262,
-     "species": null
+     "species": "Yamper",
+     "level": 18,
+     "hosted": 6
     },
     {
      "slot": 263,
      "species": "Zorua",
      "level": 36,
      "hosted": 6,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -8513,8 +8530,7 @@ window.ROTATION = {
      "slot": 264,
      "species": "Zubat",
      "level": 27,
-     "hosted": 6,
-     "approx": true
+     "hosted": 6
     }
    ]
   }
