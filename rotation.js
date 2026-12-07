@@ -80,7 +80,7 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -7467,7 +7467,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Sylveon",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
