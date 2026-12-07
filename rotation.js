@@ -3018,7 +3018,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Togepi",
      "level": 16,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -3041,8 +3041,24 @@ window.ROTATION = {
      "slot": 202,
      "species": "Torkoal",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Drought",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 203,
@@ -3231,15 +3247,15 @@ window.ROTATION = {
     },
     {
      "slot": 217,
-     "species": null
-    },
-    {
-     "slot": 218,
      "species": "Weavile",
      "level": null,
      "hosted": 8,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 218,
+     "species": null
     },
     {
      "slot": 219,
@@ -6314,7 +6330,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Sableye",
      "level": 58,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
