@@ -1297,19 +1297,19 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": "Wynaut",
-     "level": 19,
-     "hosted": 4,
+     "species": "Umbreon",
+     "level": 56,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
-      "ability": "Shadow Tag",
+      "ability": "Synchronize",
       "abilityHidden": false,
       "ivs": [
-       28,
        31,
-       28,
-       27,
+       31,
+       31,
+       31,
        31,
        31
       ],
