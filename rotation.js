@@ -1330,8 +1330,24 @@ window.ROTATION = {
      "slot": 67,
      "species": "Electrike",
      "level": 18,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       28,
+       31,
+       31,
+       16,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 68,
@@ -4607,8 +4623,24 @@ window.ROTATION = {
      "slot": 26,
      "species": "Bouffalant",
      "level": 57,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Soundproof",
+      "abilityHidden": true,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 27,
@@ -4864,14 +4896,14 @@ window.ROTATION = {
     },
     {
      "slot": 46,
-     "species": null
-    },
-    {
-     "slot": 47,
      "species": "Crustle",
      "level": 57,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 47,
+     "species": null
     },
     {
      "slot": 48,
@@ -5302,14 +5334,14 @@ window.ROTATION = {
     },
     {
      "slot": 87,
-     "species": null
-    },
-    {
-     "slot": 88,
      "species": "Froslass",
      "level": 58,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 88,
+     "species": null
     },
     {
      "slot": 89,
@@ -5824,14 +5856,14 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": null
-    },
-    {
-     "slot": 129,
      "species": "Lucario",
      "level": null,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 129,
+     "species": null
     },
     {
      "slot": 130,
