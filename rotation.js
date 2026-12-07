@@ -609,7 +609,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bronzor",
      "level": 36,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Mild",
@@ -632,19 +632,18 @@ window.ROTATION = {
      "slot": 28,
      "species": "Buneary",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
+      "nature": "Relaxed",
       "ability": "Klutz",
       "abilityHidden": false,
       "ivs": [
-       18,
-       30,
-       30,
+       31,
        21,
        31,
+       31,
+       21,
        31
       ],
       "stars": 3,
@@ -1572,15 +1571,15 @@ window.ROTATION = {
     },
     {
      "slot": 100,
-     "species": null
-    },
-    {
-     "slot": 101,
      "species": "Indeedee",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 101,
+     "species": null
     },
     {
      "slot": 102,
@@ -8106,8 +8105,24 @@ window.ROTATION = {
      "slot": 250,
      "species": "Vespiquen",
      "level": 55,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Unnerve",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       21,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 251,
@@ -8187,14 +8202,14 @@ window.ROTATION = {
     },
     {
      "slot": 257,
-     "species": null
-    },
-    {
-     "slot": 258,
      "species": "Wingull",
      "level": 26,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 258,
+     "species": null
     },
     {
      "slot": 259,
