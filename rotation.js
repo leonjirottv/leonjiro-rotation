@@ -1190,26 +1190,25 @@ window.ROTATION = {
     },
     {
      "slot": 61,
-     "species": "Duraludon",
-     "level": 57,
-     "hosted": 4,
-     "approx": true,
+     "species": "Druddigon",
+     "level": 59,
+     "hosted": 1,
      "stats": {
-      "ability": "Light Metal",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Hardy",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       30,
+       31,
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -4419,8 +4418,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Basculin",
      "level": 59,
-     "hosted": 10,
-     "approx": true,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -4659,10 +4657,6 @@ window.ROTATION = {
     },
     {
      "slot": 39,
-     "species": null
-    },
-    {
-     "slot": 40,
      "species": "Conkeldurr",
      "level": 58,
      "hosted": 2,
@@ -4684,6 +4678,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 40,
+     "species": null
     },
     {
      "slot": 41,
@@ -5691,14 +5689,14 @@ window.ROTATION = {
     },
     {
      "slot": 124,
-     "species": null
-    },
-    {
-     "slot": 125,
      "species": "Leafeon",
      "level": null,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 125,
+     "species": null
     },
     {
      "slot": 126,
@@ -7234,10 +7232,6 @@ window.ROTATION = {
     },
     {
      "slot": 209,
-     "species": null
-    },
-    {
-     "slot": 210,
      "species": "Seismitoad",
      "level": 59,
      "hosted": 4,
@@ -7259,6 +7253,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 210,
+     "species": null
     },
     {
      "slot": 211,
