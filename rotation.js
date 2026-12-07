@@ -2673,7 +2673,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Smoochum",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -5858,8 +5858,24 @@ window.ROTATION = {
      "slot": 182,
      "species": "Rhyhorn",
      "level": 38,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       23,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 183,
@@ -6266,14 +6282,14 @@ window.ROTATION = {
     },
     {
      "slot": 223,
-     "species": null
-    },
-    {
-     "slot": 224,
      "species": "Spritzee",
      "level": 20,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 224,
+     "species": null
     },
     {
      "slot": 225,
