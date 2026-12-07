@@ -3616,7 +3616,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Xatu",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -7205,7 +7205,7 @@ window.ROTATION = {
      "slot": 222,
      "species": "Spheal",
      "level": 37,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
