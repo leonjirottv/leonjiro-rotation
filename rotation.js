@@ -1512,23 +1512,23 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": "Miltank",
-     "level": null,
-     "hosted": 3,
+     "species": "Darumaka",
+     "level": 29,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Sap Sipper",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Hustle",
+      "abilityHidden": false,
       "ivs": [
+       23,
+       27,
        31,
        31,
-       31,
-       31,
-       31,
-       31
+       15,
+       20
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4898,19 +4898,19 @@ window.ROTATION = {
     },
     {
      "slot": 34,
-     "species": "Drampa",
-     "level": 59,
-     "hosted": 8,
+     "species": "Eiscue",
+     "level": 35,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Calm",
-      "ability": "Sap Sipper",
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Ice Face",
       "abilityHidden": false,
       "ivs": [
-       31,
-       31,
-       31,
-       31,
+       15,
+       27,
+       27,
+       29,
        31,
        31
       ],
