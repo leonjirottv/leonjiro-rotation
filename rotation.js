@@ -609,9 +609,24 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bronzor",
      "level": 36,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Mild",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 28,
@@ -8068,7 +8083,7 @@ window.ROTATION = {
      "slot": 249,
      "species": "Venusaur",
      "level": 59,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
