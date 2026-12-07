@@ -1468,22 +1468,21 @@ window.ROTATION = {
      "slot": 73,
      "species": "Farfetchd",
      "level": 39,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Steadfast",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Scrappy",
+      "abilityHidden": true,
       "ivs": [
-       29,
+       5,
        31,
-       29,
        20,
-       27,
+       31,
+       18,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4800,7 +4799,7 @@ window.ROTATION = {
      "slot": 31,
      "species": "Chansey",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
