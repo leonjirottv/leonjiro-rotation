@@ -1284,7 +1284,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Durant",
      "level": 56,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -4546,8 +4546,24 @@ window.ROTATION = {
      "slot": 24,
      "species": "Blastoise",
      "level": 55,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Rain Dish",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 25,
@@ -4769,10 +4785,6 @@ window.ROTATION = {
     },
     {
      "slot": 44,
-     "species": null
-    },
-    {
-     "slot": 45,
      "species": "Cradily",
      "level": 58,
      "hosted": 2,
@@ -4794,6 +4806,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 45,
+     "species": null
     },
     {
      "slot": 46,
@@ -5241,14 +5257,14 @@ window.ROTATION = {
     },
     {
      "slot": 85,
-     "species": null
-    },
-    {
-     "slot": 86,
      "species": "Foongus",
      "level": 26,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 86,
+     "species": null
     },
     {
      "slot": 87,
@@ -5770,14 +5786,14 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": null
-    },
-    {
-     "slot": 128,
      "species": "Lotad",
      "level": 20,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 128,
+     "species": null
     },
     {
      "slot": 129,
