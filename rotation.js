@@ -2650,7 +2650,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Slurpuff",
      "level": 56,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -5796,7 +5796,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Remoraid",
      "level": 15,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
