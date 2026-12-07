@@ -2604,8 +2604,24 @@ window.ROTATION = {
      "slot": 183,
      "species": "Skorupi",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       28,
+       31,
+       31,
+       16,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 184,
@@ -5870,7 +5886,24 @@ window.ROTATION = {
      "slot": 178,
      "species": "Rapidash",
      "level": 55,
-     "hosted": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Anticipation",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 179,
