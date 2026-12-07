@@ -929,26 +929,25 @@ window.ROTATION = {
     },
     {
      "slot": 41,
-     "species": "Corphish",
-     "level": 26,
-     "hosted": 4,
-     "approx": true,
+     "species": "Cottonee",
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "ability": "Hyper Cutter",
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Infiltrator",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       26,
-       27,
        31,
        31,
+       29,
        31,
-       28
+       31,
+       27
       ],
-      "nature": "Serious",
+      "stars": 2,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -956,7 +955,24 @@ window.ROTATION = {
      "species": "Cottonee",
      "level": null,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       31,
+       27
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 43,
@@ -8478,7 +8494,7 @@ window.ROTATION = {
      "slot": 261,
      "species": "Yamask",
      "level": 18,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
