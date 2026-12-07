@@ -1512,23 +1512,23 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": "Miltank",
-     "level": null,
-     "hosted": 6,
+     "species": "Swirlix",
+     "level": 27,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Sap Sipper",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
+       2,
+       25,
+       14,
+       7,
+       5,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4900,7 +4900,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Drampa",
      "level": 59,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -5221,10 +5221,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Calm",
       "ability": "Sap Sipper",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5233,9 +5233,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Calm",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -5245,10 +5245,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Calm",
       "ability": "Sap Sipper",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5257,9 +5257,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Calm",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
