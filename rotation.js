@@ -2857,13 +2857,12 @@ window.ROTATION = {
      "slot": 194,
      "species": "Stonjourner",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
+      "nature": "Lax",
       "ability": "Power Spot",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -2872,7 +2871,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -3111,14 +3110,14 @@ window.ROTATION = {
     },
     {
      "slot": 213,
-     "species": null
-    },
-    {
-     "slot": 214,
      "species": "Vespiquen",
      "level": null,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 214,
+     "species": null
     },
     {
      "slot": 215,
@@ -6078,8 +6077,24 @@ window.ROTATION = {
      "slot": 189,
      "species": "Rookidee",
      "level": 16,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Unnerve",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       30,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 190,
