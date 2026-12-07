@@ -264,22 +264,21 @@ window.ROTATION = {
      "slot": 12,
      "species": "Axew",
      "level": 29,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
-      "ability": "Mold Breaker",
+      "nature": "Jolly",
+      "ability": "Rivalry",
       "abilityHidden": false,
       "ivs": [
-       25,
+       26,
        31,
-       4,
-       16,
-       23,
-       31
+       21,
+       31,
+       31,
+       29
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -1823,14 +1822,14 @@ window.ROTATION = {
     },
     {
      "slot": 132,
-     "species": null
-    },
-    {
-     "slot": 133,
      "species": "Miltank",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 133,
+     "species": null
     },
     {
      "slot": 134,
@@ -7655,7 +7654,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Togepi",
      "level": 18,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
