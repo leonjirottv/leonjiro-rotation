@@ -3591,26 +3591,25 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": "Sizzlipede",
+     "species": "Wynaut",
      "level": null,
-     "hosted": 11,
-     "approx": true,
+     "hosted": 1,
      "stats": {
-      "ability": "Flash Fire",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Serious",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
       "ivs": [
+       26,
+       27,
+       16,
        31,
-       29,
        31,
-       31,
-       22,
-       31
+       28
       ],
-      "nature": "Rash",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -7144,7 +7143,7 @@ window.ROTATION = {
      "slot": 220,
      "species": "Snover",
      "level": 36,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
