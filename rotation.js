@@ -126,7 +126,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alcremie",
      "level": 56,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -149,8 +149,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Arctovish",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -164,7 +163,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -750,15 +749,15 @@ window.ROTATION = {
     },
     {
      "slot": 48,
-     "species": null
-    },
-    {
-     "slot": 49,
      "species": "Darmanitan",
      "level": 56,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 49,
+     "species": null
     },
     {
      "slot": 50,
@@ -7528,7 +7527,7 @@ window.ROTATION = {
      "slot": 232,
      "species": "Tauros",
      "level": 58,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
