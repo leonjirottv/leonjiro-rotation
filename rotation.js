@@ -3547,7 +3547,7 @@ window.ROTATION = {
      "slot": 224,
      "species": "Wooloo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -7122,9 +7122,24 @@ window.ROTATION = {
      "slot": 219,
      "species": "Snorunt",
      "level": 39,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       17,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 220,
