@@ -3064,7 +3064,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Toxel",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -6391,8 +6391,24 @@ window.ROTATION = {
      "slot": 198,
      "species": "Salazzle",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Oblivious",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 199,
@@ -6727,14 +6743,14 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": null
-    },
-    {
-     "slot": 232,
      "species": "Tangrowth",
      "level": 57,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 232,
+     "species": null
     },
     {
      "slot": 233,
