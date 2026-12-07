@@ -906,24 +906,23 @@ window.ROTATION = {
     },
     {
      "slot": 40,
-     "species": "Comfey",
-     "level": 55,
-     "hosted": 4,
-     "approx": true,
+     "species": "Corphish",
+     "level": 26,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Triage",
+      "nature": "Serious",
+      "ability": "Hyper Cutter",
       "abilityHidden": false,
       "ivs": [
-       30,
+       26,
+       27,
        31,
        31,
        31,
-       31,
-       31
+       28
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -933,7 +932,24 @@ window.ROTATION = {
      "species": "Corphish",
      "level": 26,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Hyper Cutter",
+      "abilityHidden": false,
+      "ivs": [
+       26,
+       27,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 42,
@@ -8439,7 +8455,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Xatu",
      "level": 47,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
