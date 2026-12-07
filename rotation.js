@@ -3524,8 +3524,24 @@ window.ROTATION = {
      "slot": 223,
      "species": "Woobat",
      "level": 25,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Unaware",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       22,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 224,
@@ -7084,8 +7100,24 @@ window.ROTATION = {
      "slot": 218,
      "species": "Snom",
      "level": 19,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       28,
+       31,
+       20,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 219,
@@ -7265,10 +7297,6 @@ window.ROTATION = {
     },
     {
      "slot": 241,
-     "species": null
-    },
-    {
-     "slot": 242,
      "species": "Trubbish",
      "level": 28,
      "hosted": 8,
@@ -7290,6 +7318,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 242,
+     "species": null
     },
     {
      "slot": 243,
