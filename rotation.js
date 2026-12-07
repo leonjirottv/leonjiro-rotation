@@ -793,7 +793,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Chewtle",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -814,11 +814,26 @@ window.ROTATION = {
     },
     {
      "slot": 36,
-     "species": "Chewtle",
-     "level": 28,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Chinchou",
+     "level": 25,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Illuminate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       15,
+       20
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 37,
@@ -8335,7 +8350,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Wimpod",
      "level": 19,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
