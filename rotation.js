@@ -883,24 +883,23 @@ window.ROTATION = {
     },
     {
      "slot": 39,
-     "species": "Cleffa",
-     "level": 20,
-     "hosted": 4,
-     "approx": true,
+     "species": "Comfey",
+     "level": 55,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Cute Charm",
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Triage",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
+       30,
        31,
-       1,
-       8,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8438,10 +8437,26 @@ window.ROTATION = {
     },
     {
      "slot": 260,
-     "species": "Yamask",
-     "level": 18,
-     "hosted": 6,
-     "approx": true
+     "species": "Xatu",
+     "level": 47,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Early Bird",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 261,
