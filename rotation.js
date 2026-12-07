@@ -2397,7 +2397,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Sharpedo",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -5557,7 +5557,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Poliwrath",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
