@@ -1123,7 +1123,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Dratini",
      "level": 47,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -1146,13 +1146,12 @@ window.ROTATION = {
      "slot": 59,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Cursed Body",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1161,9 +1160,9 @@ window.ROTATION = {
        31,
        26
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -1764,15 +1763,15 @@ window.ROTATION = {
     },
     {
      "slot": 103,
-     "species": null
-    },
-    {
-     "slot": 104,
      "species": "Indeedee",
      "level": 59,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 104,
+     "species": null
     },
     {
      "slot": 105,
@@ -4332,7 +4331,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Azumarill",
      "level": 58,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
