@@ -2811,7 +2811,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Spheal",
      "level": 39,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -6033,7 +6033,7 @@ window.ROTATION = {
      "slot": 187,
      "species": "Rockruff",
      "level": 46,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
