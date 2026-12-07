@@ -3639,7 +3639,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Yamask",
      "level": 29,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7243,7 +7243,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Spritzee",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
