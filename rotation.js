@@ -1297,14 +1297,14 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": "Umbreon",
-     "level": 56,
-     "hosted": 6,
+     "species": "Blastoise",
+     "level": 59,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Impish",
-      "ability": "Synchronize",
-      "abilityHidden": false,
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Rain Dish",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -4592,7 +4592,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Cherubi",
      "level": 20,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
