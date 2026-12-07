@@ -1297,21 +1297,21 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": "Xatu",
-     "level": 57,
-     "hosted": 1,
+     "species": "Togepi",
+     "level": 16,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Early Bird",
+      "nature": "Calm",
+      "ability": "Hustle",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
+       27,
        31,
-       31,
-       31
+       28
       ],
       "stars": null,
       "shiny": "square",
@@ -4592,7 +4592,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Honedge",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
