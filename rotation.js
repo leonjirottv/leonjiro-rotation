@@ -1259,24 +1259,23 @@ window.ROTATION = {
     },
     {
      "slot": 64,
-     "species": "Dunsparce",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "species": "Duraludon",
+     "level": 57,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Run Away",
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Light Metal",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       31,
+       30,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4485,8 +4484,24 @@ window.ROTATION = {
      "slot": 22,
      "species": "Bewear",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Unnerve",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 23,
@@ -4725,14 +4740,14 @@ window.ROTATION = {
     },
     {
      "slot": 42,
-     "species": null
-    },
-    {
-     "slot": 43,
      "species": "Corsola",
      "level": 38,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 43,
+     "species": null
     },
     {
      "slot": 44,
@@ -5204,14 +5219,14 @@ window.ROTATION = {
     },
     {
      "slot": 84,
-     "species": null
-    },
-    {
-     "slot": 85,
      "species": "Flareon",
      "level": 55,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 85,
+     "species": null
     },
     {
      "slot": 86,
@@ -5733,14 +5748,14 @@ window.ROTATION = {
     },
     {
      "slot": 126,
-     "species": null
-    },
-    {
-     "slot": 127,
      "species": "Litwick",
      "level": 29,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 127,
+     "species": null
     },
     {
      "slot": 128,
