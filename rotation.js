@@ -1514,7 +1514,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Flapple",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -4881,10 +4881,26 @@ window.ROTATION = {
     },
     {
      "slot": 34,
-     "species": "Chinchou",
-     "level": 25,
-     "hosted": 2,
-     "approx": true
+     "species": "Cherubi",
+     "level": 20,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       29,
+       16
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 35,
