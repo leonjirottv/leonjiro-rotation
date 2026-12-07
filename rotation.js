@@ -3385,10 +3385,25 @@ window.ROTATION = {
     {
      "slot": 217,
      "species": "Weavile",
-     "level": null,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 2
+     "level": 56,
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Pressure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 218,
@@ -6852,8 +6867,24 @@ window.ROTATION = {
      "slot": 212,
      "species": "Sizzlipede",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 213,
@@ -7087,15 +7118,15 @@ window.ROTATION = {
     },
     {
      "slot": 238,
-     "species": null
-    },
-    {
-     "slot": 239,
      "species": "Toxel",
      "level": 20,
      "hosted": 8,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 239,
+     "species": null
     },
     {
      "slot": 240,
