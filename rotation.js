@@ -699,11 +699,26 @@ window.ROTATION = {
     },
     {
      "slot": 31,
-     "species": "Carbink",
-     "level": 55,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Carvanha",
+     "level": 38,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       8,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 32,
@@ -8189,11 +8204,10 @@ window.ROTATION = {
      "slot": 253,
      "species": "Weavile",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Quirky",
       "ability": "Pickpocket",
       "abilityHidden": true,
       "ivs": [
@@ -8204,7 +8218,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
