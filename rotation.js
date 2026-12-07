@@ -2880,7 +2880,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Stunfisk",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -2903,8 +2903,24 @@ window.ROTATION = {
      "slot": 196,
      "species": "Stunky",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Stench",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       25,
+       27,
+       26
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 197,
@@ -3116,14 +3132,14 @@ window.ROTATION = {
     },
     {
      "slot": 214,
-     "species": null
-    },
-    {
-     "slot": 215,
      "species": "Vulpix",
      "level": 19,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 215,
+     "species": null
     },
     {
      "slot": 216,
@@ -6122,8 +6138,7 @@ window.ROTATION = {
      "slot": 191,
      "species": "Rotom",
      "level": 57,
-     "hosted": 16,
-     "approx": true,
+     "hosted": 17,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -6149,10 +6164,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Impish",
       "ability": "Levitate",
       "abilityHidden": true,
+      "gender": "Genderless",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6161,9 +6176,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Impish",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -6173,10 +6188,10 @@ window.ROTATION = {
      "hosted": 16,
      "approx": true,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Impish",
       "ability": "Levitate",
       "abilityHidden": true,
+      "gender": "Genderless",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6185,9 +6200,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Impish",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -6197,10 +6212,10 @@ window.ROTATION = {
      "hosted": 16,
      "approx": true,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Impish",
       "ability": "Levitate",
       "abilityHidden": true,
+      "gender": "Genderless",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6209,9 +6224,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Impish",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
