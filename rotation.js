@@ -1512,21 +1512,21 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": "Darumaka",
-     "level": 29,
-     "hosted": 6,
+     "species": "Honedge",
+     "level": 36,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Hustle",
+      "nature": "Quirky",
+      "ability": "No Guard",
       "abilityHidden": false,
       "ivs": [
-       23,
-       27,
        31,
        31,
-       15,
-       20
+       28,
+       31,
+       30,
+       31
       ],
       "stars": null,
       "shiny": "square",
@@ -1837,7 +1837,24 @@ window.ROTATION = {
      "species": "Honedge",
      "level": 36,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "No Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 100,
@@ -4898,20 +4915,20 @@ window.ROTATION = {
     },
     {
      "slot": 34,
-     "species": "Eiscue",
-     "level": 35,
-     "hosted": 5,
+     "species": "Gible",
+     "level": 36,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Lax",
-      "ability": "Ice Face",
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Sand Veil",
       "abilityHidden": false,
       "ivs": [
-       15,
-       27,
-       27,
+       31,
        29,
        31,
+       31,
+       30,
        31
       ],
       "stars": null,
