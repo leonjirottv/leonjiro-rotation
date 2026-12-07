@@ -1228,15 +1228,14 @@ window.ROTATION = {
     },
     {
      "slot": 54,
-     "species": "Dracozolt",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "species": "Dratini",
+     "level": 47,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
+      "gender": "Female",
       "nature": "Naive",
-      "ability": "Sand Rush",
-      "abilityHidden": true,
+      "ability": "Shed Skin",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -1245,7 +1244,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -1255,7 +1254,24 @@ window.ROTATION = {
      "species": "Dratini",
      "level": 47,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Shed Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 56,
@@ -4413,7 +4429,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
