@@ -1297,19 +1297,19 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": "Blastoise",
-     "level": 59,
-     "hosted": 9,
+     "species": "Duraludon",
+     "level": 57,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Bashful",
-      "ability": "Rain Dish",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Light Metal",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       31,
+       30,
        31,
        31
       ],
@@ -4592,7 +4592,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Azumarill",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
