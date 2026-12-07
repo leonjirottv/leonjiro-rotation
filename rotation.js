@@ -3225,8 +3225,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Unfezant",
      "level": 57,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -3240,7 +3239,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -3337,14 +3336,14 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": null
-    },
-    {
-     "slot": 222,
      "species": "Wingull",
      "level": 25,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 222,
+     "species": null
     },
     {
      "slot": 223,
