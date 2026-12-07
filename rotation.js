@@ -287,8 +287,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Azurill",
      "level": 28,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -302,7 +301,7 @@ window.ROTATION = {
        7,
        22
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -807,10 +806,6 @@ window.ROTATION = {
     },
     {
      "slot": 52,
-     "species": null
-    },
-    {
-     "slot": 53,
      "species": "Dracovish",
      "level": 58,
      "hosted": 2,
@@ -832,6 +827,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 53,
+     "species": null
     },
     {
      "slot": 54,
@@ -7677,9 +7676,24 @@ window.ROTATION = {
      "slot": 238,
      "species": "Toxel",
      "level": 20,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       22,
+       26,
+       31,
+       22,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 239,
@@ -7818,14 +7832,14 @@ window.ROTATION = {
     },
     {
      "slot": 251,
-     "species": null
-    },
-    {
-     "slot": 252,
      "species": "Wailmer",
      "level": 46,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 252,
+     "species": null
     },
     {
      "slot": 253,
