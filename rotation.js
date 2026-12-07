@@ -3731,8 +3731,24 @@ window.ROTATION = {
      "slot": 232,
      "species": "Sandshrew",
      "level": 36,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     }
    ]
   },
@@ -7335,9 +7351,24 @@ window.ROTATION = {
      "slot": 227,
      "species": "Stufful",
      "level": 27,
-     "hosted": 9,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       18,
+       10,
+       27,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 228,
@@ -7480,10 +7511,6 @@ window.ROTATION = {
     },
     {
      "slot": 245,
-     "species": null
-    },
-    {
-     "slot": 246,
      "species": "Vanillite",
      "level": 18,
      "hosted": 4,
@@ -7505,6 +7532,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 246,
+     "species": null
     },
     {
      "slot": 247,
