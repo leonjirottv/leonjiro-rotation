@@ -586,8 +586,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Braviary",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -1550,15 +1549,15 @@ window.ROTATION = {
     },
     {
      "slot": 99,
-     "species": null
-    },
-    {
-     "slot": 100,
      "species": "Indeedee",
      "level": 59,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 100,
+     "species": null
     },
     {
      "slot": 101,
@@ -8069,11 +8068,10 @@ window.ROTATION = {
      "slot": 249,
      "species": "Venusaur",
      "level": 59,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Chlorophyll",
       "abilityHidden": true,
       "ivs": [
@@ -8084,7 +8082,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
