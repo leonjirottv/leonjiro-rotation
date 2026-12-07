@@ -1307,9 +1307,24 @@ window.ROTATION = {
      "slot": 66,
      "species": "Eevee",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Adaptability",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 67,
@@ -4546,7 +4561,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Blastoise",
      "level": 55,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -4569,8 +4584,24 @@ window.ROTATION = {
      "slot": 25,
      "species": "Blipbug",
      "level": 19,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       17,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 26,
@@ -4809,10 +4840,6 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": null
-    },
-    {
-     "slot": 46,
      "species": "Croagunk",
      "level": 28,
      "hosted": 2,
@@ -4834,6 +4861,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 46,
+     "species": null
     },
     {
      "slot": 47,
@@ -5264,14 +5295,14 @@ window.ROTATION = {
     },
     {
      "slot": 86,
-     "species": null
-    },
-    {
-     "slot": 87,
      "species": "Frillish",
      "level": 27,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 87,
+     "species": null
     },
     {
      "slot": 88,
@@ -6608,10 +6639,6 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": null
-    },
-    {
-     "slot": 170,
      "species": "Phantump",
      "level": 29,
      "hosted": 4,
@@ -6633,6 +6660,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 170,
+     "species": null
     },
     {
      "slot": 171,
