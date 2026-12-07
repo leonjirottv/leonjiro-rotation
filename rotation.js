@@ -3202,7 +3202,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Umbreon",
      "level": 56,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -6574,8 +6574,24 @@ window.ROTATION = {
      "slot": 204,
      "species": "Sharpedo",
      "level": 56,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 205,
@@ -6871,14 +6887,14 @@ window.ROTATION = {
     },
     {
      "slot": 234,
-     "species": null
-    },
-    {
-     "slot": 235,
      "species": "Throh",
      "level": 56,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 235,
+     "species": null
     },
     {
      "slot": 236,
