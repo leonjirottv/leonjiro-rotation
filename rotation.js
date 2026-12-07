@@ -3432,8 +3432,24 @@ window.ROTATION = {
      "slot": 219,
      "species": "Whismur",
      "level": 28,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       30,
+       31,
+       27,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 220,
@@ -6905,7 +6921,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Skarmory",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
