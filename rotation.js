@@ -1236,14 +1236,13 @@ window.ROTATION = {
     },
     {
      "slot": 63,
-     "species": "Dubwool",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Dunsparce",
+     "level": 59,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Fluffy",
+      "nature": "Hardy",
+      "ability": "Run Away",
       "abilityHidden": false,
       "ivs": [
        31,
@@ -1253,7 +1252,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4463,8 +4462,24 @@ window.ROTATION = {
      "slot": 21,
      "species": "Beldum",
      "level": 38,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Timid",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       19
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 22,
@@ -4703,14 +4718,14 @@ window.ROTATION = {
     },
     {
      "slot": 41,
-     "species": null
-    },
-    {
-     "slot": 42,
      "species": "Corsola",
      "level": 49,
      "hosted": 10,
      "approx": true
+    },
+    {
+     "slot": 42,
+     "species": null
     },
     {
      "slot": 43,
@@ -5182,14 +5197,14 @@ window.ROTATION = {
     },
     {
      "slot": 83,
-     "species": null
-    },
-    {
-     "slot": 84,
      "species": "Ferroseed",
      "level": 46,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 84,
+     "species": null
     },
     {
      "slot": 85,
@@ -5711,14 +5726,14 @@ window.ROTATION = {
     },
     {
      "slot": 125,
-     "species": null
-    },
-    {
-     "slot": 126,
      "species": "Lillipup",
      "level": 29,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 126,
+     "species": null
     },
     {
      "slot": 127,
