@@ -3593,7 +3593,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Wynaut",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -7166,8 +7166,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Solosis",
      "level": 16,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -7181,7 +7180,7 @@ window.ROTATION = {
        8,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
