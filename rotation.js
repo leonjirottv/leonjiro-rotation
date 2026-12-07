@@ -2489,9 +2489,24 @@ window.ROTATION = {
      "slot": 178,
      "species": "Silicobra",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Sand Spit",
+      "abilityHidden": false,
+      "ivs": [
+       16,
+       31,
+       29,
+       31,
+       19,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 179,
@@ -2853,10 +2868,6 @@ window.ROTATION = {
     },
     {
      "slot": 205,
-     "species": null
-    },
-    {
-     "slot": 206,
      "species": "Trubbish",
      "level": 26,
      "hosted": 4,
@@ -2878,6 +2889,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 206,
+     "species": null
     },
     {
      "slot": 207,
@@ -5683,21 +5698,21 @@ window.ROTATION = {
      "slot": 174,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Hardy",
+      "nature": "Rash",
       "ability": "Pickup",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
        29,
        31,
        31,
+       22,
        31
       ],
-      "stars": null,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
