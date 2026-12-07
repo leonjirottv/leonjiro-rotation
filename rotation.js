@@ -954,7 +954,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -975,15 +975,14 @@ window.ROTATION = {
     },
     {
      "slot": 43,
-     "species": "Armaldo",
-     "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "species": "Cramorant",
+     "level": 57,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Battle Armor",
-      "abilityHidden": false,
+      "nature": "Careful",
+      "ability": "Gulp Missile",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -992,7 +991,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -1002,7 +1001,24 @@ window.ROTATION = {
      "species": "Cramorant",
      "level": 57,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Gulp Missile",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 45,
@@ -8539,21 +8555,21 @@ window.ROTATION = {
      "slot": 263,
      "species": "Zorua",
      "level": 36,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
+      "nature": "Quiet",
       "ability": "Illusion",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
+       24,
+       12,
        31,
-       5
+       31,
+       31,
+       13
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
