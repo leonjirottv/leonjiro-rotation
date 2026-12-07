@@ -3685,7 +3685,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Zigzagoon",
      "level": 20,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -7289,7 +7289,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Staryu",
      "level": 39,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Mild",
