@@ -8395,7 +8395,7 @@ window.ROTATION = {
      "slot": 258,
      "species": "Woobat",
      "level": 25,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
