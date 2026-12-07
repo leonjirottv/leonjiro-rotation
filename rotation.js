@@ -2719,7 +2719,7 @@ window.ROTATION = {
      "slot": 188,
      "species": "Sneasel",
      "level": 16,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -5934,20 +5934,19 @@ window.ROTATION = {
      "slot": 184,
      "species": "Riolu",
      "level": 16,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Inner Focus",
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Steadfast",
       "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
+       30,
+       30,
        31,
-       5
+       31,
+       24,
+       31
       ],
       "stars": null,
       "shiny": "square",
@@ -6352,14 +6351,14 @@ window.ROTATION = {
     },
     {
      "slot": 224,
-     "species": null
-    },
-    {
-     "slot": 225,
      "species": "Starmie",
      "level": 58,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 225,
+     "species": null
     },
     {
      "slot": 226,
