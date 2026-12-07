@@ -2512,7 +2512,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Adamant",
@@ -5737,7 +5737,24 @@ window.ROTATION = {
      "slot": 175,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Innards Out",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 176,
