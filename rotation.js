@@ -3133,7 +3133,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Turtonator",
      "level": 56,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -6474,8 +6474,24 @@ window.ROTATION = {
      "slot": 201,
      "species": "Scyther",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 202,
