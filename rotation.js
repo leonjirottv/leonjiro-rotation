@@ -2627,8 +2627,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Skwovet",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2642,7 +2641,7 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2968,14 +2967,14 @@ window.ROTATION = {
     },
     {
      "slot": 208,
-     "species": null
-    },
-    {
-     "slot": 209,
      "species": "Tyrantrum",
      "level": 59,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 209,
+     "species": null
     },
     {
      "slot": 210,
@@ -5909,7 +5908,24 @@ window.ROTATION = {
      "slot": 179,
      "species": "Relicanth",
      "level": 57,
-     "hosted": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Sturdy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 180,
