@@ -241,7 +241,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Arrokuda",
      "level": 35,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7655,9 +7655,24 @@ window.ROTATION = {
      "slot": 237,
      "species": "Togepi",
      "level": 18,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 238,
