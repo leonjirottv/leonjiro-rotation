@@ -1297,26 +1297,25 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": "Drifloon",
-     "level": 38,
-     "hosted": 4,
-     "approx": true,
+     "species": "Druddigon",
+     "level": 59,
+     "hosted": 2,
      "stats": {
-      "ability": "Aftermath",
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Rough Skin",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       26,
        31,
        31,
        31,
-       27
+       31,
+       31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -1324,7 +1323,24 @@ window.ROTATION = {
      "species": "Druddigon",
      "level": 59,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 59,
@@ -4551,22 +4567,21 @@ window.ROTATION = {
     },
     {
      "slot": 13,
-     "species": "Azurill",
+     "species": "Axew",
      "level": null,
-     "hosted": 10,
-     "approx": true,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Thick Fat",
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Mold Breaker",
       "abilityHidden": false,
       "ivs": [
        21,
-       19,
        31,
-       31,
-       6,
-       15
+       5,
+       1,
+       18,
+       27
       ],
       "stars": 1,
       "shiny": "square",
