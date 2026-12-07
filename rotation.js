@@ -3271,9 +3271,24 @@ window.ROTATION = {
      "slot": 212,
      "species": "Venusaur",
      "level": 57,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 4
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 213,
@@ -3359,14 +3374,14 @@ window.ROTATION = {
     },
     {
      "slot": 222,
-     "species": null
-    },
-    {
-     "slot": 223,
      "species": "Wishiwashi",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 223,
+     "species": null
     },
     {
      "slot": 224,
@@ -6658,8 +6673,24 @@ window.ROTATION = {
      "slot": 207,
      "species": "Shinx",
      "level": 36,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       27,
+       31,
+       31,
+       24,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 208,
