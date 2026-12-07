@@ -2742,8 +2742,24 @@ window.ROTATION = {
      "slot": 189,
      "species": "Snom",
      "level": 20,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       28,
+       26
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 190,
@@ -5934,7 +5950,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Riolu",
      "level": 16,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
