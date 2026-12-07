@@ -952,24 +952,23 @@ window.ROTATION = {
     },
     {
      "slot": 42,
-     "species": "Cottonee",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Armaldo",
+     "level": 58,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Modest",
-      "ability": "Infiltrator",
-      "abilityHidden": false,
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Swift Swim",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       29,
        31,
        31,
-       27
+       31,
+       31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8517,7 +8516,24 @@ window.ROTATION = {
      "slot": 262,
      "species": "Yamper",
      "level": 18,
-     "hosted": 6
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Ball Fetch",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 263,
