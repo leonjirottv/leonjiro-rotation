@@ -356,7 +356,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -379,8 +379,24 @@ window.ROTATION = {
      "slot": 17,
      "species": "Barboach",
      "level": 26,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Anticipation",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       6,
+       16,
+       19,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 18,
@@ -874,14 +890,14 @@ window.ROTATION = {
     },
     {
      "slot": 55,
-     "species": null
-    },
-    {
-     "slot": 56,
      "species": "Dreepy",
      "level": 39,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 56,
+     "species": null
     },
     {
      "slot": 57,
@@ -7758,8 +7774,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Trubbish",
      "level": 28,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -7773,7 +7788,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
