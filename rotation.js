@@ -632,7 +632,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Buneary",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -8105,7 +8105,7 @@ window.ROTATION = {
      "slot": 250,
      "species": "Vespiquen",
      "level": 55,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
