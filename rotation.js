@@ -1169,7 +1169,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Xatu",
      "level": 57,
-     "hosted": 5,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -4396,8 +4396,24 @@ window.ROTATION = {
      "slot": 18,
      "species": "Barboach",
      "level": 26,
-     "hosted": 10,
-     "approx": true
+     "hosted": 12,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Anticipation",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       6,
+       16,
+       19,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 19,
@@ -4619,10 +4635,6 @@ window.ROTATION = {
     },
     {
      "slot": 38,
-     "species": null
-    },
-    {
-     "slot": 39,
      "species": "Comfey",
      "level": null,
      "hosted": 2,
@@ -4644,6 +4656,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 39,
+     "species": null
     },
     {
      "slot": 40,
@@ -5139,14 +5155,14 @@ window.ROTATION = {
     },
     {
      "slot": 81,
-     "species": null
-    },
-    {
-     "slot": 82,
      "species": "Gurdurr",
      "level": 39,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 82,
+     "species": null
     },
     {
      "slot": 83,
@@ -6446,10 +6462,6 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": null
-    },
-    {
-     "slot": 167,
      "species": "Palossand",
      "level": 58,
      "hosted": 4,
@@ -6471,6 +6483,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 167,
+     "species": null
     },
     {
      "slot": 168,
