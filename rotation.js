@@ -448,7 +448,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bewear",
      "level": 38,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -7874,8 +7874,24 @@ window.ROTATION = {
      "slot": 244,
      "species": "Umbreon",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 245,
@@ -7993,14 +8009,14 @@ window.ROTATION = {
     },
     {
      "slot": 254,
-     "species": null
-    },
-    {
-     "slot": 255,
      "species": "Weezing",
      "level": 59,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 255,
+     "species": null
     },
     {
      "slot": 256,
