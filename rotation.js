@@ -1023,7 +1023,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Cubone",
      "level": 39,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -1044,18 +1044,50 @@ window.ROTATION = {
     },
     {
      "slot": 46,
-     "species": "Cubone",
-     "level": 39,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Cufant",
+     "level": 36,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Sheer Force",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 47,
      "species": "Cufant",
      "level": 36,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Sheer Force",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 48,
@@ -4154,7 +4186,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -4177,7 +4209,24 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": 57,
-     "hosted": 18
+     "hosted": 19,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Pressure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 3,
