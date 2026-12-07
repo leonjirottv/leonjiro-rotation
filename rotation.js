@@ -218,7 +218,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Aron",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -241,22 +241,21 @@ window.ROTATION = {
      "slot": 11,
      "species": "Arrokuda",
      "level": 35,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Bashful",
+      "nature": "Sassy",
       "ability": "Swift Swim",
       "abilityHidden": false,
       "ivs": [
-       23,
+       27,
        31,
-       5,
-       22,
-       7,
-       23
+       31,
+       31,
+       30,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -802,14 +801,14 @@ window.ROTATION = {
     },
     {
      "slot": 51,
-     "species": null
-    },
-    {
-     "slot": 52,
      "species": "Dewpider",
      "level": 25,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 52,
+     "species": null
     },
     {
      "slot": 53,
@@ -7633,8 +7632,24 @@ window.ROTATION = {
      "slot": 236,
      "species": "Togedemaru",
      "level": 59,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 237,
@@ -7782,14 +7797,14 @@ window.ROTATION = {
     },
     {
      "slot": 250,
-     "species": null
-    },
-    {
-     "slot": 251,
      "species": "Vespiquen",
      "level": 55,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 251,
+     "species": null
     },
     {
      "slot": 252,
