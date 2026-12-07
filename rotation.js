@@ -2995,8 +2995,24 @@ window.ROTATION = {
      "slot": 200,
      "species": "Togedemaru",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Sturdy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 201,
@@ -3193,14 +3209,14 @@ window.ROTATION = {
     },
     {
      "slot": 216,
-     "species": null
-    },
-    {
-     "slot": 217,
      "species": "Wailord",
      "level": 57,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 217,
+     "species": null
     },
     {
      "slot": 218,
@@ -6260,8 +6276,24 @@ window.ROTATION = {
      "slot": 195,
      "species": "Runerigus",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Wandering Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       23,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 196,
