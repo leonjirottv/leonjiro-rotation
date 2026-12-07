@@ -1115,7 +1115,7 @@ window.ROTATION = {
      "slot": 49,
      "species": "Darumaka",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -1141,10 +1141,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Naughty",
       "ability": "Hustle",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        23,
        27,
@@ -1153,9 +1153,9 @@ window.ROTATION = {
        15,
        20
       ],
-      "stars": null,
+      "nature": "Naughty",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -4308,7 +4308,24 @@ window.ROTATION = {
      "slot": 5,
      "species": "Aggron",
      "level": 59,
-     "hosted": 18
+     "hosted": 19,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 6,
