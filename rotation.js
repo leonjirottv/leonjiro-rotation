@@ -4938,23 +4938,23 @@ window.ROTATION = {
     },
     {
      "slot": 35,
-     "species": "Cherubi",
-     "level": 20,
-     "hosted": 2,
+     "species": "Magby",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
-      "ability": "Chlorophyll",
+      "nature": "Quiet",
+      "ability": "Flame Body",
       "abilityHidden": false,
       "ivs": [
+       21,
+       12,
+       3,
+       31,
        28,
-       31,
-       31,
-       31,
-       29,
-       16
+       10
       ],
-      "stars": null,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -6244,7 +6244,24 @@ window.ROTATION = {
      "species": "Magby",
      "level": null,
      "hosted": 10,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       12,
+       3,
+       31,
+       28,
+       10
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 136,
