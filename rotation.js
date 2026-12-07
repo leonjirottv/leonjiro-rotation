@@ -1021,24 +1021,23 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": "Cubchoo",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
+     "species": "Cubone",
+     "level": 39,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Mild",
-      "ability": "Slush Rush",
+      "nature": "Bashful",
+      "ability": "Lightning Rod",
       "abilityHidden": false,
       "ivs": [
-       30,
-       31,
-       28,
        31,
        31,
-       28
+       29,
+       31,
+       31,
+       31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4155,12 +4154,12 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Synchronize",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        14,
        31,
@@ -4169,9 +4168,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Lonely",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
