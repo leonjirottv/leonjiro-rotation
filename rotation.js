@@ -34,8 +34,24 @@ window.ROTATION = {
      "slot": 2,
      "species": "Accelgor",
      "level": 59,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Unburden",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 3,
@@ -641,14 +657,14 @@ window.ROTATION = {
     },
     {
      "slot": 44,
-     "species": null
-    },
-    {
-     "slot": 45,
      "species": "Cubchoo",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 45,
+     "species": null
     },
     {
      "slot": 46,
@@ -7373,7 +7389,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Swablu",
      "level": 36,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
