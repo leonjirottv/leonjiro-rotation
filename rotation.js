@@ -1092,7 +1092,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Darmanitan",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -1113,18 +1113,50 @@ window.ROTATION = {
     },
     {
      "slot": 49,
-     "species": "Darmanitan",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Darumaka",
+     "level": 29,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       27,
+       31,
+       31,
+       15,
+       20
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 50,
      "species": "Darumaka",
      "level": 29,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       27,
+       31,
+       31,
+       15,
+       20
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 51,
@@ -4253,7 +4285,24 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 4
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Unnerve",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 5,
