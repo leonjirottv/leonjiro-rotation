@@ -471,9 +471,24 @@ window.ROTATION = {
      "slot": 21,
      "species": "Roggenrola",
      "level": 15,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       28,
+       8,
+       31,
+       21,
+       16
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 22,
@@ -942,10 +957,6 @@ window.ROTATION = {
     },
     {
      "slot": 58,
-     "species": null
-    },
-    {
-     "slot": 59,
      "species": "Dubwool",
      "level": null,
      "hosted": 4,
@@ -967,6 +978,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 59,
+     "species": null
     },
     {
      "slot": 60,
