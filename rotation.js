@@ -2512,8 +2512,24 @@ window.ROTATION = {
      "slot": 179,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Adamant",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 180,
@@ -5698,7 +5714,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
