@@ -1514,7 +1514,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Miltank",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -4900,7 +4900,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Corsola",
      "level": 38,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -5019,10 +5019,10 @@ window.ROTATION = {
      "hosted": 10,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
       "ability": "Cursed Body",
       "abilityHidden": true,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5031,9 +5031,9 @@ window.ROTATION = {
        31,
        0
       ],
-      "stars": null,
+      "nature": "Sassy",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -5043,10 +5043,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
       "ability": "Cursed Body",
       "abilityHidden": true,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5055,9 +5055,9 @@ window.ROTATION = {
        31,
        0
       ],
-      "stars": null,
+      "nature": "Sassy",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
