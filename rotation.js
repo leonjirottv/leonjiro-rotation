@@ -655,8 +655,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Bunnelby",
      "level": 20,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -670,7 +669,7 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8128,8 +8127,24 @@ window.ROTATION = {
      "slot": 251,
      "species": "Wailmer",
      "level": 46,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Water Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       8,
+       15,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 252,
