@@ -2811,8 +2811,24 @@ window.ROTATION = {
      "slot": 192,
      "species": "Spheal",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Thick Fat",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       22
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 193,
@@ -3088,15 +3104,15 @@ window.ROTATION = {
     },
     {
      "slot": 212,
-     "species": null
-    },
-    {
-     "slot": 213,
      "species": "Venusaur",
      "level": 57,
      "hosted": 4,
      "approx": true,
      "statsVariants": 4
+    },
+    {
+     "slot": 213,
+     "species": null
     },
     {
      "slot": 214,
@@ -6017,9 +6033,24 @@ window.ROTATION = {
      "slot": 187,
      "species": "Rockruff",
      "level": 46,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       23,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 188,
