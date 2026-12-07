@@ -1299,7 +1299,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -4592,7 +4592,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Lileep",
      "level": 48,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
