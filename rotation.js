@@ -1299,7 +1299,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Charizard",
      "level": 58,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -4592,7 +4592,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Wishiwashi",
      "level": 49,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
