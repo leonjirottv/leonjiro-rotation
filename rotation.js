@@ -1169,7 +1169,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Xatu",
      "level": 57,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -4373,7 +4373,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
