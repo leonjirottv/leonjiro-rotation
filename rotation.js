@@ -1299,7 +1299,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Charizard",
      "level": 57,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -4590,20 +4590,20 @@ window.ROTATION = {
     },
     {
      "slot": 14,
-     "species": "Throh",
-     "level": 56,
-     "hosted": 2,
+     "species": "NidoranF",
+     "level": 38,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Lax",
-      "ability": "Mold Breaker",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Poison Point",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       31,
+       18,
        31
       ],
       "stars": null,
