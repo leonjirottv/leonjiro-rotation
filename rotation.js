@@ -1514,7 +1514,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Miltank",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -4898,21 +4898,21 @@ window.ROTATION = {
     },
     {
      "slot": 34,
-     "species": "Corsola",
-     "level": 38,
-     "hosted": 4,
+     "species": "Drampa",
+     "level": 59,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
-      "ability": "Cursed Body",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       26,
        31,
        31,
-       0
+       31,
+       31
       ],
       "stars": null,
       "shiny": "square",
@@ -5219,14 +5219,48 @@ window.ROTATION = {
      "species": "Drampa",
      "level": 59,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 59,
      "species": "Drampa",
      "level": 57,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 60,
