@@ -3248,8 +3248,24 @@ window.ROTATION = {
      "slot": 211,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 212,
@@ -6619,9 +6635,24 @@ window.ROTATION = {
      "slot": 206,
      "species": "Shellos",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Storm Drain",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       7,
+       27,
+       15,
+       19,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 207,
@@ -6909,14 +6940,14 @@ window.ROTATION = {
     },
     {
      "slot": 235,
-     "species": null
-    },
-    {
-     "slot": 236,
      "species": "Timburr",
      "level": 26,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 236,
+     "species": null
     },
     {
      "slot": 237,
