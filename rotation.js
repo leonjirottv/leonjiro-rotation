@@ -1514,7 +1514,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Miltank",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -2305,10 +2305,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
       "ability": "Sap Sipper",
       "abilityHidden": true,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2317,9 +2317,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "nature": "Jolly",
       "shiny": "square",
-      "gmax": false
+      "stars": 5
      }
     },
     {
@@ -4898,21 +4898,21 @@ window.ROTATION = {
     },
     {
      "slot": 34,
-     "species": "Wailmer",
-     "level": 46,
-     "hosted": 5,
+     "species": "Corsola",
+     "level": 38,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Mild",
-      "ability": "Water Veil",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
       "ivs": [
        31,
-       8,
-       15,
+       31,
+       26,
        31,
        31,
-       31
+       0
       ],
       "stars": null,
       "shiny": "square",
@@ -5017,14 +5017,48 @@ window.ROTATION = {
      "species": "Corsola",
      "level": 49,
      "hosted": 10,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       26,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 42,
      "species": "Corsola",
      "level": 38,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       26,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 43,
