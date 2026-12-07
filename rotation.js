@@ -2880,8 +2880,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Stunfisk",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -2895,7 +2894,7 @@ window.ROTATION = {
        31,
        21
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6100,36 +6099,120 @@ window.ROTATION = {
      "slot": 190,
      "species": "Rotom",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 191,
      "species": "Rotom",
      "level": 57,
      "hosted": 16,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 192,
      "species": "Rotom",
      "level": 57,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 193,
      "species": "Rotom",
      "level": 57,
      "hosted": 16,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 194,
      "species": "Rotom",
      "level": 57,
      "hosted": 16,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 195,
@@ -6479,15 +6562,15 @@ window.ROTATION = {
     },
     {
      "slot": 227,
-     "species": null
-    },
-    {
-     "slot": 228,
      "species": "Stufful",
      "level": 27,
      "hosted": 9,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 228,
+     "species": null
     },
     {
      "slot": 229,
