@@ -2558,7 +2558,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -3128,10 +3128,10 @@ window.ROTATION = {
      "hosted": 7,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Rash",
       "ability": "Flash Fire",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        29,
@@ -3140,9 +3140,9 @@ window.ROTATION = {
        22,
        31
       ],
-      "stars": 1,
+      "nature": "Rash",
       "shiny": "square",
-      "gmax": false
+      "stars": 1
      }
     },
     {
@@ -3176,10 +3176,10 @@ window.ROTATION = {
      "hosted": 11,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Rash",
       "ability": "Flash Fire",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        29,
@@ -3188,9 +3188,9 @@ window.ROTATION = {
        22,
        31
       ],
-      "stars": 1,
+      "nature": "Rash",
       "shiny": "square",
-      "gmax": false
+      "stars": 1
      }
     },
     {
