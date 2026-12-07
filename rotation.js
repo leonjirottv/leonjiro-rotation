@@ -1284,8 +1284,24 @@ window.ROTATION = {
      "slot": 65,
      "species": "Durant",
      "level": 56,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 66,
@@ -4507,8 +4523,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Binacle",
      "level": 15,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -4522,7 +4537,7 @@ window.ROTATION = {
        21,
        16
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4747,14 +4762,14 @@ window.ROTATION = {
     },
     {
      "slot": 43,
-     "species": null
-    },
-    {
-     "slot": 44,
      "species": "Cottonee",
      "level": 29,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 44,
+     "species": null
     },
     {
      "slot": 45,
@@ -6553,10 +6568,6 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": null
-    },
-    {
-     "slot": 169,
      "species": "Pawniard",
      "level": 38,
      "hosted": 4,
@@ -6578,6 +6589,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 169,
+     "species": null
     },
     {
      "slot": 170,
@@ -7301,10 +7316,6 @@ window.ROTATION = {
     },
     {
      "slot": 210,
-     "species": null
-    },
-    {
-     "slot": 211,
      "species": "Sharpedo",
      "level": 56,
      "hosted": 4,
@@ -7326,6 +7337,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 211,
+     "species": null
     },
     {
      "slot": 212,
