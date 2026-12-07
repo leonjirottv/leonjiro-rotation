@@ -1159,24 +1159,23 @@ window.ROTATION = {
     },
     {
      "slot": 51,
-     "species": "Deino",
-     "level": 29,
+     "species": "Dewpider",
+     "level": 25,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
-      "nature": "Rash",
-      "ability": "Hustle",
+      "nature": "Timid",
+      "ability": "Water Bubble",
       "abilityHidden": false,
       "ivs": [
+       15,
        31,
-       27,
        31,
-       26,
-       21,
-       24
+       29,
+       31,
+       31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -1186,7 +1185,24 @@ window.ROTATION = {
      "species": "Dewpider",
      "level": 25,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Water Bubble",
+      "abilityHidden": false,
+      "ivs": [
+       15,
+       31,
+       31,
+       29,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 53,
@@ -4330,7 +4346,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Altaria",
      "level": 57,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
