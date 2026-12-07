@@ -287,7 +287,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Azurill",
      "level": 28,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -310,22 +310,21 @@ window.ROTATION = {
      "slot": 14,
      "species": "Bagon",
      "level": 36,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Bashful",
       "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       31,
+       29,
+       30,
        31,
        31,
-       5
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -830,10 +829,6 @@ window.ROTATION = {
     },
     {
      "slot": 53,
-     "species": null
-    },
-    {
-     "slot": 54,
      "species": "Dracozolt",
      "level": 58,
      "hosted": 2,
@@ -855,6 +850,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 54,
+     "species": null
     },
     {
      "slot": 55,
@@ -7676,7 +7675,7 @@ window.ROTATION = {
      "slot": 238,
      "species": "Toxel",
      "level": 20,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
