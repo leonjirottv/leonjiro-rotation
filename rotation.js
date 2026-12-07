@@ -172,8 +172,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Arctozolt",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -187,7 +186,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -1803,14 +1802,14 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": null
-    },
-    {
-     "slot": 132,
      "species": "Milcery",
      "level": 18,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 132,
+     "species": null
     },
     {
      "slot": 133,
