@@ -538,11 +538,26 @@ window.ROTATION = {
     },
     {
      "slot": 24,
-     "species": "Bounsweet",
-     "level": 26,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Bouffalant",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Soundproof",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 25,
@@ -7989,8 +8004,24 @@ window.ROTATION = {
      "slot": 247,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Hydration",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 248,
