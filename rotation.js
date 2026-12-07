@@ -3662,7 +3662,7 @@ window.ROTATION = {
      "slot": 229,
      "species": "Yamper",
      "level": 18,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -3676,7 +3676,7 @@ window.ROTATION = {
        17,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7266,8 +7266,24 @@ window.ROTATION = {
      "slot": 224,
      "species": "Starmie",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Illuminate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 225,
@@ -7425,14 +7441,14 @@ window.ROTATION = {
     },
     {
      "slot": 244,
-     "species": null
-    },
-    {
-     "slot": 245,
      "species": "Umbreon",
      "level": null,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 245,
+     "species": null
     },
     {
      "slot": 246,
