@@ -3501,8 +3501,24 @@ window.ROTATION = {
      "slot": 222,
      "species": "Wishiwashi",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Schooling",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 223,
@@ -3585,14 +3601,14 @@ window.ROTATION = {
     },
     {
      "slot": 227,
-     "species": null
-    },
-    {
-     "slot": 228,
      "species": "Yamask",
      "level": 29,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 228,
+     "species": null
     },
     {
      "slot": 229,
@@ -7045,8 +7061,24 @@ window.ROTATION = {
      "slot": 217,
      "species": "Smoochum",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Forewarn",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       12,
+       3,
+       31,
+       28,
+       10
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 218,
