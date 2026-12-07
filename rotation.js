@@ -6161,13 +6161,12 @@ window.ROTATION = {
      "slot": 192,
      "species": "Rotom",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
       "ability": "Levitate",
       "abilityHidden": true,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6176,9 +6175,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6585,15 +6584,15 @@ window.ROTATION = {
     },
     {
      "slot": 228,
-     "species": null
-    },
-    {
-     "slot": 229,
      "species": "Swablu",
      "level": 36,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 229,
+     "species": null
     },
     {
      "slot": 230,
