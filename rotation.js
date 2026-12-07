@@ -3202,22 +3202,21 @@ window.ROTATION = {
      "slot": 209,
      "species": "Umbreon",
      "level": 56,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
-      "gender": "Male",
-      "nature": "Careful",
+      "gender": "Female",
+      "nature": "Impish",
       "ability": "Synchronize",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       2,
        31,
        31,
-       30
+       31,
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6552,7 +6551,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Seismitoad",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
