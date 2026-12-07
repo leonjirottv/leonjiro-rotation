@@ -1514,7 +1514,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Rotom",
      "level": 56,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Mild",
@@ -4917,7 +4917,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Gible",
      "level": 36,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
