@@ -149,7 +149,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Arctovish",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -7550,8 +7550,24 @@ window.ROTATION = {
      "slot": 233,
      "species": "Tentacool",
      "level": null,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Liquid Ooze",
+      "abilityHidden": false,
+      "ivs": [
+       26,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 234,
