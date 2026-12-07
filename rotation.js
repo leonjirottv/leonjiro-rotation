@@ -1512,19 +1512,19 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": "Blastoise",
-     "level": 59,
-     "hosted": 4,
+     "species": "Elekid",
+     "level": 39,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Bashful",
-      "ability": "Rain Dish",
-      "abilityHidden": true,
+      "nature": "Calm",
+      "ability": "Static",
+      "abilityHidden": false,
       "ivs": [
+       24,
        31,
        31,
-       31,
-       31,
+       29,
        31,
        31
       ],
@@ -4940,7 +4940,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Magby",
      "level": null,
-     "hosted": 1,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -6246,10 +6246,10 @@ window.ROTATION = {
      "hosted": 10,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Quiet",
       "ability": "Flame Body",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        21,
        12,
@@ -6258,9 +6258,9 @@ window.ROTATION = {
        28,
        10
       ],
-      "stars": 1,
+      "nature": "Quiet",
       "shiny": "square",
-      "gmax": false
+      "stars": 1
      }
     },
     {
