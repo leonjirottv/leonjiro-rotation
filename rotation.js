@@ -2972,9 +2972,24 @@ window.ROTATION = {
      "slot": 199,
      "species": "Thievul",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 200,
@@ -6222,7 +6237,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Rotom",
      "level": 57,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
