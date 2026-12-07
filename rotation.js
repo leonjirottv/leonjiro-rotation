@@ -1297,20 +1297,20 @@ window.ROTATION = {
     },
     {
      "slot": 57,
-     "species": "Silicobra",
-     "level": 20,
-     "hosted": 3,
+     "species": "Xatu",
+     "level": 57,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Lax",
-      "ability": "Sand Spit",
+      "nature": "Adamant",
+      "ability": "Early Bird",
       "abilityHidden": false,
       "ivs": [
-       16,
        31,
-       29,
        31,
-       19,
+       31,
+       31,
+       31,
        31
       ],
       "stars": null,
@@ -4592,7 +4592,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Honedge",
      "level": 20,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
