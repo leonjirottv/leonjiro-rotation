@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 232,
-   "known": 229,
+   "known": 230,
    "listChanged": "2026-12-06 18:50:34",
    "slots": [
     {
@@ -3637,14 +3637,32 @@ window.ROTATION = {
     },
     {
      "slot": 228,
-     "species": null
+     "species": "Yamask",
+     "level": 29,
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Wandering Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       27,
+       31,
+       31,
+       31,
+       27
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 229,
      "species": "Yamper",
      "level": 18,
      "hosted": 6,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -3668,7 +3686,6 @@ window.ROTATION = {
      "species": "Zigzagoon",
      "level": 20,
      "hosted": 6,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3692,7 +3709,6 @@ window.ROTATION = {
      "species": "Zorua",
      "level": 38,
      "hosted": 6,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3716,7 +3732,6 @@ window.ROTATION = {
      "species": "Sandshrew",
      "level": 36,
      "hosted": 4,
-     "approx": true,
      "statsVariants": 2
     }
    ]
@@ -7228,8 +7243,24 @@ window.ROTATION = {
      "slot": 223,
      "species": "Spritzee",
      "level": 20,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Healer",
+      "abilityHidden": false,
+      "ivs": [
+       16,
+       31,
+       29,
+       31,
+       19,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 224,
