@@ -2926,22 +2926,21 @@ window.ROTATION = {
      "slot": 197,
      "species": "Swirlix",
      "level": 27,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
+      "nature": "Sassy",
       "ability": "Sweet Veil",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
-       31,
-       1,
-       8,
+       2,
+       25,
+       14,
+       7,
+       5,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6184,13 +6183,12 @@ window.ROTATION = {
      "slot": 193,
      "species": "Rotom",
      "level": 57,
-     "hosted": 16,
-     "approx": true,
+     "hosted": 17,
      "stats": {
-      "ability": "Levitate",
-      "abilityHidden": true,
       "gender": "Genderless",
-      "gmax": false,
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -6199,9 +6197,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6210,23 +6208,7 @@ window.ROTATION = {
      "level": 57,
      "hosted": 16,
      "approx": true,
-     "stats": {
-      "ability": "Levitate",
-      "abilityHidden": true,
-      "gender": "Genderless",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Impish",
-      "shiny": "square",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 195,
