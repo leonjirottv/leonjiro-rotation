@@ -2695,10 +2695,25 @@ window.ROTATION = {
     {
      "slot": 187,
      "species": "Sneasel",
-     "level": 16,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "level": 20,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 188,
@@ -5858,7 +5873,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Rhyhorn",
      "level": 38,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
