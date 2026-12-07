@@ -3340,7 +3340,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Wailmer",
      "level": 47,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -3864,7 +3864,24 @@ window.ROTATION = {
      "slot": 29,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 10
+     "hosted": 10,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Serious",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 30,
@@ -6796,8 +6813,24 @@ window.ROTATION = {
      "slot": 211,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Serious",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 212,
