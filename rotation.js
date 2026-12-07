@@ -3408,10 +3408,25 @@ window.ROTATION = {
     {
      "slot": 218,
      "species": "Weavile",
-     "level": 56,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Pickpocket",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 219,
@@ -3474,10 +3489,6 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": null
-    },
-    {
-     "slot": 226,
      "species": "Pyukumuku",
      "level": 35,
      "hosted": 1,
@@ -3499,6 +3510,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 226,
+     "species": null
     },
     {
      "slot": 227,
@@ -6890,22 +6905,21 @@ window.ROTATION = {
      "slot": 213,
      "species": "Skarmory",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Sturdy",
-      "abilityHidden": false,
+      "nature": "Naughty",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       31
+       28
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
