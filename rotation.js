@@ -2995,7 +2995,7 @@ window.ROTATION = {
      "slot": 200,
      "species": "Togedemaru",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -6299,8 +6299,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Sableye",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -6314,7 +6313,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6659,14 +6658,14 @@ window.ROTATION = {
     },
     {
      "slot": 230,
-     "species": null
-    },
-    {
-     "slot": 231,
      "species": "Sylveon",
      "level": null,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 231,
+     "species": null
     },
     {
      "slot": 232,
