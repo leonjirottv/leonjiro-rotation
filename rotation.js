@@ -1422,9 +1422,24 @@ window.ROTATION = {
      "slot": 71,
      "species": "Exeggcute",
      "level": 45,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 72,
@@ -4098,7 +4113,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 272,
-   "known": 262,
+   "known": 263,
    "listChanged": "2026-12-07 13:11:09",
    "slots": [
     {
@@ -4721,7 +4736,26 @@ window.ROTATION = {
     },
     {
      "slot": 29,
-     "species": null
+     "species": "Carbink",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 30,
