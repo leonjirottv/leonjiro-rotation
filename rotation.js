@@ -1213,15 +1213,14 @@ window.ROTATION = {
     },
     {
      "slot": 62,
-     "species": "Druddigon",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "species": "Dubwool",
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "ability": "Rough Skin",
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Fluffy",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1230,9 +1229,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": 5,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -4441,8 +4440,24 @@ window.ROTATION = {
      "slot": 20,
      "species": "Beartic",
      "level": 55,
-     "hosted": 10,
-     "approx": true
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Snow Cloak",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 21,
@@ -4681,14 +4696,14 @@ window.ROTATION = {
     },
     {
      "slot": 40,
-     "species": null
-    },
-    {
-     "slot": 41,
      "species": "Corphish",
      "level": 25,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 41,
+     "species": null
     },
     {
      "slot": 42,
@@ -5160,14 +5175,14 @@ window.ROTATION = {
     },
     {
      "slot": 82,
-     "species": null
-    },
-    {
-     "slot": 83,
      "species": "Feebas",
      "level": 36,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 83,
+     "species": null
     },
     {
      "slot": 84,
@@ -6484,10 +6499,6 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": null
-    },
-    {
-     "slot": 168,
      "species": "Pancham",
      "level": 28,
      "hosted": 4,
@@ -6509,6 +6520,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 168,
+     "species": null
     },
     {
      "slot": 169,
