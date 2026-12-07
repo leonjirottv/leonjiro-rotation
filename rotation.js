@@ -1238,7 +1238,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Dunsparce",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -4462,7 +4462,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Beldum",
      "level": 38,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Timid",
