@@ -1307,7 +1307,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Eevee",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -4584,7 +4584,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Blipbug",
      "level": 19,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
