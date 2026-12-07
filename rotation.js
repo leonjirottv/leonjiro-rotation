@@ -2443,7 +2443,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Shelmet",
      "level": 39,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -5638,7 +5638,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Psyduck",
      "level": 38,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
