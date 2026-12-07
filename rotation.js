@@ -3294,8 +3294,24 @@ window.ROTATION = {
      "slot": 213,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Unnerve",
+      "abilityHidden": true,
+      "ivs": [
+       19,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 214,
@@ -6696,8 +6712,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Shuckle",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -6978,14 +6993,14 @@ window.ROTATION = {
     },
     {
      "slot": 236,
-     "species": null
-    },
-    {
-     "slot": 237,
      "species": "Togedemaru",
      "level": 59,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 237,
+     "species": null
     },
     {
      "slot": 238,
