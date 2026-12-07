@@ -998,26 +998,25 @@ window.ROTATION = {
     },
     {
      "slot": 44,
-     "species": "Cramorant",
-     "level": 57,
-     "hosted": 4,
-     "approx": true,
+     "species": "Cubchoo",
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "ability": "Gulp Missile",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Slush Rush",
+      "abilityHidden": false,
       "ivs": [
+       30,
+       31,
+       28,
        31,
        31,
-       31,
-       31,
-       31,
-       31
+       28
       ],
-      "nature": "Careful",
+      "stars": 2,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -1025,7 +1024,24 @@ window.ROTATION = {
      "species": "Cubchoo",
      "level": null,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Slush Rush",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       28,
+       31,
+       31,
+       28
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 46,
@@ -8578,7 +8594,24 @@ window.ROTATION = {
      "slot": 264,
      "species": "Zubat",
      "level": 27,
-     "hosted": 6
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Infiltrator",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     }
    ]
   }
