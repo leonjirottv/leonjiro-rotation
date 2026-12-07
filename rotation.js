@@ -2765,7 +2765,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Snorlax",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -5995,12 +5995,11 @@ window.ROTATION = {
      "slot": 186,
      "species": "Rockruff",
      "level": 49,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
-      "ability": "Keen Eye",
+      "ability": "Own Tempo",
       "abilityHidden": false,
       "ivs": [
        28,
@@ -6021,23 +6020,7 @@ window.ROTATION = {
      "level": 46,
      "hosted": 2,
      "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Gentle",
-      "ability": "Keen Eye",
-      "abilityHidden": false,
-      "ivs": [
-       28,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": null,
-      "shiny": "square",
-      "gmax": false
-     }
+     "statsVariants": 2
     },
     {
      "slot": 188,
@@ -6423,14 +6406,14 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": null
-    },
-    {
-     "slot": 226,
      "species": "Staryu",
      "level": 39,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 226,
+     "species": null
     },
     {
      "slot": 227,
