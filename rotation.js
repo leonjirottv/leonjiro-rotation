@@ -3179,7 +3179,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Tyrantrum",
      "level": 59,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -6552,8 +6552,24 @@ window.ROTATION = {
      "slot": 203,
      "species": "Seismitoad",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Water Absorb",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 204,
