@@ -80,8 +80,24 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Unnerve",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 5,
@@ -1766,14 +1782,14 @@ window.ROTATION = {
     },
     {
      "slot": 130,
-     "species": null
-    },
-    {
-     "slot": 131,
      "species": "Metagross",
      "level": 59,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 131,
+     "species": null
     },
     {
      "slot": 132,
@@ -7451,8 +7467,24 @@ window.ROTATION = {
      "slot": 230,
      "species": "Sylveon",
      "level": null,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Pixilate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 231,
@@ -7604,14 +7636,14 @@ window.ROTATION = {
     },
     {
      "slot": 247,
-     "species": null
-    },
-    {
-     "slot": 248,
      "species": "Vaporeon",
      "level": null,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 248,
+     "species": null
     },
     {
      "slot": 249,
