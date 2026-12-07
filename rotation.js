@@ -6596,8 +6596,24 @@ window.ROTATION = {
      "slot": 205,
      "species": "Shellder",
      "level": 38,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Skill Link",
+      "abilityHidden": false,
+      "ivs": [
+       10,
+       31,
+       18,
+       31,
+       25,
+       17
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 206,
