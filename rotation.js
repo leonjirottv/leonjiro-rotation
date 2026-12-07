@@ -494,8 +494,24 @@ window.ROTATION = {
      "slot": 22,
      "species": "Boltund",
      "level": 59,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Strong Jaw",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 23,
@@ -981,10 +997,6 @@ window.ROTATION = {
     },
     {
      "slot": 59,
-     "species": null
-    },
-    {
-     "slot": 60,
      "species": "Dunsparce",
      "level": 59,
      "hosted": 4,
@@ -1006,6 +1018,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 60,
+     "species": null
     },
     {
      "slot": 61,
@@ -7912,8 +7928,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "Vanillite",
      "level": 18,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -7927,7 +7942,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
