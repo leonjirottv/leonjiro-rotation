@@ -310,7 +310,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Bagon",
      "level": 36,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -7698,8 +7698,24 @@ window.ROTATION = {
      "slot": 239,
      "species": "Trapinch",
      "level": 37,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Sheer Force",
+      "abilityHidden": true,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 240,
