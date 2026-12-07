@@ -333,8 +333,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Baltoy",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -853,14 +852,14 @@ window.ROTATION = {
     },
     {
      "slot": 54,
-     "species": null
-    },
-    {
-     "slot": 55,
      "species": "Dratini",
      "level": 47,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 55,
+     "species": null
     },
     {
      "slot": 56,
@@ -7721,8 +7720,24 @@ window.ROTATION = {
      "slot": 240,
      "species": "Trevenant",
      "level": 55,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Frisk",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 241,
@@ -7854,14 +7869,14 @@ window.ROTATION = {
     },
     {
      "slot": 252,
-     "species": null
-    },
-    {
-     "slot": 253,
      "species": "Walrein",
      "level": 55,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 253,
+     "species": null
     },
     {
      "slot": 254,
