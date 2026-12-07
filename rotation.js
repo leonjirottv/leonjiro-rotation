@@ -57,8 +57,24 @@ window.ROTATION = {
      "slot": 3,
      "species": "Aegislash",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Stance Change",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     }
     },
     {
      "slot": 4,
@@ -664,15 +680,15 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": null
-    },
-    {
-     "slot": 46,
      "species": "Cubone",
      "level": 39,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 46,
+     "species": null
     },
     {
      "slot": 47,
@@ -7412,7 +7428,7 @@ window.ROTATION = {
      "slot": 229,
      "species": "Swinub",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
