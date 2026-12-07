@@ -1445,7 +1445,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Falinks",
      "level": 48,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Sassy",
@@ -4798,15 +4798,14 @@ window.ROTATION = {
     },
     {
      "slot": 31,
-     "species": "Sinistea",
-     "level": 59,
-     "hosted": 10,
-     "approx": true,
+     "species": "Chansey",
+     "level": 58,
+     "hosted": 1,
      "stats": {
-      "ability": "Weak Armor",
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Serene Grace",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4815,9 +4814,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
