@@ -1192,7 +1192,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Druddigon",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -4418,7 +4418,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Basculin",
      "level": 59,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
