@@ -3110,22 +3110,21 @@ window.ROTATION = {
      "slot": 205,
      "species": "Trubbish",
      "level": 26,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
+      "nature": "Sassy",
       "ability": "Aftermath",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       29,
+       31,
        27,
        31,
-       16
+       29
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6413,7 +6412,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Sandygast",
      "level": 35,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
