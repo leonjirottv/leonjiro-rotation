@@ -2949,8 +2949,24 @@ window.ROTATION = {
      "slot": 198,
      "species": "Sylveon",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Cute Charm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 199,
@@ -3138,10 +3154,6 @@ window.ROTATION = {
     },
     {
      "slot": 215,
-     "species": null
-    },
-    {
-     "slot": 216,
      "species": "Wailmer",
      "level": 47,
      "hosted": 4,
@@ -3163,6 +3175,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 216,
+     "species": null
     },
     {
      "slot": 217,
@@ -6183,7 +6199,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Rotom",
      "level": 57,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
