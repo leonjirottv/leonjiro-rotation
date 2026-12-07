@@ -3478,8 +3478,24 @@ window.ROTATION = {
      "slot": 221,
      "species": "Wingull",
      "level": 25,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       22,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 222,
@@ -7006,8 +7022,24 @@ window.ROTATION = {
      "slot": 216,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Regenerator",
+      "abilityHidden": true,
+      "ivs": [
+       27,
+       31,
+       31,
+       29,
+       26,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 217,
@@ -7194,14 +7226,14 @@ window.ROTATION = {
     },
     {
      "slot": 240,
-     "species": null
-    },
-    {
-     "slot": 241,
      "species": "Trevenant",
      "level": 55,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 241,
+     "species": null
     },
     {
      "slot": 242,
