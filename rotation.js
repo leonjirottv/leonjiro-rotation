@@ -3317,8 +3317,24 @@ window.ROTATION = {
      "slot": 214,
      "species": "Vulpix",
      "level": 19,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       16,
+       9,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 215,
@@ -3397,14 +3413,14 @@ window.ROTATION = {
     },
     {
      "slot": 223,
-     "species": null
-    },
-    {
-     "slot": 224,
      "species": "Woobat",
      "level": 25,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 224,
+     "species": null
     },
     {
      "slot": 225,
@@ -6735,8 +6751,24 @@ window.ROTATION = {
      "slot": 209,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 210,
