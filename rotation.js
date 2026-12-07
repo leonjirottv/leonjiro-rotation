@@ -3317,7 +3317,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Vulpix",
      "level": 19,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -3340,22 +3340,21 @@ window.ROTATION = {
      "slot": 215,
      "species": "Wailmer",
      "level": 47,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Pressure",
-      "abilityHidden": true,
+      "nature": "Naive",
+      "ability": "Oblivious",
+      "abilityHidden": false,
       "ivs": [
        31,
-       5,
-       8,
-       24,
-       23,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6774,8 +6773,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Silicobra",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -6789,7 +6787,7 @@ window.ROTATION = {
        19,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7032,15 +7030,15 @@ window.ROTATION = {
     },
     {
      "slot": 237,
-     "species": null
-    },
-    {
-     "slot": 238,
      "species": "Togepi",
      "level": 18,
      "hosted": 8,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 238,
+     "species": null
     },
     {
      "slot": 239,
