@@ -2581,8 +2581,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Skarmory",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -2596,7 +2595,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2946,14 +2945,14 @@ window.ROTATION = {
     },
     {
      "slot": 207,
-     "species": null
-    },
-    {
-     "slot": 208,
      "species": "Tympole",
      "level": 26,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 208,
+     "species": null
     },
     {
      "slot": 209,
@@ -5848,7 +5847,24 @@ window.ROTATION = {
      "slot": 177,
      "species": "Ralts",
      "level": 38,
-     "hosted": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Trace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       18,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 178,
