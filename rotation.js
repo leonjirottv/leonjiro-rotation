@@ -3041,7 +3041,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Torkoal",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -6353,8 +6353,24 @@ window.ROTATION = {
      "slot": 197,
      "species": "Salandit",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Corrosion",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 198,
