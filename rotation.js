@@ -126,24 +126,23 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alcremie",
      "level": 56,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Aroma Veil",
-      "abilityHidden": true,
+      "nature": "Docile",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
-      "gmax": true
+      "gmax": false
      }
     },
     {
@@ -727,10 +726,6 @@ window.ROTATION = {
     },
     {
      "slot": 47,
-     "species": null
-    },
-    {
-     "slot": 48,
      "species": "Cutiefly",
      "level": 25,
      "hosted": 2,
@@ -752,6 +747,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 48,
+     "species": null
     },
     {
      "slot": 49,
@@ -7529,8 +7528,24 @@ window.ROTATION = {
      "slot": 232,
      "species": "Tauros",
      "level": 58,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Anger Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 233,
@@ -7675,14 +7690,14 @@ window.ROTATION = {
     },
     {
      "slot": 248,
-     "species": null
-    },
-    {
-     "slot": 249,
      "species": "Venipede",
      "level": 26,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 249,
+     "species": null
     },
     {
      "slot": 250,
