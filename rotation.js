@@ -3432,7 +3432,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Whismur",
      "level": 28,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -6944,22 +6944,21 @@ window.ROTATION = {
      "slot": 214,
      "species": "Skorupi",
      "level": 29,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Sniper",
+      "nature": "Lax",
+      "ability": "Battle Armor",
       "abilityHidden": false,
       "ivs": [
        31,
-       12,
        31,
-       28,
-       15,
-       24
+       19,
+       31,
+       23,
+       30
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7156,14 +7155,14 @@ window.ROTATION = {
     },
     {
      "slot": 239,
-     "species": null
-    },
-    {
-     "slot": 240,
      "species": "Trapinch",
      "level": 37,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 240,
+     "species": null
     },
     {
      "slot": 241,
