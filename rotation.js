@@ -678,7 +678,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Carbink",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Relaxed",
@@ -8166,7 +8166,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Walrein",
      "level": 55,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
