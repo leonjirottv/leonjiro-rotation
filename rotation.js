@@ -2949,7 +2949,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Sylveon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -6222,9 +6222,24 @@ window.ROTATION = {
      "slot": 194,
      "species": "Rotom",
      "level": 57,
-     "hosted": 16,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 17,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 195,
@@ -6590,14 +6605,14 @@ window.ROTATION = {
     },
     {
      "slot": 229,
-     "species": null
-    },
-    {
-     "slot": 230,
      "species": "Cursola",
      "level": 55,
      "hosted": 1,
      "approx": true
+    },
+    {
+     "slot": 230,
+     "species": null
     },
     {
      "slot": 231,
