@@ -1514,7 +1514,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Blastoise",
      "level": 59,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -4940,7 +4940,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Cherubi",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
