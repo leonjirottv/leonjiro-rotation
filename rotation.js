@@ -563,7 +563,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Bounsweet",
      "level": 26,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -8046,8 +8046,24 @@ window.ROTATION = {
      "slot": 248,
      "species": "Venipede",
      "level": 26,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       30,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 249,
@@ -8151,14 +8167,14 @@ window.ROTATION = {
     },
     {
      "slot": 256,
-     "species": null
-    },
-    {
-     "slot": 257,
      "species": "Wimpod",
      "level": 19,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 257,
+     "species": null
     },
     {
      "slot": 258,
