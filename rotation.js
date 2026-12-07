@@ -494,7 +494,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Boltund",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7951,8 +7951,24 @@ window.ROTATION = {
      "slot": 246,
      "species": "Vanilluxe",
      "level": 59,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Ice Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 247,
@@ -8046,10 +8062,6 @@ window.ROTATION = {
     },
     {
      "slot": 255,
-     "species": null
-    },
-    {
-     "slot": 256,
      "species": "Whismur",
      "level": 28,
      "hosted": 6,
@@ -8071,6 +8083,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 256,
+     "species": null
     },
     {
      "slot": 257,
