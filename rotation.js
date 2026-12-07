@@ -195,7 +195,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Cradily",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -7594,8 +7594,24 @@ window.ROTATION = {
      "slot": 235,
      "species": "Timburr",
      "level": 26,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       26,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 236,
