@@ -11,8 +11,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Absol",
      "level": null,
-     "hosted": 12,
-     "approx": true,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -635,14 +634,14 @@ window.ROTATION = {
     },
     {
      "slot": 43,
-     "species": null
-    },
-    {
-     "slot": 44,
      "species": "Cramorant",
      "level": 57,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 44,
+     "species": null
     },
     {
      "slot": 45,
@@ -7374,9 +7373,24 @@ window.ROTATION = {
      "slot": 228,
      "species": "Swablu",
      "level": 36,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 229,
@@ -7535,14 +7549,14 @@ window.ROTATION = {
     },
     {
      "slot": 246,
-     "species": null
-    },
-    {
-     "slot": 247,
      "species": "Vanilluxe",
      "level": 59,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 247,
+     "species": null
     },
     {
      "slot": 248,
