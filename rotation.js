@@ -1167,21 +1167,21 @@ window.ROTATION = {
     },
     {
      "slot": 60,
-     "species": "Drifloon",
-     "level": 38,
-     "hosted": 3,
+     "species": "Xatu",
+     "level": 57,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Aftermath",
+      "nature": "Adamant",
+      "ability": "Early Bird",
       "abilityHidden": false,
       "ivs": [
        31,
-       26,
        31,
        31,
        31,
-       27
+       31,
+       31
       ],
       "stars": null,
       "shiny": "square",
@@ -4388,10 +4388,26 @@ window.ROTATION = {
     },
     {
      "slot": 16,
-     "species": "Barboach",
-     "level": 26,
-     "hosted": 10,
-     "approx": true
+     "species": "Baltoy",
+     "level": 28,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Bold",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 17,
