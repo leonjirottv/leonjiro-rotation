@@ -1512,23 +1512,23 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": "Psyduck",
-     "level": 38,
-     "hosted": 5,
+     "species": "Miltank",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Modest",
-      "ability": "Swift Swim",
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Sap Sipper",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
-       18,
+       31,
        31
       ],
-      "stars": null,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -2303,7 +2303,24 @@ window.ROTATION = {
      "species": "Miltank",
      "level": null,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Sap Sipper",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 139,
@@ -4883,7 +4900,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Wailmer",
      "level": 46,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
