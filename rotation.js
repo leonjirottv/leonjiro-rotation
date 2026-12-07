@@ -1090,24 +1090,23 @@ window.ROTATION = {
     },
     {
      "slot": 48,
-     "species": "Cutiefly",
-     "level": 25,
-     "hosted": 2,
-     "approx": true,
+     "species": "Darmanitan",
+     "level": 56,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Honey Gather",
-      "abilityHidden": false,
+      "nature": "Lonely",
+      "ability": "Zen Mode",
+      "abilityHidden": true,
       "ivs": [
-       3,
-       15,
+       26,
        31,
-       1,
-       8,
+       31,
+       31,
+       28,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4231,7 +4230,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": 58,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
