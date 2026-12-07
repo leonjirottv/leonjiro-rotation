@@ -1276,7 +1276,7 @@ window.ROTATION = {
      "slot": 56,
      "species": "Drifloon",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -1302,10 +1302,10 @@ window.ROTATION = {
      "hosted": 4,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
       "ability": "Aftermath",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        26,
@@ -1314,9 +1314,9 @@ window.ROTATION = {
        31,
        27
       ],
-      "stars": null,
+      "nature": "Hasty",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -4530,7 +4530,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Aurorus",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
