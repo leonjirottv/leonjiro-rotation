@@ -1067,26 +1067,25 @@ window.ROTATION = {
     },
     {
      "slot": 47,
-     "species": "Cufant",
-     "level": 36,
+     "species": "Cutiefly",
+     "level": 25,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Sheer Force",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Gentle",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
       "ivs": [
+       19,
        31,
+       25,
        31,
-       28,
-       31,
-       30,
-       31
+       24,
+       21
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -4232,7 +4231,24 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": 58,
-     "hosted": 18
+     "hosted": 19,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Unburden",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 4,
