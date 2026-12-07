@@ -791,22 +791,21 @@ window.ROTATION = {
     },
     {
      "slot": 35,
-     "species": "Cherubi",
-     "level": 35,
-     "hosted": 4,
-     "approx": true,
+     "species": "Chewtle",
+     "level": 28,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Bashful",
-      "ability": "Chlorophyll",
-      "abilityHidden": true,
+      "nature": "Naughty",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
       "ivs": [
-       28,
        31,
        31,
-       25,
        31,
-       31
+       22,
+       23,
+       25
       ],
       "stars": null,
       "shiny": "square",
@@ -8336,8 +8335,24 @@ window.ROTATION = {
      "slot": 256,
      "species": "Wimpod",
      "level": 19,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Wimp Out",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       19,
+       31,
+       24,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 257,
@@ -8362,14 +8377,14 @@ window.ROTATION = {
     },
     {
      "slot": 260,
-     "species": null
-    },
-    {
-     "slot": 261,
      "species": "Yamask",
      "level": 18,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 261,
+     "species": null
     },
     {
      "slot": 262,
