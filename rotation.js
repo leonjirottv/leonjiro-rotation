@@ -747,7 +747,7 @@ window.ROTATION = {
      "slot": 33,
      "species": "Charmander",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -773,10 +773,10 @@ window.ROTATION = {
      "hosted": 4,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Mild",
       "ability": "Blaze",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -785,9 +785,9 @@ window.ROTATION = {
        11,
        30
       ],
-      "stars": null,
+      "nature": "Mild",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -8297,8 +8297,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Whismur",
      "level": 28,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -8312,7 +8311,7 @@ window.ROTATION = {
        27,
        30
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
