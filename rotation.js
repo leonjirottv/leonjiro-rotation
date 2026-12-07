@@ -1299,7 +1299,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Umbreon",
      "level": 56,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -4590,21 +4590,21 @@ window.ROTATION = {
     },
     {
      "slot": 14,
-     "species": "Milotic",
-     "level": 55,
-     "hosted": 5,
+     "species": "Cherubi",
+     "level": 20,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Lonely",
-      "ability": "Marvel Scale",
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Chlorophyll",
       "abilityHidden": false,
       "ivs": [
+       28,
        31,
        31,
        31,
-       31,
-       31,
-       31
+       29,
+       16
       ],
       "stars": null,
       "shiny": "square",
@@ -4779,7 +4779,24 @@ window.ROTATION = {
      "species": "Cherubi",
      "level": 20,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       29,
+       16
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 32,
