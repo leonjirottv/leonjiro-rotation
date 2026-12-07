@@ -1512,23 +1512,23 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": "Swirlix",
-     "level": 27,
-     "hosted": 4,
+     "species": "Miltank",
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Sweet Veil",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Sap Sipper",
+      "abilityHidden": true,
       "ivs": [
-       2,
-       25,
-       14,
-       7,
-       5,
+       31,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": null,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -4900,7 +4900,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Drampa",
      "level": 59,
-     "hosted": 5,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
