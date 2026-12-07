@@ -2765,8 +2765,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Snorlax",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -3083,14 +3082,14 @@ window.ROTATION = {
     },
     {
      "slot": 211,
-     "species": null
-    },
-    {
-     "slot": 212,
      "species": "Vaporeon",
      "level": null,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 212,
+     "species": null
     },
     {
      "slot": 213,
@@ -5973,22 +5972,72 @@ window.ROTATION = {
      "slot": 185,
      "species": "Rockruff",
      "level": 49,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 186,
      "species": "Rockruff",
      "level": 49,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 187,
      "species": "Rockruff",
      "level": 46,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 188,
