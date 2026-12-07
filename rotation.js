@@ -860,24 +860,23 @@ window.ROTATION = {
     },
     {
      "slot": 38,
-     "species": "Clauncher",
-     "level": 36,
-     "hosted": 4,
-     "approx": true,
+     "species": "Cleffa",
+     "level": 20,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Mega Launcher",
-      "abilityHidden": true,
+      "nature": "Calm",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
       "ivs": [
        31,
+       21,
+       27,
        31,
-       5,
-       5,
-       8,
-       24
+       23,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8418,8 +8417,24 @@ window.ROTATION = {
      "slot": 259,
      "species": "Wynaut",
      "level": 20,
-     "hosted": 6,
-     "approx": true
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 260,
