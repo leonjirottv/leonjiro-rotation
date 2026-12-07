@@ -837,24 +837,23 @@ window.ROTATION = {
     },
     {
      "slot": 37,
-     "species": "Chinchou",
-     "level": 25,
-     "hosted": 4,
-     "approx": true,
+     "species": "Clauncher",
+     "level": 36,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Illuminate",
+      "nature": "Bashful",
+      "ability": "Mega Launcher",
       "abilityHidden": false,
       "ivs": [
        31,
+       29,
+       30,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8396,8 +8395,24 @@ window.ROTATION = {
      "slot": 258,
      "species": "Woobat",
      "level": 25,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Unaware",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       22,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 259,
@@ -8415,14 +8430,14 @@ window.ROTATION = {
     },
     {
      "slot": 261,
-     "species": null
-    },
-    {
-     "slot": 262,
      "species": "Yamper",
      "level": 18,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 262,
+     "species": null
     },
     {
      "slot": 263,
