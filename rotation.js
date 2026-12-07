@@ -768,26 +768,25 @@ window.ROTATION = {
     },
     {
      "slot": 34,
-     "species": "Charmander",
-     "level": 27,
-     "hosted": 4,
-     "approx": true,
+     "species": "Cherubi",
+     "level": 35,
+     "hosted": 2,
      "stats": {
-      "ability": "Blaze",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
       "ivs": [
-       31,
-       31,
-       31,
        28,
-       11,
-       30
+       31,
+       31,
+       25,
+       31,
+       31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -795,7 +794,24 @@ window.ROTATION = {
      "species": "Cherubi",
      "level": 35,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       28,
+       31,
+       31,
+       25,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 36,
@@ -8297,7 +8313,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Whismur",
      "level": 28,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
