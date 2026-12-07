@@ -356,9 +356,24 @@ window.ROTATION = {
      "slot": 16,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 17,
@@ -1826,10 +1841,6 @@ window.ROTATION = {
     },
     {
      "slot": 133,
-     "species": null
-    },
-    {
-     "slot": 134,
      "species": "Mimikyu",
      "level": 59,
      "hosted": 2,
@@ -1851,6 +1862,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 134,
+     "species": null
     },
     {
      "slot": 135,
@@ -7720,7 +7735,7 @@ window.ROTATION = {
      "slot": 240,
      "species": "Trevenant",
      "level": 55,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
