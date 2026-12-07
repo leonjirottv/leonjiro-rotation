@@ -1376,8 +1376,24 @@ window.ROTATION = {
      "slot": 69,
      "species": "Escavalier",
      "level": 58,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Overcoat",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       20,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 70,
@@ -4662,9 +4678,24 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 10,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       21,
+       19,
+       31,
+       23,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 28,
