@@ -3156,8 +3156,24 @@ window.ROTATION = {
      "slot": 207,
      "species": "Tympole",
      "level": 26,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Hydration",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       20,
+       23,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 208,
@@ -6474,7 +6490,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Scyther",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
