@@ -402,22 +402,21 @@ window.ROTATION = {
      "slot": 18,
      "species": "Basculin",
      "level": 35,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Bold",
-      "ability": "Adaptability",
+      "nature": "Timid",
+      "ability": "Reckless",
       "abilityHidden": false,
       "ivs": [
        31,
+       25,
        31,
-       29,
-       12,
-       21,
-       0
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -897,14 +896,14 @@ window.ROTATION = {
     },
     {
      "slot": 56,
-     "species": null
-    },
-    {
-     "slot": 57,
      "species": "Drifloon",
      "level": 38,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 57,
+     "species": null
     },
     {
      "slot": 58,
@@ -7797,8 +7796,24 @@ window.ROTATION = {
      "slot": 242,
      "species": "Tympole",
      "level": null,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       20,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 243,
@@ -7906,10 +7921,6 @@ window.ROTATION = {
     },
     {
      "slot": 253,
-     "species": null
-    },
-    {
-     "slot": 254,
      "species": "Weavile",
      "level": 59,
      "hosted": 4,
@@ -7931,6 +7942,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 254,
+     "species": null
     },
     {
      "slot": 255,
