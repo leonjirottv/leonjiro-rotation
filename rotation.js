@@ -724,7 +724,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Chansey",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -745,18 +745,50 @@ window.ROTATION = {
     },
     {
      "slot": 33,
-     "species": "Chansey",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Charmander",
+     "level": 27,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       11,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 34,
      "species": "Charmander",
      "level": 27,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       11,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 35,
@@ -8242,8 +8274,24 @@ window.ROTATION = {
      "slot": 254,
      "species": "Weezing",
      "level": 59,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Misty Surge",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 255,
@@ -8292,14 +8340,14 @@ window.ROTATION = {
     },
     {
      "slot": 259,
-     "species": null
-    },
-    {
-     "slot": 260,
      "species": "Wynaut",
      "level": 20,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 260,
+     "species": null
     },
     {
      "slot": 261,
