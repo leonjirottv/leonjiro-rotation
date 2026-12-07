@@ -1046,7 +1046,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Cufant",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -1072,10 +1072,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Quirky",
       "ability": "Sheer Force",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1084,9 +1084,9 @@ window.ROTATION = {
        30,
        31
       ],
-      "stars": null,
+      "nature": "Quirky",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -4209,7 +4209,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": 57,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
