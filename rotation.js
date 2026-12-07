@@ -2604,7 +2604,7 @@ window.ROTATION = {
      "slot": 183,
      "species": "Skorupi",
      "level": 28,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -5886,7 +5886,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Rapidash",
      "level": 55,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
