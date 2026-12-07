@@ -1514,7 +1514,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Elekid",
      "level": 39,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -4940,7 +4940,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Magby",
      "level": null,
-     "hosted": 5,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
