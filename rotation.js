@@ -1230,7 +1230,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Dratini",
      "level": 47,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -1256,10 +1256,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Naive",
       "ability": "Shed Skin",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1268,9 +1268,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Naive",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -4450,24 +4450,23 @@ window.ROTATION = {
     },
     {
      "slot": 10,
-     "species": "Arrokuda",
-     "level": 15,
-     "hosted": 10,
-     "approx": true,
+     "species": "Aron",
+     "level": 38,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Bashful",
-      "ability": "Swift Swim",
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
-       23,
        31,
-       5,
-       22,
-       7,
-       23
+       31,
+       31,
+       8,
+       31,
+       28
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
