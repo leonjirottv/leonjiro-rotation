@@ -3156,7 +3156,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Tympole",
      "level": 26,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -3179,8 +3179,24 @@ window.ROTATION = {
      "slot": 208,
      "species": "Tyrantrum",
      "level": 59,
-     "hosted": 6,
-     "approx": true
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Strong Jaw",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 209,
@@ -3315,14 +3331,14 @@ window.ROTATION = {
     },
     {
      "slot": 220,
-     "species": null
-    },
-    {
-     "slot": 221,
      "species": "Wimpod",
      "level": 15,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 221,
+     "species": null
     },
     {
      "slot": 222,
@@ -6513,8 +6529,24 @@ window.ROTATION = {
      "slot": 202,
      "species": "Seaking",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 203,
@@ -6817,14 +6849,14 @@ window.ROTATION = {
     },
     {
      "slot": 233,
-     "species": null
-    },
-    {
-     "slot": 234,
      "species": "Tentacool",
      "level": null,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 234,
+     "species": null
     },
     {
      "slot": 235,
