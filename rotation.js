@@ -3087,8 +3087,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Tranquill",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3270,15 +3269,15 @@ window.ROTATION = {
     },
     {
      "slot": 218,
-     "species": null
-    },
-    {
-     "slot": 219,
      "species": "Weavile",
      "level": 56,
      "hosted": 8,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 219,
+     "species": null
     },
     {
      "slot": 220,
@@ -6414,9 +6413,24 @@ window.ROTATION = {
      "slot": 199,
      "species": "Sandygast",
      "level": 35,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Sand Veil",
+      "abilityHidden": true,
+      "ivs": [
+       29,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 200,
