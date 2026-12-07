@@ -425,7 +425,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Beldum",
      "level": 27,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Hardy",
@@ -448,8 +448,24 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bewear",
      "level": 38,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       19,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 21,
@@ -1896,14 +1912,14 @@ window.ROTATION = {
     },
     {
      "slot": 134,
-     "species": null
-    },
-    {
-     "slot": 135,
      "species": "Minccino",
      "level": null,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 135,
+     "species": null
     },
     {
      "slot": 136,
@@ -7835,7 +7851,7 @@ window.ROTATION = {
      "slot": 243,
      "species": "Tyrogue",
      "level": 18,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
