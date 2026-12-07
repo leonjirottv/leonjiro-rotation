@@ -1138,7 +1138,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Deino",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -4330,7 +4330,24 @@ window.ROTATION = {
      "slot": 6,
      "species": "Altaria",
      "level": 57,
-     "hosted": 18
+     "hosted": 19,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Cloud Nine",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       5,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 7,
