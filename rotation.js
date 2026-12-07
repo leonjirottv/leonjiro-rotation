@@ -1512,20 +1512,20 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": "Honedge",
-     "level": 36,
-     "hosted": 6,
+     "species": "Rotom",
+     "level": 56,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Quirky",
-      "ability": "No Guard",
+      "gender": "Genderless",
+      "nature": "Mild",
+      "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       28,
        31,
-       30,
+       31,
+       31,
        31
       ],
       "stars": null,
@@ -4917,7 +4917,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Gible",
      "level": 36,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
