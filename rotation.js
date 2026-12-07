@@ -517,9 +517,24 @@ window.ROTATION = {
      "slot": 23,
      "species": "Bonsly",
      "level": 20,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       16,
+       31,
+       29,
+       31,
+       19,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 24,
@@ -1021,14 +1036,14 @@ window.ROTATION = {
     },
     {
      "slot": 60,
-     "species": null
-    },
-    {
-     "slot": 61,
      "species": "Durant",
      "level": 56,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 61,
+     "species": null
     },
     {
      "slot": 62,
@@ -7951,7 +7966,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Vanilluxe",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
