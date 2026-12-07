@@ -2535,9 +2535,24 @@ window.ROTATION = {
      "slot": 180,
      "species": "Sirfetchd",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Scrappy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 181,
@@ -2908,14 +2923,14 @@ window.ROTATION = {
     },
     {
      "slot": 206,
-     "species": null
-    },
-    {
-     "slot": 207,
      "species": "Turtonator",
      "level": 56,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 207,
+     "species": null
     },
     {
      "slot": 208,
@@ -5737,7 +5752,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
