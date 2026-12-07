@@ -1169,13 +1169,12 @@ window.ROTATION = {
      "slot": 60,
      "species": "Drifloon",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Aftermath",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        26,
@@ -1184,9 +1183,9 @@ window.ROTATION = {
        31,
        27
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -1771,15 +1770,15 @@ window.ROTATION = {
     },
     {
      "slot": 104,
-     "species": null
-    },
-    {
-     "slot": 105,
      "species": "Indeedee",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 105,
+     "species": null
     },
     {
      "slot": 106,
@@ -4366,10 +4365,26 @@ window.ROTATION = {
     },
     {
      "slot": 15,
-     "species": "Barbaracle",
+     "species": "Azurill",
      "level": null,
-     "hosted": 10,
-     "approx": true
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Thick Fat",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       19,
+       31,
+       31,
+       6,
+       15
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 16,
