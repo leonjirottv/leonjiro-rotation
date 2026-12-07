@@ -3363,8 +3363,24 @@ window.ROTATION = {
      "slot": 216,
      "species": "Wailord",
      "level": 57,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 217,
@@ -3419,10 +3435,6 @@ window.ROTATION = {
     },
     {
      "slot": 224,
-     "species": null
-    },
-    {
-     "slot": 225,
      "species": "Sizzlipede",
      "level": null,
      "hosted": 7,
@@ -3444,6 +3456,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 1
      }
+    },
+    {
+     "slot": 225,
+     "species": null
     },
     {
      "slot": 226,
@@ -3866,10 +3882,10 @@ window.ROTATION = {
      "level": 59,
      "hosted": 10,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Serious",
       "ability": "Weak Armor",
       "abilityHidden": false,
+      "gender": "Genderless",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3878,9 +3894,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Serious",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -6813,7 +6829,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Serious",
