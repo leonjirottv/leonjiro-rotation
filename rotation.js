@@ -2788,8 +2788,7 @@ window.ROTATION = {
      "slot": 191,
      "species": "Solrock",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -2803,7 +2802,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5995,7 +5994,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Rockruff",
      "level": 49,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
