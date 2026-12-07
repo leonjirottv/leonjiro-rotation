@@ -3386,7 +3386,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Weavile",
      "level": 56,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6867,7 +6867,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Sizzlipede",
      "level": 28,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
