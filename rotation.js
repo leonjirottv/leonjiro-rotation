@@ -1123,7 +1123,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Dratini",
      "level": 47,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -4332,7 +4332,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Azumarill",
      "level": 58,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
