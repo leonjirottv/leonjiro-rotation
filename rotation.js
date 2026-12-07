@@ -1351,20 +1351,20 @@ window.ROTATION = {
     },
     {
      "slot": 68,
-     "species": "Elgyem",
+     "species": "Bounsweet",
      "level": 26,
-     "hosted": 5,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Telepathy",
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Leaf Guard",
       "abilityHidden": false,
       "ivs": [
+       13,
        31,
-       31,
-       25,
        29,
-       26,
+       31,
+       30,
        31
       ],
       "stars": null,
@@ -4639,7 +4639,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Smoochum",
      "level": null,
-     "hosted": 1,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
