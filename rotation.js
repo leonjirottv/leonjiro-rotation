@@ -1353,7 +1353,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Bounsweet",
      "level": 26,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -4639,7 +4639,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Smoochum",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
