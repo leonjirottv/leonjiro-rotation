@@ -722,11 +722,26 @@ window.ROTATION = {
     },
     {
      "slot": 32,
-     "species": "Carvanha",
-     "level": 38,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Chansey",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 33,
@@ -8204,7 +8219,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Weavile",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
