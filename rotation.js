@@ -218,8 +218,24 @@ window.ROTATION = {
      "slot": 10,
      "species": "Aron",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 11,
@@ -762,10 +778,6 @@ window.ROTATION = {
     },
     {
      "slot": 50,
-     "species": null
-    },
-    {
-     "slot": 51,
      "species": "Deino",
      "level": 29,
      "hosted": 2,
@@ -787,6 +799,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 51,
+     "species": null
     },
     {
      "slot": 52,
@@ -7594,7 +7610,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Timburr",
      "level": 26,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
