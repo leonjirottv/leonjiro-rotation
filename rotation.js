@@ -2834,11 +2834,10 @@ window.ROTATION = {
      "slot": 193,
      "species": "Starmie",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
-      "nature": "Timid",
+      "nature": "Quiet",
       "ability": "Analytic",
       "abilityHidden": true,
       "ivs": [
@@ -2849,7 +2848,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6056,9 +6055,24 @@ window.ROTATION = {
      "slot": 188,
      "species": "Roggenrola",
      "level": 28,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       19,
+       31,
+       11,
+       31,
+       24,
+       21
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 189,
@@ -6443,14 +6457,14 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": null
-    },
-    {
-     "slot": 227,
      "species": "Cursola",
      "level": 55,
      "hosted": 16,
      "approx": true
+    },
+    {
+     "slot": 227,
+     "species": null
     },
     {
      "slot": 228,
