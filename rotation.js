@@ -172,7 +172,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Arctozolt",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -195,8 +195,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Cradily",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -210,7 +209,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -756,14 +755,14 @@ window.ROTATION = {
     },
     {
      "slot": 49,
-     "species": null
-    },
-    {
-     "slot": 50,
      "species": "Darumaka",
      "level": 29,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 50,
+     "species": null
     },
     {
      "slot": 51,
@@ -7572,8 +7571,24 @@ window.ROTATION = {
      "slot": 234,
      "species": "Throh",
      "level": 56,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Mold Breaker",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 235,
@@ -7711,10 +7726,6 @@ window.ROTATION = {
     },
     {
      "slot": 249,
-     "species": null
-    },
-    {
-     "slot": 250,
      "species": "Venusaur",
      "level": 59,
      "hosted": 6,
@@ -7736,6 +7747,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 250,
+     "species": null
     },
     {
      "slot": 251,
