@@ -2885,8 +2885,24 @@ window.ROTATION = {
      "slot": 140,
      "species": "Milcery",
      "level": 18,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       22,
+       25,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 141,
@@ -3702,10 +3718,6 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": null
-    },
-    {
-     "slot": 192,
      "species": "Skorupi",
      "level": 28,
      "hosted": 4,
@@ -3727,6 +3739,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 192,
+     "species": null
     },
     {
      "slot": 193,
@@ -6945,24 +6961,23 @@ window.ROTATION = {
     },
     {
      "slot": 100,
-     "species": "Gourgeist",
-     "level": 58,
-     "hosted": 8,
-     "approx": true,
+     "species": "Grubbin",
+     "level": 19,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Insomnia",
-      "abilityHidden": true,
+      "nature": "Quirky",
+      "ability": "Swarm",
+      "abilityHidden": false,
       "ivs": [
        31,
-       31,
        28,
+       19,
        31,
-       31,
+       24,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
