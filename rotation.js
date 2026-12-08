@@ -2333,8 +2333,24 @@ window.ROTATION = {
      "slot": 116,
      "species": "Klink",
      "level": 16,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Bold",
+      "ability": "Minus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       20,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 117,
@@ -3205,10 +3221,6 @@ window.ROTATION = {
     },
     {
      "slot": 175,
-     "species": null
-    },
-    {
-     "slot": 176,
      "species": "Sandygast",
      "level": 35,
      "hosted": 2,
@@ -3216,7 +3228,7 @@ window.ROTATION = {
      "statsVariants": 3
     },
     {
-     "slot": 177,
+     "slot": 176,
      "species": "Sawk",
      "level": 56,
      "hosted": 2,
@@ -3224,7 +3236,7 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 178,
+     "slot": 177,
      "species": "Scrafty",
      "level": null,
      "hosted": 2,
@@ -3232,7 +3244,7 @@ window.ROTATION = {
      "statsVariants": 3
     },
     {
-     "slot": 179,
+     "slot": 178,
      "species": "Scraggy",
      "level": 20,
      "hosted": 2,
@@ -3240,7 +3252,7 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 180,
+     "slot": 179,
      "species": "Scyther",
      "level": 59,
      "hosted": 2,
@@ -3262,6 +3274,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 180,
+     "species": null
     },
     {
      "slot": 181,
@@ -6131,8 +6147,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Elekid",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -6146,7 +6161,7 @@ window.ROTATION = {
        31,
        29
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8663,10 +8678,6 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": null
-    },
-    {
-     "slot": 226,
      "species": "Slowpoke",
      "level": null,
      "hosted": 4,
@@ -8688,6 +8699,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 3
      }
+    },
+    {
+     "slot": 226,
+     "species": null
     },
     {
      "slot": 227,
