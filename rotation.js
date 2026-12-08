@@ -1965,8 +1965,24 @@ window.ROTATION = {
      "slot": 100,
      "species": "Hippopotas",
      "level": 26,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Sand Stream",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 101,
@@ -2952,10 +2968,6 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": null
-    },
-    {
-     "slot": 172,
      "species": "Runerigus",
      "level": 59,
      "hosted": 2,
@@ -2977,6 +2989,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 172,
+     "species": null
     },
     {
      "slot": 173,
@@ -5597,13 +5613,12 @@ window.ROTATION = {
      "slot": 60,
      "species": "Drampa",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
-      "ability": "Sap Sipper",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Adamant",
+      "ability": "Cloud Nine",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -5612,9 +5627,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
      }
     },
     {
@@ -6269,14 +6284,14 @@ window.ROTATION = {
     },
     {
      "slot": 113,
-     "species": null
-    },
-    {
-     "slot": 114,
      "species": "Jolteon",
      "level": null,
      "hosted": 10,
      "approx": true
+    },
+    {
+     "slot": 114,
+     "species": null
     },
     {
      "slot": 115,
