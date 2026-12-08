@@ -2517,7 +2517,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Lillipup",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6390,7 +6390,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Feebas",
      "level": 36,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -6413,8 +6413,24 @@ window.ROTATION = {
      "slot": 84,
      "species": "Ferroseed",
      "level": 46,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Iron Barbs",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 85,
@@ -6989,14 +7005,14 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": null
-    },
-    {
-     "slot": 132,
      "species": "Lotad",
      "level": 20,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 132,
+     "species": null
     },
     {
      "slot": 133,
