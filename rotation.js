@@ -3000,9 +3000,24 @@ window.ROTATION = {
      "slot": 145,
      "species": "Morpeko",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Hunger Switch",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 146,
@@ -7066,26 +7081,25 @@ window.ROTATION = {
     },
     {
      "slot": 104,
-     "species": "Helioptile",
-     "level": 28,
-     "hosted": 10,
-     "approx": true,
+     "species": "Heracross",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "ability": "Dry Skin",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Mild",
+      "ability": "Moxie",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
-       18,
+       31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
