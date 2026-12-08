@@ -2678,8 +2678,24 @@ window.ROTATION = {
      "slot": 131,
      "species": "Machop",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       20,
+       31,
+       30
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 132,
@@ -6631,26 +6647,25 @@ window.ROTATION = {
     },
     {
      "slot": 91,
-     "species": "Gastly",
+     "species": "Glaceon",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
-      "ability": "Levitate",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Jolly",
+      "ability": "Ice Body",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
-       23,
        31,
-       23
+       31,
+       31
       ],
-      "nature": "Hasty",
+      "stars": 5,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -6682,7 +6697,24 @@ window.ROTATION = {
      "species": "Glaceon",
      "level": null,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Ice Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 94,
