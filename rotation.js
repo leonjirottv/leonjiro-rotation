@@ -2262,24 +2262,23 @@ window.ROTATION = {
     },
     {
      "slot": 113,
-     "species": "Kangaskhan",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "species": "Karrablast",
+     "level": 25,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Inner Focus",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Shed Skin",
+      "abilityHidden": false,
       "ivs": [
        31,
+       18,
        31,
-       31,
-       31,
-       31,
+       30,
+       21,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4506,7 +4505,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 20,
+     "hosted": 18,
      "approx": true,
      "stats": {
       "ability": "Synchronize",
@@ -4530,7 +4529,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": 57,
-     "hosted": 20,
+     "hosted": 18,
      "approx": true,
      "stats": {
       "ability": "Pressure",
@@ -4554,7 +4553,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": 58,
-     "hosted": 20,
+     "hosted": 18,
      "approx": true,
      "stats": {
       "ability": "Unburden",
@@ -4606,7 +4605,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Aggron",
      "level": 59,
-     "hosted": 20,
+     "hosted": 18,
      "approx": true,
      "stats": {
       "ability": "Sturdy",
@@ -4630,7 +4629,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Altaria",
      "level": 57,
-     "hosted": 20,
+     "hosted": 18,
      "approx": true,
      "stats": {
       "ability": "Cloud Nine",
@@ -6071,8 +6070,24 @@ window.ROTATION = {
      "slot": 73,
      "species": "Eldegoss",
      "level": 55,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Cotton Down",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 74,
@@ -6366,7 +6381,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 18,
+     "hosted": 16,
      "approx": true,
      "stats": {
       "gender": "Male",
@@ -6739,14 +6754,14 @@ window.ROTATION = {
     },
     {
      "slot": 123,
-     "species": null
-    },
-    {
-     "slot": 124,
      "species": "Larvesta",
      "level": 49,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 124,
+     "species": null
     },
     {
      "slot": 125,
