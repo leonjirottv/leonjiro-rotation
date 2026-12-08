@@ -7913,24 +7913,23 @@ window.ROTATION = {
     },
     {
      "slot": 132,
-     "species": "Lunatone",
+     "species": "Lurantis",
      "level": 57,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 2,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Lax",
-      "ability": "Levitate",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Contrary",
+      "abilityHidden": true,
       "ivs": [
        31,
-       21,
        31,
        31,
        31,
-       31
+       31,
+       28
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7940,7 +7939,24 @@ window.ROTATION = {
      "species": "Lurantis",
      "level": 57,
      "hosted": 10,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Contrary",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 134,
