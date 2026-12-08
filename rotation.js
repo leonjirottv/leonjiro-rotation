@@ -3667,9 +3667,24 @@ window.ROTATION = {
      "slot": 174,
      "species": "Sandile",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       25,
+       29,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 175,
@@ -7958,24 +7973,23 @@ window.ROTATION = {
     },
     {
      "slot": 134,
-     "species": "Luxio",
-     "level": null,
-     "hosted": 10,
-     "approx": true,
+     "species": "Lycanroc",
+     "level": 57,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Lax",
-      "ability": "Rivalry",
-      "abilityHidden": false,
+      "nature": "Mild",
+      "ability": "Tough Claws",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
-       30,
+       31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
