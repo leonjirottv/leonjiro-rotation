@@ -2701,9 +2701,24 @@ window.ROTATION = {
      "slot": 132,
      "species": "Magikarp",
      "level": 26,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       20,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 133,
@@ -3531,10 +3546,6 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": null
-    },
-    {
-     "slot": 188,
      "species": "Sinistea",
      "level": 59,
      "hosted": 4,
@@ -3556,6 +3567,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 188,
+     "species": null
     },
     {
      "slot": 189,
@@ -6649,7 +6664,7 @@ window.ROTATION = {
      "slot": 91,
      "species": "Glaceon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -6699,10 +6714,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
       "ability": "Ice Body",
       "abilityHidden": true,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6711,9 +6726,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "nature": "Jolly",
       "shiny": "square",
-      "gmax": false
+      "stars": 5
      }
     },
     {
