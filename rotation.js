@@ -3941,20 +3941,20 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": "Staryu",
-     "level": 35,
-     "hosted": 6,
+     "species": "Electrike",
+     "level": 18,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Natural Cure",
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Static",
       "abilityHidden": false,
       "ivs": [
-       25,
+       29,
+       28,
        31,
-       24,
        31,
-       31,
+       16,
        31
       ],
       "stars": null,
@@ -8397,7 +8397,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Wynaut",
      "level": 20,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
