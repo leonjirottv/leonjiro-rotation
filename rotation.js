@@ -2149,7 +2149,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Inkay",
      "level": 35,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -5913,8 +5913,24 @@ window.ROTATION = {
      "slot": 69,
      "species": "Dwebble",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 70,
@@ -6554,10 +6570,6 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": null
-    },
-    {
-     "slot": 121,
      "species": "Klefki",
      "level": 59,
      "hosted": 6,
@@ -6579,6 +6591,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 121,
+     "species": null
     },
     {
      "slot": 122,
