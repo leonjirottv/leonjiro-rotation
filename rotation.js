@@ -3504,26 +3504,25 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": "Relicanth",
-     "level": 58,
+     "species": "Remoraid",
+     "level": 27,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Sturdy",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Serious",
+      "ability": "Hustle",
+      "abilityHidden": false,
       "ivs": [
+       26,
+       27,
+       16,
        31,
        31,
-       31,
-       31,
-       31,
-       31
+       28
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7774,8 +7773,24 @@ window.ROTATION = {
      "slot": 127,
      "species": "Litwick",
      "level": 29,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       27,
+       31,
+       31,
+       15,
+       20
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 128,
@@ -9886,10 +9901,6 @@ window.ROTATION = {
     },
     {
      "slot": 238,
-     "species": null
-    },
-    {
-     "slot": 239,
      "species": "Swinub",
      "level": 27,
      "hosted": 2,
@@ -9911,6 +9922,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 239,
+     "species": null
     },
     {
      "slot": 240,
