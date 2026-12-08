@@ -2586,8 +2586,24 @@ window.ROTATION = {
      "slot": 127,
      "species": "Lucario",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 128,
@@ -6457,8 +6473,24 @@ window.ROTATION = {
      "slot": 86,
      "species": "Foongus",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Effect Spore",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       30,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 87,
@@ -7050,14 +7082,14 @@ window.ROTATION = {
     },
     {
      "slot": 133,
-     "species": null
-    },
-    {
-     "slot": 134,
      "species": "Lurantis",
      "level": 57,
      "hosted": 10,
      "approx": true
+    },
+    {
+     "slot": 134,
+     "species": null
     },
     {
      "slot": 135,
