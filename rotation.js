@@ -3874,13 +3874,12 @@ window.ROTATION = {
      "slot": 183,
      "species": "Sharpedo",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Speed Boost",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -3889,7 +3888,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8291,26 +8290,25 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": "Mareanie",
-     "level": 29,
-     "hosted": 8,
-     "approx": true,
+     "species": "Mienfoo",
+     "level": 38,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Regenerator",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       19,
+       31,
        31,
        23,
-       30
+       31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
