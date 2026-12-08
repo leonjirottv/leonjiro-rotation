@@ -2816,7 +2816,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Mawile",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -6863,22 +6863,21 @@ window.ROTATION = {
      "slot": 97,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 10,
-     "approx": true,
+     "hosted": 12,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7399,10 +7398,6 @@ window.ROTATION = {
     },
     {
      "slot": 135,
-     "species": null
-    },
-    {
-     "slot": 136,
      "species": "Lycanroc",
      "level": 57,
      "hosted": 10,
@@ -7426,7 +7421,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 137,
+     "slot": 136,
      "species": "Magby",
      "level": null,
      "hosted": 10,
@@ -7450,7 +7445,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 138,
+     "slot": 137,
      "species": "Magikarp",
      "level": 28,
      "hosted": 10,
@@ -7458,14 +7453,14 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 139,
+     "slot": 138,
      "species": "Magmortar",
      "level": 59,
      "hosted": 4,
      "approx": true
     },
     {
-     "slot": 140,
+     "slot": 139,
      "species": "Magnemite",
      "level": 38,
      "hosted": 101,
@@ -7489,7 +7484,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 141,
+     "slot": 140,
      "species": "Mamoswine",
      "level": 56,
      "hosted": 8,
@@ -7513,7 +7508,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 142,
+     "slot": 141,
      "species": "Mantine",
      "level": 59,
      "hosted": 8,
@@ -7535,6 +7530,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 142,
+     "species": null
     },
     {
      "slot": 143,
@@ -9242,10 +9241,6 @@ window.ROTATION = {
     },
     {
      "slot": 229,
-     "species": null
-    },
-    {
-     "slot": 230,
      "species": "Snover",
      "level": 36,
      "hosted": 4,
@@ -9269,7 +9264,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 231,
+     "slot": 230,
      "species": "Solosis",
      "level": 16,
      "hosted": 4,
@@ -9291,6 +9286,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 231,
+     "species": null
     },
     {
      "slot": 232,
