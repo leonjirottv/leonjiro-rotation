@@ -1805,13 +1805,12 @@ window.ROTATION = {
      "slot": 92,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Serious",
       "ability": "Insomnia",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1820,9 +1819,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -1831,23 +1830,7 @@ window.ROTATION = {
      "level": 58,
      "hosted": 4,
      "approx": true,
-     "stats": {
-      "ability": "Insomnia",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Timid",
-      "shiny": "square",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 94,
@@ -5374,9 +5357,24 @@ window.ROTATION = {
      "slot": 52,
      "species": "Dedenne",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Plus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 53,
@@ -6044,14 +6042,14 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": null
-    },
-    {
-     "slot": 108,
      "species": "Hitmonchan",
      "level": 38,
      "hosted": 10,
      "approx": true
+    },
+    {
+     "slot": 108,
+     "species": null
     },
     {
      "slot": 109,
