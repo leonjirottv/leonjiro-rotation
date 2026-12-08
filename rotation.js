@@ -4150,7 +4150,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Ninetales",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -8610,17 +8610,17 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": "Lunatone",
+     "species": "Obstagoon",
      "level": 57,
-     "hosted": 4,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Lax",
-      "ability": "Levitate",
-      "abilityHidden": false,
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Defiant",
+      "abilityHidden": true,
       "ivs": [
        31,
-       21,
+       31,
        31,
        31,
        31,
