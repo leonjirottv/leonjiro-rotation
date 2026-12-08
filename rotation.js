@@ -3529,7 +3529,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Rockruff",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -7795,8 +7795,24 @@ window.ROTATION = {
      "slot": 128,
      "species": "Lotad",
      "level": 20,
-     "hosted": 8,
-     "approx": true
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       29,
+       16
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 129,
@@ -7814,7 +7830,24 @@ window.ROTATION = {
      "species": "Lotad",
      "level": 20,
      "hosted": 8,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       29,
+       16
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 132,
@@ -8488,10 +8521,6 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": null
-    },
-    {
-     "slot": 165,
      "species": "Onix",
      "level": 59,
      "hosted": 4,
@@ -8513,6 +8542,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 165,
+     "species": null
     },
     {
      "slot": 166,
