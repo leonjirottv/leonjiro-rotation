@@ -2379,7 +2379,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Krabby",
      "level": 20,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6191,8 +6191,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Emolga",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -6206,7 +6205,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6835,14 +6834,14 @@ window.ROTATION = {
     },
     {
      "slot": 126,
-     "species": null
-    },
-    {
-     "slot": 127,
      "species": "Lillipup",
      "level": 29,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 127,
+     "species": null
     },
     {
      "slot": 128,
