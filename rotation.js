@@ -3964,11 +3964,26 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": "Silicobra",
-     "level": 20,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Seaking",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 188,
@@ -8397,7 +8412,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Shuckle",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
