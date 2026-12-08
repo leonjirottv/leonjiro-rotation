@@ -3414,7 +3414,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Pinsir",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -7670,24 +7670,23 @@ window.ROTATION = {
     },
     {
      "slot": 124,
-     "species": "Larvitar",
-     "level": 38,
-     "hosted": 4,
-     "approx": true,
+     "species": "Leafeon",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Modest",
-      "ability": "Guts",
-      "abilityHidden": false,
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
-       18,
+       31,
        31
       ],
-      "stars": null,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -7697,7 +7696,24 @@ window.ROTATION = {
      "species": "Leafeon",
      "level": null,
      "hosted": 6,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 126,
