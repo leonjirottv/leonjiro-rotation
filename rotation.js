@@ -2954,8 +2954,24 @@ window.ROTATION = {
      "slot": 143,
      "species": "Minccino",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       28,
+       31,
+       31,
+       28
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 144,
@@ -7005,24 +7021,23 @@ window.ROTATION = {
     },
     {
      "slot": 102,
-     "species": "Grubbin",
-     "level": 19,
-     "hosted": 10,
-     "approx": true,
+     "species": "Helioptile",
+     "level": 28,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Quirky",
-      "ability": "Swarm",
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Dry Skin",
       "abilityHidden": false,
       "ivs": [
        31,
-       28,
-       19,
        31,
-       24,
+       31,
+       31,
+       18,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
