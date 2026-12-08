@@ -3184,8 +3184,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Oddish",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -7380,15 +7379,14 @@ window.ROTATION = {
     },
     {
      "slot": 113,
-     "species": "Jolteon",
-     "level": null,
-     "hosted": 10,
-     "approx": true,
+     "species": "Kabutops",
+     "level": 59,
+     "hosted": 1,
      "stats": {
-      "ability": "Quick Feet",
-      "abilityHidden": true,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Sassy",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -7397,9 +7395,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -7409,10 +7407,10 @@ window.ROTATION = {
      "hosted": 6,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Bold",
       "ability": "Forewarn",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7421,9 +7419,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "nature": "Bold",
       "shiny": "square",
-      "gmax": false
+      "stars": 5
      }
     },
     {
