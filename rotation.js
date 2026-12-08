@@ -2011,7 +2011,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Honedge",
      "level": 36,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -5674,7 +5674,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
