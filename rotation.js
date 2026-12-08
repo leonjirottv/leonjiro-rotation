@@ -6252,11 +6252,10 @@ window.ROTATION = {
      "slot": 79,
      "species": "Espeon",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
+      "nature": "Jolly",
       "ability": "Magic Bounce",
       "abilityHidden": true,
       "ivs": [
@@ -8746,10 +8745,6 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": null
-    },
-    {
-     "slot": 227,
      "species": "Smoochum",
      "level": null,
      "hosted": 4,
@@ -8771,6 +8766,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 1
      }
+    },
+    {
+     "slot": 227,
+     "species": null
     },
     {
      "slot": 228,
