@@ -4311,7 +4311,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Skwovet",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
