@@ -2862,8 +2862,24 @@ window.ROTATION = {
      "slot": 139,
      "species": "Metagross",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Bashful",
+      "ability": "Light Metal",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 140,
@@ -6906,24 +6922,23 @@ window.ROTATION = {
     },
     {
      "slot": 99,
-     "species": "Gourgeist",
-     "level": 58,
-     "hosted": 16,
-     "approx": true,
+     "species": "Growlithe",
+     "level": 15,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
-      "ability": "Insomnia",
-      "abilityHidden": true,
+      "ability": "Flash Fire",
+      "abilityHidden": false,
       "ivs": [
+       30,
+       25,
        31,
        31,
-       28,
        31,
-       31,
-       31
+       30
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
