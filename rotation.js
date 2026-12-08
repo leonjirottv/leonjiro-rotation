@@ -4104,7 +4104,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Whismur",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -8545,7 +8545,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Espeon",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
