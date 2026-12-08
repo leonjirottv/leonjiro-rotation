@@ -2057,7 +2057,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -5734,7 +5734,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Druddigon",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
