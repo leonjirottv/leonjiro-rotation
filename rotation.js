@@ -2839,8 +2839,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Meowstic",
      "level": 47,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2854,7 +2853,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -3663,10 +3662,6 @@ window.ROTATION = {
     },
     {
      "slot": 190,
-     "species": null
-    },
-    {
-     "slot": 191,
      "species": "Skarmory",
      "level": 59,
      "hosted": 4,
@@ -3688,6 +3683,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 191,
+     "species": null
     },
     {
      "slot": 192,
@@ -6886,22 +6885,21 @@ window.ROTATION = {
      "slot": 98,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7533,10 +7531,6 @@ window.ROTATION = {
     },
     {
      "slot": 142,
-     "species": null
-    },
-    {
-     "slot": 143,
      "species": "Mantyke",
      "level": 15,
      "hosted": 8,
@@ -7558,6 +7552,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 143,
+     "species": null
     },
     {
      "slot": 144,
