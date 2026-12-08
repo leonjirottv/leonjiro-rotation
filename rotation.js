@@ -2701,7 +2701,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Magikarp",
      "level": 26,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -6685,24 +6685,23 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": "Gible",
-     "level": 36,
+     "species": "Goldeen",
+     "level": 39,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Sand Veil",
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Water Veil",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       24,
        31,
        31,
-       5
+       17,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6736,7 +6735,24 @@ window.ROTATION = {
      "species": "Goldeen",
      "level": 39,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Water Veil",
+      "abilityHidden": false,
+      "ivs": [
+       24,
+       31,
+       31,
+       17,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 95,
