@@ -2655,7 +2655,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Machamp",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -4647,7 +4647,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 275,
-   "known": 265,
+   "known": 266,
    "listChanged": "2026-12-07 21:12:15",
    "slots": [
     {
@@ -6608,7 +6608,26 @@ window.ROTATION = {
     },
     {
      "slot": 90,
-     "species": null
+     "species": "Gible",
+     "level": 36,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       31,
+       31,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 91,
@@ -6617,10 +6636,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
       "ability": "Levitate",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6629,9 +6648,9 @@ window.ROTATION = {
        31,
        23
       ],
-      "stars": 1,
+      "nature": "Hasty",
       "shiny": "square",
-      "gmax": false
+      "stars": 1
      }
     },
     {
