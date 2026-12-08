@@ -3644,7 +3644,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Salazzle",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -7935,26 +7935,25 @@ window.ROTATION = {
     },
     {
      "slot": 133,
-     "species": "Lurantis",
-     "level": 57,
-     "hosted": 10,
-     "approx": true,
+     "species": "Luxio",
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "ability": "Contrary",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Lax",
+      "ability": "Rivalry",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       31,
-       28
+       30,
+       31
       ],
-      "nature": "Serious",
+      "stars": 4,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
