@@ -1742,11 +1742,26 @@ window.ROTATION = {
     },
     {
      "slot": 85,
-     "species": "Gothitelle",
+     "species": "Golurk",
      "level": 59,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 86,
@@ -5206,7 +5221,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Corsola",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
