@@ -1782,7 +1782,7 @@ window.ROTATION = {
      "slot": 91,
      "species": "Gourgeist",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -1808,10 +1808,10 @@ window.ROTATION = {
      "hosted": 4,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
       "ability": "Insomnia",
       "abilityHidden": true,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1820,9 +1820,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Timid",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -1832,10 +1832,10 @@ window.ROTATION = {
      "hosted": 4,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
       "ability": "Insomnia",
       "abilityHidden": true,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1844,9 +1844,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Timid",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -5351,7 +5351,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
