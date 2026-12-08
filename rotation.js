@@ -8110,26 +8110,25 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": "Magmortar",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "species": "Magnemite",
+     "level": 38,
+     "hosted": 2,
      "stats": {
-      "ability": "Flame Body",
+      "gender": "Genderless",
+      "nature": "Bold",
+      "ability": "Magnet Pull",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
+       17,
        31,
-       31,
-       31,
-       31,
+       22,
+       17,
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
