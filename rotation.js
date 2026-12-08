@@ -2908,7 +2908,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Miltank",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -6983,11 +6983,26 @@ window.ROTATION = {
     },
     {
      "slot": 101,
-     "species": "Growlithe",
-     "level": 15,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Heatmor",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Gluttony",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 102,
@@ -7018,7 +7033,24 @@ window.ROTATION = {
      "species": "Heatmor",
      "level": 59,
      "hosted": 10,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Gluttony",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
