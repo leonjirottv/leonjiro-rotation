@@ -4012,7 +4012,7 @@ window.ROTATION = {
      "slot": 189,
      "species": "Woobat",
      "level": 25,
-     "hosted": 5,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -8472,7 +8472,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Skrelp",
      "level": null,
-     "hosted": 5,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
