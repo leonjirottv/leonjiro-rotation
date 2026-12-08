@@ -3230,9 +3230,24 @@ window.ROTATION = {
      "slot": 155,
      "species": "Onix",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 156,
@@ -7424,14 +7439,13 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": "Kabutops",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "species": "Kangaskhan",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Weak Armor",
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Inner Focus",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -7453,10 +7467,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Modest",
       "ability": "Weak Armor",
       "abilityHidden": true,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        6,
@@ -7465,9 +7479,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "stars": null,
+      "nature": "Modest",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
