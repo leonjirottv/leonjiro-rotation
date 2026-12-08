@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Klinklang",
      "level": 58,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -8395,14 +8395,14 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Togedemaru",
-     "level": 59,
-     "hosted": 4,
+     "species": "Sylveon",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Lax",
-      "ability": "Lightning Rod",
-      "abilityHidden": false,
+      "nature": "Jolly",
+      "ability": "Pixilate",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -8411,7 +8411,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
