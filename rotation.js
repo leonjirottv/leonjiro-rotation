@@ -2425,8 +2425,24 @@ window.ROTATION = {
      "slot": 120,
      "species": "Larvesta",
      "level": 48,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       30,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 121,
@@ -3314,15 +3330,15 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": null
-    },
-    {
-     "slot": 182,
      "species": "Seedot",
      "level": 20,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 182,
+     "species": null
     },
     {
      "slot": 183,
@@ -6252,7 +6268,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Espeon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
