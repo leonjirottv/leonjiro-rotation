@@ -1834,21 +1834,21 @@ window.ROTATION = {
     },
     {
      "slot": 89,
-     "species": "Elekid",
-     "level": 39,
-     "hosted": 6,
+     "species": "Azurill",
+     "level": 28,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
-      "ability": "Static",
+      "nature": "Gentle",
+      "ability": "Huge Power",
       "abilityHidden": false,
       "ivs": [
        24,
+       25,
        31,
-       31,
-       29,
-       31,
-       31
+       30,
+       7,
+       22
       ],
       "stars": null,
       "shiny": "square",
@@ -5380,23 +5380,23 @@ window.ROTATION = {
     },
     {
      "slot": 49,
-     "species": "Sigilyph",
-     "level": null,
-     "hosted": 6,
+     "species": "Xatu",
+     "level": 47,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Lax",
-      "ability": "Magic Guard",
+      "nature": "Hasty",
+      "ability": "Early Bird",
       "abilityHidden": false,
       "ivs": [
-       31,
-       28,
-       31,
+       29,
        31,
        31,
-       30
+       31,
+       31,
+       31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
