@@ -2471,8 +2471,24 @@ window.ROTATION = {
      "slot": 122,
      "species": "Lickitung",
      "level": 49,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       26,
+       31,
+       31,
+       21
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 123,
@@ -3337,10 +3353,6 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": null
-    },
-    {
-     "slot": 183,
      "species": "Sharpedo",
      "level": 59,
      "hosted": 2,
@@ -3362,6 +3374,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 183,
+     "species": null
     },
     {
      "slot": 184,
@@ -6313,7 +6329,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Exploud",
      "level": 55,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
