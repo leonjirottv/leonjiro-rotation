@@ -4150,7 +4150,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "MrMime",
      "level": 28,
-     "hosted": 5,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -8612,7 +8612,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Magmortar",
      "level": 59,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
