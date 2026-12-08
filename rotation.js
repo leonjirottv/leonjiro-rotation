@@ -2448,20 +2448,19 @@ window.ROTATION = {
      "slot": 121,
      "species": "Leafeon",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Careful",
+      "nature": "Hasty",
       "ability": "Leaf Guard",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       2,
        31,
        31,
-       30
+       31,
+       31
       ],
       "stars": 5,
       "shiny": "square",
@@ -6291,8 +6290,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Espurr",
      "level": 27,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -6306,7 +6304,7 @@ window.ROTATION = {
        30,
        11
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6894,14 +6892,14 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": null
-    },
-    {
-     "slot": 129,
      "species": "Lotad",
      "level": 20,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 129,
+     "species": null
     },
     {
      "slot": 130,
