@@ -1896,7 +1896,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Hawlucha",
      "level": 56,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -1919,8 +1919,24 @@ window.ROTATION = {
      "slot": 98,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 4,
-     "approx": true
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 99,
@@ -2912,15 +2928,15 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": null
-    },
-    {
-     "slot": 171,
      "species": "Rufflet",
      "level": 38,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 171,
+     "species": null
     },
     {
      "slot": 172,
@@ -5519,8 +5535,24 @@ window.ROTATION = {
      "slot": 58,
      "species": "Drakloak",
      "level": 48,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       18,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 59,
@@ -6215,14 +6247,14 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": null
-    },
-    {
-     "slot": 113,
      "species": "Jellicent",
      "level": null,
      "hosted": 10,
      "approx": true
+    },
+    {
+     "slot": 113,
+     "species": null
     },
     {
      "slot": 114,
