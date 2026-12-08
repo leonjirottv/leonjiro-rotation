@@ -3941,14 +3941,14 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": "Tyrantrum",
-     "level": 59,
-     "hosted": 8,
+     "species": "Dracovish",
+     "level": 58,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Lax",
-      "ability": "Strong Jaw",
-      "abilityHidden": false,
+      "gender": "Genderless",
+      "nature": "Naive",
+      "ability": "Sand Rush",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -8395,14 +8395,14 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Mimikyu",
+     "species": "Klefki",
      "level": 59,
-     "hosted": 2,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Disguise",
-      "abilityHidden": true,
+      "nature": "Lax",
+      "ability": "Prankster",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
