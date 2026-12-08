@@ -2793,8 +2793,24 @@ window.ROTATION = {
      "slot": 136,
      "species": "Mareanie",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Merciless",
+      "abilityHidden": false,
+      "ivs": [
+       24,
+       31,
+       31,
+       31,
+       30,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 137,
@@ -3608,10 +3624,6 @@ window.ROTATION = {
     },
     {
      "slot": 189,
-     "species": null
-    },
-    {
-     "slot": 190,
      "species": "Sizzlipede",
      "level": null,
      "hosted": 4,
@@ -3633,6 +3645,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 1
      }
+    },
+    {
+     "slot": 190,
+     "species": null
     },
     {
      "slot": 191,
@@ -6807,26 +6823,25 @@ window.ROTATION = {
     },
     {
      "slot": 96,
-     "species": "Goomy",
-     "level": 25,
-     "hosted": 8,
-     "approx": true,
+     "species": "Gourgeist",
+     "level": 58,
+     "hosted": 1,
      "stats": {
-      "ability": "Sap Sipper",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Insomnia",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       25,
-       14,
-       30,
+       31,
+       31,
+       31,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
