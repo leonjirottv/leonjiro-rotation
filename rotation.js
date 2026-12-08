@@ -3138,8 +3138,24 @@ window.ROTATION = {
      "slot": 151,
      "species": "Noibat",
      "level": 26,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Frisk",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       27,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 152,
@@ -7319,26 +7335,25 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": "Igglybuff",
+     "species": "Jolteon",
      "level": null,
-     "hosted": 10,
-     "approx": true,
+     "hosted": 1,
      "stats": {
-      "ability": "Competitive",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Quick Feet",
+      "abilityHidden": true,
       "ivs": [
-       23,
-       31,
-       27,
        31,
        31,
-       29
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Modest",
+      "stars": 5,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -7348,10 +7363,10 @@ window.ROTATION = {
      "hosted": 10,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Quirky",
       "ability": "Water Absorb",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        22,
@@ -7360,9 +7375,9 @@ window.ROTATION = {
        25,
        31
       ],
-      "stars": 5,
+      "nature": "Quirky",
       "shiny": "square",
-      "gmax": false
+      "stars": 5
      }
     },
     {
@@ -7370,7 +7385,24 @@ window.ROTATION = {
      "species": "Jolteon",
      "level": null,
      "hosted": 10,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Quick Feet",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 114,
