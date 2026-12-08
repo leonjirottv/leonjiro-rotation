@@ -3644,22 +3644,21 @@ window.ROTATION = {
      "slot": 173,
      "species": "Salazzle",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Brave",
+      "nature": "Hardy",
       "ability": "Corrosion",
       "abilityHidden": false,
       "ivs": [
-       2,
-       13,
-       2,
-       23,
+       31,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7941,10 +7940,10 @@ window.ROTATION = {
      "hosted": 10,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Serious",
       "ability": "Contrary",
       "abilityHidden": true,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7953,9 +7952,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "stars": null,
+      "nature": "Serious",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
