@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Anorith",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -8374,7 +8374,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Bisharp",
      "level": 59,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
