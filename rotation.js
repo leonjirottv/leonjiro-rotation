@@ -3828,7 +3828,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Seaking",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -8230,26 +8230,25 @@ window.ROTATION = {
     },
     {
      "slot": 142,
-     "species": "Mantyke",
-     "level": 15,
-     "hosted": 8,
-     "approx": true,
+     "species": "Maractus",
+     "level": 59,
+     "hosted": 2,
      "stats": {
-      "ability": "Water Absorb",
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Chlorophyll",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       23,
        31,
-       5,
-       22,
-       7,
-       23
+       31,
+       31,
+       31,
+       31,
+       21
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
