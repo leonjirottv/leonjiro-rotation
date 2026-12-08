@@ -8540,20 +8540,18 @@ window.ROTATION = {
      "species": "Morpeko",
      "level": 59,
      "hosted": 4,
-     "approx": true,
      "statsVariants": 2
     },
     {
      "slot": 154,
      "species": "Munchlax",
      "level": 37,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 9,
      "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Pickup",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8562,9 +8560,9 @@ window.ROTATION = {
        29,
        29
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9157,10 +9155,6 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": null
-    },
-    {
-     "slot": 184,
      "species": "Qwilfish",
      "level": null,
      "hosted": 4,
@@ -9184,7 +9178,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 185,
+     "slot": 184,
      "species": "Ralts",
      "level": 38,
      "hosted": 4,
@@ -9206,6 +9200,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 185,
+     "species": null
     },
     {
      "slot": 186,
