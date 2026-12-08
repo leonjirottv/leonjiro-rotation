@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "NidoranM",
      "level": 39,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -8395,23 +8395,23 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Sylveon",
-     "level": null,
-     "hosted": 8,
+     "species": "Sizzlipede",
+     "level": 28,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Pixilate",
-      "abilityHidden": true,
+      "nature": "Mild",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
       "ivs": [
+       21,
        31,
-       31,
-       31,
-       31,
-       31,
+       17,
+       22,
+       17,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
