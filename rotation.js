@@ -1896,22 +1896,21 @@ window.ROTATION = {
      "slot": 97,
      "species": "Hawlucha",
      "level": 56,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Mold Breaker",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Unburden",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       15,
-       16,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5497,8 +5496,24 @@ window.ROTATION = {
      "slot": 57,
      "species": "Dragonite",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Multiscale",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 58,
@@ -6193,14 +6208,14 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": null
-    },
-    {
-     "slot": 112,
      "species": "Igglybuff",
      "level": null,
      "hosted": 10,
      "approx": true
+    },
+    {
+     "slot": 112,
+     "species": null
     },
     {
      "slot": 113,
