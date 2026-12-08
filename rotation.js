@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Anorith",
      "level": null,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -8373,23 +8373,23 @@ window.ROTATION = {
     {
      "slot": 147,
      "species": "Roselia",
-     "level": 57,
-     "hosted": 2,
+     "level": 36,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
-      "nature": "Docile",
+      "nature": "Naughty",
       "ability": "Poison Point",
       "abilityHidden": false,
       "ivs": [
        31,
-       31,
+       29,
        31,
        31,
        31,
        31
       ],
       "stars": null,
-      "shiny": "none",
+      "shiny": "square",
       "gmax": false
      }
     },
