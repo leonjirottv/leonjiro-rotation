@@ -1873,8 +1873,24 @@ window.ROTATION = {
      "slot": 96,
      "species": "Hatenna",
      "level": 38,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Healer",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       19,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 97,
@@ -2889,15 +2905,15 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": null
-    },
-    {
-     "slot": 170,
      "species": "Roggenrola",
      "level": 18,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 170,
+     "species": null
     },
     {
      "slot": 171,
@@ -5458,8 +5474,24 @@ window.ROTATION = {
      "slot": 56,
      "species": "Dragapult",
      "level": 57,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 57,
@@ -6137,10 +6169,6 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": null
-    },
-    {
-     "slot": 111,
      "species": "Horsea",
      "level": 16,
      "hosted": 10,
@@ -6162,6 +6190,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 111,
+     "species": null
     },
     {
      "slot": 112,
