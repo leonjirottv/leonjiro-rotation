@@ -3828,13 +3828,12 @@ window.ROTATION = {
      "slot": 181,
      "species": "Seaking",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Lightning Rod",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3843,9 +3842,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8210,7 +8209,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Mantyke",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
