@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Omanyte",
      "level": 39,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -8374,7 +8374,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Lileep",
      "level": 48,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
