@@ -1834,18 +1834,18 @@ window.ROTATION = {
     },
     {
      "slot": 89,
-     "species": "Rotom",
-     "level": 56,
-     "hosted": 5,
+     "species": "Bagon",
+     "level": 36,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Mild",
-      "ability": "Levitate",
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
        31,
-       31,
-       31,
+       29,
+       30,
        31,
        31,
        31
@@ -5382,7 +5382,7 @@ window.ROTATION = {
      "slot": 49,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
