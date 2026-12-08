@@ -2285,24 +2285,23 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": "Karrablast",
-     "level": 25,
+     "species": "Kirlia",
+     "level": 48,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Shed Skin",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Telepathy",
+      "abilityHidden": true,
       "ivs": [
-       25,
-       18,
-       30,
-       30,
-       30,
+       31,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2312,7 +2311,24 @@ window.ROTATION = {
      "species": "Kirlia",
      "level": 48,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Telepathy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 116,
