@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Klinklang",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -8397,7 +8397,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Togedemaru",
      "level": 59,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
