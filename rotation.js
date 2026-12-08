@@ -1828,9 +1828,24 @@ window.ROTATION = {
      "slot": 93,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 94,
@@ -5380,8 +5395,24 @@ window.ROTATION = {
      "slot": 53,
      "species": "Dewpider",
      "level": 29,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Water Bubble",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       19,
+       31,
+       24,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 54,
@@ -6049,14 +6080,14 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": null
-    },
-    {
-     "slot": 109,
      "species": "Hitmontop",
      "level": 56,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 109,
+     "species": null
     },
     {
      "slot": 110,
