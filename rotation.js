@@ -3941,14 +3941,14 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": "Dracovish",
+     "species": "Klinklang",
      "level": 58,
-     "hosted": 10,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Sand Rush",
-      "abilityHidden": true,
+      "nature": "Lax",
+      "ability": "Plus",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -8397,7 +8397,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Togedemaru",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
