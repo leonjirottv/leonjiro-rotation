@@ -3527,26 +3527,25 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": "Remoraid",
-     "level": 27,
-     "hosted": 2,
-     "approx": true,
+     "species": "Rockruff",
+     "level": 37,
+     "hosted": 1,
      "stats": {
-      "ability": "Hustle",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Rash",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
       "ivs": [
-       26,
-       27,
-       16,
        31,
        31,
-       28
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
