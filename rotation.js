@@ -2609,7 +2609,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -6534,8 +6534,24 @@ window.ROTATION = {
      "slot": 88,
      "species": "Froslass",
      "level": 58,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Snow Cloak",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 89,
@@ -7120,10 +7136,6 @@ window.ROTATION = {
     },
     {
      "slot": 134,
-     "species": null
-    },
-    {
-     "slot": 135,
      "species": "Luxio",
      "level": null,
      "hosted": 10,
@@ -7145,6 +7157,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 135,
+     "species": null
     },
     {
      "slot": 136,
