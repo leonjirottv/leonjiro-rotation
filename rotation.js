@@ -2609,9 +2609,24 @@ window.ROTATION = {
      "slot": 128,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Tough Claws",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 129,
@@ -3438,10 +3453,6 @@ window.ROTATION = {
     },
     {
      "slot": 185,
-     "species": null
-    },
-    {
-     "slot": 186,
      "species": "Shinx",
      "level": 38,
      "hosted": 4,
@@ -3463,6 +3474,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 186,
+     "species": null
     },
     {
      "slot": 187,
@@ -6496,8 +6511,24 @@ window.ROTATION = {
      "slot": 87,
      "species": "Frillish",
      "level": 27,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Cursed Body",
+      "abilityHidden": false,
+      "ivs": [
+       24,
+       30,
+       31,
+       31,
+       18,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 88,
@@ -8948,15 +8979,15 @@ window.ROTATION = {
     },
     {
      "slot": 228,
-     "species": null
-    },
-    {
-     "slot": 229,
      "species": "Snorunt",
      "level": 39,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 229,
+     "species": null
     },
     {
      "slot": 230,
