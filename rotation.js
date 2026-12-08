@@ -3414,9 +3414,24 @@ window.ROTATION = {
      "slot": 163,
      "species": "Pinsir",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 4
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Mold Breaker",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 164,
@@ -7632,22 +7647,21 @@ window.ROTATION = {
     },
     {
      "slot": 123,
-     "species": "Larvesta",
-     "level": 49,
+     "species": "Larvitar",
+     "level": 38,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Quirky",
-      "ability": "Flame Body",
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Guts",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       13,
-       26
+       18,
+       31
       ],
       "stars": null,
       "shiny": "square",
@@ -7659,7 +7673,24 @@ window.ROTATION = {
      "species": "Larvitar",
      "level": 38,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       18,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 125,
