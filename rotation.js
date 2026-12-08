@@ -2218,7 +2218,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Jynx",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -2244,10 +2244,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Bold",
       "ability": "Dry Skin",
       "abilityHidden": true,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2256,9 +2256,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Bold",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -6049,13 +6049,12 @@ window.ROTATION = {
      "slot": 72,
      "species": "Eiscue",
      "level": 35,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Ice Face",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        15,
        27,
@@ -6064,9 +6063,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6717,10 +6716,6 @@ window.ROTATION = {
     },
     {
      "slot": 122,
-     "species": null
-    },
-    {
-     "slot": 123,
      "species": "Krabby",
      "level": 18,
      "hosted": 2,
@@ -6742,6 +6737,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 123,
+     "species": null
     },
     {
      "slot": 124,
