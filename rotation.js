@@ -4035,7 +4035,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Shellos",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -8494,7 +8494,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Morelull",
      "level": 19,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
