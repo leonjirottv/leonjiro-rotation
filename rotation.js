@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Omanyte",
      "level": 39,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -8372,19 +8372,19 @@ window.ROTATION = {
     },
     {
      "slot": 147,
-     "species": "Lileep",
-     "level": 48,
-     "hosted": 7,
+     "species": "Kabuto",
+     "level": 16,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Impish",
-      "ability": "Suction Cups",
-      "abilityHidden": false,
+      "nature": "Modest",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
       "ivs": [
        31,
-       31,
-       31,
-       31,
+       6,
+       16,
+       19,
        31,
        30
       ],
