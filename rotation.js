@@ -3161,8 +3161,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -7337,7 +7336,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Jolteon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -7387,10 +7386,10 @@ window.ROTATION = {
      "hosted": 10,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
       "ability": "Quick Feet",
       "abilityHidden": true,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7399,9 +7398,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "nature": "Jolly",
       "shiny": "square",
-      "gmax": false
+      "stars": 5
      }
     },
     {
