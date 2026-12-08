@@ -3690,9 +3690,24 @@ window.ROTATION = {
      "slot": 175,
      "species": "Sandshrew",
      "level": 36,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 176,
@@ -7996,24 +8011,23 @@ window.ROTATION = {
     },
     {
      "slot": 135,
-     "species": "Lycanroc",
-     "level": 57,
-     "hosted": 10,
-     "approx": true,
+     "species": "Magby",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Tough Claws",
-      "abilityHidden": true,
+      "nature": "Quiet",
+      "ability": "Flame Body",
+      "abilityHidden": false,
       "ivs": [
+       21,
+       12,
+       3,
        31,
-       31,
-       31,
-       31,
-       31,
-       31
+       28,
+       10
       ],
-      "stars": 4,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
