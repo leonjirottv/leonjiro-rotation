@@ -2308,14 +2308,13 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": "Kirlia",
-     "level": 48,
+     "species": "Klefki",
+     "level": 59,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Female",
-      "nature": "Modest",
-      "ability": "Telepathy",
+      "nature": "Lax",
+      "ability": "Magician",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -6109,8 +6108,24 @@ window.ROTATION = {
      "slot": 74,
      "species": "Electivire",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Vital Spirit",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 75,
@@ -6777,14 +6792,14 @@ window.ROTATION = {
     },
     {
      "slot": 124,
-     "species": null
-    },
-    {
-     "slot": 125,
      "species": "Larvitar",
      "level": 38,
      "hosted": 4,
      "approx": true
+    },
+    {
+     "slot": 125,
+     "species": null
     },
     {
      "slot": 126,
