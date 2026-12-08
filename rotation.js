@@ -3251,11 +3251,26 @@ window.ROTATION = {
     },
     {
      "slot": 156,
-     "species": "Onix",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Palossand",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Water Compaction",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 157,
@@ -7441,7 +7456,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
