@@ -2034,9 +2034,24 @@ window.ROTATION = {
      "slot": 103,
      "species": "Hoothoot",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Insomnia",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       28,
+       31,
+       31,
+       16,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
@@ -5697,8 +5712,24 @@ window.ROTATION = {
      "slot": 63,
      "species": "Drifloon",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       20,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 64,
@@ -8309,10 +8340,6 @@ window.ROTATION = {
     },
     {
      "slot": 222,
-     "species": null
-    },
-    {
-     "slot": 223,
      "species": "Skarmory",
      "level": 57,
      "hosted": 4,
@@ -8334,6 +8361,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 223,
+     "species": null
     },
     {
      "slot": 224,
