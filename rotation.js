@@ -4127,7 +4127,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Shuckle",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -8590,13 +8590,12 @@ window.ROTATION = {
      "slot": 156,
      "species": "Natu",
      "level": null,
-     "hosted": 22,
-     "approx": true,
+     "hosted": 23,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Early Bird",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        26,
        31,
@@ -8605,9 +8604,9 @@ window.ROTATION = {
        31,
        29
       ],
-      "nature": "Rash",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
