@@ -1828,7 +1828,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -5395,7 +5395,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Dewpider",
      "level": 29,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
