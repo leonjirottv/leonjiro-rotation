@@ -3598,9 +3598,24 @@ window.ROTATION = {
      "slot": 171,
      "species": "Rufflet",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       18,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 172,
@@ -7876,11 +7891,26 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": "Lotad",
-     "level": 20,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Lunatone",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Lax",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       21,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 132,
