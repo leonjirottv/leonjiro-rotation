@@ -3253,7 +3253,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Palossand",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -7477,26 +7477,25 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": "Kabuto",
-     "level": 16,
+     "species": "Karrablast",
+     "level": 39,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Weak Armor",
-      "abilityHidden": true,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Sassy",
+      "ability": "Swarm",
+      "abilityHidden": false,
       "ivs": [
        31,
-       6,
-       16,
-       19,
        31,
-       30
+       29,
+       30,
+       22,
+       26
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
