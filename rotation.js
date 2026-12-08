@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Electrike",
      "level": 18,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -8395,21 +8395,21 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Wynaut",
-     "level": 20,
-     "hosted": 6,
+     "species": "Relicanth",
+     "level": 57,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Shadow Tag",
-      "abilityHidden": false,
+      "nature": "Naughty",
+      "ability": "Sturdy",
+      "abilityHidden": true,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       31,
+       31,
+       31,
+       31,
+       28
       ],
       "stars": null,
       "shiny": "square",
