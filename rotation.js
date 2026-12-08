@@ -2655,9 +2655,24 @@ window.ROTATION = {
      "slot": 130,
      "species": "Machamp",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 131,
@@ -3492,15 +3507,15 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": null
-    },
-    {
-     "slot": 187,
      "species": "Silicobra",
      "level": 20,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 187,
+     "species": null
     },
     {
      "slot": 188,
@@ -4632,7 +4647,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 275,
-   "known": 264,
+   "known": 265,
    "listChanged": "2026-12-07 21:12:15",
    "slots": [
     {
@@ -6570,7 +6585,26 @@ window.ROTATION = {
     },
     {
      "slot": 89,
-     "species": null
+     "species": "Gastly",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       23,
+       31,
+       23
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 90,
@@ -6581,7 +6615,24 @@ window.ROTATION = {
      "species": "Gastly",
      "level": null,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       23,
+       31,
+       23
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 92,
