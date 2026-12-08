@@ -3161,7 +3161,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -7357,26 +7357,25 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": "Jellicent",
+     "species": "Jynx",
      "level": null,
-     "hosted": 10,
-     "approx": true,
+     "hosted": 2,
      "stats": {
-      "ability": "Water Absorb",
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Forewarn",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       22,
        31,
        31,
-       25,
+       31,
+       31,
        31
       ],
-      "nature": "Quirky",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -7408,7 +7407,24 @@ window.ROTATION = {
      "species": "Jynx",
      "level": null,
      "hosted": 6,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Forewarn",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 115,
