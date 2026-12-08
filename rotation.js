@@ -3368,8 +3368,7 @@ window.ROTATION = {
      "slot": 161,
      "species": "Pidove",
      "level": 20,
-     "hosted": 3,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3383,7 +3382,7 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7588,24 +7587,23 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Koffing",
-     "level": null,
-     "hosted": 6,
-     "approx": true,
+     "species": "Krabby",
+     "level": 18,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
-      "ability": "Neutralizing Gas",
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Hyper Cutter",
       "abilityHidden": false,
       "ivs": [
+       21,
        31,
-       31,
-       31,
-       31,
-       28,
+       17,
+       22,
+       17,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
