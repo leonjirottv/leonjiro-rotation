@@ -2402,9 +2402,24 @@ window.ROTATION = {
      "slot": 119,
      "species": "Lapras",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 120,
@@ -6214,8 +6229,24 @@ window.ROTATION = {
      "slot": 78,
      "species": "Escavalier",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Overcoat",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       29,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 79,
@@ -6841,14 +6872,14 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": null
-    },
-    {
-     "slot": 128,
      "species": "Litwick",
      "level": 29,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 128,
+     "species": null
     },
     {
      "slot": 129,
