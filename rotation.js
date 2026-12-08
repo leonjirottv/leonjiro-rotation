@@ -4150,7 +4150,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Ninetales",
      "level": 58,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -8612,7 +8612,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Obstagoon",
      "level": 57,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
