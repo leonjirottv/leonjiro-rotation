@@ -3299,22 +3299,21 @@ window.ROTATION = {
      "slot": 158,
      "species": "Passimian",
      "level": 49,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "nature": "Bashful",
+      "ability": "Receiver",
+      "abilityHidden": false,
       "ivs": [
-       4,
-       11,
        31,
        31,
        31,
-       5
+       31,
+       31,
+       31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4029,10 +4028,6 @@ window.ROTATION = {
     },
     {
      "slot": 200,
-     "species": null
-    },
-    {
-     "slot": 201,
      "species": "Solrock",
      "level": 57,
      "hosted": 4,
@@ -4054,6 +4049,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 201,
+     "species": null
     },
     {
      "slot": 202,
@@ -7522,24 +7521,23 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": "Karrablast",
-     "level": 39,
-     "hosted": 6,
-     "approx": true,
+     "species": "Klefki",
+     "level": 59,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Swarm",
+      "nature": "Lax",
+      "ability": "Prankster",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       29,
-       30,
-       22,
-       26
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
