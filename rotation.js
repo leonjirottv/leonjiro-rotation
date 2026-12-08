@@ -3941,21 +3941,21 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": "Klinklang",
-     "level": 58,
-     "hosted": 8,
+     "species": "NidoranM",
+     "level": 39,
+     "hosted": 2,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Lax",
-      "ability": "Plus",
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Poison Point",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
+       29,
+       27,
        31,
-       31,
-       31,
-       31
+       16
       ],
       "stars": null,
       "shiny": "square",
@@ -8397,7 +8397,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Sylveon",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
