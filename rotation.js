@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Cubone",
      "level": 39,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -8395,13 +8395,13 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Relicanth",
-     "level": 57,
-     "hosted": 9,
+     "species": "Shuckle",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Sturdy",
+      "nature": "Jolly",
+      "ability": "Contrary",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -8409,9 +8409,9 @@ window.ROTATION = {
        31,
        31,
        31,
-       28
+       31
       ],
-      "stars": null,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
