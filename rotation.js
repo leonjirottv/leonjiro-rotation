@@ -3782,9 +3782,24 @@ window.ROTATION = {
      "slot": 179,
      "species": "Scraggy",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Moxie",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 180,
@@ -8150,7 +8165,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Mamoswine",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -8171,26 +8186,25 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": "Mamoswine",
-     "level": 56,
-     "hosted": 8,
-     "approx": true,
+     "species": "Mantine",
+     "level": 59,
+     "hosted": 1,
      "stats": {
-      "ability": "Oblivious",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Mild",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
       "ivs": [
-       21,
        31,
        31,
+       29,
        31,
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
