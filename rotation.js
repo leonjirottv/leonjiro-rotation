@@ -4150,7 +4150,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "MrMime",
      "level": 28,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -8610,20 +8610,20 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": "Magmortar",
-     "level": 59,
-     "hosted": 7,
+     "species": "Gible",
+     "level": 36,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Lax",
-      "ability": "Flame Body",
+      "nature": "Sassy",
+      "ability": "Sand Veil",
       "abilityHidden": false,
       "ivs": [
        31,
+       29,
        31,
        31,
-       31,
-       31,
+       30,
        31
       ],
       "stars": null,
