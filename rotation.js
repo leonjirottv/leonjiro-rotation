@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Dracovish",
      "level": 58,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -8395,20 +8395,20 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Klefki",
-     "level": 59,
-     "hosted": 6,
+     "species": "Yamper",
+     "level": 18,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Lax",
-      "ability": "Prankster",
+      "nature": "Mild",
+      "ability": "Ball Fetch",
       "abilityHidden": false,
       "ivs": [
+       21,
        31,
-       31,
-       31,
-       31,
-       31,
+       17,
+       22,
+       17,
        31
       ],
       "stars": null,
