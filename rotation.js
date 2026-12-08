@@ -3713,7 +3713,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Sandygast",
      "level": 35,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -8072,18 +8072,50 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": "Magikarp",
-     "level": 28,
-     "hosted": 10,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Magmortar",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 138,
      "species": "Magmortar",
      "level": 59,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 139,
