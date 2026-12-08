@@ -2747,7 +2747,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Manectric",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -6745,26 +6745,25 @@ window.ROTATION = {
     },
     {
      "slot": 94,
-     "species": "Goldeen",
-     "level": 39,
+     "species": "Goomy",
+     "level": 25,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Water Veil",
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Sap Sipper",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       24,
        31,
        31,
-       17,
-       31,
+       25,
+       14,
+       30,
        31
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6796,7 +6795,24 @@ window.ROTATION = {
      "species": "Goomy",
      "level": 25,
      "hosted": 8,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       25,
+       14,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 97,
