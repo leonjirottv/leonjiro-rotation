@@ -3435,26 +3435,25 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": "Pyukumuku",
-     "level": 35,
+     "species": "Psyduck",
+     "level": 38,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Innards Out",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Modest",
+      "ability": "Swift Swim",
+      "abilityHidden": true,
       "ivs": [
        31,
-       25,
        31,
        31,
        31,
+       18,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7672,7 +7671,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Leafeon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -7698,10 +7697,10 @@ window.ROTATION = {
      "hosted": 6,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
       "ability": "Chlorophyll",
       "abilityHidden": true,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7710,9 +7709,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "nature": "Jolly",
       "shiny": "square",
-      "gmax": false
+      "stars": 5
      }
     },
     {
