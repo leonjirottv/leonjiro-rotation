@@ -2102,10 +2102,25 @@ window.ROTATION = {
     {
      "slot": 106,
      "species": "Indeedee",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "level": null,
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Psychic Surge",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 107,
@@ -3068,15 +3083,15 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": null
-    },
-    {
-     "slot": 175,
      "species": "Sandshrew",
      "level": 36,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 175,
+     "species": null
     },
     {
      "slot": 176,
@@ -5795,8 +5810,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Duosion",
      "level": 49,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -6460,10 +6474,6 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": null
-    },
-    {
-     "slot": 119,
      "species": "Karrablast",
      "level": 39,
      "hosted": 6,
@@ -6485,6 +6495,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 119,
+     "species": null
     },
     {
      "slot": 120,
