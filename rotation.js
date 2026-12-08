@@ -2839,7 +2839,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Meowstic",
      "level": 47,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -6885,7 +6885,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
