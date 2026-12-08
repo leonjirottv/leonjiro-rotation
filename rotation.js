@@ -2333,7 +2333,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Klink",
      "level": 16,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Bold",
@@ -6147,7 +6147,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Elekid",
      "level": 38,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
