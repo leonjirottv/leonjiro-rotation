@@ -1942,8 +1942,24 @@ window.ROTATION = {
      "slot": 99,
      "species": "Helioptile",
      "level": 29,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Dry Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       22
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 100,
@@ -5558,13 +5574,12 @@ window.ROTATION = {
      "slot": 59,
      "species": "Drampa",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Sap Sipper",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5573,9 +5588,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8208,10 +8223,6 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": null
-    },
-    {
-     "slot": 222,
      "species": "Sizzlipede",
      "level": 28,
      "hosted": 4,
@@ -8233,6 +8244,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 222,
+     "species": null
     },
     {
      "slot": 223,
