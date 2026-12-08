@@ -4079,19 +4079,19 @@ window.ROTATION = {
     },
     {
      "slot": 192,
-     "species": "Shinx",
-     "level": 38,
-     "hosted": 2,
+     "species": "Magikarp",
+     "level": 26,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Naive",
-      "ability": "Intimidate",
+      "nature": "Jolly",
+      "ability": "Swift Swim",
       "abilityHidden": false,
       "ivs": [
+       28,
        31,
        20,
-       31,
-       31,
+       30,
        31,
        31
       ],
@@ -8546,7 +8546,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Espeon",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
