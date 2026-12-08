@@ -3987,25 +3987,25 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": "Seedot",
-     "level": 20,
+     "species": "Charizard",
+     "level": 58,
      "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
-      "ability": "Chlorophyll",
+      "nature": "Mild",
+      "ability": "Blaze",
       "abilityHidden": false,
       "ivs": [
-       20,
-       30,
-       26,
        31,
-       26,
+       31,
+       31,
+       31,
+       31,
        31
       ],
       "stars": null,
       "shiny": "square",
-      "gmax": false
+      "gmax": true
      }
     },
     {
@@ -8434,7 +8434,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Minccino",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
