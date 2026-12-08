@@ -3573,11 +3573,26 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": "Roggenrola",
-     "level": 18,
+     "species": "Rotom",
+     "level": 56,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Mild",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 171,
@@ -7817,7 +7832,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Lucario",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
