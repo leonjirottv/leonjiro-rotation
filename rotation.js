@@ -3941,21 +3941,21 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": "Shinx",
-     "level": 38,
-     "hosted": 6,
+     "species": "Frillish",
+     "level": 28,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Naive",
-      "ability": "Intimidate",
+      "nature": "Rash",
+      "ability": "Water Absorb",
       "abilityHidden": false,
       "ivs": [
        31,
-       20,
+       31,
+       27,
        31,
        31,
-       31,
-       31
+       23
       ],
       "stars": null,
       "shiny": "square",
@@ -8374,7 +8374,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Bisharp",
      "level": 59,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
