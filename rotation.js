@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Tyrantrum",
      "level": 59,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -8374,7 +8374,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Perrserker",
      "level": 59,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
