@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 242,
-   "known": 232,
+   "known": 233,
    "listChanged": "2026-12-07 21:10:19",
    "slots": [
     {
@@ -2170,7 +2170,26 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": null
+     "species": "Jangmoo",
+     "level": 18,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Bulletproof",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       0,
+       31,
+       31,
+       31,
+       8
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 110,
@@ -5936,15 +5955,48 @@ window.ROTATION = {
      "slot": 70,
      "species": "Eevee",
      "level": 58,
-     "hosted": 10,
-     "approx": true
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Anticipation",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 71,
      "species": "Eevee",
      "level": 55,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Anticipation",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 72,
@@ -6594,10 +6646,6 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": null
-    },
-    {
-     "slot": 122,
      "species": "Koffing",
      "level": null,
      "hosted": 6,
@@ -6619,6 +6667,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 122,
+     "species": null
     },
     {
      "slot": 123,
