@@ -6313,8 +6313,24 @@ window.ROTATION = {
      "slot": 81,
      "species": "Exploud",
      "level": 55,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 82,
@@ -6899,14 +6915,14 @@ window.ROTATION = {
     },
     {
      "slot": 129,
-     "species": null
-    },
-    {
-     "slot": 130,
      "species": "Lucario",
      "level": null,
      "hosted": 8,
      "approx": true
+    },
+    {
+     "slot": 130,
+     "species": null
     },
     {
      "slot": 131,
