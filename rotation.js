@@ -2011,13 +2011,12 @@ window.ROTATION = {
      "slot": 102,
      "species": "Honedge",
      "level": 36,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "No Guard",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2026,9 +2025,9 @@ window.ROTATION = {
        30,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -3008,10 +3007,6 @@ window.ROTATION = {
     },
     {
      "slot": 172,
-     "species": null
-    },
-    {
-     "slot": 173,
      "species": "Salazzle",
      "level": 58,
      "hosted": 2,
@@ -3033,6 +3028,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 173,
+     "species": null
     },
     {
      "slot": 174,
@@ -5675,8 +5674,24 @@ window.ROTATION = {
      "slot": 62,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       26
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 63,
@@ -6330,10 +6345,6 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": null
-    },
-    {
-     "slot": 116,
      "species": "Kabutops",
      "level": 59,
      "hosted": 2,
@@ -6355,6 +6366,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 116,
+     "species": null
     },
     {
      "slot": 117,
