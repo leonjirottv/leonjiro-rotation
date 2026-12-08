@@ -2239,15 +2239,14 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": "Jynx",
+     "species": "Kangaskhan",
      "level": 57,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Dry Skin",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Impish",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -2256,9 +2255,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6049,7 +6048,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Eiscue",
      "level": 35,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
