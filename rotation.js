@@ -3550,26 +3550,25 @@ window.ROTATION = {
     },
     {
      "slot": 169,
-     "species": "Rockruff",
-     "level": 37,
+     "species": "Roggenrola",
+     "level": 18,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Own Tempo",
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Weak Armor",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
+       17,
+       29,
        31,
        31,
-       31,
-       31,
-       31,
+       27,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7818,8 +7817,24 @@ window.ROTATION = {
      "slot": 129,
      "species": "Lucario",
      "level": null,
-     "hosted": 8,
-     "approx": true
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Justified",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 130,
@@ -7832,10 +7847,10 @@ window.ROTATION = {
      "hosted": 8,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Calm",
       "ability": "Swift Swim",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        28,
        31,
@@ -7844,9 +7859,9 @@ window.ROTATION = {
        29,
        16
       ],
-      "stars": null,
+      "nature": "Calm",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -8545,10 +8560,6 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": null
-    },
-    {
-     "slot": 166,
      "species": "Oranguru",
      "level": 57,
      "hosted": 8,
@@ -8570,6 +8581,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 166,
+     "species": null
     },
     {
      "slot": 167,
