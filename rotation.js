@@ -3276,8 +3276,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Pangoro",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -4006,10 +4005,6 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": null
-    },
-    {
-     "slot": 200,
      "species": "Snorlax",
      "level": null,
      "hosted": 4,
@@ -4031,6 +4026,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 200,
+     "species": null
     },
     {
      "slot": 201,
@@ -7500,24 +7499,23 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": "Kangaskhan",
-     "level": null,
-     "hosted": 6,
-     "approx": true,
+     "species": "Kingdra",
+     "level": 58,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Inner Focus",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
       "ivs": [
        31,
-       31,
+       30,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7551,7 +7549,24 @@ window.ROTATION = {
      "species": "Kingdra",
      "level": 58,
      "hosted": 6,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 120,
