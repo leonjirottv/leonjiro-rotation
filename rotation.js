@@ -3941,18 +3941,18 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": "Solrock",
-     "level": 57,
-     "hosted": 3,
+     "species": "Cubone",
+     "level": 39,
+     "hosted": 2,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Brave",
-      "ability": "Levitate",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       31,
+       29,
        31,
        31,
        31
@@ -8397,7 +8397,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Relicanth",
      "level": 57,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
