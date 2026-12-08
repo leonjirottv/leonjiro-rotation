@@ -2724,13 +2724,12 @@ window.ROTATION = {
      "slot": 133,
      "species": "Magnezone",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Analytic",
-      "abilityHidden": true,
+      "nature": "Lonely",
+      "ability": "Sturdy",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -2739,7 +2738,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6708,26 +6707,25 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": "Glaceon",
+     "species": "Golett",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
-      "ability": "Ice Body",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Genderless",
+      "nature": "Sassy",
+      "ability": "Klutz",
+      "abilityHidden": false,
       "ivs": [
-       31,
+       24,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 3,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -6737,10 +6735,10 @@ window.ROTATION = {
      "hosted": 2,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
       "ability": "Water Veil",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        24,
        31,
@@ -6749,9 +6747,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Quiet",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -6759,7 +6757,24 @@ window.ROTATION = {
      "species": "Golett",
      "level": null,
      "hosted": 8,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Sassy",
+      "ability": "Klutz",
+      "abilityHidden": false,
+      "ivs": [
+       24,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 96,
