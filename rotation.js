@@ -2216,15 +2216,14 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": "Jolteon",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
+     "species": "Jynx",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Volt Absorb",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Dry Skin",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -2233,7 +2232,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2243,7 +2242,24 @@ window.ROTATION = {
      "species": "Jynx",
      "level": 57,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Dry Skin",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 113,
@@ -6010,13 +6026,12 @@ window.ROTATION = {
      "slot": 71,
      "species": "Eevee",
      "level": 55,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
-      "ability": "Anticipation",
-      "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Adaptability",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -6025,9 +6040,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8580,10 +8595,6 @@ window.ROTATION = {
     },
     {
      "slot": 224,
-     "species": null
-    },
-    {
-     "slot": 225,
      "species": "Skrelp",
      "level": null,
      "hosted": 4,
@@ -8605,6 +8616,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 3
      }
+    },
+    {
+     "slot": 225,
+     "species": null
     },
     {
      "slot": 226,
