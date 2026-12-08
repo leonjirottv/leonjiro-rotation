@@ -2517,8 +2517,24 @@ window.ROTATION = {
      "slot": 124,
      "species": "Lillipup",
      "level": null,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       29,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 125,
@@ -3376,15 +3392,15 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": null
-    },
-    {
-     "slot": 184,
      "species": "Shellos",
      "level": 15,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 184,
+     "species": null
     },
     {
      "slot": 185,
@@ -6374,8 +6390,24 @@ window.ROTATION = {
      "slot": 83,
      "species": "Feebas",
      "level": 36,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Adaptability",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 84,
@@ -8830,10 +8862,6 @@ window.ROTATION = {
     },
     {
      "slot": 227,
-     "species": null
-    },
-    {
-     "slot": 228,
      "species": "Snom",
      "level": 19,
      "hosted": 4,
@@ -8855,6 +8883,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 228,
+     "species": null
     },
     {
      "slot": 229,
