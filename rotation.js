@@ -4196,7 +4196,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Adamant",
@@ -8688,7 +8688,7 @@ window.ROTATION = {
      "slot": 159,
      "species": "Nidoking",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
