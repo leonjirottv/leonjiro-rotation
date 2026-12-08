@@ -3759,9 +3759,24 @@ window.ROTATION = {
      "slot": 178,
      "species": "Scrafty",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Intimidate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 179,
@@ -8133,26 +8148,25 @@ window.ROTATION = {
     },
     {
      "slot": 139,
-     "species": "Magnemite",
-     "level": 38,
-     "hosted": 101,
-     "approx": true,
+     "species": "Mamoswine",
+     "level": 56,
+     "hosted": 1,
      "stats": {
-      "ability": "Magnet Pull",
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Oblivious",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
-       17,
+       21,
        31,
-       22,
-       17,
+       31,
+       31,
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
