@@ -2770,8 +2770,24 @@ window.ROTATION = {
      "slot": 135,
      "species": "Mantyke",
      "level": 18,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       22,
+       23,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 136,
@@ -6768,26 +6784,25 @@ window.ROTATION = {
     },
     {
      "slot": 95,
-     "species": "Golett",
-     "level": null,
-     "hosted": 8,
-     "approx": true,
+     "species": "Gourgeist",
+     "level": 58,
+     "hosted": 2,
      "stats": {
-      "ability": "Klutz",
-      "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Insomnia",
+      "abilityHidden": true,
       "ivs": [
-       24,
+       31,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
@@ -6797,10 +6812,10 @@ window.ROTATION = {
      "hosted": 8,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Impish",
       "ability": "Sap Sipper",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6809,9 +6824,9 @@ window.ROTATION = {
        30,
        31
       ],
-      "stars": null,
+      "nature": "Impish",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
