@@ -3987,26 +3987,25 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": "Sinistea",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "species": "Seedot",
+     "level": 20,
+     "hosted": 1,
      "stats": {
-      "ability": "Weak Armor",
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Chlorophyll",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
+       20,
+       30,
+       26,
        31,
-       31,
-       31,
-       31,
-       31,
+       26,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8433,24 +8432,23 @@ window.ROTATION = {
     },
     {
      "slot": 149,
-     "species": "Mimikyu",
-     "level": 59,
-     "hosted": 6,
-     "approx": true,
+     "species": "Minccino",
+     "level": 28,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
-      "ability": "Disguise",
-      "abilityHidden": true,
+      "ability": "Technician",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       31,
-       0
+       26,
+       27
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
