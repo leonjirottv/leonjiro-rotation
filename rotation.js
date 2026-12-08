@@ -3207,7 +3207,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Omastar",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -7401,26 +7401,25 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": "Jynx",
-     "level": null,
-     "hosted": 6,
-     "approx": true,
+     "species": "Kabuto",
+     "level": 16,
+     "hosted": 2,
      "stats": {
-      "ability": "Forewarn",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
       "ivs": [
        31,
+       6,
+       16,
+       19,
        31,
-       31,
-       31,
-       31,
-       31
+       30
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -7452,7 +7451,24 @@ window.ROTATION = {
      "species": "Kabuto",
      "level": 16,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       6,
+       16,
+       19,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 117,
