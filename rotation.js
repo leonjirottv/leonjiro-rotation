@@ -2632,9 +2632,24 @@ window.ROTATION = {
      "slot": 129,
      "species": "Lycanroc",
      "level": 56,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Sand Rush",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 130,
@@ -6534,7 +6549,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Froslass",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
