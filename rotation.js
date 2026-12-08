@@ -2977,22 +2977,21 @@ window.ROTATION = {
      "slot": 144,
      "species": "Morelull",
      "level": 37,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
+      "nature": "Quirky",
       "ability": "Illuminate",
       "abilityHidden": false,
       "ivs": [
-       15,
-       1,
        31,
        31,
-       8,
-       31
+       31,
+       31,
+       30,
+       29
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -3780,10 +3779,6 @@ window.ROTATION = {
     },
     {
      "slot": 193,
-     "species": null
-    },
-    {
-     "slot": 194,
      "species": "Slurpuff",
      "level": 56,
      "hosted": 4,
@@ -3805,6 +3800,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 194,
+     "species": null
     },
     {
      "slot": 195,
@@ -7044,15 +7043,14 @@ window.ROTATION = {
     },
     {
      "slot": 103,
-     "species": "Heatmor",
-     "level": 59,
-     "hosted": 10,
-     "approx": true,
+     "species": "Heracross",
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "ability": "Gluttony",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Adamant",
+      "ability": "Moxie",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -7061,9 +7059,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naughty",
+      "stars": 5,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
