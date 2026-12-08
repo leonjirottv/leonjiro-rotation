@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Anorith",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -8374,7 +8374,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Roselia",
      "level": 36,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
