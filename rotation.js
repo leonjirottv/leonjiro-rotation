@@ -3920,7 +3920,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Shelmet",
      "level": 39,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -8350,24 +8350,23 @@ window.ROTATION = {
     },
     {
      "slot": 146,
-     "species": "Mienshao",
-     "level": null,
-     "hosted": 8,
-     "approx": true,
+     "species": "Milotic",
+     "level": 55,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Reckless",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Marvel Scale",
+      "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
        31,
        31,
-       5
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
