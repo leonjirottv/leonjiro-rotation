@@ -2125,10 +2125,25 @@ window.ROTATION = {
     {
      "slot": 107,
      "species": "Indeedee",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "level": 59,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 108,
@@ -5833,7 +5848,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Duraludon",
      "level": 56,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
