@@ -2057,8 +2057,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -3046,15 +3045,15 @@ window.ROTATION = {
     },
     {
      "slot": 173,
-     "species": null
-    },
-    {
-     "slot": 174,
      "species": "Sandile",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 174,
+     "species": null
     },
     {
      "slot": 175,
@@ -5735,8 +5734,24 @@ window.ROTATION = {
      "slot": 64,
      "species": "Druddigon",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Sheer Force",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 65,
@@ -6400,14 +6415,14 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": null
-    },
-    {
-     "slot": 117,
      "species": "Kabuto",
      "level": 16,
      "hosted": 2,
      "approx": true
+    },
+    {
+     "slot": 117,
+     "species": null
     },
     {
      "slot": 118,
