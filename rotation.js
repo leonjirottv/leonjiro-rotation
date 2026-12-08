@@ -4972,7 +4972,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 275,
-   "known": 266,
+   "known": 267,
    "listChanged": "2026-12-07 21:12:15",
    "slots": [
     {
@@ -7853,7 +7853,26 @@ window.ROTATION = {
     },
     {
      "slot": 130,
-     "species": null
+     "species": "Lotad",
+     "level": 20,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       16,
+       17,
+       6,
+       24,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     }
     },
     {
      "slot": 131,
@@ -7861,23 +7880,7 @@ window.ROTATION = {
      "level": 20,
      "hosted": 8,
      "approx": true,
-     "stats": {
-      "ability": "Swift Swim",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       28,
-       31,
-       31,
-       31,
-       29,
-       16
-      ],
-      "nature": "Calm",
-      "shiny": "square",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 132,
