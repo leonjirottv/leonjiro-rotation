@@ -2563,7 +2563,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Lopunny",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -6434,7 +6434,7 @@ window.ROTATION = {
      "slot": 85,
      "species": "Flareon",
      "level": 55,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
