@@ -3069,9 +3069,24 @@ window.ROTATION = {
      "slot": 148,
      "species": "Nickit",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 149,
@@ -3872,15 +3887,15 @@ window.ROTATION = {
     },
     {
      "slot": 195,
-     "species": null
-    },
-    {
-     "slot": 196,
      "species": "Sneasel",
      "level": 20,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 196,
+     "species": null
     },
     {
      "slot": 197,
@@ -7180,26 +7195,25 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": "Hitmonchan",
-     "level": 38,
-     "hosted": 10,
-     "approx": true,
+     "species": "Honedge",
+     "level": 20,
+     "hosted": 2,
      "stats": {
-      "ability": "Iron Fist",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Timid",
+      "ability": "No Guard",
+      "abilityHidden": false,
       "ivs": [
-       28,
-       17,
+       29,
        31,
-       31,
-       31,
+       29,
+       20,
+       27,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
