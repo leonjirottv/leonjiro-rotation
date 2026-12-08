@@ -1965,7 +1965,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Hippopotas",
      "level": 26,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -5613,7 +5613,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Drampa",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
