@@ -2931,13 +2931,12 @@ window.ROTATION = {
      "slot": 142,
      "species": "Mimikyu",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Disguise",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2946,9 +2945,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -3741,10 +3740,6 @@ window.ROTATION = {
     },
     {
      "slot": 192,
-     "species": null
-    },
-    {
-     "slot": 193,
      "species": "Skwovet",
      "level": 20,
      "hosted": 4,
@@ -3766,6 +3761,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 193,
+     "species": null
     },
     {
      "slot": 194,
@@ -6985,7 +6984,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Heatmor",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -7035,10 +7034,10 @@ window.ROTATION = {
      "hosted": 10,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Naughty",
       "ability": "Gluttony",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7047,9 +7046,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Naughty",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
