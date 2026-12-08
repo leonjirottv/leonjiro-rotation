@@ -3851,9 +3851,24 @@ window.ROTATION = {
      "slot": 182,
      "species": "Seedot",
      "level": 20,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       20,
+       30,
+       26,
+       31,
+       26,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 183,
@@ -8253,26 +8268,25 @@ window.ROTATION = {
     },
     {
      "slot": 143,
-     "species": "Maractus",
-     "level": 59,
-     "hosted": 8,
-     "approx": true,
+     "species": "Mareanie",
+     "level": 29,
+     "hosted": 1,
      "stats": {
-      "ability": "Chlorophyll",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Regenerator",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
+       19,
        31,
-       31,
-       31,
-       21
+       23,
+       30
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
