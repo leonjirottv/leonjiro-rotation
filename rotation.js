@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Staryu",
      "level": 35,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -8395,21 +8395,21 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Sizzlipede",
-     "level": 28,
-     "hosted": 6,
+     "species": "Wynaut",
+     "level": 20,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Mild",
-      "ability": "Flash Fire",
+      "nature": "Naive",
+      "ability": "Shadow Tag",
       "abilityHidden": false,
       "ivs": [
-       21,
+       3,
+       18,
+       4,
+       11,
        31,
-       17,
-       22,
-       17,
-       31
+       5
       ],
       "stars": null,
       "shiny": "square",
