@@ -3943,7 +3943,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Tyrantrum",
      "level": 59,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -8395,15 +8395,14 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Miltank",
-     "level": 57,
-     "hosted": 10,
-     "approx": true,
+     "species": "Mimikyu",
+     "level": 59,
+     "hosted": 2,
      "stats": {
-      "ability": "Thick Fat",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Disguise",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -8412,9 +8411,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
