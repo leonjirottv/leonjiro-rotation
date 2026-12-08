@@ -3023,9 +3023,24 @@ window.ROTATION = {
      "slot": 146,
      "species": "Mudbray",
      "level": 15,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       15,
+       6,
+       11,
+       15
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 147,
@@ -3818,10 +3833,6 @@ window.ROTATION = {
     },
     {
      "slot": 194,
-     "species": null
-    },
-    {
-     "slot": 195,
      "species": "Smoochum",
      "level": null,
      "hosted": 4,
@@ -3843,6 +3854,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 3
      }
+    },
+    {
+     "slot": 195,
+     "species": null
     },
     {
      "slot": 196,
@@ -7104,11 +7119,26 @@ window.ROTATION = {
     },
     {
      "slot": 105,
-     "species": "Heracross",
-     "level": 57,
-     "hosted": 10,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Hitmonchan",
+     "level": 38,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       17,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 106,
@@ -7123,7 +7153,24 @@ window.ROTATION = {
      "species": "Hitmonchan",
      "level": 38,
      "hosted": 10,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       17,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 108,
