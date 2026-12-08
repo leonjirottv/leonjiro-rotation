@@ -2080,9 +2080,24 @@ window.ROTATION = {
      "slot": 105,
      "species": "Impidimp",
      "level": 36,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Prankster",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 106,
@@ -5757,8 +5772,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Dunsparce",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -5772,7 +5786,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6422,10 +6436,6 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": null
-    },
-    {
-     "slot": 118,
      "species": "Kangaskhan",
      "level": null,
      "hosted": 6,
@@ -6447,6 +6457,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 118,
+     "species": null
     },
     {
      "slot": 119,
