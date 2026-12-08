@@ -1721,7 +1721,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Goldeen",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -5204,24 +5204,23 @@ window.ROTATION = {
     },
     {
      "slot": 44,
-     "species": "Cradily",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "species": "Corsola",
+     "level": 49,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
-      "ability": "Storm Drain",
-      "abilityHidden": true,
+      "nature": "Docile",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       31,
+       26,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
