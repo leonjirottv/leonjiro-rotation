@@ -3207,8 +3207,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Omastar",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -3222,7 +3221,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -3953,10 +3952,6 @@ window.ROTATION = {
     },
     {
      "slot": 198,
-     "species": null
-    },
-    {
-     "slot": 199,
      "species": "Snom",
      "level": 20,
      "hosted": 4,
@@ -3978,6 +3973,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 199,
+     "species": null
     },
     {
      "slot": 200,
@@ -7381,7 +7380,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Kabutops",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
