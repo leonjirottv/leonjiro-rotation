@@ -7501,7 +7501,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Kingdra",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -7551,10 +7551,10 @@ window.ROTATION = {
      "hosted": 6,
      "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Lonely",
       "ability": "Swift Swim",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        31,
        30,
@@ -7563,9 +7563,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Lonely",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
