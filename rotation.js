@@ -2954,7 +2954,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Minccino",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -7023,7 +7023,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
