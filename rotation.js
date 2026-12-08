@@ -2540,8 +2540,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Linoone",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -6413,7 +6412,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Ferroseed",
      "level": 46,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
