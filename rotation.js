@@ -4010,23 +4010,23 @@ window.ROTATION = {
     },
     {
      "slot": 189,
-     "species": "Baltoy",
-     "level": null,
-     "hosted": 3,
+     "species": "Woobat",
+     "level": 25,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Bashful",
-      "ability": "Levitate",
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Unaware",
       "abilityHidden": false,
       "ivs": [
-       25,
-       25,
-       26,
-       7,
+       30,
        31,
-       20
+       22,
+       31,
+       31,
+       30
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8470,23 +8470,23 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": "Gible",
-     "level": 36,
-     "hosted": 3,
+     "species": "Skrelp",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Sand Veil",
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Poison Point",
       "abilityHidden": false,
       "ivs": [
+       26,
        31,
-       29,
        31,
        31,
-       30,
+       31,
        31
       ],
-      "stars": null,
+      "stars": 3,
       "shiny": "square",
       "gmax": false
      }
