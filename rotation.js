@@ -2379,22 +2379,21 @@ window.ROTATION = {
      "slot": 118,
      "species": "Krabby",
      "level": 20,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
-      "gender": "Female",
-      "nature": "Mild",
-      "ability": "Shell Armor",
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Hyper Cutter",
       "abilityHidden": false,
       "ivs": [
-       14,
        31,
-       21,
+       30,
        31,
-       24,
+       30,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -3276,10 +3275,6 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": null
-    },
-    {
-     "slot": 181,
      "species": "Seaking",
      "level": 57,
      "hosted": 2,
@@ -3301,6 +3296,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 181,
+     "species": null
     },
     {
      "slot": 182,
