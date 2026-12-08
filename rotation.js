@@ -3115,7 +3115,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "NidoranM",
      "level": 39,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -7296,24 +7296,23 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": "Horsea",
-     "level": 16,
-     "hosted": 10,
-     "approx": true,
+     "species": "Jellicent",
+     "level": null,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Rash",
-      "ability": "Damp",
-      "abilityHidden": true,
+      "nature": "Quirky",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
       "ivs": [
        31,
-       27,
-       13,
+       22,
        31,
-       29,
-       1
+       31,
+       25,
+       31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -7347,7 +7346,24 @@ window.ROTATION = {
      "species": "Jellicent",
      "level": null,
      "hosted": 10,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       22,
+       31,
+       31,
+       25,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 113,
