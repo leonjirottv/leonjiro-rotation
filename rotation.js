@@ -1849,24 +1849,23 @@ window.ROTATION = {
     },
     {
      "slot": 94,
-     "species": "Grubbin",
-     "level": 19,
+     "species": "Gourgeist",
+     "level": 58,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
-      "nature": "Quirky",
-      "ability": "Swarm",
-      "abilityHidden": false,
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
       "ivs": [
        31,
-       28,
-       19,
        31,
-       24,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5418,8 +5417,24 @@ window.ROTATION = {
      "slot": 54,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Naughty",
+      "ability": "Steelworker",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       21
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 55,
@@ -6087,10 +6102,6 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": null
-    },
-    {
-     "slot": 110,
      "species": "Honedge",
      "level": 20,
      "hosted": 10,
@@ -6112,6 +6123,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 110,
+     "species": null
     },
     {
      "slot": 111,
