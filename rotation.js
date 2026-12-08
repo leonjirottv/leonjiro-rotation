@@ -3345,13 +3345,12 @@ window.ROTATION = {
      "slot": 160,
      "species": "Pichu",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
       "ability": "Static",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        22,
@@ -3360,9 +3359,9 @@ window.ROTATION = {
        30,
        11
       ],
-      "nature": "Jolly",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -4051,10 +4050,6 @@ window.ROTATION = {
     },
     {
      "slot": 201,
-     "species": null
-    },
-    {
-     "slot": 202,
      "species": "Spheal",
      "level": 39,
      "hosted": 4,
@@ -4076,6 +4071,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 202,
+     "species": null
     },
     {
      "slot": 203,
@@ -7566,26 +7565,25 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": "Klefki",
-     "level": 59,
-     "hosted": 6,
-     "approx": true,
+     "species": "Koffing",
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "ability": "Prankster",
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Neutralizing Gas",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       31,
+       28,
        31
       ],
-      "nature": "Lax",
+      "stars": 4,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
