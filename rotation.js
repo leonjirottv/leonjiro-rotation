@@ -3920,13 +3920,12 @@ window.ROTATION = {
      "slot": 185,
      "species": "Shelmet",
      "level": 39,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Docile",
       "ability": "Shell Armor",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3935,9 +3934,9 @@ window.ROTATION = {
        27,
        29
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8330,7 +8329,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Mienshao",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
