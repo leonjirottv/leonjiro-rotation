@@ -3943,22 +3943,21 @@ window.ROTATION = {
      "slot": 186,
      "species": "Shinx",
      "level": 38,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
-      "gender": "Male",
+      "gender": "Female",
       "nature": "Naive",
-      "ability": "Guts",
-      "abilityHidden": true,
+      "ability": "Intimidate",
+      "abilityHidden": false,
       "ivs": [
-       21,
        31,
-       5,
-       1,
-       18,
-       27
+       20,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8373,14 +8372,13 @@ window.ROTATION = {
     },
     {
      "slot": 147,
-     "species": "Milotic",
-     "level": 55,
-     "hosted": 8,
-     "approx": true,
+     "species": "Miltank",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Marvel Scale",
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Thick Fat",
       "abilityHidden": false,
       "ivs": [
        31,
@@ -8390,7 +8388,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
