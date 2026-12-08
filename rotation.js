@@ -3391,8 +3391,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Pikachu",
      "level": 37,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3406,7 +3405,7 @@ window.ROTATION = {
        27,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4073,10 +4072,6 @@ window.ROTATION = {
     },
     {
      "slot": 202,
-     "species": null
-    },
-    {
-     "slot": 203,
      "species": "Starmie",
      "level": 58,
      "hosted": 4,
@@ -4098,6 +4093,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 203,
+     "species": null
     },
     {
      "slot": 204,
@@ -7610,24 +7609,23 @@ window.ROTATION = {
     },
     {
      "slot": 122,
-     "species": "Krabby",
-     "level": 18,
+     "species": "Larvesta",
+     "level": 49,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
-      "nature": "Mild",
-      "ability": "Hyper Cutter",
+      "nature": "Quirky",
+      "ability": "Flame Body",
       "abilityHidden": false,
       "ivs": [
-       21,
        31,
-       17,
-       22,
-       17,
-       31
+       31,
+       31,
+       31,
+       13,
+       26
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7637,7 +7635,24 @@ window.ROTATION = {
      "species": "Larvesta",
      "level": 49,
      "hosted": 2,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       13,
+       26
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 124,
