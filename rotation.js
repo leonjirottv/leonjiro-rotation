@@ -3115,8 +3115,24 @@ window.ROTATION = {
      "slot": 150,
      "species": "NidoranM",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       27,
+       31,
+       16
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 151,
@@ -3911,15 +3927,15 @@ window.ROTATION = {
     },
     {
      "slot": 196,
-     "species": null
-    },
-    {
-     "slot": 197,
      "species": "Sneasel",
      "level": 16,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 197,
+     "species": null
     },
     {
      "slot": 198,
@@ -7259,7 +7275,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -7309,10 +7325,10 @@ window.ROTATION = {
      "hosted": 10,
      "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Modest",
       "ability": "Competitive",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        23,
        31,
@@ -7321,9 +7337,9 @@ window.ROTATION = {
        31,
        29
       ],
-      "stars": 2,
+      "nature": "Modest",
       "shiny": "square",
-      "gmax": false
+      "stars": 2
      }
     },
     {
