@@ -2494,8 +2494,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Liepard",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -6352,8 +6351,24 @@ window.ROTATION = {
      "slot": 82,
      "species": "Gurdurr",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Iron Fist",
+      "abilityHidden": true,
+      "ivs": [
+       5,
+       31,
+       20,
+       31,
+       18,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 83,
