@@ -4033,26 +4033,25 @@ window.ROTATION = {
     },
     {
      "slot": 190,
-     "species": "Sizzlipede",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Shellos",
+     "level": 15,
+     "hosted": 1,
      "stats": {
-      "ability": "Flash Fire",
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Sticky Hold",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
-       29,
+       27,
+       25,
        31,
        31,
-       22,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -8493,26 +8492,25 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": "Helioptile",
-     "level": 28,
-     "hosted": 10,
-     "approx": true,
+     "species": "Morelull",
+     "level": 19,
+     "hosted": 1,
      "stats": {
-      "ability": "Dry Skin",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Bashful",
+      "ability": "Effect Spore",
+      "abilityHidden": false,
       "ivs": [
        31,
+       30,
+       16,
+       9,
        31,
-       31,
-       31,
-       18,
-       31
+       29
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
