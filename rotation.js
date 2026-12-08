@@ -3046,9 +3046,24 @@ window.ROTATION = {
      "slot": 147,
      "species": "Munna",
      "level": 18,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Forewarn",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       24,
+       14,
+       26,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 148,
@@ -7142,26 +7157,17 @@ window.ROTATION = {
     },
     {
      "slot": 106,
-     "species": "Heracross",
-     "level": null,
-     "hosted": 10,
-     "approx": true,
-     "statsVariants": 2
-    },
-    {
-     "slot": 107,
-     "species": "Hitmonchan",
-     "level": 38,
-     "hosted": 10,
-     "approx": true,
+     "species": "Hitmontop",
+     "level": 56,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Lonely",
-      "ability": "Iron Fist",
-      "abilityHidden": false,
+      "nature": "Modest",
+      "ability": "Steadfast",
+      "abilityHidden": true,
       "ivs": [
-       28,
-       17,
+       31,
+       31,
        31,
        31,
        31,
@@ -7173,11 +7179,52 @@ window.ROTATION = {
      }
     },
     {
+     "slot": 107,
+     "species": "Hitmonchan",
+     "level": 38,
+     "hosted": 10,
+     "approx": true,
+     "stats": {
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
+      "ivs": [
+       28,
+       17,
+       31,
+       31,
+       31,
+       31
+      ],
+      "nature": "Lonely",
+      "shiny": "square",
+      "stars": null
+     }
+    },
+    {
      "slot": 108,
      "species": "Hitmontop",
      "level": 56,
      "hosted": 4,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Steadfast",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 109,
