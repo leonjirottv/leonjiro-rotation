@@ -3069,7 +3069,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Nickit",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -7218,26 +7218,25 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": "Hitmontop",
-     "level": 56,
-     "hosted": 4,
-     "approx": true,
+     "species": "Horsea",
+     "level": 16,
+     "hosted": 2,
      "stats": {
-      "ability": "Steadfast",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Sniper",
+      "abilityHidden": false,
       "ivs": [
+       9,
+       11,
        31,
-       31,
-       31,
-       31,
-       31,
+       9,
+       8,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
