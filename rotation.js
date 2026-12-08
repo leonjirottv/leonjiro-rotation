@@ -3897,9 +3897,24 @@ window.ROTATION = {
      "slot": 184,
      "species": "Shellos",
      "level": 15,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Sticky Hold",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       27,
+       25,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 185,
@@ -8313,24 +8328,23 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": "Mienfoo",
-     "level": 38,
-     "hosted": 8,
-     "approx": true,
+     "species": "Mienshao",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Bashful",
+      "nature": "Naive",
       "ability": "Reckless",
       "abilityHidden": true,
       "ivs": [
-       17,
-       3,
-       17,
-       21,
+       18,
+       4,
+       11,
        31,
-       31
+       31,
+       5
       ],
-      "stars": 1,
+      "stars": 3,
       "shiny": "square",
       "gmax": false
      }
