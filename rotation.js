@@ -1988,8 +1988,24 @@ window.ROTATION = {
      "slot": 101,
      "species": "Hitmonlee",
      "level": 48,
-     "hosted": 4,
-     "approx": true
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Reckless",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       17,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 102,
@@ -5636,8 +5652,24 @@ window.ROTATION = {
      "slot": 61,
      "species": "Dratini",
      "level": 46,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Shed Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 62,
@@ -6291,14 +6323,14 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": null
-    },
-    {
-     "slot": 115,
      "species": "Jynx",
      "level": null,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 115,
+     "species": null
     },
     {
      "slot": 116,
