@@ -3805,13 +3805,12 @@ window.ROTATION = {
      "slot": 180,
      "species": "Scyther",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Technician",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3820,9 +3819,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8209,26 +8208,25 @@ window.ROTATION = {
     },
     {
      "slot": 141,
-     "species": "Mantine",
-     "level": 59,
-     "hosted": 8,
-     "approx": true,
+     "species": "Mantyke",
+     "level": 15,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
+       23,
        31,
-       31,
-       29,
-       31,
-       31,
-       31
+       5,
+       22,
+       7,
+       23
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
