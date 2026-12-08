@@ -3713,9 +3713,24 @@ window.ROTATION = {
      "slot": 176,
      "species": "Sandygast",
      "level": 35,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Sand Veil",
+      "abilityHidden": true,
+      "ivs": [
+       29,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 177,
@@ -8034,26 +8049,25 @@ window.ROTATION = {
     },
     {
      "slot": 136,
-     "species": "Magby",
-     "level": null,
-     "hosted": 10,
-     "approx": true,
+     "species": "Magikarp",
+     "level": 28,
+     "hosted": 2,
      "stats": {
-      "ability": "Flame Body",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Relaxed",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
       "ivs": [
-       21,
-       12,
-       3,
        31,
-       28,
-       10
+       31,
+       20,
+       31,
+       22,
+       31
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
