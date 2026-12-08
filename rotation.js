@@ -2747,9 +2747,24 @@ window.ROTATION = {
      "slot": 134,
      "species": "Manectric",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 135,
@@ -3569,15 +3584,15 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": null
-    },
-    {
-     "slot": 189,
      "species": "Sirfetchd",
      "level": 59,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 189,
+     "species": null
     },
     {
      "slot": 190,
@@ -6709,7 +6724,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Golett",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Sassy",
@@ -6759,10 +6774,10 @@ window.ROTATION = {
      "hosted": 8,
      "approx": true,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Sassy",
       "ability": "Klutz",
       "abilityHidden": false,
+      "gender": "Genderless",
+      "gmax": false,
       "ivs": [
        24,
        31,
@@ -6771,9 +6786,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 3,
+      "nature": "Sassy",
       "shiny": "square",
-      "gmax": false
+      "stars": 3
      }
     },
     {
