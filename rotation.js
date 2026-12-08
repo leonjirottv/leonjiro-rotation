@@ -3092,8 +3092,24 @@ window.ROTATION = {
      "slot": 149,
      "species": "NidoranF",
      "level": 39,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       27,
+       31,
+       16
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 150,
@@ -7241,24 +7257,23 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": "Honedge",
-     "level": 20,
-     "hosted": 10,
-     "approx": true,
+     "species": "Igglybuff",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "No Guard",
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Competitive",
       "abilityHidden": false,
       "ivs": [
-       29,
+       23,
        31,
-       29,
-       20,
        27,
-       31
+       31,
+       31,
+       29
       ],
-      "stars": 1,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
@@ -7292,7 +7307,24 @@ window.ROTATION = {
      "species": "Igglybuff",
      "level": null,
      "hosted": 10,
-     "approx": true
+     "approx": true,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Competitive",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       31,
+       27,
+       31,
+       31,
+       29
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 112,
