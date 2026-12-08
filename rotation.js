@@ -2103,7 +2103,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Indeedee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -5810,7 +5810,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Duosion",
      "level": 49,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -5833,8 +5833,24 @@ window.ROTATION = {
      "slot": 67,
      "species": "Duraludon",
      "level": 56,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Stalwart",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": true
+     }
     },
     {
      "slot": 68,
@@ -8407,10 +8423,6 @@ window.ROTATION = {
     },
     {
      "slot": 223,
-     "species": null
-    },
-    {
-     "slot": 224,
      "species": "Skorupi",
      "level": 29,
      "hosted": 4,
@@ -8432,6 +8444,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 224,
+     "species": null
     },
     {
      "slot": 225,
