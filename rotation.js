@@ -2356,8 +2356,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Koffing",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -6170,8 +6169,24 @@ window.ROTATION = {
      "slot": 76,
      "species": "Elgyem",
      "level": 28,
-     "hosted": 2,
-     "approx": true
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Telepathy",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       28,
+       31,
+       31,
+       16,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 77,
@@ -6814,14 +6829,14 @@ window.ROTATION = {
     },
     {
      "slot": 125,
-     "species": null
-    },
-    {
-     "slot": 126,
      "species": "Leafeon",
      "level": null,
      "hosted": 6,
      "approx": true
+    },
+    {
+     "slot": 126,
+     "species": null
     },
     {
      "slot": 127,
