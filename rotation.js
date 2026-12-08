@@ -2563,8 +2563,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Lopunny",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2578,7 +2577,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -3399,10 +3398,6 @@ window.ROTATION = {
     },
     {
      "slot": 184,
-     "species": null
-    },
-    {
-     "slot": 185,
      "species": "Shelmet",
      "level": 39,
      "hosted": 4,
@@ -3424,6 +3419,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 185,
+     "species": null
     },
     {
      "slot": 186,
@@ -6435,8 +6434,24 @@ window.ROTATION = {
      "slot": 85,
      "species": "Flareon",
      "level": 55,
-     "hosted": 2,
-     "approx": true
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 86,
@@ -7011,10 +7026,6 @@ window.ROTATION = {
     },
     {
      "slot": 132,
-     "species": null
-    },
-    {
-     "slot": 133,
      "species": "Lunatone",
      "level": 57,
      "hosted": 8,
@@ -7036,6 +7047,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 133,
+     "species": null
     },
     {
      "slot": 134,
