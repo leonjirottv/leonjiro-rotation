@@ -1552,9 +1552,24 @@ window.ROTATION = {
      "slot": 68,
      "species": "Eevee",
      "level": 58,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Adaptability",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 69,
@@ -11413,7 +11428,7 @@ window.ROTATION = {
      "slot": 263,
      "species": "Venipede",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
