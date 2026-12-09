@@ -1651,7 +1651,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Fomantis",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -10672,7 +10672,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Wishiwashi",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
