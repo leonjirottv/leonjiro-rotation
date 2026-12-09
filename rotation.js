@@ -908,7 +908,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Cherubi",
      "level": 35,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -10862,7 +10862,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Stufful",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
