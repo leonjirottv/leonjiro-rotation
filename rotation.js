@@ -2295,9 +2295,24 @@ window.ROTATION = {
      "slot": 110,
      "species": "Indeedee",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 111,
@@ -2477,10 +2492,6 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": null
-    },
-    {
-     "slot": 120,
      "species": "Klink",
      "level": 16,
      "hosted": 6,
@@ -2502,6 +2513,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 120,
+     "species": null
     },
     {
      "slot": 121,
@@ -2865,10 +2880,6 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": null
-    },
-    {
-     "slot": 141,
      "species": "Mareanie",
      "level": null,
      "hosted": 4,
@@ -2890,6 +2901,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 3
      }
+    },
+    {
+     "slot": 141,
+     "species": null
     },
     {
      "slot": 142,
@@ -3245,15 +3260,15 @@ window.ROTATION = {
     },
     {
      "slot": 160,
-     "species": null
-    },
-    {
-     "slot": 161,
      "species": "Onix",
      "level": 59,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 161,
+     "species": null
     },
     {
      "slot": 162,
@@ -5400,7 +5415,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Beartic",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
