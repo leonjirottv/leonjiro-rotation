@@ -2088,7 +2088,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -4893,7 +4893,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 285,
-   "known": 280,
+   "known": 281,
    "listChanged": "2026-12-09 08:57:20",
    "slots": [
     {
@@ -5174,7 +5174,26 @@ window.ROTATION = {
     },
     {
      "slot": 13,
-     "species": null
+     "species": "Aurorus",
+     "level": 56,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Refrigerate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 14,
