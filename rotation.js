@@ -2249,7 +2249,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Impidimp",
      "level": 36,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -5339,7 +5339,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Barboach",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
