@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Vulpix",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -10522,7 +10522,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
