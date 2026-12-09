@@ -5024,7 +5024,7 @@ window.ROTATION = {
      "slot": 233,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -9710,11 +9710,26 @@ window.ROTATION = {
     },
     {
      "slot": 200,
-     "species": "Rotom",
-     "level": 57,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Roggenrola",
+     "level": 28,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       19,
+       31,
+       11,
+       31,
+       24,
+       21
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 201,
