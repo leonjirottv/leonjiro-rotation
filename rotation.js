@@ -1445,21 +1445,21 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": "Remoraid",
-     "level": 27,
-     "hosted": 2,
+     "species": "Togekiss",
+     "level": 56,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Serious",
-      "ability": "Hustle",
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Serene Grace",
       "abilityHidden": false,
       "ivs": [
-       26,
-       27,
-       16,
        31,
        31,
-       28
+       31,
+       31,
+       31,
+       31
       ],
       "stars": null,
       "shiny": "square",
@@ -10538,7 +10538,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Cinccino",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
