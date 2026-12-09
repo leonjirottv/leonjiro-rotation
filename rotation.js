@@ -4495,7 +4495,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Spheal",
      "level": 39,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
