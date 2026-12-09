@@ -1927,9 +1927,24 @@ window.ROTATION = {
      "slot": 94,
      "species": "Gourgeist",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 95,
@@ -2101,10 +2116,6 @@ window.ROTATION = {
     },
     {
      "slot": 104,
-     "species": null
-    },
-    {
-     "slot": 105,
      "species": "Hitmonlee",
      "level": 48,
      "hosted": 6,
@@ -2126,6 +2137,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 105,
+     "species": null
     },
     {
      "slot": 106,
@@ -2537,10 +2552,6 @@ window.ROTATION = {
     },
     {
      "slot": 127,
-     "species": null
-    },
-    {
-     "slot": 128,
      "species": "Liepard",
      "level": null,
      "hosted": 4,
@@ -2562,6 +2573,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 128,
+     "species": null
     },
     {
      "slot": 129,
@@ -2973,15 +2988,15 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": null
-    },
-    {
-     "slot": 151,
      "species": "Morpeko",
      "level": 59,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 151,
+     "species": null
     },
     {
      "slot": 152,
@@ -4936,7 +4951,7 @@ window.ROTATION = {
      "slot": 5,
      "species": "Aggron",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
