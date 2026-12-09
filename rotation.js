@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Mantyke",
      "level": 18,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -10513,26 +10513,25 @@ window.ROTATION = {
     },
     {
      "slot": 272,
-     "species": "Wingull",
-     "level": 26,
-     "hosted": 8,
-     "approx": true,
+     "species": "Weavile",
+     "level": 59,
+     "hosted": 2,
      "stats": {
-      "ability": "Hydration",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Pickpocket",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       29,
-       30,
-       27,
+       31,
+       31,
+       31,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
