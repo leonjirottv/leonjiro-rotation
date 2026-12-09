@@ -5206,24 +5206,23 @@ window.ROTATION = {
     },
     {
      "slot": 241,
-     "species": "Zorua",
-     "level": 38,
-     "hosted": 8,
-     "approx": true,
+     "species": "Wingull",
+     "level": 25,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Illusion",
-      "abilityHidden": true,
+      "nature": "Sassy",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
+       30,
        31,
-       5
+       22,
+       31,
+       31,
+       30
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9880,11 +9879,26 @@ window.ROTATION = {
     },
     {
      "slot": 207,
-     "species": "Sandygast",
-     "level": 35,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 208,
