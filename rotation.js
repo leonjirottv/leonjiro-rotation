@@ -2019,7 +2019,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Grubbin",
      "level": 19,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -2042,13 +2042,12 @@ window.ROTATION = {
      "slot": 99,
      "species": "Hatenna",
      "level": 38,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Healer",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        19,
@@ -2057,9 +2056,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -2248,15 +2247,15 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": null
-    },
-    {
-     "slot": 110,
      "species": "Indeedee",
      "level": null,
      "hosted": 4,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 110,
+     "species": null
     },
     {
      "slot": 111,
@@ -2692,10 +2691,6 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": null
-    },
-    {
-     "slot": 132,
      "species": "Lucario",
      "level": 57,
      "hosted": 4,
@@ -2717,6 +2712,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 132,
+     "species": null
     },
     {
      "slot": 133,
@@ -3056,15 +3055,15 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": null
-    },
-    {
-     "slot": 154,
      "species": "Nickit",
      "level": 20,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 154,
+     "species": null
     },
     {
      "slot": 155,
@@ -3500,15 +3499,15 @@ window.ROTATION = {
     },
     {
      "slot": 175,
-     "species": null
-    },
-    {
-     "slot": 176,
      "species": "Roggenrola",
      "level": 18,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 176,
+     "species": null
     },
     {
      "slot": 177,
@@ -5110,13 +5109,12 @@ window.ROTATION = {
      "slot": 10,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Healer",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5125,9 +5123,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
