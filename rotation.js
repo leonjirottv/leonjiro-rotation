@@ -2318,13 +2318,12 @@ window.ROTATION = {
      "slot": 111,
      "species": "Inkay",
      "level": 35,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
       "ability": "Infiltrator",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        28,
        31,
@@ -2333,9 +2332,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -2516,10 +2515,6 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": null
-    },
-    {
-     "slot": 121,
      "species": "Koffing",
      "level": null,
      "hosted": 6,
@@ -2541,6 +2536,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 121,
+     "species": null
     },
     {
      "slot": 122,
@@ -3268,10 +3267,6 @@ window.ROTATION = {
     },
     {
      "slot": 161,
-     "species": null
-    },
-    {
-     "slot": 162,
      "species": "Palossand",
      "level": 58,
      "hosted": 2,
@@ -3293,6 +3288,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 162,
+     "species": null
     },
     {
      "slot": 163,
@@ -3648,15 +3647,15 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": null
-    },
-    {
-     "slot": 182,
      "species": "Sandshrew",
      "level": 36,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 182,
+     "species": null
     },
     {
      "slot": 183,
@@ -4352,10 +4351,6 @@ window.ROTATION = {
     },
     {
      "slot": 222,
-     "species": null
-    },
-    {
-     "slot": 223,
      "species": "Stunfisk",
      "level": 59,
      "hosted": 2,
@@ -4377,6 +4372,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 223,
+     "species": null
     },
     {
      "slot": 224,
@@ -5436,26 +5435,25 @@ window.ROTATION = {
     },
     {
      "slot": 22,
-     "species": "Bewear",
-     "level": null,
-     "hosted": 6,
-     "approx": true,
+     "species": "Beldum",
+     "level": 38,
+     "hosted": 2,
      "stats": {
-      "ability": "Unnerve",
-      "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Genderless",
+      "nature": "Timid",
+      "ability": "Clear Body",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       31
+       19
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
