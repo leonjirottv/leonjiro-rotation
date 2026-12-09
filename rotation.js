@@ -1506,13 +1506,12 @@ window.ROTATION = {
      "slot": 66,
      "species": "Duraludon",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Bold",
       "ability": "Light Metal",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1521,9 +1520,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11390,26 +11389,25 @@ window.ROTATION = {
     },
     {
      "slot": 262,
-     "species": "Wailmer",
-     "level": 46,
-     "hosted": 8,
-     "approx": true,
+     "species": "Vaporeon",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "ability": "Water Veil",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Jolly",
+      "ability": "Hydration",
+      "abilityHidden": true,
       "ivs": [
        31,
-       8,
-       15,
+       31,
+       31,
        31,
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": 5,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
