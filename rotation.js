@@ -4930,26 +4930,25 @@ window.ROTATION = {
     },
     {
      "slot": 229,
-     "species": "Whismur",
-     "level": 28,
-     "hosted": 10,
-     "approx": true,
+     "species": "Umbreon",
+     "level": 56,
+     "hosted": 1,
      "stats": {
-      "ability": "Soundproof",
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Synchronize",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       30,
-       30,
        31,
-       27,
        31,
-       29
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
