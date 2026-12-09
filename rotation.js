@@ -2387,13 +2387,12 @@ window.ROTATION = {
      "slot": 114,
      "species": "Jynx",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Bold",
       "ability": "Dry Skin",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2402,9 +2401,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -2585,10 +2584,6 @@ window.ROTATION = {
     },
     {
      "slot": 123,
-     "species": null
-    },
-    {
-     "slot": 124,
      "species": "Larvesta",
      "level": 48,
      "hosted": 4,
@@ -2610,6 +2605,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 124,
+     "species": null
     },
     {
      "slot": 125,
@@ -2949,10 +2948,6 @@ window.ROTATION = {
     },
     {
      "slot": 143,
-     "species": null
-    },
-    {
-     "slot": 144,
      "species": "Metagross",
      "level": 59,
      "hosted": 4,
@@ -2974,6 +2969,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 144,
+     "species": null
     },
     {
      "slot": 145,
@@ -3329,10 +3328,6 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": null
-    },
-    {
-     "slot": 164,
      "species": "Passimian",
      "level": 49,
      "hosted": 4,
@@ -3354,6 +3349,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 164,
+     "species": null
     },
     {
      "slot": 165,
@@ -4961,7 +4960,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 285,
-   "known": 281,
+   "known": 282,
    "listChanged": "2026-12-09 08:57:20",
    "slots": [
     {
@@ -5541,7 +5540,26 @@ window.ROTATION = {
     },
     {
      "slot": 26,
-     "species": null
+     "species": "Blastoise",
+     "level": 55,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Rain Dish",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 27,
