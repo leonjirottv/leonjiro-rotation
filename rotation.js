@@ -1575,13 +1575,12 @@ window.ROTATION = {
      "slot": 69,
      "species": "Electrike",
      "level": 18,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Impish",
       "ability": "Static",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
        28,
@@ -1590,9 +1589,9 @@ window.ROTATION = {
        16,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11449,14 +11448,13 @@ window.ROTATION = {
     },
     {
      "slot": 264,
-     "species": "Weavile",
+     "species": "Venusaur",
      "level": 59,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Pickpocket",
+      "nature": "Rash",
+      "ability": "Chlorophyll",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -11466,7 +11464,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
