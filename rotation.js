@@ -1787,15 +1787,14 @@ window.ROTATION = {
     },
     {
      "slot": 88,
-     "species": "Glaceon",
-     "level": null,
+     "species": "Golurk",
+     "level": 59,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Snow Cloak",
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Iron Fist",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1804,9 +1803,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -10814,7 +10813,7 @@ window.ROTATION = {
      "slot": 284,
      "species": "Yamask",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
