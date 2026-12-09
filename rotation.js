@@ -1559,7 +1559,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Feebas",
      "level": 38,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
