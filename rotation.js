@@ -1580,24 +1580,23 @@ window.ROTATION = {
     },
     {
      "slot": 79,
-     "species": "Elekid",
-     "level": 39,
-     "hosted": 7,
-     "approx": true,
+     "species": "Flapple",
+     "level": 58,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
-      "ability": "Static",
+      "nature": "Lonely",
+      "ability": "Ripen",
       "abilityHidden": false,
       "ivs": [
-       24,
+       31,
+       30,
        31,
        31,
-       29,
        31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4764,7 +4763,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 285,
-   "known": 274,
+   "known": 275,
    "listChanged": "2026-12-09 08:57:20",
    "slots": [
     {
@@ -10585,7 +10584,26 @@ window.ROTATION = {
     },
     {
      "slot": 276,
-     "species": null
+     "species": "Whismur",
+     "level": 28,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       27,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 277,
