@@ -655,7 +655,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Bounsweet",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
