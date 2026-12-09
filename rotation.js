@@ -149,7 +149,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Anorith",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -172,8 +172,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Arctovish",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -187,7 +186,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10093,7 +10092,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Seaking",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
