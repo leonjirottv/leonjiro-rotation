@@ -2157,13 +2157,12 @@ window.ROTATION = {
      "slot": 104,
      "species": "Hitmonlee",
      "level": 48,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Reckless",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        17,
@@ -2172,9 +2171,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -2315,10 +2314,6 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": null
-    },
-    {
-     "slot": 115,
      "species": "Jynx",
      "level": 57,
      "hosted": 2,
@@ -2340,6 +2335,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 115,
+     "species": null
     },
     {
      "slot": 116,
@@ -2735,10 +2734,6 @@ window.ROTATION = {
     },
     {
      "slot": 135,
-     "species": null
-    },
-    {
-     "slot": 136,
      "species": "Machop",
      "level": null,
      "hosted": 4,
@@ -2760,6 +2755,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 1
      }
+    },
+    {
+     "slot": 136,
+     "species": null
     },
     {
      "slot": 137,
@@ -3843,15 +3842,15 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": null
-    },
-    {
-     "slot": 200,
      "species": "Magikarp",
      "level": 26,
      "hosted": 1,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 200,
+     "species": null
     },
     {
      "slot": 201,
