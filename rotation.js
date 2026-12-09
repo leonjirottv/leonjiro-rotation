@@ -1973,9 +1973,24 @@ window.ROTATION = {
      "slot": 96,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 97,
@@ -2179,15 +2194,15 @@ window.ROTATION = {
     },
     {
      "slot": 106,
-     "species": null
-    },
-    {
-     "slot": 107,
      "species": "Hoothoot",
      "level": 18,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 107,
+     "species": null
     },
     {
      "slot": 108,
@@ -2615,10 +2630,6 @@ window.ROTATION = {
     },
     {
      "slot": 129,
-     "species": null
-    },
-    {
-     "slot": 130,
      "species": "Linoone",
      "level": null,
      "hosted": 4,
@@ -2640,6 +2651,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 130,
+     "species": null
     },
     {
      "slot": 131,
@@ -3011,15 +3026,15 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": null
-    },
-    {
-     "slot": 152,
      "species": "Mudbray",
      "level": 15,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 152,
+     "species": null
     },
     {
      "slot": 153,
@@ -5012,7 +5027,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Anorith",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
