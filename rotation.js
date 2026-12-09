@@ -1904,7 +1904,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Gothorita",
      "level": 47,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -4913,7 +4913,7 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -4934,15 +4934,14 @@ window.ROTATION = {
     },
     {
      "slot": 5,
-     "species": "Aerodactyl",
-     "level": 58,
-     "hosted": 6,
-     "approx": true,
+     "species": "Aggron",
+     "level": 59,
+     "hosted": 1,
      "stats": {
-      "ability": "Unnerve",
-      "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Sturdy",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4951,9 +4950,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
