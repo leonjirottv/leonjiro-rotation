@@ -2180,13 +2180,12 @@ window.ROTATION = {
      "slot": 105,
      "species": "Honedge",
      "level": 36,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "No Guard",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2195,9 +2194,9 @@ window.ROTATION = {
        30,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -2338,10 +2337,6 @@ window.ROTATION = {
     },
     {
      "slot": 115,
-     "species": null
-    },
-    {
-     "slot": 116,
      "species": "Kangaskhan",
      "level": 57,
      "hosted": 2,
@@ -2363,6 +2358,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 116,
+     "species": null
     },
     {
      "slot": 117,
@@ -2758,15 +2757,15 @@ window.ROTATION = {
     },
     {
      "slot": 136,
-     "species": null
-    },
-    {
-     "slot": 137,
      "species": "Magikarp",
      "level": 26,
      "hosted": 4,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 137,
+     "species": null
     },
     {
      "slot": 138,
@@ -3130,10 +3129,6 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": null
-    },
-    {
-     "slot": 158,
      "species": "Obstagoon",
      "level": null,
      "hosted": 4,
@@ -3155,6 +3150,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 158,
+     "species": null
     },
     {
      "slot": 159,
@@ -3534,10 +3533,6 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": null
-    },
-    {
-     "slot": 179,
      "species": "Runerigus",
      "level": 59,
      "hosted": 4,
@@ -3559,6 +3554,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 179,
+     "species": null
     },
     {
      "slot": 180,
@@ -5240,26 +5239,25 @@ window.ROTATION = {
     },
     {
      "slot": 16,
-     "species": "Baltoy",
-     "level": 28,
+     "species": "Azurill",
+     "level": null,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Levitate",
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Thick Fat",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        21,
+       19,
        31,
-       17,
-       22,
-       17,
-       31
+       31,
+       6,
+       15
       ],
-      "nature": "Bold",
+      "stars": 1,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
