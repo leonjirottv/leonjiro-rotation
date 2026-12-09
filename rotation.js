@@ -469,26 +469,25 @@ window.ROTATION = {
     },
     {
      "slot": 21,
-     "species": "Beldum",
-     "level": 27,
-     "hosted": 6,
-     "approx": true,
+     "species": "Bewear",
+     "level": 38,
+     "hosted": 2,
      "stats": {
-      "ability": "Clear Body",
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Fluffy",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
-       2,
        31,
        31,
-       9,
-       3,
+       19,
+       31,
+       31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10367,26 +10366,25 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": "Smoochum",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Sizzlipede",
+     "level": 28,
+     "hosted": 1,
      "stats": {
-      "ability": "Forewarn",
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Flash Fire",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        21,
-       12,
-       3,
        31,
-       28,
-       10
+       17,
+       22,
+       17,
+       31
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
