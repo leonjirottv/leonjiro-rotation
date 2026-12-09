@@ -1207,7 +1207,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
