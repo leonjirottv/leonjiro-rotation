@@ -770,7 +770,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Carbink",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Relaxed",
@@ -10701,7 +10701,7 @@ window.ROTATION = {
      "slot": 236,
      "species": "Spheal",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
