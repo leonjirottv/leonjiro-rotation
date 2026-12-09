@@ -5137,26 +5137,25 @@ window.ROTATION = {
     },
     {
      "slot": 238,
-     "species": "Yamask",
-     "level": 29,
-     "hosted": 8,
-     "approx": true,
+     "species": "Weavile",
+     "level": 56,
+     "hosted": 1,
      "stats": {
-      "ability": "Wandering Spirit",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Careful",
+      "ability": "Pressure",
+      "abilityHidden": false,
       "ivs": [
        31,
-       27,
        31,
        31,
        31,
-       27
+       31,
+       31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9816,7 +9815,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Rotom",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
