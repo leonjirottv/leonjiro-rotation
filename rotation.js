@@ -1697,7 +1697,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Frillish",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -1718,26 +1718,25 @@ window.ROTATION = {
     },
     {
      "slot": 85,
-     "species": "Tangela",
-     "level": 37,
-     "hosted": 2,
-     "approx": true,
+     "species": "Frillish",
+     "level": 25,
+     "hosted": 1,
      "stats": {
-      "ability": "Chlorophyll",
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       24,
-       31,
-       31,
        13,
-       7,
-       31
+       31,
+       22,
+       23,
+       28,
+       29
       ],
-      "nature": "Calm",
-      "shiny": "none",
-      "stars": null
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
      }
     },
     {
@@ -10716,7 +10715,7 @@ window.ROTATION = {
      "slot": 281,
      "species": "Woobat",
      "level": 25,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
