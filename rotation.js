@@ -5160,24 +5160,23 @@ window.ROTATION = {
     },
     {
      "slot": 239,
-     "species": "Yamper",
-     "level": 18,
-     "hosted": 8,
-     "approx": true,
+     "species": "Whismur",
+     "level": 28,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Mild",
-      "ability": "Ball Fetch",
+      "nature": "Hardy",
+      "ability": "Soundproof",
       "abilityHidden": false,
       "ivs": [
-       21,
+       30,
+       30,
        31,
-       17,
-       22,
-       17,
-       31
+       27,
+       31,
+       29
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9838,7 +9837,7 @@ window.ROTATION = {
      "slot": 205,
      "species": "Rotom",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
