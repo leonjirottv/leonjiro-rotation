@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Sandile",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -10522,7 +10522,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Tangela",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
