@@ -4700,24 +4700,23 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": "Umbreon",
-     "level": 56,
-     "hosted": 8,
-     "approx": true,
+     "species": "Togedemaru",
+     "level": 57,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Careful",
-      "ability": "Synchronize",
-      "abilityHidden": false,
+      "nature": "Naughty",
+      "ability": "Sturdy",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       2,
        31,
        31,
-       30
+       31,
+       28
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5200,7 +5199,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 275,
-   "known": 268,
+   "known": 269,
    "listChanged": "2026-12-07 21:12:15",
    "slots": [
     {
@@ -9332,7 +9331,26 @@ window.ROTATION = {
     },
     {
      "slot": 185,
-     "species": null
+     "species": "Pumpkaboo",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       31,
+       31,
+       22,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 186,
