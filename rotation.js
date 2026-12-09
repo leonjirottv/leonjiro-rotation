@@ -2226,8 +2226,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -2780,10 +2779,6 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": null
-    },
-    {
-     "slot": 138,
      "species": "Magnezone",
      "level": 59,
      "hosted": 4,
@@ -2805,6 +2800,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 138,
+     "species": null
     },
     {
      "slot": 139,
@@ -3572,10 +3571,6 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": null
-    },
-    {
-     "slot": 180,
      "species": "Salazzle",
      "level": 58,
      "hosted": 4,
@@ -3597,6 +3592,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 180,
+     "species": null
     },
     {
      "slot": 181,
@@ -4284,10 +4283,6 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": null
-    },
-    {
-     "slot": 222,
      "species": "Stonjourner",
      "level": 59,
      "hosted": 2,
@@ -4309,6 +4304,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 222,
+     "species": null
     },
     {
      "slot": 223,
@@ -5300,26 +5299,25 @@ window.ROTATION = {
     },
     {
      "slot": 18,
-     "species": "Barboach",
-     "level": 26,
-     "hosted": 12,
-     "approx": true,
+     "species": "Barbaracle",
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "ability": "Anticipation",
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Sniper",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       6,
-       16,
-       19,
        31,
-       30
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Brave",
+      "stars": 5,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
