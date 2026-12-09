@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Darumaka",
      "level": 29,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -10538,7 +10538,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Anorith",
      "level": 38,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
