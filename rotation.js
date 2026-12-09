@@ -2180,7 +2180,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Honedge",
      "level": 36,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -2203,9 +2203,24 @@ window.ROTATION = {
      "slot": 106,
      "species": "Hoothoot",
      "level": 18,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Insomnia",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       28,
+       31,
+       31,
+       16,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 107,
@@ -2361,10 +2376,6 @@ window.ROTATION = {
     },
     {
      "slot": 116,
-     "species": null
-    },
-    {
-     "slot": 117,
      "species": "Karrablast",
      "level": 25,
      "hosted": 2,
@@ -2386,6 +2397,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 117,
+     "species": null
     },
     {
      "slot": 118,
@@ -3153,10 +3168,6 @@ window.ROTATION = {
     },
     {
      "slot": 158,
-     "species": null
-    },
-    {
-     "slot": 159,
      "species": "Oddish",
      "level": null,
      "hosted": 4,
@@ -3178,6 +3189,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 159,
+     "species": null
     },
     {
      "slot": 160,
@@ -3849,10 +3864,6 @@ window.ROTATION = {
     },
     {
      "slot": 200,
-     "species": null
-    },
-    {
-     "slot": 201,
      "species": "Whismur",
      "level": 28,
      "hosted": 9,
@@ -3874,6 +3885,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 201,
+     "species": null
     },
     {
      "slot": 202,
@@ -4689,10 +4704,6 @@ window.ROTATION = {
     },
     {
      "slot": 242,
-     "species": null
-    },
-    {
-     "slot": 243,
      "species": "Vespiquen",
      "level": null,
      "hosted": 2,
@@ -4714,6 +4725,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 5
      }
+    },
+    {
+     "slot": 243,
+     "species": null
     },
     {
      "slot": 244,
@@ -5262,26 +5277,25 @@ window.ROTATION = {
     },
     {
      "slot": 17,
-     "species": "Barbaracle",
-     "level": null,
-     "hosted": 12,
-     "approx": true,
+     "species": "Baltoy",
+     "level": 28,
+     "hosted": 1,
      "stats": {
-      "ability": "Sniper",
+      "gender": "Genderless",
+      "nature": "Bold",
+      "ability": "Levitate",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
+       21,
        31,
-       31,
-       31,
-       31,
-       31,
+       17,
+       22,
+       17,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
