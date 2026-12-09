@@ -1996,7 +1996,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -5088,8 +5088,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -5103,7 +5102,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
