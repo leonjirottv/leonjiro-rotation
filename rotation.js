@@ -1529,13 +1529,12 @@ window.ROTATION = {
      "slot": 67,
      "species": "Durant",
      "level": 56,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Hustle",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1544,9 +1543,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11391,7 +11390,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
