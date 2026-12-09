@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Krabby",
      "level": 16,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -10467,19 +10467,14 @@ window.ROTATION = {
     },
     {
      "slot": 270,
-     "species": null
-    },
-    {
-     "slot": 271,
      "species": "Wailmer",
      "level": 46,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Water Veil",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        8,
@@ -10488,10 +10483,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 271,
+     "species": null
     },
     {
      "slot": 272,
@@ -10547,10 +10546,6 @@ window.ROTATION = {
     },
     {
      "slot": 275,
-     "species": null
-    },
-    {
-     "slot": 276,
      "species": "Wynaut",
      "level": 20,
      "hosted": 8,
@@ -10574,11 +10569,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 277,
+     "slot": 276,
      "species": null
     },
     {
-     "slot": 278,
+     "slot": 277,
      "species": "Xatu",
      "level": 47,
      "hosted": 2,
@@ -10600,6 +10595,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 278,
+     "species": null
     },
     {
      "slot": 279,
@@ -10655,10 +10654,6 @@ window.ROTATION = {
     },
     {
      "slot": 282,
-     "species": null
-    },
-    {
-     "slot": 283,
      "species": "Zorua",
      "level": 36,
      "hosted": 8,
@@ -10680,6 +10675,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 283,
+     "species": null
     },
     {
      "slot": 284,
