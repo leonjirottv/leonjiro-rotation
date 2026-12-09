@@ -1605,7 +1605,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Flareon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -10608,7 +10608,7 @@ window.ROTATION = {
      "slot": 277,
      "species": "Wimpod",
      "level": 19,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
