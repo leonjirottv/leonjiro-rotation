@@ -954,7 +954,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Chinchou",
      "level": 25,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
