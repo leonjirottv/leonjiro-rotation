@@ -423,26 +423,25 @@ window.ROTATION = {
     },
     {
      "slot": 19,
-     "species": "Barboach",
-     "level": 26,
-     "hosted": 6,
-     "approx": true,
+     "species": "Basculin",
+     "level": 35,
+     "hosted": 1,
      "stats": {
-      "ability": "Anticipation",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Timid",
+      "ability": "Reckless",
+      "abilityHidden": false,
       "ivs": [
        31,
-       6,
-       16,
-       19,
+       25,
        31,
-       30
+       31,
+       31,
+       31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10323,26 +10322,25 @@ window.ROTATION = {
     },
     {
      "slot": 224,
-     "species": "Skrelp",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Silicobra",
+     "level": 20,
+     "hosted": 1,
      "stats": {
-      "ability": "Poison Point",
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Sand Spit",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       26,
+       16,
        31,
+       29,
        31,
-       31,
-       31,
+       19,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
