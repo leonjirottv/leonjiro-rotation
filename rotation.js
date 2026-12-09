@@ -425,7 +425,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Basculin",
      "level": 35,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -446,24 +446,23 @@ window.ROTATION = {
     },
     {
      "slot": 20,
-     "species": "Basculin",
-     "level": 35,
-     "hosted": 6,
-     "approx": true,
+     "species": "Beldum",
+     "level": 27,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Bold",
-      "ability": "Adaptability",
+      "gender": "Genderless",
+      "nature": "Hardy",
+      "ability": "Clear Body",
       "abilityHidden": false,
       "ivs": [
+       2,
        31,
        31,
-       29,
-       12,
-       21,
-       0
+       9,
+       3,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10324,7 +10323,7 @@ window.ROTATION = {
      "slot": 224,
      "species": "Silicobra",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
