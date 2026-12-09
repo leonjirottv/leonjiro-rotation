@@ -1276,8 +1276,7 @@ window.ROTATION = {
      "slot": 56,
      "species": "Deino",
      "level": 29,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -1291,7 +1290,7 @@ window.ROTATION = {
        21,
        24
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11195,7 +11194,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Toxel",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
