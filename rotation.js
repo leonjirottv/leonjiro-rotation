@@ -1619,26 +1619,25 @@ window.ROTATION = {
     },
     {
      "slot": 71,
-     "species": "Escavalier",
-     "level": 58,
-     "hosted": 6,
-     "approx": true,
+     "species": "Elgyem",
+     "level": 26,
+     "hosted": 1,
      "stats": {
-      "ability": "Overcoat",
-      "abilityHidden": true,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Naughty",
+      "ability": "Telepathy",
+      "abilityHidden": false,
       "ivs": [
        31,
-       20,
        31,
-       31,
-       31,
+       25,
+       29,
+       26,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
