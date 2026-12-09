@@ -1642,24 +1642,23 @@ window.ROTATION = {
     },
     {
      "slot": 72,
-     "species": "Espeon",
-     "level": 59,
-     "hosted": 6,
-     "approx": true,
+     "species": "Escavalier",
+     "level": 58,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Magic Bounce",
+      "nature": "Mild",
+      "ability": "Overcoat",
       "abilityHidden": true,
       "ivs": [
        31,
-       31,
+       20,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11531,26 +11530,25 @@ window.ROTATION = {
     },
     {
      "slot": 267,
-     "species": "Wimpod",
-     "level": 19,
-     "hosted": 8,
-     "approx": true,
+     "species": "Wailmer",
+     "level": 46,
+     "hosted": 1,
      "stats": {
-      "ability": "Wimp Out",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Mild",
+      "ability": "Water Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
-       28,
-       19,
+       8,
+       15,
        31,
-       24,
+       31,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
