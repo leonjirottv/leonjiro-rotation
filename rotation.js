@@ -5001,7 +5001,7 @@ window.ROTATION = {
      "slot": 232,
      "species": "Venusaur",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -9667,7 +9667,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Rockruff",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
