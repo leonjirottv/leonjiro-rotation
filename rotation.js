@@ -1445,23 +1445,23 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": "Vulpix",
+     "species": "Sandile",
      "level": null,
-     "hosted": 7,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Rash",
-      "ability": "Flash Fire",
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Intimidate",
       "abilityHidden": false,
       "ivs": [
        31,
+       31,
        29,
-       31,
-       31,
-       22,
+       25,
+       29,
        31
       ],
-      "stars": 1,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
@@ -10522,7 +10522,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Tangela",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
