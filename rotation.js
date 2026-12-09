@@ -2065,22 +2065,21 @@ window.ROTATION = {
      "slot": 100,
      "species": "Hawlucha",
      "level": 56,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
-      "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Mold Breaker",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Unburden",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       15,
-       16,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2255,15 +2254,15 @@ window.ROTATION = {
     },
     {
      "slot": 110,
-     "species": null
-    },
-    {
-     "slot": 111,
      "species": "Indeedee",
      "level": 59,
      "hosted": 4,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 111,
+     "species": null
     },
     {
      "slot": 112,
@@ -2715,15 +2714,15 @@ window.ROTATION = {
     },
     {
      "slot": 132,
-     "species": null
-    },
-    {
-     "slot": 133,
      "species": "Lycanroc",
      "level": null,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 133,
+     "species": null
     },
     {
      "slot": 134,
@@ -3063,10 +3062,6 @@ window.ROTATION = {
     },
     {
      "slot": 154,
-     "species": null
-    },
-    {
-     "slot": 155,
      "species": "NidoranF",
      "level": 39,
      "hosted": 4,
@@ -3088,6 +3083,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 155,
+     "species": null
     },
     {
      "slot": 156,
@@ -5132,7 +5131,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Aron",
      "level": 38,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -5155,8 +5154,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Arrokuda",
      "level": 15,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -5170,7 +5168,7 @@ window.ROTATION = {
        7,
        23
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
