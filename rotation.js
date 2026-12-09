@@ -2226,7 +2226,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -2249,9 +2249,24 @@ window.ROTATION = {
      "slot": 108,
      "species": "Impidimp",
      "level": 36,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Prankster",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 109,
@@ -2399,10 +2414,6 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": null
-    },
-    {
-     "slot": 118,
      "species": "Kirlia",
      "level": 48,
      "hosted": 2,
@@ -2424,6 +2435,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 118,
+     "species": null
     },
     {
      "slot": 119,
@@ -2803,15 +2818,15 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": null
-    },
-    {
-     "slot": 139,
      "species": "Manectric",
      "level": 57,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 139,
+     "species": null
     },
     {
      "slot": 140,
@@ -3191,10 +3206,6 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": null
-    },
-    {
-     "slot": 160,
      "species": "Omastar",
      "level": 59,
      "hosted": 4,
@@ -3216,6 +3227,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 160,
+     "species": null
     },
     {
      "slot": 161,
@@ -5322,24 +5337,23 @@ window.ROTATION = {
     },
     {
      "slot": 19,
-     "species": "Basculin",
-     "level": 59,
-     "hosted": 12,
-     "approx": true,
+     "species": "Barboach",
+     "level": 26,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Lonely",
-      "ability": "Mold Breaker",
-      "abilityHidden": true,
+      "nature": "Brave",
+      "ability": "Anticipation",
+      "abilityHidden": false,
       "ivs": [
        31,
+       6,
+       16,
+       19,
        31,
-       31,
-       31,
-       31,
-       31
+       30
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
