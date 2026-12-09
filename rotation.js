@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Stoutland",
      "level": 58,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -10536,21 +10536,21 @@ window.ROTATION = {
     },
     {
      "slot": 273,
-     "species": "Lillipup",
-     "level": 29,
-     "hosted": 4,
+     "species": "Anorith",
+     "level": 38,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Serious",
-      "ability": "Pickup",
+      "nature": "Impish",
+      "ability": "Battle Armor",
       "abilityHidden": false,
       "ivs": [
+       24,
        31,
        31,
-       29,
        31,
        31,
-       20
+       30
       ],
       "stars": null,
       "shiny": "square",
