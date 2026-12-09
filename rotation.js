@@ -5114,15 +5114,14 @@ window.ROTATION = {
     },
     {
      "slot": 237,
-     "species": "Xatu",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "species": "Weavile",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Timid",
-      "ability": "Early Bird",
-      "abilityHidden": false,
+      "nature": "Adamant",
+      "ability": "Pickpocket",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -9794,7 +9793,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Rotom",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
