@@ -1879,24 +1879,23 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": "Gothita",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
+     "species": "Gothitelle",
+     "level": 57,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Competitive",
-      "abilityHidden": false,
+      "nature": "Jolly",
+      "ability": "Shadow Tag",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4892,13 +4891,12 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": 58,
-     "hosted": 16,
-     "approx": true,
+     "hosted": 18,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Unburden",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4907,9 +4905,9 @@ window.ROTATION = {
        31,
        0
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
