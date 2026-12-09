@@ -1299,7 +1299,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Dewpider",
      "level": 25,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
