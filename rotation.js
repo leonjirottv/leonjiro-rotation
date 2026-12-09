@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Vulpix",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -10520,23 +10520,23 @@ window.ROTATION = {
     },
     {
      "slot": 273,
-     "species": "Kangaskhan",
+     "species": "Tangela",
      "level": null,
-     "hosted": 6,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Inner Focus",
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Regenerator",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
-       31,
+       30,
        31,
        31
       ],
-      "stars": 5,
+      "stars": 4,
       "shiny": "square",
       "gmax": false
      }
