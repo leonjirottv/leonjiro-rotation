@@ -4610,7 +4610,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Stunky",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
