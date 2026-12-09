@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Darumaka",
      "level": 29,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -10520,21 +10520,21 @@ window.ROTATION = {
     },
     {
      "slot": 273,
-     "species": "Lunatone",
-     "level": 57,
-     "hosted": 4,
+     "species": "Aron",
+     "level": 38,
+     "hosted": 2,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Lax",
-      "ability": "Levitate",
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
        31,
-       21,
        31,
        31,
+       8,
        31,
-       31
+       28
       ],
       "stars": null,
       "shiny": "square",
