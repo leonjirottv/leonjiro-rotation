@@ -1023,7 +1023,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Comfey",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -1044,24 +1044,23 @@ window.ROTATION = {
     },
     {
      "slot": 46,
-     "species": "Armaldo",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "species": "Corphish",
+     "level": 26,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Battle Armor",
+      "nature": "Serious",
+      "ability": "Hyper Cutter",
       "abilityHidden": false,
       "ivs": [
+       26,
+       27,
        31,
        31,
        31,
-       31,
-       31,
-       31
+       28
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10949,7 +10948,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "Tangrowth",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
