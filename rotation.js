@@ -264,22 +264,21 @@ window.ROTATION = {
      "slot": 12,
      "species": "Arrokuda",
      "level": 35,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Bashful",
+      "nature": "Sassy",
       "ability": "Swift Swim",
       "abilityHidden": false,
       "ivs": [
-       23,
+       27,
        31,
-       5,
-       22,
-       7,
-       23
+       31,
+       31,
+       30,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
