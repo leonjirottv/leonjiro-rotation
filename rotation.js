@@ -1973,7 +1973,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -1996,9 +1996,24 @@ window.ROTATION = {
      "slot": 97,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 98,
@@ -2202,10 +2217,6 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": null
-    },
-    {
-     "slot": 108,
      "species": "Hydreigon",
      "level": null,
      "hosted": 4,
@@ -2227,6 +2238,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 108,
+     "species": null
     },
     {
      "slot": 109,
@@ -3034,15 +3049,15 @@ window.ROTATION = {
     },
     {
      "slot": 152,
-     "species": null
-    },
-    {
-     "slot": 153,
      "species": "Munna",
      "level": 18,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 153,
+     "species": null
     },
     {
      "slot": 154,
@@ -3462,10 +3477,6 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": null
-    },
-    {
-     "slot": 175,
      "species": "Rockruff",
      "level": 37,
      "hosted": 2,
@@ -3487,6 +3498,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 175,
+     "species": null
     },
     {
      "slot": 176,
@@ -4214,10 +4229,6 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": null
-    },
-    {
-     "slot": 220,
      "species": "Starmie",
      "level": 58,
      "hosted": 2,
@@ -4239,6 +4250,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 220,
+     "species": null
     },
     {
      "slot": 221,
@@ -5050,13 +5065,12 @@ window.ROTATION = {
      "slot": 8,
      "species": "Appletun",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Gluttony",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5065,9 +5079,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
