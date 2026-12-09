@@ -1445,21 +1445,21 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": "Stunfisk",
-     "level": 59,
-     "hosted": 2,
+     "species": "Darumaka",
+     "level": 29,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Hardy",
-      "ability": "Mimicry",
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Hustle",
       "abilityHidden": false,
       "ivs": [
+       23,
+       27,
        31,
        31,
-       31,
-       31,
-       31,
-       21
+       15,
+       20
       ],
       "stars": null,
       "shiny": "square",
@@ -10520,21 +10520,21 @@ window.ROTATION = {
     },
     {
      "slot": 273,
-     "species": "Conkeldurr",
-     "level": 58,
-     "hosted": 3,
+     "species": "Lunatone",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Iron Fist",
-      "abilityHidden": true,
+      "gender": "Genderless",
+      "nature": "Lax",
+      "ability": "Levitate",
+      "abilityHidden": false,
       "ivs": [
        31,
-       30,
+       21,
        31,
        31,
        31,
-       30
+       31
       ],
       "stars": null,
       "shiny": "square",
