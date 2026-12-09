@@ -5185,7 +5185,7 @@ window.ROTATION = {
      "slot": 240,
      "species": "Wimpod",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -5249,7 +5249,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 18,
+     "hosted": 16,
      "approx": true,
      "stats": {
       "ability": "Synchronize",
@@ -5273,7 +5273,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": 57,
-     "hosted": 18,
+     "hosted": 16,
      "approx": true,
      "stats": {
       "ability": "Pressure",
@@ -5297,7 +5297,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": 58,
-     "hosted": 18,
+     "hosted": 16,
      "approx": true,
      "stats": {
       "ability": "Unburden",
@@ -5349,7 +5349,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Aggron",
      "level": 59,
-     "hosted": 18,
+     "hosted": 16,
      "approx": true,
      "stats": {
       "ability": "Sturdy",
@@ -5373,7 +5373,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Altaria",
      "level": 57,
-     "hosted": 18,
+     "hosted": 16,
      "approx": true,
      "stats": {
       "ability": "Cloud Nine",
@@ -9859,7 +9859,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Rotom",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
