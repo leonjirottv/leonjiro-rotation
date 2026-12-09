@@ -2433,22 +2433,21 @@ window.ROTATION = {
      "slot": 116,
      "species": "Karrablast",
      "level": 25,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
+      "nature": "Serious",
       "ability": "Shed Skin",
       "abilityHidden": false,
       "ivs": [
-       25,
+       31,
        18,
+       31,
        30,
-       30,
-       30,
+       21,
        31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2631,10 +2630,6 @@ window.ROTATION = {
     },
     {
      "slot": 125,
-     "species": null
-    },
-    {
-     "slot": 126,
      "species": "Lickitung",
      "level": 49,
      "hosted": 4,
@@ -2656,6 +2651,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 126,
+     "species": null
     },
     {
      "slot": 127,
@@ -3351,10 +3350,6 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": null
-    },
-    {
-     "slot": 165,
      "species": "Petilil",
      "level": null,
      "hosted": 4,
@@ -3376,6 +3371,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 3
      }
+    },
+    {
+     "slot": 165,
+     "species": null
     },
     {
      "slot": 166,
@@ -4387,10 +4386,6 @@ window.ROTATION = {
     },
     {
      "slot": 223,
-     "species": null
-    },
-    {
-     "slot": 224,
      "species": "Stunky",
      "level": null,
      "hosted": 2,
@@ -4412,6 +4407,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 1
      }
+    },
+    {
+     "slot": 224,
+     "species": null
     },
     {
      "slot": 225,
@@ -5587,7 +5586,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Bouffalant",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
