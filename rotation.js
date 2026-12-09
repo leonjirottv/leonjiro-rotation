@@ -1812,7 +1812,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Gothita",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -4832,13 +4832,12 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 16,
-     "approx": true,
+     "hosted": 17,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Synchronize",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        14,
        31,
@@ -4847,9 +4846,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Lonely",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -10855,7 +10854,7 @@ window.ROTATION = {
      "slot": 285,
      "species": "Yamper",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
