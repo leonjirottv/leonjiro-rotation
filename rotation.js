@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 242,
-   "known": 238,
+   "known": 239,
    "listChanged": "2026-12-07 21:10:19",
    "slots": [
     {
@@ -837,7 +837,26 @@ window.ROTATION = {
     },
     {
      "slot": 37,
-     "species": null
+     "species": "Charizard",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 38,
@@ -10782,26 +10801,25 @@ window.ROTATION = {
     },
     {
      "slot": 239,
-     "species": "Sylveon",
-     "level": null,
-     "hosted": 10,
-     "approx": true,
+     "species": "Staryu",
+     "level": 39,
+     "hosted": 2,
      "stats": {
-      "ability": "Pixilate",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Genderless",
+      "nature": "Mild",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       31,
+       22,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
