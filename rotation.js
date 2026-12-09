@@ -1445,23 +1445,23 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": "Darumaka",
-     "level": 29,
-     "hosted": 13,
+     "species": "Cottonee",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Hustle",
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Infiltrator",
       "abilityHidden": false,
       "ivs": [
-       23,
-       27,
        31,
        31,
-       15,
-       20
+       29,
+       31,
+       31,
+       27
       ],
-      "stars": null,
+      "stars": 2,
       "shiny": "square",
       "gmax": false
      }
@@ -10536,21 +10536,21 @@ window.ROTATION = {
     },
     {
      "slot": 273,
-     "species": "Anorith",
-     "level": 38,
-     "hosted": 10,
+     "species": "Horsea",
+     "level": 16,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
+      "gender": "Female",
       "nature": "Impish",
-      "ability": "Battle Armor",
+      "ability": "Sniper",
       "abilityHidden": false,
       "ivs": [
-       24,
+       9,
+       11,
        31,
-       31,
-       31,
-       31,
-       30
+       9,
+       8,
+       31
       ],
       "stars": null,
       "shiny": "square",
