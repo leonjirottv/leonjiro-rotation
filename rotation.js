@@ -218,8 +218,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Cradily",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -233,7 +232,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10135,15 +10134,14 @@ window.ROTATION = {
     },
     {
      "slot": 217,
-     "species": "Shuckle",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Sharpedo",
+     "level": 56,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
+      "nature": "Lax",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -10152,7 +10150,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
