@@ -492,26 +492,25 @@ window.ROTATION = {
     },
     {
      "slot": 22,
-     "species": "Bewear",
-     "level": 38,
-     "hosted": 6,
-     "approx": true,
+     "species": "Roggenrola",
+     "level": 15,
+     "hosted": 1,
      "stats": {
-      "ability": "Fluffy",
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Weak Armor",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
+       30,
+       28,
+       8,
        31,
-       31,
-       19,
-       31,
-       31,
-       31
+       21,
+       16
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10368,7 +10367,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Sizzlipede",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
