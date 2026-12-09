@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Lickilicky",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -10536,21 +10536,21 @@ window.ROTATION = {
     },
     {
      "slot": 273,
-     "species": "Kabuto",
-     "level": 16,
-     "hosted": 2,
+     "species": "Ponyta",
+     "level": 26,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
-      "ability": "Weak Armor",
-      "abilityHidden": true,
+      "nature": "Rash",
+      "ability": "Run Away",
+      "abilityHidden": false,
       "ivs": [
+       13,
        31,
-       6,
-       16,
-       19,
+       29,
        31,
-       30
+       30,
+       31
       ],
       "stars": null,
       "shiny": "square",
