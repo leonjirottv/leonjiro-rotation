@@ -1950,7 +1950,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -5010,26 +5010,25 @@ window.ROTATION = {
     },
     {
      "slot": 7,
-     "species": "Altaria",
-     "level": 57,
-     "hosted": 16,
-     "approx": true,
+     "species": "Anorith",
+     "level": 38,
+     "hosted": 1,
      "stats": {
-      "ability": "Cloud Nine",
-      "abilityHidden": true,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Impish",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
       "ivs": [
+       24,
        31,
        31,
        31,
-       5,
        31,
-       31
+       30
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
