@@ -9481,7 +9481,7 @@ window.ROTATION = {
      "slot": 191,
      "species": "Remoraid",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
