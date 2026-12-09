@@ -1445,21 +1445,21 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": "Goldeen",
-     "level": 37,
-     "hosted": 2,
+     "species": "Mantyke",
+     "level": 18,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Swift Swim",
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Water Absorb",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       31,
-       27,
-       23
+       22,
+       23,
+       25
       ],
       "stars": null,
       "shiny": "square",
@@ -10492,7 +10492,7 @@ window.ROTATION = {
      "slot": 271,
      "species": "Walrein",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
