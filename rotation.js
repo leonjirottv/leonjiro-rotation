@@ -1230,9 +1230,24 @@ window.ROTATION = {
      "slot": 54,
      "species": "Darmanitan",
      "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Zen Mode",
+      "abilityHidden": true,
+      "ivs": [
+       26,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 55,
@@ -11156,26 +11171,25 @@ window.ROTATION = {
     },
     {
      "slot": 252,
-     "species": "Tympole",
-     "level": null,
-     "hosted": 10,
-     "approx": true,
+     "species": "Togepi",
+     "level": 18,
+     "hosted": 2,
      "stats": {
-      "ability": "Swift Swim",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Mild",
+      "ability": "Hustle",
+      "abilityHidden": false,
       "ivs": [
-       25,
-       20,
+       21,
        31,
-       31,
-       31,
+       17,
+       22,
+       17,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
