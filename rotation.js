@@ -377,24 +377,23 @@ window.ROTATION = {
     },
     {
      "slot": 17,
-     "species": "Baltoy",
+     "species": "Barbaracle",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Bashful",
-      "ability": "Levitate",
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Sniper",
       "abilityHidden": false,
       "ivs": [
-       25,
-       25,
-       26,
-       7,
        31,
-       20
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -10263,15 +10262,14 @@ window.ROTATION = {
     },
     {
      "slot": 222,
-     "species": "Skarmory",
-     "level": 57,
-     "hosted": 4,
-     "approx": true,
+     "species": "Shuckle",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Sturdy",
-      "abilityHidden": false,
+      "nature": "Jolly",
+      "ability": "Contrary",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
