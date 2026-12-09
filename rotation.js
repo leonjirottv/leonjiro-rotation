@@ -195,8 +195,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Arctozolt",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -210,7 +209,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10115,7 +10114,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Seismitoad",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
