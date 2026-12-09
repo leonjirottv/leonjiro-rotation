@@ -1628,7 +1628,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Fletchling",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -1649,26 +1649,25 @@ window.ROTATION = {
     },
     {
      "slot": 82,
-     "species": "Flareon",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
+     "species": "Fomantis",
+     "level": 37,
+     "hosted": 1,
      "stats": {
-      "ability": "Flash Fire",
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Leaf Guard",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
+       27,
+       16,
        31,
        31,
        31,
-       31,
-       31,
-       31
+       28
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -10671,21 +10670,21 @@ window.ROTATION = {
     },
     {
      "slot": 279,
-     "species": "Woobat",
-     "level": 25,
-     "hosted": 6,
+     "species": "Wishiwashi",
+     "level": 49,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Unaware",
+      "nature": "Docile",
+      "ability": "Schooling",
       "abilityHidden": false,
       "ivs": [
+       31,
        30,
        31,
-       22,
        31,
        31,
-       30
+       31
       ],
       "stars": null,
       "shiny": "square",
@@ -10697,11 +10696,12 @@ window.ROTATION = {
      "species": "Wynaut",
      "level": 20,
      "hosted": 8,
+     "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
       "ability": "Shadow Tag",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        3,
        18,
@@ -10710,9 +10710,9 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": null,
+      "nature": "Naive",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -10720,11 +10720,12 @@ window.ROTATION = {
      "species": "Xatu",
      "level": 47,
      "hosted": 2,
+     "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
       "ability": "Early Bird",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        29,
        31,
@@ -10733,9 +10734,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Hasty",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -10743,11 +10744,12 @@ window.ROTATION = {
      "species": "Yamask",
      "level": 18,
      "hosted": 8,
+     "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Brave",
       "ability": "Wandering Spirit",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        22,
        30,
@@ -10756,9 +10758,9 @@ window.ROTATION = {
        30,
        31
       ],
-      "stars": null,
+      "nature": "Brave",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -10766,11 +10768,12 @@ window.ROTATION = {
      "species": "Yamper",
      "level": 18,
      "hosted": 8,
+     "approx": true,
      "stats": {
-      "gender": "Male",
-      "nature": "Mild",
       "ability": "Ball Fetch",
       "abilityHidden": false,
+      "gender": "Male",
+      "gmax": false,
       "ivs": [
        21,
        31,
@@ -10779,9 +10782,9 @@ window.ROTATION = {
        17,
        31
       ],
-      "stars": null,
+      "nature": "Mild",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -10789,20 +10792,21 @@ window.ROTATION = {
      "species": "Zorua",
      "level": 36,
      "hosted": 8,
+     "approx": true,
      "stats": {
       "gender": "Male",
-      "nature": "Quiet",
+      "nature": "Naive",
       "ability": "Illusion",
-      "abilityHidden": false,
+      "abilityHidden": true,
       "ivs": [
-       24,
-       12,
+       3,
+       18,
+       4,
+       11,
        31,
-       31,
-       31,
-       13
+       5
       ],
-      "stars": null,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -10812,11 +10816,12 @@ window.ROTATION = {
      "species": "Zubat",
      "level": 27,
      "hosted": 8,
+     "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Mild",
       "ability": "Infiltrator",
       "abilityHidden": true,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10825,9 +10830,9 @@ window.ROTATION = {
        28,
        31
       ],
-      "stars": null,
+      "nature": "Mild",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     }
    ]
