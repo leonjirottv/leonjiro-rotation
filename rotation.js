@@ -2111,13 +2111,12 @@ window.ROTATION = {
      "slot": 102,
      "species": "Helioptile",
      "level": 29,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
+      "gender": "Female",
+      "nature": "Serious",
       "ability": "Dry Skin",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2126,9 +2125,9 @@ window.ROTATION = {
        31,
        22
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -2285,15 +2284,15 @@ window.ROTATION = {
     },
     {
      "slot": 112,
-     "species": null
-    },
-    {
-     "slot": 113,
      "species": "Jangmoo",
      "level": 18,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 113,
+     "species": null
     },
     {
      "slot": 114,
@@ -3085,10 +3084,6 @@ window.ROTATION = {
     },
     {
      "slot": 155,
-     "species": null
-    },
-    {
-     "slot": 156,
      "species": "NidoranM",
      "level": 39,
      "hosted": 4,
@@ -3110,6 +3105,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 156,
+     "species": null
     },
     {
      "slot": 157,
@@ -4249,10 +4248,6 @@ window.ROTATION = {
     },
     {
      "slot": 220,
-     "species": null
-    },
-    {
-     "slot": 221,
      "species": "Staryu",
      "level": 35,
      "hosted": 2,
@@ -4274,6 +4269,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 221,
+     "species": null
     },
     {
      "slot": 222,
@@ -5197,26 +5196,25 @@ window.ROTATION = {
     },
     {
      "slot": 14,
-     "species": "Aurorus",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
+     "species": "Axew",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "ability": "Refrigerate",
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Mold Breaker",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
+       21,
        31,
-       31,
-       31,
-       31,
-       31,
-       31
+       5,
+       1,
+       18,
+       27
       ],
-      "nature": "Mild",
+      "stars": 1,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
