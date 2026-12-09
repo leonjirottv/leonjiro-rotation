@@ -1470,7 +1470,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Exeggcute",
      "level": 45,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -10521,7 +10521,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Aron",
      "level": 38,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
