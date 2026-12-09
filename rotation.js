@@ -2088,13 +2088,12 @@ window.ROTATION = {
      "slot": 101,
      "species": "Heatmor",
      "level": 58,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Flash Fire",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2103,9 +2102,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -2262,10 +2261,6 @@ window.ROTATION = {
     },
     {
      "slot": 111,
-     "species": null
-    },
-    {
-     "slot": 112,
      "species": "Inkay",
      "level": 35,
      "hosted": 2,
@@ -2287,6 +2282,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 112,
+     "species": null
     },
     {
      "slot": 113,
@@ -2722,15 +2721,15 @@ window.ROTATION = {
     },
     {
      "slot": 133,
-     "species": null
-    },
-    {
-     "slot": 134,
      "species": "Lycanroc",
      "level": 56,
      "hosted": 8,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 134,
+     "species": null
     },
     {
      "slot": 135,
@@ -3506,10 +3505,6 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": null
-    },
-    {
-     "slot": 177,
      "species": "Rotom",
      "level": 56,
      "hosted": 2,
@@ -3531,6 +3526,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 177,
+     "species": null
     },
     {
      "slot": 178,
@@ -3822,10 +3821,6 @@ window.ROTATION = {
     },
     {
      "slot": 198,
-     "species": null
-    },
-    {
-     "slot": 199,
      "species": "Shelmet",
      "level": 39,
      "hosted": 2,
@@ -3847,6 +3842,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 199,
+     "species": null
     },
     {
      "slot": 200,
@@ -5154,7 +5153,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Arrokuda",
      "level": 15,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
