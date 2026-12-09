@@ -1445,23 +1445,23 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": "Cottonee",
+     "species": "Vulpix",
      "level": null,
-     "hosted": 8,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Modest",
-      "ability": "Infiltrator",
+      "nature": "Rash",
+      "ability": "Flash Fire",
       "abilityHidden": false,
       "ivs": [
-       31,
        31,
        29,
        31,
        31,
-       27
+       22,
+       31
       ],
-      "stars": 2,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -4600,23 +4600,7 @@ window.ROTATION = {
      "level": 19,
      "hosted": 2,
      "approx": true,
-     "stats": {
-      "ability": "Flash Fire",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       31,
-       30,
-       16,
-       9,
-       31,
-       29
-      ],
-      "nature": "Bashful",
-      "shiny": "square",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 245,
@@ -10536,23 +10520,23 @@ window.ROTATION = {
     },
     {
      "slot": 273,
-     "species": "Horsea",
-     "level": 16,
-     "hosted": 8,
+     "species": "Kangaskhan",
+     "level": null,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Impish",
-      "ability": "Sniper",
-      "abilityHidden": false,
+      "nature": "Adamant",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
       "ivs": [
-       9,
-       11,
        31,
-       9,
-       8,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": null,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
