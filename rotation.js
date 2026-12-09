@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Krabby",
      "level": 16,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -10469,7 +10469,7 @@ window.ROTATION = {
      "slot": 270,
      "species": "Wailmer",
      "level": 46,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
