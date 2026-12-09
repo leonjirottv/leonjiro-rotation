@@ -57,7 +57,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Aegislash",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -9985,7 +9985,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Salazzle",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
