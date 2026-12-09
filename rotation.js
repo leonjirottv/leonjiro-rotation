@@ -1460,7 +1460,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Dubwool",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -1483,8 +1483,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Dunsparce",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -1498,7 +1497,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11347,7 +11346,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Vanillite",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
