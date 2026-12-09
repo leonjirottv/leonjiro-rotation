@@ -1927,7 +1927,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Gourgeist",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -1950,9 +1950,24 @@ window.ROTATION = {
      "slot": 95,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 96,
@@ -2140,10 +2155,6 @@ window.ROTATION = {
     },
     {
      "slot": 105,
-     "species": null
-    },
-    {
-     "slot": 106,
      "species": "Honedge",
      "level": 36,
      "hosted": 4,
@@ -2165,6 +2176,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 106,
+     "species": null
     },
     {
      "slot": 107,
@@ -2576,10 +2591,6 @@ window.ROTATION = {
     },
     {
      "slot": 128,
-     "species": null
-    },
-    {
-     "slot": 129,
      "species": "Lillipup",
      "level": null,
      "hosted": 4,
@@ -2601,6 +2612,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 2
      }
+    },
+    {
+     "slot": 129,
+     "species": null
     },
     {
      "slot": 130,
@@ -3408,10 +3423,6 @@ window.ROTATION = {
     },
     {
      "slot": 173,
-     "species": null
-    },
-    {
-     "slot": 174,
      "species": "Remoraid",
      "level": 27,
      "hosted": 2,
@@ -3433,6 +3444,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 174,
+     "species": null
     },
     {
      "slot": 175,
@@ -3748,10 +3763,6 @@ window.ROTATION = {
     },
     {
      "slot": 196,
-     "species": null
-    },
-    {
-     "slot": 197,
      "species": "Woobat",
      "level": 25,
      "hosted": 7,
@@ -3773,6 +3784,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 197,
+     "species": null
     },
     {
      "slot": 198,
@@ -4972,26 +4987,25 @@ window.ROTATION = {
     },
     {
      "slot": 6,
-     "species": "Aggron",
-     "level": 59,
-     "hosted": 16,
-     "approx": true,
+     "species": "Altaria",
+     "level": 57,
+     "hosted": 2,
      "stats": {
-      "ability": "Sturdy",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Naive",
+      "ability": "Cloud Nine",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
-       31,
+       5,
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
