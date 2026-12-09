@@ -4403,7 +4403,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Sneasel",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -5164,7 +5164,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 275,
-   "known": 267,
+   "known": 268,
    "listChanged": "2026-12-07 21:12:15",
    "slots": [
     {
@@ -8974,7 +8974,26 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": null
+     "species": "Palossand",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Water Compaction",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 172,
