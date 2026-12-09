@@ -4838,24 +4838,23 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": "Wailmer",
-     "level": 47,
-     "hosted": 6,
-     "approx": true,
+     "species": "Trubbish",
+     "level": 26,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Pressure",
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Aftermath",
       "abilityHidden": true,
       "ivs": [
        31,
-       5,
-       8,
-       24,
-       23,
-       31
+       31,
+       31,
+       27,
+       31,
+       29
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9480,11 +9479,26 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": "Riolu",
-     "level": 20,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Remoraid",
+     "level": 15,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       22,
+       31,
+       7,
+       23,
+       21,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 192,
