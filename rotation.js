@@ -9756,7 +9756,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Roselia",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
