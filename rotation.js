@@ -2410,7 +2410,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Kangaskhan",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -5564,7 +5564,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Blipbug",
      "level": 19,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -5585,11 +5585,26 @@ window.ROTATION = {
     },
     {
      "slot": 28,
-     "species": "Bounsweet",
-     "level": null,
-     "hosted": 12,
-     "approx": true,
-     "statsVariants": 3
+     "species": "Bouffalant",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Soundproof",
+      "abilityHidden": true,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 29,
