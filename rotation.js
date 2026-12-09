@@ -2042,7 +2042,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Hatenna",
      "level": 38,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -5132,8 +5132,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Aron",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -5147,7 +5146,7 @@ window.ROTATION = {
        31,
        28
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
