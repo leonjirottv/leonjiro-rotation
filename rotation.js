@@ -1437,13 +1437,12 @@ window.ROTATION = {
      "slot": 63,
      "species": "Druddigon",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Rough Skin",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1452,9 +1451,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11326,7 +11325,7 @@ window.ROTATION = {
      "slot": 259,
      "species": "Umbreon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
