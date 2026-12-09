@@ -4472,7 +4472,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Rotom",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Mild",
@@ -9058,7 +9058,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Perrserker",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
