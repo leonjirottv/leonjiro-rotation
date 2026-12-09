@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Darumaka",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -10522,7 +10522,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Lunatone",
      "level": 57,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
