@@ -1536,22 +1536,21 @@ window.ROTATION = {
      "slot": 77,
      "species": "Farfetchd",
      "level": 39,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Steadfast",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Scrappy",
+      "abilityHidden": true,
       "ivs": [
-       29,
+       5,
        31,
-       29,
        20,
-       27,
+       31,
+       18,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -1738,15 +1737,15 @@ window.ROTATION = {
     },
     {
      "slot": 87,
-     "species": null
-    },
-    {
-     "slot": 88,
      "species": "Frillish",
      "level": 25,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 88,
+     "species": null
     },
     {
      "slot": 89,
@@ -2118,15 +2117,15 @@ window.ROTATION = {
     },
     {
      "slot": 109,
-     "species": null
-    },
-    {
-     "slot": 110,
      "species": "Indeedee",
      "level": null,
      "hosted": 4,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 110,
+     "species": null
     },
     {
      "slot": 111,
@@ -2562,10 +2561,6 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": null
-    },
-    {
-     "slot": 132,
      "species": "Lucario",
      "level": 57,
      "hosted": 4,
@@ -2587,6 +2582,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 132,
+     "species": null
     },
     {
      "slot": 133,
@@ -2926,15 +2925,15 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": null
-    },
-    {
-     "slot": 154,
      "species": "Nickit",
      "level": 20,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 154,
+     "species": null
     },
     {
      "slot": 155,
