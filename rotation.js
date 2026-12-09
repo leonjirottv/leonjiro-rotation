@@ -2203,7 +2203,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Hoothoot",
      "level": 18,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -5279,7 +5279,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Baltoy",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Bold",
