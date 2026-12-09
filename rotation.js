@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 242,
-   "known": 239,
+   "known": 240,
    "listChanged": "2026-12-07 21:10:19",
    "slots": [
     {
@@ -1067,7 +1067,26 @@ window.ROTATION = {
     },
     {
      "slot": 47,
-     "species": null
+     "species": "Cottonee",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       31,
+       27
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 48,
@@ -10971,7 +10990,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Tauros",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
