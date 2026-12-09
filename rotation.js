@@ -310,8 +310,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Azurill",
      "level": 28,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -325,7 +324,7 @@ window.ROTATION = {
        7,
        22
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
