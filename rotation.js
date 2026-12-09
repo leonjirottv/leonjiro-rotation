@@ -4886,7 +4886,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Tympole",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -9541,7 +9541,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Rhyhorn",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
