@@ -1447,7 +1447,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Stoutland",
      "level": 58,
-     "hosted": 7,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -10538,7 +10538,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Lickilicky",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
