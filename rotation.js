@@ -4746,26 +4746,25 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": "Vaporeon",
-     "level": null,
-     "hosted": 6,
-     "approx": true,
+     "species": "Togepi",
+     "level": 16,
+     "hosted": 2,
      "stats": {
-      "ability": "Water Absorb",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Calm",
+      "ability": "Hustle",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
+       27,
        31,
-       31,
-       31
+       28
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -9355,7 +9354,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
