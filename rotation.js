@@ -609,7 +609,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bonsly",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10527,26 +10527,25 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": "Spheal",
-     "level": 37,
-     "hosted": 4,
-     "approx": true,
+     "species": "Smoochum",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "ability": "Thick Fat",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       21,
-       31,
-       31,
-       31,
-       31
-      ],
+      "gender": "Female",
       "nature": "Quiet",
+      "ability": "Forewarn",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       12,
+       3,
+       31,
+       28,
+       10
+      ],
+      "stars": 1,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
