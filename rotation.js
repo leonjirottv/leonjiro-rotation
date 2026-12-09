@@ -2019,8 +2019,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Grubbin",
      "level": 19,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -2034,7 +2033,7 @@ window.ROTATION = {
        24,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2241,15 +2240,15 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": null
-    },
-    {
-     "slot": 109,
      "species": "Impidimp",
      "level": 36,
      "hosted": 6,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 109,
+     "species": null
     },
     {
      "slot": 110,
@@ -2669,10 +2668,6 @@ window.ROTATION = {
     },
     {
      "slot": 130,
-     "species": null
-    },
-    {
-     "slot": 131,
      "species": "Lopunny",
      "level": 58,
      "hosted": 4,
@@ -2694,6 +2689,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 131,
+     "species": null
     },
     {
      "slot": 132,
@@ -3817,15 +3816,15 @@ window.ROTATION = {
     },
     {
      "slot": 197,
-     "species": null
-    },
-    {
-     "slot": 198,
      "species": "Shellos",
      "level": 15,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 198,
+     "species": null
     },
     {
      "slot": 199,
@@ -5088,7 +5087,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Armaldo",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
