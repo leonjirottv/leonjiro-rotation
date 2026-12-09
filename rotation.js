@@ -80,13 +80,12 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Docile",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -95,9 +94,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10006,26 +10005,25 @@ window.ROTATION = {
     },
     {
      "slot": 212,
-     "species": "Sharpedo",
-     "level": 56,
-     "hosted": 4,
-     "approx": true,
+     "species": "Sandygast",
+     "level": 35,
+     "hosted": 2,
      "stats": {
-      "ability": "Rough Skin",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Relaxed",
+      "ability": "Sand Veil",
+      "abilityHidden": true,
       "ivs": [
+       29,
        31,
-       31,
-       31,
+       28,
        31,
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
