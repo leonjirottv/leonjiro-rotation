@@ -287,22 +287,21 @@ window.ROTATION = {
      "slot": 13,
      "species": "Axew",
      "level": 29,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
-      "ability": "Mold Breaker",
+      "nature": "Jolly",
+      "ability": "Rivalry",
       "abilityHidden": false,
       "ivs": [
-       25,
+       26,
        31,
-       4,
-       16,
-       23,
-       31
+       21,
+       31,
+       31,
+       29
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10178,24 +10177,23 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": "Silicobra",
-     "level": 20,
-     "hosted": 4,
-     "approx": true,
+     "species": "Shellos",
+     "level": 18,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Lax",
-      "ability": "Sand Spit",
+      "nature": "Sassy",
+      "ability": "Storm Drain",
       "abilityHidden": false,
       "ivs": [
-       16,
-       31,
-       29,
-       31,
+       28,
+       7,
+       27,
+       15,
        19,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
