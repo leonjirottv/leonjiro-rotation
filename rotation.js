@@ -4976,26 +4976,25 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": "Wingull",
-     "level": 25,
-     "hosted": 10,
-     "approx": true,
+     "species": "Vaporeon",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "ability": "Keen Eye",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       30,
-       31,
-       22,
-       31,
-       31,
-       30
-      ],
       "nature": "Sassy",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9623,7 +9622,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Riolu",
      "level": 16,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
