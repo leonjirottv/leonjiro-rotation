@@ -1833,26 +1833,25 @@ window.ROTATION = {
     },
     {
      "slot": 90,
-     "species": "Goldeen",
-     "level": 37,
+     "species": "Gothita",
+     "level": 25,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Swift Swim",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Naive",
+      "ability": "Competitive",
+      "abilityHidden": false,
       "ivs": [
+       29,
+       25,
        31,
        31,
-       31,
-       31,
-       27,
-       23
+       24,
+       31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -4832,7 +4831,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
