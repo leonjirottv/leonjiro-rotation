@@ -5022,26 +5022,25 @@ window.ROTATION = {
     },
     {
      "slot": 233,
-     "species": "Woobat",
-     "level": 25,
-     "hosted": 8,
-     "approx": true,
+     "species": "Vespiquen",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "ability": "Unaware",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Unnerve",
+      "abilityHidden": true,
       "ivs": [
-       30,
-       31,
-       22,
+       19,
        31,
        31,
-       30
+       31,
+       31,
+       31
       ],
-      "nature": "Sassy",
+      "stars": 5,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9688,11 +9687,26 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": "Rotom",
-     "level": 57,
-     "hosted": 18,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Rockruff",
+     "level": 46,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       23,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 200,
