@@ -2134,13 +2134,12 @@ window.ROTATION = {
      "slot": 103,
      "species": "Hippopotas",
      "level": 26,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Sand Stream",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        18,
        31,
@@ -2149,9 +2148,9 @@ window.ROTATION = {
        28,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -2292,10 +2291,6 @@ window.ROTATION = {
     },
     {
      "slot": 113,
-     "species": null
-    },
-    {
-     "slot": 114,
      "species": "Jolteon",
      "level": null,
      "hosted": 2,
@@ -2317,6 +2312,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 5
      }
+    },
+    {
+     "slot": 114,
+     "species": null
     },
     {
      "slot": 115,
@@ -2728,15 +2727,15 @@ window.ROTATION = {
     },
     {
      "slot": 134,
-     "species": null
-    },
-    {
-     "slot": 135,
      "species": "Machamp",
      "level": 58,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 135,
+     "species": null
     },
     {
      "slot": 136,
@@ -3108,10 +3107,6 @@ window.ROTATION = {
     },
     {
      "slot": 156,
-     "species": null
-    },
-    {
-     "slot": 157,
      "species": "Noibat",
      "level": 26,
      "hosted": 4,
@@ -3133,6 +3128,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 157,
+     "species": null
     },
     {
      "slot": 158,
@@ -3528,15 +3527,15 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": null
-    },
-    {
-     "slot": 178,
      "species": "Rufflet",
      "level": 38,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 178,
+     "species": null
     },
     {
      "slot": 179,
@@ -5198,7 +5197,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Axew",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
