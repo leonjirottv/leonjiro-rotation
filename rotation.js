@@ -218,7 +218,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Cradily",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
