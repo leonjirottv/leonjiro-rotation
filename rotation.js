@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 242,
-   "known": 240,
+   "known": 241,
    "listChanged": "2026-12-07 21:10:19",
    "slots": [
     {
@@ -1205,7 +1205,26 @@ window.ROTATION = {
     },
     {
      "slot": 53,
-     "species": null
+     "species": "Cutiefly",
+     "level": 25,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       19,
+       31,
+       25,
+       31,
+       24,
+       21
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 54,
@@ -11116,7 +11135,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Togekiss",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
