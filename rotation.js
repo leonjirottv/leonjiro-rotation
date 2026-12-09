@@ -1596,11 +1596,26 @@ window.ROTATION = {
     },
     {
      "slot": 70,
-     "species": "Bounsweet",
-     "level": 26,
-     "hosted": 3,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Elekid",
+     "level": 39,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       24,
+       31,
+       31,
+       29,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 71,
@@ -11473,7 +11488,7 @@ window.ROTATION = {
      "slot": 265,
      "species": "Vespiquen",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
