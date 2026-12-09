@@ -1741,11 +1741,26 @@ window.ROTATION = {
     },
     {
      "slot": 86,
-     "species": "Frillish",
-     "level": 28,
+     "species": "Glaceon",
+     "level": null,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Snow Cloak",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 87,
@@ -10738,7 +10753,7 @@ window.ROTATION = {
      "slot": 282,
      "species": "Wynaut",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
