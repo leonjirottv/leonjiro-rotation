@@ -6940,9 +6940,24 @@ window.ROTATION = {
      "slot": 72,
      "species": "Eevee",
      "level": 58,
-     "hosted": 12,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 13,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Anticipation",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 73,
