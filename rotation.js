@@ -6687,9 +6687,24 @@ window.ROTATION = {
      "slot": 61,
      "species": "Drampa",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 62,
@@ -9169,10 +9184,6 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": null
-    },
-    {
-     "slot": 175,
      "species": "Palossand",
      "level": 58,
      "hosted": 2,
@@ -9194,6 +9205,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 175,
+     "species": null
     },
     {
      "slot": 176,
