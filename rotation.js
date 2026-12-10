@@ -6894,7 +6894,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Duskull",
      "level": 18,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
