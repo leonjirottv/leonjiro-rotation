@@ -3055,7 +3055,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Machamp",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -6305,7 +6305,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Cottonee",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -6326,26 +6326,25 @@ window.ROTATION = {
     },
     {
      "slot": 48,
-     "species": "Cottonee",
-     "level": 29,
-     "hosted": 2,
-     "approx": true,
+     "species": "Cradily",
+     "level": 58,
+     "hosted": 1,
      "stats": {
-      "ability": "Prankster",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Brave",
+      "ability": "Storm Drain",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       20,
-       30,
-       29,
+       31,
+       31,
+       31,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
