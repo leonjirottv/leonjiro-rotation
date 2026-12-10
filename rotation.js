@@ -6825,8 +6825,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Dunsparce",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -6840,7 +6839,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9267,10 +9266,6 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": null
-    },
-    {
-     "slot": 178,
      "species": "Perrserker",
      "level": 59,
      "hosted": 2,
@@ -9292,6 +9287,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 178,
+     "species": null
     },
     {
      "slot": 179,
