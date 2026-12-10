@@ -7285,13 +7285,12 @@ window.ROTATION = {
      "slot": 87,
      "species": "Flareon",
      "level": 55,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
       "ability": "Flash Fire",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7300,9 +7299,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9503,15 +9502,15 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": null
-    },
-    {
-     "slot": 188,
      "species": "Pumpkaboo",
      "level": 38,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 188,
+     "species": null
     },
     {
      "slot": 189,
