@@ -3193,7 +3193,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Mareanie",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -3214,26 +3214,25 @@ window.ROTATION = {
     },
     {
      "slot": 142,
-     "species": "Mareanie",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Mawile",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "ability": "Merciless",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Modest",
+      "ability": "Intimidate",
+      "abilityHidden": false,
       "ivs": [
-       24,
        31,
        31,
        31,
-       30,
+       31,
+       31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
@@ -6535,13 +6534,12 @@ window.ROTATION = {
      "slot": 55,
      "species": "Dewpider",
      "level": 29,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "Water Bubble",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        28,
@@ -6550,9 +6548,9 @@ window.ROTATION = {
        24,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9089,10 +9087,6 @@ window.ROTATION = {
     },
     {
      "slot": 171,
-     "species": null
-    },
-    {
-     "slot": 172,
      "species": "Onix",
      "level": 59,
      "hosted": 2,
@@ -9114,6 +9108,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 172,
+     "species": null
     },
     {
      "slot": 173,
