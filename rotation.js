@@ -6917,13 +6917,12 @@ window.ROTATION = {
      "slot": 71,
      "species": "Dwebble",
      "level": 28,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Sturdy",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        21,
        31,
@@ -6932,9 +6931,9 @@ window.ROTATION = {
        17,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9311,10 +9310,6 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": null
-    },
-    {
-     "slot": 180,
      "species": "Pidove",
      "level": 26,
      "hosted": 2,
@@ -9336,6 +9331,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 180,
+     "species": null
     },
     {
      "slot": 181,
