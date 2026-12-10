@@ -3009,9 +3009,24 @@ window.ROTATION = {
      "slot": 133,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Tough Claws",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 134,
@@ -3511,10 +3526,6 @@ window.ROTATION = {
     },
     {
      "slot": 163,
-     "species": null
-    },
-    {
-     "slot": 164,
      "species": "Palossand",
      "level": 58,
      "hosted": 2,
@@ -3536,6 +3547,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 164,
+     "species": null
     },
     {
      "slot": 165,
@@ -6214,9 +6229,24 @@ window.ROTATION = {
      "slot": 45,
      "species": "Corsola",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       26,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 46,
@@ -8820,10 +8850,6 @@ window.ROTATION = {
     },
     {
      "slot": 166,
-     "species": null
-    },
-    {
-     "slot": 167,
      "species": "Nincada",
      "level": 29,
      "hosted": 2,
@@ -8845,6 +8871,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 167,
+     "species": null
     },
     {
      "slot": 168,
