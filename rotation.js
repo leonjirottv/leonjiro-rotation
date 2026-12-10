@@ -3032,7 +3032,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Lycanroc",
      "level": 56,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -3055,9 +3055,24 @@ window.ROTATION = {
      "slot": 135,
      "species": "Machamp",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 136,
@@ -4629,10 +4644,6 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": null
-    },
-    {
-     "slot": 226,
      "species": "Stunfisk",
      "level": 59,
      "hosted": 2,
@@ -4654,6 +4665,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 226,
+     "species": null
     },
     {
      "slot": 227,
@@ -6288,11 +6303,26 @@ window.ROTATION = {
     },
     {
      "slot": 47,
-     "species": "Corsola",
-     "level": 49,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Cottonee",
+     "level": 29,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Prankster",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       20,
+       30,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 48,
