@@ -7101,8 +7101,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Emolga",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7116,7 +7115,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9431,10 +9430,6 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": null
-    },
-    {
-     "slot": 184,
      "species": "Poliwag",
      "level": 27,
      "hosted": 2,
@@ -9456,6 +9451,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 184,
+     "species": null
     },
     {
      "slot": 185,
