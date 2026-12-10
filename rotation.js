@@ -2917,13 +2917,12 @@ window.ROTATION = {
      "slot": 129,
      "species": "Lillipup",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Pickup",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2932,9 +2931,9 @@ window.ROTATION = {
        29,
        31
       ],
-      "nature": "Careful",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -3459,10 +3458,6 @@ window.ROTATION = {
     },
     {
      "slot": 160,
-     "species": null
-    },
-    {
-     "slot": 161,
      "species": "Oddish",
      "level": null,
      "hosted": 4,
@@ -3484,6 +3479,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 161,
+     "species": null
     },
     {
      "slot": 162,
@@ -6126,7 +6125,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Combee",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -6149,8 +6148,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Comfey",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
