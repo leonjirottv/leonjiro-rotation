@@ -7193,7 +7193,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Exploud",
      "level": 55,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
