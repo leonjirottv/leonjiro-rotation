@@ -3078,7 +3078,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Machop",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -6368,24 +6368,23 @@ window.ROTATION = {
     },
     {
      "slot": 49,
-     "species": "Cradily",
-     "level": 58,
+     "species": "Croagunk",
+     "level": 28,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
-      "ability": "Storm Drain",
-      "abilityHidden": true,
+      "nature": "Quiet",
+      "ability": "Anticipation",
+      "abilityHidden": false,
       "ivs": [
+       28,
+       0,
        31,
        31,
        31,
-       31,
-       31,
-       31
+       8
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
