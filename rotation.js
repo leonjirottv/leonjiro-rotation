@@ -6779,13 +6779,12 @@ window.ROTATION = {
      "slot": 65,
      "species": "Drifloon",
      "level": 28,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Rash",
       "ability": "Unburden",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        28,
@@ -6794,9 +6793,9 @@ window.ROTATION = {
        20,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9245,10 +9244,6 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": null
-    },
-    {
-     "slot": 177,
      "species": "Pawniard",
      "level": 38,
      "hosted": 2,
@@ -9270,6 +9265,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 177,
+     "species": null
     },
     {
      "slot": 178,
