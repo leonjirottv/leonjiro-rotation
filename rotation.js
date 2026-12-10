@@ -3191,26 +3191,25 @@ window.ROTATION = {
     },
     {
      "slot": 141,
-     "species": "Mantyke",
-     "level": 18,
-     "hosted": 4,
-     "approx": true,
+     "species": "Mareanie",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "ability": "Water Absorb",
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Merciless",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
+       24,
        31,
        31,
        31,
-       22,
-       23,
-       25
+       30,
+       31
       ],
-      "nature": "Naughty",
+      "stars": 3,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6513,9 +6512,24 @@ window.ROTATION = {
      "slot": 54,
      "species": "Dedenne",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Plus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 55,
