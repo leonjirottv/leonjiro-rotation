@@ -3099,26 +3099,25 @@ window.ROTATION = {
     },
     {
      "slot": 137,
-     "species": "Machop",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Magikarp",
+     "level": 26,
+     "hosted": 2,
      "stats": {
-      "ability": "Guts",
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Swift Swim",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       31,
-       31,
+       28,
        31,
        20,
+       30,
        31,
-       30
+       31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -6391,24 +6390,23 @@ window.ROTATION = {
     },
     {
      "slot": 50,
-     "species": "Croagunk",
-     "level": 28,
-     "hosted": 2,
-     "approx": true,
+     "species": "Crustle",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Impish",
-      "ability": "Dry Skin",
-      "abilityHidden": false,
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
       "ivs": [
-       9,
-       11,
        31,
-       9,
-       8,
-       31
+       31,
+       31,
+       31,
+       31,
+       28
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
