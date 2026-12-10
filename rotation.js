@@ -2570,23 +2570,22 @@ window.ROTATION = {
     {
      "slot": 122,
      "species": "Krabby",
-     "level": 20,
-     "hosted": 6,
-     "approx": true,
+     "level": 16,
+     "hosted": 7,
      "stats": {
-      "gender": "Female",
-      "nature": "Mild",
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Shell Armor",
       "abilityHidden": false,
       "ivs": [
-       14,
        31,
-       21,
+       20,
+       23,
        31,
-       24,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2793,15 +2792,15 @@ window.ROTATION = {
     },
     {
      "slot": 132,
-     "species": null
-    },
-    {
-     "slot": 133,
      "species": "Lycanroc",
      "level": null,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 133,
+     "species": null
     },
     {
      "slot": 134,
@@ -3141,10 +3140,6 @@ window.ROTATION = {
     },
     {
      "slot": 154,
-     "species": null
-    },
-    {
-     "slot": 155,
      "species": "NidoranF",
      "level": 39,
      "hosted": 4,
@@ -3166,6 +3161,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 155,
+     "species": null
     },
     {
      "slot": 156,
@@ -3585,10 +3584,6 @@ window.ROTATION = {
     },
     {
      "slot": 176,
-     "species": null
-    },
-    {
-     "slot": 177,
      "species": "Rotom",
      "level": 56,
      "hosted": 2,
@@ -3610,6 +3605,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 177,
+     "species": null
     },
     {
      "slot": 178,
@@ -5739,7 +5738,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Charizard",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
