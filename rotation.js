@@ -7446,7 +7446,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Glaceon",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
