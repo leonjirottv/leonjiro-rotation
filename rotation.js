@@ -3009,7 +3009,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
