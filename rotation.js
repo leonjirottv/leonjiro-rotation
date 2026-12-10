@@ -7124,7 +7124,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Escavalier",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
