@@ -7469,7 +7469,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Goldeen",
      "level": 39,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -7492,7 +7492,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Golett",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Sassy",
