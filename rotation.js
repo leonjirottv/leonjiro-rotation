@@ -2963,7 +2963,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Lopunny",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -6192,13 +6192,12 @@ window.ROTATION = {
      "slot": 44,
      "species": "Corphish",
      "level": 25,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Hyper Cutter",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        27,
@@ -6207,9 +6206,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
