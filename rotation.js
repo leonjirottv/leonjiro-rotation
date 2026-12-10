@@ -6641,7 +6641,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Dragonite",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
