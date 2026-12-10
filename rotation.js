@@ -3168,11 +3168,26 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": "Manectric",
-     "level": 57,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Mantyke",
+     "level": 18,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       22,
+       23,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 141,
@@ -6452,7 +6467,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Cursola",
      "level": 55,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -6475,13 +6490,12 @@ window.ROTATION = {
      "slot": 53,
      "species": "Cutiefly",
      "level": 25,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Shield Dust",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        25,
        18,
@@ -6490,9 +6504,9 @@ window.ROTATION = {
        30,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9037,10 +9051,6 @@ window.ROTATION = {
     },
     {
      "slot": 170,
-     "species": null
-    },
-    {
-     "slot": 171,
      "species": "Oddish",
      "level": 16,
      "hosted": 2,
@@ -9062,6 +9072,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 171,
+     "species": null
     },
     {
      "slot": 172,
