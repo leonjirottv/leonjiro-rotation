@@ -7009,13 +7009,12 @@ window.ROTATION = {
      "slot": 75,
      "species": "Eldegoss",
      "level": 55,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Cotton Down",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7024,9 +7023,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9387,10 +9386,6 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": null
-    },
-    {
-     "slot": 182,
      "species": "Pincurchin",
      "level": 58,
      "hosted": 2,
@@ -9412,6 +9407,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 182,
+     "species": null
     },
     {
      "slot": 183,
