@@ -6986,13 +6986,12 @@ window.ROTATION = {
      "slot": 74,
      "species": "Eiscue",
      "level": 35,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Ice Face",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        15,
        27,
@@ -7001,9 +7000,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
