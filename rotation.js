@@ -3124,7 +3124,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Magnezone",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -6430,7 +6430,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Cryogonal",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
