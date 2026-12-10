@@ -2894,8 +2894,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Liepard",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3436,10 +3435,6 @@ window.ROTATION = {
     },
     {
      "slot": 159,
-     "species": null
-    },
-    {
-     "slot": 160,
      "species": "Obstagoon",
      "level": null,
      "hosted": 4,
@@ -3461,6 +3456,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 160,
+     "species": null
     },
     {
      "slot": 161,
@@ -6104,8 +6103,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Cloyster",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -6119,7 +6117,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
