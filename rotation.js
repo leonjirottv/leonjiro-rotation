@@ -6986,7 +6986,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Eiscue",
      "level": 35,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
