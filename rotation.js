@@ -7216,13 +7216,12 @@ window.ROTATION = {
      "slot": 84,
      "species": "Gurdurr",
      "level": 39,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Iron Fist",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        5,
        31,
@@ -7231,9 +7230,9 @@ window.ROTATION = {
        18,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
