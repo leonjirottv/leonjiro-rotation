@@ -2940,7 +2940,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Linoone",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2963,8 +2963,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Lopunny",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2978,7 +2977,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4577,10 +4576,6 @@ window.ROTATION = {
     },
     {
      "slot": 224,
-     "species": null
-    },
-    {
-     "slot": 225,
      "species": "Stonjourner",
      "level": 59,
      "hosted": 2,
@@ -4602,6 +4597,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 225,
+     "species": null
     },
     {
      "slot": 226,
@@ -6170,22 +6169,21 @@ window.ROTATION = {
      "slot": 43,
      "species": "Conkeldurr",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
+      "nature": "Hardy",
       "ability": "Iron Fist",
       "abilityHidden": true,
       "ivs": [
        31,
+       30,
        31,
        31,
        31,
-       31,
-       0
+       30
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8800,10 +8798,6 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": null
-    },
-    {
-     "slot": 166,
      "species": "NidoranM",
      "level": 38,
      "hosted": 2,
@@ -8825,6 +8819,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 166,
+     "species": null
     },
     {
      "slot": 167,
