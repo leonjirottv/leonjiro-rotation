@@ -7216,7 +7216,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Gurdurr",
      "level": 39,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -7239,13 +7239,12 @@ window.ROTATION = {
      "slot": 85,
      "species": "Feebas",
      "level": 36,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Adaptability",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7254,9 +7253,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9497,15 +9496,15 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": null
-    },
-    {
-     "slot": 187,
      "species": "Psyduck",
      "level": 38,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 187,
+     "species": null
     },
     {
      "slot": 188,
