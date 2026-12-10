@@ -7170,7 +7170,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Espurr",
      "level": 27,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -7193,13 +7193,12 @@ window.ROTATION = {
      "slot": 83,
      "species": "Exploud",
      "level": 55,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Serious",
       "ability": "Soundproof",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7208,9 +7207,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9475,10 +9474,6 @@ window.ROTATION = {
     },
     {
      "slot": 185,
-     "species": null
-    },
-    {
-     "slot": 186,
      "species": "Ponyta",
      "level": 26,
      "hosted": 2,
@@ -9500,6 +9495,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 186,
+     "species": null
     },
     {
      "slot": 187,
