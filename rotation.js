@@ -7055,8 +7055,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Elekid",
      "level": 38,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7070,7 +7069,7 @@ window.ROTATION = {
        31,
        29
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9409,10 +9408,6 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": null
-    },
-    {
-     "slot": 183,
      "species": "Politoed",
      "level": 57,
      "hosted": 2,
@@ -9434,6 +9429,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 183,
+     "species": null
     },
     {
      "slot": 184,
