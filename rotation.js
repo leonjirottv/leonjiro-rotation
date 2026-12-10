@@ -6871,13 +6871,12 @@ window.ROTATION = {
      "slot": 69,
      "species": "Duraludon",
      "level": 56,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Stalwart",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -6886,9 +6885,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": true
      }
     },
     {
@@ -9289,10 +9288,6 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": null
-    },
-    {
-     "slot": 179,
      "species": "Phantump",
      "level": 29,
      "hosted": 2,
@@ -9314,6 +9309,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 179,
+     "species": null
     },
     {
      "slot": 180,
