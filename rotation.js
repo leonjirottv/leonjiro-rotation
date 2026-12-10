@@ -3216,7 +3216,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Mawile",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -6534,7 +6534,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Dewpider",
      "level": 29,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -6557,13 +6557,12 @@ window.ROTATION = {
      "slot": 56,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Naughty",
       "ability": "Steelworker",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6572,9 +6571,9 @@ window.ROTATION = {
        31,
        21
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
