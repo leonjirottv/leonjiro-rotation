@@ -3145,15 +3145,14 @@ window.ROTATION = {
     },
     {
      "slot": 139,
-     "species": "Magnezone",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "species": "Manectric",
+     "level": 57,
+     "hosted": 2,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Analytic",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -3162,7 +3161,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6453,13 +6452,12 @@ window.ROTATION = {
      "slot": 52,
      "species": "Cursola",
      "level": 55,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Calm",
       "ability": "Weak Armor",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6468,9 +6466,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8967,10 +8965,6 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": null
-    },
-    {
-     "slot": 168,
      "species": "Ninetales",
      "level": 59,
      "hosted": 2,
@@ -8994,7 +8988,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 169,
+     "slot": 168,
      "species": "Obstagoon",
      "level": 57,
      "hosted": 2,
@@ -9018,7 +9012,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 170,
+     "slot": 169,
      "species": "Octillery",
      "level": 47,
      "hosted": 2,
@@ -9040,6 +9034,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 170,
+     "species": null
     },
     {
      "slot": 171,
