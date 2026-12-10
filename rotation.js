@@ -6733,13 +6733,12 @@ window.ROTATION = {
      "slot": 63,
      "species": "Dratini",
      "level": 46,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Shed Skin",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6748,9 +6747,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9223,10 +9222,6 @@ window.ROTATION = {
     },
     {
      "slot": 175,
-     "species": null
-    },
-    {
-     "slot": 176,
      "species": "Pancham",
      "level": 28,
      "hosted": 2,
@@ -9248,6 +9243,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 176,
+     "species": null
     },
     {
      "slot": 177,
