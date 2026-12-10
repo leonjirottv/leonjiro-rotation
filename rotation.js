@@ -6756,13 +6756,12 @@ window.ROTATION = {
      "slot": 64,
      "species": "Dreepy",
      "level": 39,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Cursed Body",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6771,9 +6770,9 @@ window.ROTATION = {
        31,
        26
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
