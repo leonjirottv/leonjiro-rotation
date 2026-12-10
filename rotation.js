@@ -7078,13 +7078,12 @@ window.ROTATION = {
      "slot": 78,
      "species": "Elgyem",
      "level": 28,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Female",
+      "nature": "Impish",
       "ability": "Telepathy",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
        28,
@@ -7093,9 +7092,9 @@ window.ROTATION = {
        16,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
