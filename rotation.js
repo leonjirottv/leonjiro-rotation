@@ -3239,7 +3239,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Meowstic",
      "level": 47,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -6595,13 +6595,12 @@ window.ROTATION = {
      "slot": 57,
      "species": "Dragalge",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Poison Touch",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6610,9 +6609,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9125,10 +9124,6 @@ window.ROTATION = {
     },
     {
      "slot": 172,
-     "species": null
-    },
-    {
-     "slot": 173,
      "species": "Oranguru",
      "level": 57,
      "hosted": 2,
@@ -9150,6 +9145,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 173,
+     "species": null
     },
     {
      "slot": 174,
