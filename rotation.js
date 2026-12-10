@@ -6779,7 +6779,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Drifloon",
      "level": 28,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
