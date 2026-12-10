@@ -6848,7 +6848,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Duosion",
      "level": 49,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
