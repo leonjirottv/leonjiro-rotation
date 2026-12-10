@@ -7009,7 +7009,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Eldegoss",
      "level": 55,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
