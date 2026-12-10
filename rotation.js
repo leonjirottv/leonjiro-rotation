@@ -6963,9 +6963,24 @@ window.ROTATION = {
      "slot": 73,
      "species": "Eevee",
      "level": 55,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Adaptability",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 74,
@@ -9349,10 +9364,6 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": null
-    },
-    {
-     "slot": 181,
      "species": "Pikachu",
      "level": 37,
      "hosted": 2,
@@ -9374,6 +9385,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 181,
+     "species": null
     },
     {
      "slot": 182,
