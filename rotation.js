@@ -7308,7 +7308,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Foongus",
      "level": 26,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
