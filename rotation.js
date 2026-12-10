@@ -7285,7 +7285,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Flareon",
      "level": 55,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
