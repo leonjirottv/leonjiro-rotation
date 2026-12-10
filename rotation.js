@@ -7170,8 +7170,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Espurr",
      "level": 27,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -7185,7 +7184,7 @@ window.ROTATION = {
        30,
        11
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
