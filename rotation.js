@@ -3032,9 +3032,24 @@ window.ROTATION = {
      "slot": 134,
      "species": "Lycanroc",
      "level": 56,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Sand Rush",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 135,
@@ -3550,10 +3565,6 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": null
-    },
-    {
-     "slot": 165,
      "species": "Pangoro",
      "level": null,
      "hosted": 4,
@@ -3575,6 +3586,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 165,
+     "species": null
     },
     {
      "slot": 166,
@@ -5210,7 +5225,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 287,
-   "known": 283,
+   "known": 284,
    "listChanged": "2026-12-09 19:35:17",
    "slots": [
     {
@@ -6250,7 +6265,26 @@ window.ROTATION = {
     },
     {
      "slot": 46,
-     "species": null
+     "species": "Corsola",
+     "level": 49,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       26,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 47,
