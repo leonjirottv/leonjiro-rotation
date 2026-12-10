@@ -7423,7 +7423,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Gible",
      "level": 36,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
