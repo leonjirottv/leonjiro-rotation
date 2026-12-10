@@ -2617,13 +2617,12 @@ window.ROTATION = {
      "slot": 124,
      "species": "Larvesta",
      "level": 48,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Flame Body",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        30,
@@ -2632,9 +2631,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -2823,15 +2822,15 @@ window.ROTATION = {
     },
     {
      "slot": 134,
-     "species": null
-    },
-    {
-     "slot": 135,
      "species": "Machamp",
      "level": 58,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 135,
+     "species": null
     },
     {
      "slot": 136,
@@ -3179,10 +3178,6 @@ window.ROTATION = {
     },
     {
      "slot": 155,
-     "species": null
-    },
-    {
-     "slot": 156,
      "species": "NidoranM",
      "level": 39,
      "hosted": 4,
@@ -3204,6 +3199,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 156,
+     "species": null
     },
     {
      "slot": 157,
@@ -3623,15 +3622,15 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": null
-    },
-    {
-     "slot": 178,
      "species": "Rufflet",
      "level": 38,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 178,
+     "species": null
     },
     {
      "slot": 179,
@@ -5797,26 +5796,25 @@ window.ROTATION = {
     },
     {
      "slot": 36,
-     "species": "Magby",
-     "level": null,
-     "hosted": 8,
-     "approx": true,
+     "species": "Cherubi",
+     "level": 20,
+     "hosted": 1,
      "stats": {
-      "ability": "Flame Body",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Calm",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
       "ivs": [
-       21,
-       12,
-       3,
-       31,
        28,
-       10
+       31,
+       31,
+       31,
+       29,
+       16
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
