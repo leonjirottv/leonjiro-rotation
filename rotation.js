@@ -7354,7 +7354,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Froslass",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -7377,13 +7377,12 @@ window.ROTATION = {
      "slot": 91,
      "species": "Gastly",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Levitate",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7392,9 +7391,9 @@ window.ROTATION = {
        31,
        23
       ],
-      "nature": "Hasty",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -9515,10 +9514,6 @@ window.ROTATION = {
     },
     {
      "slot": 189,
-     "species": null
-    },
-    {
-     "slot": 190,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 2,
@@ -9540,6 +9535,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 5
      }
+    },
+    {
+     "slot": 190,
+     "species": null
     },
     {
      "slot": 191,
