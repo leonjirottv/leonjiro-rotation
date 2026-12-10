@@ -2525,7 +2525,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Klink",
      "level": 16,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Bold",
@@ -2548,8 +2548,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Koffing",
      "level": null,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -2770,10 +2769,6 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": null
-    },
-    {
-     "slot": 132,
      "species": "Lucario",
      "level": 57,
      "hosted": 4,
@@ -2795,6 +2790,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 132,
+     "species": null
     },
     {
      "slot": 133,
@@ -3134,15 +3133,15 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": null
-    },
-    {
-     "slot": 154,
      "species": "Nickit",
      "level": 20,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 154,
+     "species": null
     },
     {
      "slot": 155,
@@ -3578,15 +3577,15 @@ window.ROTATION = {
     },
     {
      "slot": 175,
-     "species": null
-    },
-    {
-     "slot": 176,
      "species": "Roggenrola",
      "level": 18,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 176,
+     "species": null
     },
     {
      "slot": 177,
@@ -5715,15 +5714,14 @@ window.ROTATION = {
     },
     {
      "slot": 33,
-     "species": "Charizard",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "species": "Chansey",
+     "level": 58,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Solar Power",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -5732,7 +5730,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
