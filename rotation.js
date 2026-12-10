@@ -7354,13 +7354,12 @@ window.ROTATION = {
      "slot": 90,
      "species": "Froslass",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Snow Cloak",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7369,9 +7368,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
