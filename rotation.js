@@ -6825,7 +6825,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Dunsparce",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -6848,8 +6848,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Duosion",
      "level": 49,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
