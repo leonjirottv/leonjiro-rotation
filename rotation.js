@@ -7032,7 +7032,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Electivire",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
