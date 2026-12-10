@@ -6618,7 +6618,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Dragapult",
      "level": 57,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -6641,13 +6641,12 @@ window.ROTATION = {
      "slot": 59,
      "species": "Dragonite",
      "level": 58,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Bold",
       "ability": "Multiscale",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6656,9 +6655,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9147,10 +9146,6 @@ window.ROTATION = {
     },
     {
      "slot": 173,
-     "species": null
-    },
-    {
-     "slot": 174,
      "species": "Phantump",
      "level": 29,
      "hosted": 4,
@@ -9172,6 +9167,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 174,
+     "species": null
     },
     {
      "slot": 175,
