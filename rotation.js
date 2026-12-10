@@ -6871,7 +6871,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Duraludon",
      "level": 56,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -6894,8 +6894,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Duskull",
      "level": 18,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -6909,7 +6908,7 @@ window.ROTATION = {
        30,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
