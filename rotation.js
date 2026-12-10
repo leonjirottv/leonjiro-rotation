@@ -2894,7 +2894,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Liepard",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -6126,13 +6126,12 @@ window.ROTATION = {
      "slot": 41,
      "species": "Combee",
      "level": 20,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Honey Gather",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        29,
@@ -6141,9 +6140,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8780,10 +8779,6 @@ window.ROTATION = {
     },
     {
      "slot": 164,
-     "species": null
-    },
-    {
-     "slot": 165,
      "species": "NidoranF",
      "level": 38,
      "hosted": 2,
@@ -8805,6 +8800,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 165,
+     "species": null
     },
     {
      "slot": 166,
