@@ -6618,13 +6618,12 @@ window.ROTATION = {
      "slot": 58,
      "species": "Dragapult",
      "level": 57,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Cursed Body",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        31,
@@ -6633,9 +6632,9 @@ window.ROTATION = {
        28,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
