@@ -7147,11 +7147,10 @@ window.ROTATION = {
      "slot": 81,
      "species": "Espeon",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
+      "nature": "Jolly",
       "ability": "Magic Bounce",
       "abilityHidden": true,
       "ivs": [
@@ -9453,10 +9452,6 @@ window.ROTATION = {
     },
     {
      "slot": 184,
-     "species": null
-    },
-    {
-     "slot": 185,
      "species": "Poliwrath",
      "level": 57,
      "hosted": 2,
@@ -9478,6 +9473,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 185,
+     "species": null
     },
     {
      "slot": 186,
