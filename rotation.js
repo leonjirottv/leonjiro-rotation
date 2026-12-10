@@ -2940,8 +2940,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Linoone",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3482,10 +3481,6 @@ window.ROTATION = {
     },
     {
      "slot": 161,
-     "species": null
-    },
-    {
-     "slot": 162,
      "species": "Omastar",
      "level": 59,
      "hosted": 4,
@@ -3507,6 +3502,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 162,
+     "species": null
     },
     {
      "slot": 163,
@@ -6148,7 +6147,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Comfey",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
