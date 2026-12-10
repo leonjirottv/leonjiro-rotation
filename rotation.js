@@ -6710,7 +6710,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Drampa",
      "level": 57,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
