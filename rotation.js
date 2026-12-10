@@ -6802,7 +6802,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Druddigon",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
