@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 255,
-   "known": 245,
+   "known": 246,
    "listChanged": "2026-12-09 19:35:03",
    "slots": [
     {
@@ -3076,7 +3076,26 @@ window.ROTATION = {
     },
     {
      "slot": 136,
-     "species": null
+     "species": "Machop",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       20,
+       31,
+       30
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 137,
@@ -6328,7 +6347,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Cradily",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
