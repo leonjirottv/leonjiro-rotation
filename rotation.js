@@ -7331,13 +7331,12 @@ window.ROTATION = {
      "slot": 89,
      "species": "Frillish",
      "level": 27,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Cursed Body",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        24,
        30,
@@ -7346,9 +7345,9 @@ window.ROTATION = {
        18,
        25
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9509,15 +9508,15 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": null
-    },
-    {
-     "slot": 189,
      "species": "Pumpkaboo",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 189,
+     "species": null
     },
     {
      "slot": 190,
