@@ -2986,13 +2986,12 @@ window.ROTATION = {
      "slot": 132,
      "species": "Lucario",
      "level": 57,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Steadfast",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3001,9 +3000,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -3504,15 +3503,15 @@ window.ROTATION = {
     },
     {
      "slot": 162,
-     "species": null
-    },
-    {
-     "slot": 163,
      "species": "Onix",
      "level": 59,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 163,
+     "species": null
     },
     {
      "slot": 164,
@@ -6192,7 +6191,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Corphish",
      "level": 25,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
