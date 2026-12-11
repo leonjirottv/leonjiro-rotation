@@ -3469,9 +3469,24 @@ window.ROTATION = {
      "slot": 153,
      "species": "Munna",
      "level": 18,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Forewarn",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       24,
+       14,
+       26,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 154,
@@ -3951,15 +3966,15 @@ window.ROTATION = {
     },
     {
      "slot": 178,
-     "species": null
-    },
-    {
-     "slot": 179,
      "species": "Rufflet",
      "level": 38,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 179,
+     "species": null
     },
     {
      "slot": 180,
@@ -7745,7 +7760,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Heracross",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
