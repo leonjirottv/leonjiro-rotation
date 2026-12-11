@@ -3693,7 +3693,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Scrafty",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
