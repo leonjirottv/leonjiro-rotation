@@ -3398,24 +3398,23 @@ window.ROTATION = {
     },
     {
      "slot": 150,
-     "species": "Morelull",
-     "level": 37,
-     "hosted": 4,
-     "approx": true,
+     "species": "Morpeko",
+     "level": 59,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Illuminate",
+      "nature": "Lax",
+      "ability": "Hunger Switch",
       "abilityHidden": false,
       "ivs": [
-       15,
-       1,
        31,
        31,
-       8,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7647,7 +7646,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Grubbin",
      "level": 19,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
