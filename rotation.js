@@ -3721,7 +3721,7 @@ window.ROTATION = {
      "slot": 189,
      "species": "Kommoo",
      "level": 59,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -8463,7 +8463,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Mienshao",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
