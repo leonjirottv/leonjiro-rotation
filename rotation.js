@@ -3446,9 +3446,24 @@ window.ROTATION = {
      "slot": 152,
      "species": "Mudbray",
      "level": 15,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       15,
+       6,
+       11,
+       15
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 153,
@@ -3672,10 +3687,6 @@ window.ROTATION = {
     },
     {
      "slot": 165,
-     "species": null
-    },
-    {
-     "slot": 166,
      "species": "Passimian",
      "level": 49,
      "hosted": 4,
@@ -3699,7 +3710,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 167,
+     "slot": 166,
      "species": "Petilil",
      "level": null,
      "hosted": 4,
@@ -3723,7 +3734,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 168,
+     "slot": 167,
      "species": "Pichu",
      "level": null,
      "hosted": 4,
@@ -3747,7 +3758,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 169,
+     "slot": 168,
      "species": "Pidove",
      "level": 20,
      "hosted": 5,
@@ -3771,7 +3782,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 170,
+     "slot": 169,
      "species": "Pikachu",
      "level": 37,
      "hosted": 4,
@@ -3795,7 +3806,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 171,
+     "slot": 170,
      "species": "Pinsir",
      "level": 59,
      "hosted": 4,
@@ -3803,7 +3814,7 @@ window.ROTATION = {
      "statsVariants": 4
     },
     {
-     "slot": 172,
+     "slot": 171,
      "species": "Psyduck",
      "level": 38,
      "hosted": 2,
@@ -3811,7 +3822,7 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 173,
+     "slot": 172,
      "species": "Pyukumuku",
      "level": 35,
      "hosted": 4,
@@ -3835,7 +3846,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 174,
+     "slot": 173,
      "species": "Relicanth",
      "level": 58,
      "hosted": 2,
@@ -3859,7 +3870,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 175,
+     "slot": 174,
      "species": "Remoraid",
      "level": 27,
      "hosted": 2,
@@ -3883,7 +3894,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 176,
+     "slot": 175,
      "species": "Rockruff",
      "level": 37,
      "hosted": 2,
@@ -3907,7 +3918,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 177,
+     "slot": 176,
      "species": "Roggenrola",
      "level": 18,
      "hosted": 2,
@@ -3915,7 +3926,7 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 178,
+     "slot": 177,
      "species": "Rotom",
      "level": 56,
      "hosted": 2,
@@ -3937,6 +3948,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 178,
+     "species": null
     },
     {
      "slot": 179,
@@ -4736,10 +4751,6 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": null
-    },
-    {
-     "slot": 227,
      "species": "Stunky",
      "level": null,
      "hosted": 2,
@@ -4763,7 +4774,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 228,
+     "slot": 227,
      "species": "Swirlix",
      "level": 27,
      "hosted": 2,
@@ -4787,7 +4798,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 229,
+     "slot": 228,
      "species": "Sylveon",
      "level": null,
      "hosted": 2,
@@ -4811,12 +4822,16 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 230,
+     "slot": 229,
      "species": "Thievul",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 230,
+     "species": null
     },
     {
      "slot": 231,
@@ -7707,7 +7722,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
