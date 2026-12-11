@@ -3699,7 +3699,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Onix",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -8075,7 +8075,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Kabuto",
      "level": 16,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
