@@ -3607,8 +3607,7 @@ window.ROTATION = {
      "slot": 159,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -4901,10 +4900,6 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": null
-    },
-    {
-     "slot": 232,
      "species": "Togekiss",
      "level": 56,
      "hosted": 2,
@@ -4926,6 +4921,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 232,
+     "species": null
     },
     {
      "slot": 233,
@@ -7929,7 +7928,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
