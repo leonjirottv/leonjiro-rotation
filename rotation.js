@@ -3629,7 +3629,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Salazzle",
      "level": 58,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
