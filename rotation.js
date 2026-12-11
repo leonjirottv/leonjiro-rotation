@@ -3791,7 +3791,7 @@ window.ROTATION = {
      "slot": 167,
      "species": "Petilil",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -8163,7 +8163,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Klefki",
      "level": 59,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
