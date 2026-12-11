@@ -3745,8 +3745,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Pangoro",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -4495,10 +4494,6 @@ window.ROTATION = {
     },
     {
      "slot": 210,
-     "species": null
-    },
-    {
-     "slot": 211,
      "species": "Skarmory",
      "level": 59,
      "hosted": 2,
@@ -4520,6 +4515,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 211,
+     "species": null
     },
     {
      "slot": 212,
@@ -8097,7 +8096,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
