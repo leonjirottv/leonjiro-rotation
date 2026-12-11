@@ -3307,7 +3307,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "Pidove",
      "level": 20,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4868,7 +4868,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 287,
-   "known": 285,
+   "known": 286,
    "listChanged": "2026-12-09 19:35:17",
    "slots": [
     {
@@ -7966,7 +7966,26 @@ window.ROTATION = {
     },
     {
      "slot": 136,
-     "species": null
+     "species": "Lotad",
+     "level": 20,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       16,
+       17,
+       6,
+       24,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     }
     },
     {
      "slot": 137,
