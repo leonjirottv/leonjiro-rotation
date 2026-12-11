@@ -3814,7 +3814,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Pichu",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -3837,8 +3837,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Pidove",
      "level": 20,
-     "hosted": 5,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3852,7 +3851,7 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4539,10 +4538,6 @@ window.ROTATION = {
     },
     {
      "slot": 212,
-     "species": null
-    },
-    {
-     "slot": 213,
      "species": "Skwovet",
      "level": 20,
      "hosted": 2,
@@ -4564,6 +4559,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 213,
+     "species": null
     },
     {
      "slot": 214,
@@ -8185,7 +8184,7 @@ window.ROTATION = {
      "slot": 122,
      "species": "Klinklang",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
