@@ -3446,7 +3446,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Mudbray",
      "level": 15,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -7722,7 +7722,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Helioptile",
      "level": 28,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
