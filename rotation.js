@@ -3837,7 +3837,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Pidove",
      "level": 20,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -8207,7 +8207,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Koffing",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
