@@ -3737,15 +3737,14 @@ window.ROTATION = {
     },
     {
      "slot": 194,
-     "species": "Seaking",
-     "level": 57,
-     "hosted": 4,
-     "approx": true,
+     "species": "Metagross",
+     "level": 59,
+     "hosted": 1,
      "stats": {
-      "ability": "Lightning Rod",
+      "gender": "Genderless",
+      "nature": "Bashful",
+      "ability": "Light Metal",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3754,9 +3753,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8382,13 +8381,13 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": "Miltank",
-     "level": 57,
-     "hosted": 1,
+     "species": "Appletun",
+     "level": 59,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Modest",
-      "ability": "Thick Fat",
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Gluttony",
       "abilityHidden": false,
       "ivs": [
        31,
