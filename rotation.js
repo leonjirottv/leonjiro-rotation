@@ -3306,26 +3306,25 @@ window.ROTATION = {
     },
     {
      "slot": 146,
-     "species": "Milcery",
-     "level": 18,
-     "hosted": 4,
-     "approx": true,
+     "species": "Miltank",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "ability": "Sweet Veil",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Jolly",
+      "ability": "Sap Sipper",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
-       22,
-       25,
+       31,
+       31,
        31
       ],
-      "nature": "Timid",
+      "stars": 5,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7536,7 +7535,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -7559,7 +7558,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
