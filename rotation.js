@@ -3354,7 +3354,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Minccino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -3375,26 +3375,25 @@ window.ROTATION = {
     },
     {
      "slot": 149,
-     "species": "Minccino",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Morelull",
+     "level": 37,
+     "hosted": 1,
      "stats": {
-      "ability": "Technician",
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Illuminate",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
+       31,
+       31,
+       31,
+       31,
        30,
-       31,
-       28,
-       31,
-       31,
-       28
+       29
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -7602,7 +7601,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
