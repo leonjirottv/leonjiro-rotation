@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 255,
-   "known": 246,
+   "known": 247,
    "listChanged": "2026-12-09 19:35:03",
    "slots": [
     {
@@ -3559,7 +3559,26 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": null
+     "species": "Ninetales",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 158,
@@ -7865,7 +7884,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Honedge",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
