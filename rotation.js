@@ -3469,15 +3469,15 @@ window.ROTATION = {
     {
      "slot": 170,
      "species": "Marowak",
-     "level": 59,
-     "hosted": 2,
+     "level": 58,
+     "hosted": 5,
      "stats": {
-      "gender": "Male",
-      "nature": "Bold",
-      "ability": "Lightning Rod",
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
-       30,
+       31,
        31,
        31,
        31,
