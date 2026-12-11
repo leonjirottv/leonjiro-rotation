@@ -3716,7 +3716,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Scraggy",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -8382,24 +8382,23 @@ window.ROTATION = {
     },
     {
      "slot": 157,
-     "species": "Minccino",
-     "level": 28,
-     "hosted": 2,
-     "approx": true,
+     "species": "Miltank",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Technician",
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Thick Fat",
       "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
