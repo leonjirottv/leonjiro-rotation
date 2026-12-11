@@ -3538,13 +3538,12 @@ window.ROTATION = {
      "slot": 156,
      "species": "NidoranM",
      "level": 39,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3553,9 +3552,9 @@ window.ROTATION = {
        31,
        16
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -3992,10 +3991,6 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": null
-    },
-    {
-     "slot": 181,
      "species": "Runerigus",
      "level": 59,
      "hosted": 4,
@@ -4017,6 +4012,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 181,
+     "species": null
     },
     {
      "slot": 182,
@@ -7843,7 +7842,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Hitmontop",
      "level": 56,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
