@@ -3308,7 +3308,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Miltank",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -3329,15 +3329,14 @@ window.ROTATION = {
     },
     {
      "slot": 147,
-     "species": "Miltank",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Mimikyu",
+     "level": 59,
+     "hosted": 1,
      "stats": {
-      "ability": "Sap Sipper",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Adamant",
+      "ability": "Disguise",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -3346,9 +3345,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -7558,7 +7557,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
