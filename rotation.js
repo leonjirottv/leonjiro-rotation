@@ -3745,7 +3745,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Pangoro",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -8119,7 +8119,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Karrablast",
      "level": 39,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
