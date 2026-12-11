@@ -3721,7 +3721,7 @@ window.ROTATION = {
      "slot": 189,
      "species": "Kommoo",
      "level": 59,
-     "hosted": 5,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -8484,14 +8484,13 @@ window.ROTATION = {
     },
     {
      "slot": 152,
-     "species": "Shuckle",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
+     "species": "Dracovish",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
+      "gender": "Genderless",
+      "nature": "Quiet",
+      "ability": "Sand Rush",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -8501,7 +8500,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
