@@ -3470,7 +3470,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Sandaconda",
      "level": 59,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -8034,7 +8034,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Litwick",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
