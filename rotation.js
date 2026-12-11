@@ -3445,7 +3445,7 @@ window.ROTATION = {
      "slot": 177,
      "species": "Remoraid",
      "level": 27,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -8132,7 +8132,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Magikarp",
      "level": 28,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
