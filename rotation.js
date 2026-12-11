@@ -3399,13 +3399,12 @@ window.ROTATION = {
      "slot": 175,
      "species": "Pyukumuku",
      "level": 35,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Innards Out",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        25,
@@ -3414,9 +3413,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8066,7 +8065,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Luxio",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -8087,11 +8086,26 @@ window.ROTATION = {
     },
     {
      "slot": 140,
-     "species": "Magikarp",
-     "level": 28,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Lycanroc",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Tough Claws",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 141,
