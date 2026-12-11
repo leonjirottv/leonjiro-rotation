@@ -3647,7 +3647,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Sandygast",
      "level": 35,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -8286,22 +8286,21 @@ window.ROTATION = {
      "slot": 154,
      "species": "Mienfoo",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Bashful",
-      "ability": "Reckless",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Regenerator",
+      "abilityHidden": false,
       "ivs": [
-       17,
-       3,
-       17,
-       21,
        31,
+       31,
+       31,
+       31,
+       23,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9052,10 +9051,6 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": null
-    },
-    {
-     "slot": 189,
      "species": "Poliwag",
      "level": 27,
      "hosted": 2,
@@ -9077,6 +9072,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 189,
+     "species": null
     },
     {
      "slot": 190,
