@@ -3470,7 +3470,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Dugtrio",
      "level": 59,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -7940,26 +7940,25 @@ window.ROTATION = {
     },
     {
      "slot": 129,
-     "species": "Lillipup",
-     "level": 29,
-     "hosted": 10,
-     "approx": true,
+     "species": "Leafeon",
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "ability": "Pickup",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Jolly",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       29,
        31,
        31,
-       20
+       31,
+       31
       ],
-      "nature": "Serious",
+      "stars": 5,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
