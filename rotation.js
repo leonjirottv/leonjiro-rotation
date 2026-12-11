@@ -3739,7 +3739,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Metagross",
      "level": 59,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -8383,7 +8383,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Appletun",
      "level": 59,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
