@@ -3561,7 +3561,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Ninetales",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -3584,13 +3584,12 @@ window.ROTATION = {
      "slot": 158,
      "species": "Noibat",
      "level": 26,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Frisk",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3599,9 +3598,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -4034,10 +4033,6 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": null
-    },
-    {
-     "slot": 182,
      "species": "Salazzle",
      "level": 58,
      "hosted": 4,
@@ -4061,12 +4056,16 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 183,
+     "slot": 182,
      "species": "Sandile",
      "level": null,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 183,
+     "species": null
     },
     {
      "slot": 184,
@@ -7907,7 +7906,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Horsea",
      "level": 16,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
