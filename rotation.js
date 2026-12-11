@@ -3630,8 +3630,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Oddish",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -4064,15 +4063,15 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": null
-    },
-    {
-     "slot": 184,
      "species": "Sandshrew",
      "level": 36,
      "hosted": 4,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 184,
+     "species": null
     },
     {
      "slot": 185,
@@ -7951,7 +7950,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Jellicent",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -7974,7 +7973,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Jolteon",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
