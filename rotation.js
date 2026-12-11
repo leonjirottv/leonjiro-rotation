@@ -3860,8 +3860,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Pikachu",
      "level": 37,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3875,7 +3874,7 @@ window.ROTATION = {
        27,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8230,7 +8229,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Krabby",
      "level": 18,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
