@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 258,
-   "known": 249,
+   "known": 250,
    "listChanged": "2026-12-11 14:29:22",
    "slots": [
     {
@@ -3581,7 +3581,26 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": null
+     "species": "Runerigus",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Wandering Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 184,
@@ -8522,7 +8541,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
