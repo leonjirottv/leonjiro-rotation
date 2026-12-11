@@ -3470,7 +3470,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Marowak",
      "level": 58,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -7873,7 +7873,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Krabby",
      "level": 18,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
