@@ -3739,7 +3739,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Metagross",
      "level": 59,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -8473,24 +8473,23 @@ window.ROTATION = {
     },
     {
      "slot": 161,
-     "species": "Morelull",
-     "level": 19,
+     "species": "Morpeko",
+     "level": 59,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "gender": "Female",
-      "nature": "Bashful",
-      "ability": "Effect Spore",
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Hunger Switch",
       "abilityHidden": false,
       "ivs": [
        31,
-       30,
-       16,
-       9,
        31,
-       29
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
