@@ -3260,24 +3260,23 @@ window.ROTATION = {
     },
     {
      "slot": 144,
-     "species": "Meowstic",
-     "level": 47,
-     "hosted": 4,
-     "approx": true,
+     "species": "Metagross",
+     "level": 59,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Infiltrator",
-      "abilityHidden": false,
+      "gender": "Genderless",
+      "nature": "Bashful",
+      "ability": "Light Metal",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       9,
-       10,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5307,7 +5306,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 18,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -5330,7 +5329,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": 57,
-     "hosted": 18,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -5353,7 +5352,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": 58,
-     "hosted": 18,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
