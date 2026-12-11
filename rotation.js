@@ -3515,13 +3515,12 @@ window.ROTATION = {
      "slot": 155,
      "species": "NidoranF",
      "level": 39,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3530,9 +3529,9 @@ window.ROTATION = {
        31,
        16
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -4861,10 +4860,6 @@ window.ROTATION = {
     },
     {
      "slot": 230,
-     "species": null
-    },
-    {
-     "slot": 231,
      "species": "Togedemaru",
      "level": 57,
      "hosted": 2,
@@ -4886,6 +4881,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 231,
+     "species": null
     },
     {
      "slot": 232,
@@ -7821,7 +7820,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Hitmonchan",
      "level": 38,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
