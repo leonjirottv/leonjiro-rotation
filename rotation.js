@@ -3739,7 +3739,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Metagross",
      "level": 59,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -8404,26 +8404,25 @@ window.ROTATION = {
     },
     {
      "slot": 158,
-     "species": "Skrelp",
-     "level": null,
-     "hosted": 7,
-     "approx": true,
+     "species": "Mimikyu",
+     "level": 59,
+     "hosted": 1,
      "stats": {
-      "ability": "Poison Point",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Disguise",
+      "abilityHidden": true,
       "ivs": [
-       26,
+       31,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
