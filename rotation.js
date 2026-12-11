@@ -3377,7 +3377,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Morelull",
      "level": 37,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -7624,7 +7624,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Growlithe",
      "level": 15,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
