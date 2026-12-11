@@ -3352,26 +3352,25 @@ window.ROTATION = {
     },
     {
      "slot": 148,
-     "species": "Mimikyu",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "species": "Minccino",
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "ability": "Disguise",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Mild",
+      "ability": "Technician",
+      "abilityHidden": false,
       "ivs": [
+       30,
+       31,
+       28,
        31,
        31,
-       31,
-       31,
-       31,
-       31
+       28
       ],
-      "nature": "Adamant",
+      "stars": 2,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7580,7 +7579,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -7603,7 +7602,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Gourgeist",
      "level": 58,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
