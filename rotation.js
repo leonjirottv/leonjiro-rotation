@@ -3699,9 +3699,24 @@ window.ROTATION = {
      "slot": 163,
      "species": "Onix",
      "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 164,
@@ -4457,10 +4472,6 @@ window.ROTATION = {
     },
     {
      "slot": 209,
-     "species": null
-    },
-    {
-     "slot": 210,
      "species": "Sizzlipede",
      "level": null,
      "hosted": 2,
@@ -4482,6 +4493,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 1
      }
+    },
+    {
+     "slot": 210,
+     "species": null
     },
     {
      "slot": 211,
@@ -8037,7 +8052,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Kabutops",
      "level": 59,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
