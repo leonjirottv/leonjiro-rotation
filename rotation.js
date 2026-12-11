@@ -3492,7 +3492,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Nickit",
      "level": 20,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -7798,7 +7798,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Heracross",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
