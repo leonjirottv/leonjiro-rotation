@@ -3262,7 +3262,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Metagross",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -3283,26 +3283,25 @@ window.ROTATION = {
     },
     {
      "slot": 145,
-     "species": "Metagross",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
+     "species": "Milcery",
+     "level": 18,
+     "hosted": 1,
      "stats": {
-      "ability": "Light Metal",
-      "abilityHidden": true,
-      "gender": "Genderless",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       31,
-       31,
+       22,
+       25,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7514,7 +7513,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Goomy",
      "level": 25,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
