@@ -3491,7 +3491,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Roggenrola",
      "level": 18,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -3512,26 +3512,25 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": "Rotom",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
+     "species": "Roselia",
+     "level": 36,
+     "hosted": 1,
      "stats": {
-      "ability": "Levitate",
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
-       31,
+       29,
        31,
        31,
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8192,7 +8191,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Magnemite",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Bold",
