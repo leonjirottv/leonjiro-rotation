@@ -3400,7 +3400,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Morpeko",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7646,7 +7646,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Grubbin",
      "level": 19,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
