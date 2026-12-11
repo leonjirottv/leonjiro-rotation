@@ -3421,11 +3421,26 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": "Morpeko",
-     "level": 59,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "MrMime",
+     "level": 28,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Screen Cleaner",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       27,
+       24
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 152,
@@ -7669,7 +7684,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Heatmor",
      "level": 59,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
