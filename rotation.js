@@ -3470,7 +3470,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Sandaconda",
      "level": 59,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -8009,26 +8009,25 @@ window.ROTATION = {
     },
     {
      "slot": 132,
-     "species": "Lucario",
-     "level": null,
-     "hosted": 10,
-     "approx": true,
+     "species": "Lillipup",
+     "level": 29,
+     "hosted": 1,
      "stats": {
-      "ability": "Justified",
-      "abilityHidden": true,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Serious",
+      "ability": "Pickup",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
+       29,
        31,
        31,
-       31,
-       31
+       20
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
