@@ -3584,7 +3584,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Noibat",
      "level": 26,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -7906,7 +7906,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Horsea",
      "level": 16,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -7929,7 +7929,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
