@@ -3422,13 +3422,12 @@ window.ROTATION = {
      "slot": 176,
      "species": "Relicanth",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Sturdy",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3437,9 +3436,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -4088,10 +4087,6 @@ window.ROTATION = {
     },
     {
      "slot": 217,
-     "species": null
-    },
-    {
-     "slot": 218,
      "species": "Smoochum",
      "level": null,
      "hosted": 2,
@@ -4113,6 +4108,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": 3
      }
+    },
+    {
+     "slot": 218,
+     "species": null
     },
     {
      "slot": 219,
@@ -8088,7 +8087,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Lycanroc",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
