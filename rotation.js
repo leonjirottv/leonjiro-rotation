@@ -3768,7 +3768,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Passimian",
      "level": 49,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -3791,13 +3791,12 @@ window.ROTATION = {
      "slot": 167,
      "species": "Petilil",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Chlorophyll",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
        31,
@@ -3806,9 +3805,9 @@ window.ROTATION = {
        30,
        24
       ],
-      "nature": "Quirky",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
@@ -4517,10 +4516,6 @@ window.ROTATION = {
     },
     {
      "slot": 211,
-     "species": null
-    },
-    {
-     "slot": 212,
      "species": "Buneary",
      "level": null,
      "hosted": 5,
@@ -4542,6 +4537,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 212,
+     "species": null
     },
     {
      "slot": 213,
@@ -8141,7 +8140,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Kingdra",
      "level": 58,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
