@@ -3560,7 +3560,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Rufflet",
      "level": 38,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -8522,7 +8522,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Aromatisse",
      "level": 59,
-     "hosted": 5,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
