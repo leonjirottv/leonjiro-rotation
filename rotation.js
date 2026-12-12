@@ -1244,7 +1244,7 @@ window.ROTATION = {
      "slot": 56,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -1266,13 +1266,13 @@ window.ROTATION = {
     {
      "slot": 57,
      "species": "Darumaka",
-     "level": 29,
-     "hosted": 4,
+     "level": null,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Hustle",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        23,
        27,
@@ -1281,9 +1281,9 @@ window.ROTATION = {
        15,
        20
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11041,12 +11041,12 @@ window.ROTATION = {
      "slot": 273,
      "species": "Vanilluxe",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Ice Body",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11055,9 +11055,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
