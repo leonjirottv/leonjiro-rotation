@@ -646,7 +646,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Bounsweet",
      "level": 26,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -669,7 +669,7 @@ window.ROTATION = {
      "slot": 31,
      "species": "Braviary",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10344,13 +10344,13 @@ window.ROTATION = {
     {
      "slot": 249,
      "species": "Staryu",
-     "level": null,
-     "hosted": 0,
+     "level": 39,
+     "hosted": 2,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Mild",
       "ability": "Natural Cure",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10359,9 +10359,9 @@ window.ROTATION = {
        22,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
