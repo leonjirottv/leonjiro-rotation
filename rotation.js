@@ -738,7 +738,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Bunnelby",
      "level": 20,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -761,8 +761,24 @@ window.ROTATION = {
      "slot": 35,
      "species": "Carbink",
      "level": 55,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Relaxed",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 36,
@@ -10429,9 +10445,25 @@ window.ROTATION = {
     {
      "slot": 252,
      "species": "Stufful",
-     "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "level": 27,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       18,
+       10,
+       27,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 253,
