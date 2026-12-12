@@ -1197,13 +1197,13 @@ window.ROTATION = {
     {
      "slot": 54,
      "species": "Cufant",
-     "level": 36,
-     "hosted": 2,
+     "level": null,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "Sheer Force",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1212,9 +1212,9 @@ window.ROTATION = {
        30,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10956,7 +10956,7 @@ window.ROTATION = {
      "slot": 270,
      "species": "Tyrogue",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
