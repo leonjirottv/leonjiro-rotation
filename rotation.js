@@ -5503,7 +5503,26 @@ window.ROTATION = {
     },
     {
      "slot": 244,
-     "species": null
+     "species": "Wailmer",
+     "level": 47,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 245,
@@ -5535,11 +5554,7 @@ window.ROTATION = {
     },
     {
      "slot": 252,
-     "species": "Vulpix",
-     "level": 19,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 253,
@@ -10341,7 +10356,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Rockruff",
      "level": 49,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
