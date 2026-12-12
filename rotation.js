@@ -3994,22 +3994,22 @@ window.ROTATION = {
     {
      "slot": 209,
      "species": "Slurpuff",
-     "level": null,
-     "hosted": 0,
+     "level": 56,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Unburden",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8669,25 +8669,25 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": "Obstagoon",
-     "level": null,
-     "hosted": 0,
+     "species": "Zigzagoon",
+     "level": 16,
+     "hosted": 1,
      "stats": {
-      "ability": "Defiant",
-      "abilityHidden": true,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Brave",
+      "ability": "Gluttony",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       31,
-       31,
-       31,
+       29,
+       30,
+       27,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
