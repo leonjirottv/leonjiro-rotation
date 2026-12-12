@@ -285,24 +285,23 @@ window.ROTATION = {
     },
     {
      "slot": 13,
-     "species": "Axew",
-     "level": 29,
-     "hosted": 6,
-     "approx": true,
+     "species": "Arrokuda",
+     "level": 35,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
-      "ability": "Mold Breaker",
+      "nature": "Sassy",
+      "ability": "Swift Swim",
       "abilityHidden": false,
       "ivs": [
-       25,
+       27,
        31,
-       4,
-       16,
-       23,
+       31,
+       31,
+       30,
        31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10284,7 +10283,7 @@ window.ROTATION = {
      "slot": 232,
      "species": "Shuckle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
