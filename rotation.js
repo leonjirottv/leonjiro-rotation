@@ -3832,7 +3832,7 @@ window.ROTATION = {
     },
     {
      "slot": 202,
-     "species": "Sinistea",
+     "species": "Silicobra",
      "level": 59,
      "hosted": 1,
      "stats": {
@@ -3879,9 +3879,25 @@ window.ROTATION = {
     {
      "slot": 204,
      "species": "Sirfetchd",
-     "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Scrappy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 205,
@@ -8631,13 +8647,13 @@ window.ROTATION = {
     {
      "slot": 173,
      "species": "Ninetales",
-     "level": null,
-     "hosted": 0,
+     "level": 59,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Flash Fire",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8646,9 +8662,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {

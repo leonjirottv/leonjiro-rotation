@@ -595,7 +595,8 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     });
     return best;
   }
-  function fmtEta(min){
+  function fmtEta(min, rough){
+    if(rough) min = min < 60 ? Math.round(min/5)*5 : Math.round(min/10)*10;   // far-away estimates: do not pretend to be exact
     if(min < 1) return 'under a minute';
     if(min < 60) return Math.round(min)+' min';
     var h = Math.floor(min/60), m = Math.round(min - h*60);
@@ -608,7 +609,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     if(!isRotating(s)) return {text:'Rotation is paused on a request right now', soon:false};
     if(d === 0) return {text:'Hosting now!', soon:true};
     var t = 'Next in '+d+' '+(s.isSV?'raid':'slot')+(d===1?'':'s');
-    if(s.slotSec) t += ' (about '+fmtEta(d*s.slotSec/60)+')';
+    if(s.slotSec) t += ' ('+(d >= 6 ? 'roughly ' : 'about ')+fmtEta(d*s.slotSec/60, d >= 6)+')';
     return {text:t, soon:d <= NOTIFY_AHEAD};
   }
   function toggleWatch(sw, sp){
