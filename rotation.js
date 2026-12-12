@@ -1568,13 +1568,13 @@ window.ROTATION = {
     {
      "slot": 82,
      "species": "Flapple",
-     "level": 58,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Ripen",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        30,
@@ -1583,9 +1583,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10402,8 +10402,24 @@ window.ROTATION = {
      "slot": 267,
      "species": "Togepi",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       29,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 268,
