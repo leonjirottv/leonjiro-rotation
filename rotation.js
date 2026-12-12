@@ -3854,7 +3854,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Shelmet",
      "level": 39,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -8639,24 +8639,23 @@ window.ROTATION = {
     },
     {
      "slot": 167,
-     "species": "Gible",
-     "level": 36,
-     "hosted": 4,
-     "approx": true,
+     "species": "Nickit",
+     "level": 18,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Sand Veil",
+      "nature": "Quiet",
+      "ability": "Run Away",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       28,
+       0,
        31,
        31,
-       5
+       31,
+       8
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
