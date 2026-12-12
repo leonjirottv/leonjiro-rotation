@@ -5712,7 +5712,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Wooloo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -10604,15 +10604,30 @@ window.ROTATION = {
     },
     {
      "slot": 216,
-     "species": null
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 217,
-     "species": "Rotom",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 218,
