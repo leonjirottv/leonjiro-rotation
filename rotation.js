@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 260,
-   "known": 249,
+   "known": 250,
    "listChanged": "2026-12-11 21:49:25",
    "slots": [
     {
@@ -5756,7 +5756,26 @@ window.ROTATION = {
     },
     {
      "slot": 255,
-     "species": null
+     "species": "Wynaut",
+     "level": 19,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       28,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 256,
@@ -10648,7 +10667,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Rotom",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
