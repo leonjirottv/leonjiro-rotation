@@ -1290,7 +1290,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Deino",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -1304,7 +1304,7 @@ window.ROTATION = {
        21,
        24
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11064,7 +11064,7 @@ window.ROTATION = {
      "slot": 274,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
