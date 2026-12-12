@@ -1359,7 +1359,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -11133,7 +11133,7 @@ window.ROTATION = {
      "slot": 277,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
