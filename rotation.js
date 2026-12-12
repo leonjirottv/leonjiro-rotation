@@ -1106,7 +1106,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Armaldo",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -1128,13 +1128,13 @@ window.ROTATION = {
     {
      "slot": 51,
      "species": "Cramorant",
-     "level": 57,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Gulp Missile",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1143,9 +1143,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10871,7 +10871,7 @@ window.ROTATION = {
      "slot": 267,
      "species": "Trevenant",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
