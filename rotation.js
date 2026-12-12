@@ -11356,7 +11356,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
