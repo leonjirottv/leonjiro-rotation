@@ -79,11 +79,11 @@ window.ROTATION = {
     {
      "slot": 4,
      "species": "Aegislash",
-     "level": 58,
-     "hosted": 3,
+     "level": 57,
+     "hosted": 4,
      "stats": {
-      "gender": "Male",
-      "nature": "Mild",
+      "gender": "Female",
+      "nature": "Brave",
       "ability": "Stance Change",
       "abilityHidden": false,
       "ivs": [
@@ -95,7 +95,7 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "none",
+      "shiny": "square",
       "gmax": false
      }
     },
