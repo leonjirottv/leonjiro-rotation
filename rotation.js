@@ -1451,7 +1451,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Druddigon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -1474,7 +1474,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Dubwool",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -11225,10 +11225,10 @@ window.ROTATION = {
      "slot": 281,
      "species": "Weavile",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Quirky",
       "ability": "Pickpocket",
       "abilityHidden": true,
       "ivs": [
@@ -11239,7 +11239,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
