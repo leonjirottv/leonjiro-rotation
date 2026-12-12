@@ -5298,7 +5298,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Turtonator",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10124,19 +10124,14 @@ window.ROTATION = {
     },
     {
      "slot": 198,
-     "species": null
-    },
-    {
-     "slot": 199,
      "species": "Ralts",
      "level": 38,
      "hosted": 2,
-     "approx": true,
      "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Trace",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10145,10 +10140,14 @@ window.ROTATION = {
        18,
        29
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 199,
+     "species": null
     },
     {
      "slot": 200,
