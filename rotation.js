@@ -1148,26 +1148,25 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": "Rockruff",
-     "level": 37,
-     "hosted": 4,
-     "approx": true,
+     "species": "Riolu",
+     "level": 15,
+     "hosted": 2,
      "stats": {
-      "ability": "Own Tempo",
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Steadfast",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
-       31,
+       30,
        31,
        31,
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6576,7 +6575,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Nincada",
      "level": 29,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
