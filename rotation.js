@@ -5526,7 +5526,26 @@ window.ROTATION = {
     },
     {
      "slot": 245,
-     "species": null
+     "species": "Wailord",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 246,
@@ -5558,27 +5577,7 @@ window.ROTATION = {
     },
     {
      "slot": 253,
-     "species": "Wailmer",
-     "level": 47,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Pressure",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       5,
-       8,
-       24,
-       23,
-       31
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 254,
@@ -10377,15 +10376,30 @@ window.ROTATION = {
     },
     {
      "slot": 208,
-     "species": null
+     "species": "Rockruff",
+     "level": 49,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 209,
-     "species": "Rockruff",
-     "level": 49,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": null
     },
     {
      "slot": 210,
@@ -11177,10 +11191,6 @@ window.ROTATION = {
     },
     {
      "slot": 251,
-     "species": null
-    },
-    {
-     "slot": 252,
      "species": "Staryu",
      "level": 39,
      "hosted": 2,
@@ -11202,6 +11212,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 252,
+     "species": null
     },
     {
      "slot": 253,
