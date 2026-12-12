@@ -482,16 +482,20 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     var d = mk('div','now'+(rotating?'':' paused'));
     if(rotating){
       d.appendChild(mk('b',null,'Rotating through the list'));
-      if(cur && cur.species){ d.appendChild(mk('div','sub','Now hosting: '+cur.species+' (slot '+cur.slot+' of '+s.count+')')); }
+      if(cur && cur.species && !cur.approx){ d.appendChild(mk('div','sub','Now hosting: '+cur.species+' (slot '+cur.slot+' of '+s.count+')')); }
+      else if(cur){ d.appendChild(mk('div','sub','Now hosting: checking... (this list was renumbered after saves were added; it confirms itself as soon as the bot starts the next raid)')); }
+      // Up next: only name Pokemon the bot has actually confirmed at that slot, stopping at the first unconfirmed one.
       var nx = [];
       for(var k=1;k<=4 && s.count;k++){
         var n = s.slots[(s.currentSlot-1+k) % s.count];
-        if(n && n.species) nx.push(n.species);
+        if(n && n.species && !n.approx) nx.push(n.species); else break;
       }
       if(nx.length){
         d.appendChild(mk('div','sub','Up next:'));
         var row = mk('div','next'); nx.forEach(function(n){ row.appendChild(mk('span','chip',n)); });
         d.appendChild(row);
+      } else {
+        d.appendChild(mk('div','sub','Up next: not confirmed yet. The list was renumbered, so each slot fills in as the bot hosts it.'));
       }
     } else {
       d.appendChild(mk('b',null,'Paused on a request: '+label));
