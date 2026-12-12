@@ -1497,12 +1497,12 @@ window.ROTATION = {
      "slot": 67,
      "species": "Dugtrio",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Sand Force",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -1511,7 +1511,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11248,12 +11248,12 @@ window.ROTATION = {
      "slot": 282,
      "species": "Weezing",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Misty Surge",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        30,
@@ -11262,9 +11262,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
