@@ -5091,7 +5091,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Sylveon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -9859,14 +9859,9 @@ window.ROTATION = {
     },
     {
      "slot": 189,
-     "species": null
-    },
-    {
-     "slot": 190,
      "species": "Politoed",
      "level": 57,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9880,10 +9875,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 190,
+     "species": null
     },
     {
      "slot": 191,
