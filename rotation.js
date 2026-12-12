@@ -5804,7 +5804,7 @@ window.ROTATION = {
      "slot": 257,
      "species": "Yamask",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -10749,14 +10749,9 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": null
-    },
-    {
-     "slot": 220,
      "species": "Sableye",
      "level": 58,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10770,10 +10765,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 220,
+     "species": null
     },
     {
      "slot": 221,
