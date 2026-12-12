@@ -623,7 +623,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -646,8 +646,24 @@ window.ROTATION = {
      "slot": 30,
      "species": "Bounsweet",
      "level": 26,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       13,
+       31,
+       29,
+       31,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 31,
@@ -10305,13 +10321,13 @@ window.ROTATION = {
     {
      "slot": 248,
      "species": "Starmie",
-     "level": null,
-     "hosted": 0,
+     "level": 58,
+     "hosted": 2,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
       "ability": "Illuminate",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10320,9 +10336,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
