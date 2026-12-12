@@ -1013,22 +1013,22 @@ window.ROTATION = {
     {
      "slot": 46,
      "species": "Cleffa",
-     "level": 20,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Cute Charm",
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Magic Guard",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
+       21,
+       27,
+       31,
+       23,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10733,12 +10733,12 @@ window.ROTATION = {
      "slot": 261,
      "species": "Timburr",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Guts",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        30,
        26,
@@ -10747,9 +10747,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
