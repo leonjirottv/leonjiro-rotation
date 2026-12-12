@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 260,
-   "known": 247,
+   "known": 248,
    "listChanged": "2026-12-11 21:49:25",
    "slots": [
     {
@@ -5572,7 +5572,26 @@ window.ROTATION = {
     },
     {
      "slot": 247,
-     "species": null
+     "species": "Weavile",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Pickpocket",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 248,
@@ -10421,15 +10440,30 @@ window.ROTATION = {
     },
     {
      "slot": 210,
-     "species": null
-    },
-    {
-     "slot": 211,
      "species": "Roggenrola",
      "level": 28,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       19,
+       31,
+       11,
+       31,
+       24,
+       21
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 211,
+     "species": null
     },
     {
      "slot": 212,
