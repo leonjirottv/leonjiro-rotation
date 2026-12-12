@@ -5158,7 +5158,26 @@ window.ROTATION = {
     },
     {
      "slot": 229,
-     "species": null
+     "species": "Togekiss",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 230,
@@ -5182,27 +5201,7 @@ window.ROTATION = {
     },
     {
      "slot": 235,
-     "species": "Togedemaru",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Sturdy",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       28
-      ],
-      "nature": "Naughty",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 236,
@@ -9921,7 +9920,7 @@ window.ROTATION = {
      "slot": 191,
      "species": "Poliwrath",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9942,19 +9941,14 @@ window.ROTATION = {
     },
     {
      "slot": 192,
-     "species": null
-    },
-    {
-     "slot": 193,
      "species": "Ponyta",
      "level": 26,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Rash",
       "ability": "Run Away",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        13,
        31,
@@ -9963,10 +9957,14 @@ window.ROTATION = {
        30,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 193,
+     "species": null
     },
     {
      "slot": 194,
