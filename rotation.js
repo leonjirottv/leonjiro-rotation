@@ -471,7 +471,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Beldum",
      "level": 27,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Hardy",
@@ -494,13 +494,12 @@ window.ROTATION = {
      "slot": 22,
      "species": "Bewear",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Fluffy",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -509,9 +508,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10493,31 +10492,30 @@ window.ROTATION = {
     },
     {
      "slot": 240,
-     "species": null
+     "species": "Slowpoke",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Regenerator",
+      "abilityHidden": true,
+      "ivs": [
+       27,
+       31,
+       31,
+       29,
+       26,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 241,
-     "species": "Skrelp",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Poison Point",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       26,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Hardy",
-      "shiny": "square",
-      "stars": 3
-     }
+     "species": null
     },
     {
      "slot": 242,
