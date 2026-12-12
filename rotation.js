@@ -807,8 +807,24 @@ window.ROTATION = {
      "slot": 37,
      "species": "Chansey",
      "level": 59,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 38,
@@ -10507,13 +10523,13 @@ window.ROTATION = {
     {
      "slot": 254,
      "species": "Swinub",
-     "level": null,
-     "hosted": 0,
+     "level": 27,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Oblivious",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        26,
        24,
@@ -10522,9 +10538,9 @@ window.ROTATION = {
        31,
        22
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
