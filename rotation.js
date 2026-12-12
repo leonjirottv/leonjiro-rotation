@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 260,
-   "known": 250,
+   "known": 251,
    "listChanged": "2026-12-11 21:49:25",
    "slots": [
     {
@@ -5779,7 +5779,26 @@ window.ROTATION = {
     },
     {
      "slot": 256,
-     "species": null
+     "species": "Xatu",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Early Bird",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 257,
@@ -10688,19 +10707,14 @@ window.ROTATION = {
     },
     {
      "slot": 218,
-     "species": null
-    },
-    {
-     "slot": 219,
      "species": "Runerigus",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
       "ability": "Wandering Spirit",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10709,10 +10723,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 219,
+     "species": null
     },
     {
      "slot": 220,
