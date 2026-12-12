@@ -3762,7 +3762,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Seaking",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
