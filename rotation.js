@@ -3903,12 +3903,12 @@ window.ROTATION = {
      "slot": 205,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Flash Fire",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        29,
@@ -3917,9 +3917,9 @@ window.ROTATION = {
        22,
        31
       ],
-      "nature": "Rash",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -8648,7 +8648,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Naughty",
