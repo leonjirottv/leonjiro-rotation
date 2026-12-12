@@ -5160,7 +5160,7 @@ window.ROTATION = {
      "slot": 229,
      "species": "Togekiss",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -9943,7 +9943,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Ponyta",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
