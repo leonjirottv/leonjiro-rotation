@@ -1520,7 +1520,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Dunsparce",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -1542,13 +1542,13 @@ window.ROTATION = {
     {
      "slot": 69,
      "species": "Duraludon",
-     "level": 57,
-     "hosted": 4,
+     "level": null,
+     "hosted": 5,
      "stats": {
+      "gender": "Female",
+      "nature": "Bold",
       "ability": "Light Metal",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1557,9 +1557,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11271,7 +11271,7 @@ window.ROTATION = {
      "slot": 283,
      "species": "Whismur",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
