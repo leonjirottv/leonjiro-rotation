@@ -5066,7 +5066,26 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": null
+     "species": "Swirlix",
+     "level": 27,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       2,
+       25,
+       14,
+       7,
+       5,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 226,
@@ -5090,27 +5109,7 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": "Stunky",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Stench",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       28,
-       31,
-       25,
-       27,
-       26
-      ],
-      "nature": "Gentle",
-      "shiny": "square",
-      "stars": 1
-     }
+     "species": null
     },
     {
      "slot": 232,
@@ -5669,7 +5668,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 16,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -5692,7 +5691,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": 57,
-     "hosted": 16,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -5715,7 +5714,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": 58,
-     "hosted": 16,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -9817,7 +9816,7 @@ window.ROTATION = {
      "slot": 187,
      "species": "Pikachu",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -9838,19 +9837,14 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": null
-    },
-    {
-     "slot": 189,
      "species": "Pincurchin",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Electric Surge",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9859,10 +9853,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 189,
+     "species": null
     },
     {
      "slot": 190,
