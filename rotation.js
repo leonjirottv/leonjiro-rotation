@@ -34,7 +34,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -10802,8 +10802,24 @@ window.ROTATION = {
      "slot": 264,
      "species": "Togepi",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 265,
