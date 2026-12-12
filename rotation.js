@@ -3852,11 +3852,26 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": "Cubone",
+     "species": "Shelmet",
      "level": 39,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       27,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 200,
@@ -8603,7 +8618,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Natu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
