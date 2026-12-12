@@ -4953,7 +4953,7 @@ window.ROTATION = {
      "slot": 220,
      "species": "Staryu",
      "level": 35,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -9707,19 +9707,14 @@ window.ROTATION = {
     },
     {
      "slot": 183,
-     "species": null
-    },
-    {
-     "slot": 184,
      "species": "Pawniard",
      "level": 38,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Defiant",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9728,10 +9723,14 @@ window.ROTATION = {
        18,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 184,
+     "species": null
     },
     {
      "slot": 185,
