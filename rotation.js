@@ -991,7 +991,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Clauncher",
      "level": 36,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -10709,18 +10709,18 @@ window.ROTATION = {
     {
      "slot": 260,
      "species": "Throh",
-     "level": 56,
-     "hosted": 2,
+     "level": 26,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Lax",
-      "ability": "Mold Breaker",
-      "abilityHidden": true,
+      "nature": "Calm",
+      "ability": "Guts",
+      "abilityHidden": false,
       "ivs": [
+       30,
+       26,
        31,
-       31,
-       31,
-       31,
+       30,
        31,
        31
       ],
