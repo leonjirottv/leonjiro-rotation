@@ -5043,7 +5043,26 @@ window.ROTATION = {
     },
     {
      "slot": 224,
-     "species": null
+     "species": "Stunky",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Stench",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       25,
+       27,
+       26
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 225,
@@ -5067,27 +5086,7 @@ window.ROTATION = {
     },
     {
      "slot": 230,
-     "species": "Stunfisk",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Hardy",
-      "ability": "Mimicry",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       21
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 231,
@@ -9816,14 +9815,9 @@ window.ROTATION = {
     },
     {
      "slot": 187,
-     "species": null
-    },
-    {
-     "slot": 188,
      "species": "Pikachu",
      "level": 37,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -9837,10 +9831,14 @@ window.ROTATION = {
        27,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 188,
+     "species": null
     },
     {
      "slot": 189,
