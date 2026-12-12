@@ -492,20 +492,20 @@ window.ROTATION = {
     },
     {
      "slot": 22,
-     "species": "Bewear",
-     "level": 38,
-     "hosted": 3,
+     "species": "Beldum",
+     "level": 27,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Naive",
-      "ability": "Fluffy",
+      "gender": "Genderless",
+      "nature": "Hardy",
+      "ability": "Clear Body",
       "abilityHidden": false,
       "ivs": [
+       2,
        31,
        31,
-       19,
-       31,
-       31,
+       9,
+       3,
        31
       ],
       "stars": null,
@@ -10494,7 +10494,7 @@ window.ROTATION = {
      "slot": 240,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
