@@ -3926,7 +3926,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Skarmory",
      "level": 59,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -8648,7 +8648,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Dhelmise",
      "level": 59,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Naughty",
