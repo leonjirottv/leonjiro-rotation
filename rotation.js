@@ -3926,7 +3926,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Skarmory",
      "level": 59,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -8646,21 +8646,21 @@ window.ROTATION = {
     },
     {
      "slot": 173,
-     "species": "Dhelmise",
-     "level": 59,
-     "hosted": 10,
+     "species": "Ninetales",
+     "level": 57,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Naughty",
-      "ability": "Steelworker",
-      "abilityHidden": false,
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Defiant",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       21
+       31
       ],
       "stars": null,
       "shiny": "square",
