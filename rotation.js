@@ -5574,7 +5574,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Weavile",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -10463,19 +10463,14 @@ window.ROTATION = {
     },
     {
      "slot": 211,
-     "species": null
-    },
-    {
-     "slot": 212,
      "species": "Rookidee",
      "level": 16,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Unnerve",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10484,10 +10479,14 @@ window.ROTATION = {
        27,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 212,
+     "species": null
     },
     {
      "slot": 213,
