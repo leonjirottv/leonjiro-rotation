@@ -1336,7 +1336,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Dracovish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -1359,7 +1359,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -1373,7 +1373,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11110,7 +11110,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Venusaur",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -11133,12 +11133,12 @@ window.ROTATION = {
      "slot": 277,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        21,
@@ -11147,9 +11147,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
