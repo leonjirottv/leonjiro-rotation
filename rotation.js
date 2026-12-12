@@ -5664,7 +5664,26 @@ window.ROTATION = {
     },
     {
      "slot": 251,
-     "species": null
+     "species": "Wishiwashi",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Schooling",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 252,
@@ -5696,27 +5715,7 @@ window.ROTATION = {
     },
     {
      "slot": 259,
-     "species": "Wingull",
-     "level": 25,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Keen Eye",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       30,
-       31,
-       22,
-       31,
-       31,
-       30
-      ],
-      "nature": "Sassy",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 260,
@@ -10543,7 +10542,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Rotom",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
