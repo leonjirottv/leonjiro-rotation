@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 260,
-   "known": 248,
+   "known": 247,
    "listChanged": "2026-12-11 21:49:25",
    "slots": [
     {
@@ -5595,7 +5595,26 @@ window.ROTATION = {
     },
     {
      "slot": 248,
-     "species": null
+     "species": "Whismur",
+     "level": 28,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       30,
+       31,
+       27,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 249,
@@ -5623,19 +5642,11 @@ window.ROTATION = {
     },
     {
      "slot": 255,
-     "species": "Weavile",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 256,
-     "species": "Weavile",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 257,
@@ -10465,7 +10476,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Rookidee",
      "level": 16,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10486,15 +10497,30 @@ window.ROTATION = {
     },
     {
      "slot": 212,
-     "species": null
+     "species": "Roselia",
+     "level": 36,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 213,
-     "species": "Roselia",
-     "level": 36,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 214,
