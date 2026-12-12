@@ -1637,22 +1637,22 @@ window.ROTATION = {
     {
      "slot": 85,
      "species": "Fomantis",
-     "level": 37,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
+      "gender": "Female",
+      "nature": "Serious",
       "ability": "Leaf Guard",
       "abilityHidden": false,
       "ivs": [
-       29,
-       31,
-       20,
        27,
+       16,
        31,
-       31
+       31,
+       31,
+       28
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10609,7 +10609,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Vanillite",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -10623,7 +10623,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11092,7 +11092,7 @@ window.ROTATION = {
      "slot": 297,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
