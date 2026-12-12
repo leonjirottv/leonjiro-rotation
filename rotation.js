@@ -80,7 +80,7 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aegislash",
      "level": 57,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -10499,13 +10499,13 @@ window.ROTATION = {
     {
      "slot": 246,
      "species": "Spheal",
-     "level": null,
-     "hosted": 0,
+     "level": 37,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
       "ability": "Thick Fat",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        21,
@@ -10514,9 +10514,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
