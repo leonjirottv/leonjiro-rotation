@@ -5319,7 +5319,26 @@ window.ROTATION = {
     },
     {
      "slot": 236,
-     "species": null
+     "species": "Tympole",
+     "level": 26,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Hydration",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       20,
+       23,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 237,
@@ -5347,27 +5366,7 @@ window.ROTATION = {
     },
     {
      "slot": 243,
-     "species": "Turtonator",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Shell Armor",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       26,
-       31,
-       31,
-       31
-      ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 244,
@@ -10147,19 +10146,14 @@ window.ROTATION = {
     },
     {
      "slot": 199,
-     "species": null
-    },
-    {
-     "slot": 200,
      "species": "Rapidash",
      "level": 55,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Serious",
       "ability": "Anticipation",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10168,10 +10162,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 200,
+     "species": null
     },
     {
      "slot": 201,
