@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 260,
-   "known": 249,
+   "known": 250,
    "listChanged": "2026-12-11 21:49:25",
    "slots": [
     {
@@ -423,7 +423,26 @@ window.ROTATION = {
     },
     {
      "slot": 19,
-     "species": null
+     "species": "Barboach",
+     "level": 26,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Anticipation",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       6,
+       16,
+       19,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 20,
@@ -10409,7 +10428,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Skarmory",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -10430,31 +10449,30 @@ window.ROTATION = {
     },
     {
      "slot": 238,
-     "species": null
-    },
-    {
-     "slot": 239,
-     "species": "Skarmory",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "species": "Skorupi",
+     "level": 29,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Sturdy",
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Battle Armor",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
+       19,
        31,
-       31,
-       31,
-       31
+       23,
+       30
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 239,
+     "species": null
     },
     {
      "slot": 240,
