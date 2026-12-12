@@ -5480,7 +5480,26 @@ window.ROTATION = {
     },
     {
      "slot": 243,
-     "species": null
+     "species": "Vulpix",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       31,
+       31,
+       22,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 244,
@@ -5512,27 +5531,7 @@ window.ROTATION = {
     },
     {
      "slot": 251,
-     "species": "Vespiquen",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Unnerve",
-      "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       19,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Hardy",
-      "shiny": "square",
-      "stars": 5
-     }
+     "species": null
     },
     {
      "slot": 252,
@@ -10317,15 +10316,30 @@ window.ROTATION = {
     },
     {
      "slot": 206,
-     "species": null
+     "species": "Riolu",
+     "level": 20,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 207,
-     "species": "Riolu",
-     "level": 16,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 208,
@@ -11013,10 +11027,6 @@ window.ROTATION = {
     },
     {
      "slot": 246,
-     "species": null
-    },
-    {
-     "slot": 247,
      "species": "Snover",
      "level": 36,
      "hosted": 2,
@@ -11040,7 +11050,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 248,
+     "slot": 247,
      "species": "Solosis",
      "level": 16,
      "hosted": 2,
@@ -11064,7 +11074,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 249,
+     "slot": 248,
      "species": "Spheal",
      "level": 37,
      "hosted": 2,
@@ -11088,7 +11098,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 250,
+     "slot": 249,
      "species": "Spritzee",
      "level": 20,
      "hosted": 2,
@@ -11112,7 +11122,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 251,
+     "slot": 250,
      "species": "Starmie",
      "level": 58,
      "hosted": 2,
@@ -11134,6 +11144,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 251,
+     "species": null
     },
     {
      "slot": 252,
