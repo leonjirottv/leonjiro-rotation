@@ -990,8 +990,8 @@ window.ROTATION = {
     {
      "slot": 45,
      "species": "Clauncher",
-     "level": 36,
-     "hosted": 5,
+     "level": null,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -10709,8 +10709,8 @@ window.ROTATION = {
     {
      "slot": 260,
      "species": "Throh",
-     "level": 26,
-     "hosted": 1,
+     "level": null,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
