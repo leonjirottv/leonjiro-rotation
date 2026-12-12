@@ -5227,7 +5227,26 @@ window.ROTATION = {
     },
     {
      "slot": 232,
-     "species": null
+     "species": "Toxel",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       15,
+       21,
+       30,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 233,
@@ -5255,27 +5274,7 @@ window.ROTATION = {
     },
     {
      "slot": 239,
-     "species": "Torkoal",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Drought",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 240,
@@ -10001,15 +10000,30 @@ window.ROTATION = {
     },
     {
      "slot": 194,
-     "species": null
-    },
-    {
-     "slot": 195,
      "species": "Pumpkaboo",
      "level": 38,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 195,
+     "species": null
     },
     {
      "slot": 196,
