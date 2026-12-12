@@ -944,22 +944,22 @@ window.ROTATION = {
     {
      "slot": 43,
      "species": "Chinchou",
-     "level": null,
-     "hosted": 0,
+     "level": 25,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
+      "gender": "Male",
+      "nature": "Docile",
       "ability": "Illuminate",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       29,
+       31,
+       15,
+       20
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10687,12 +10687,12 @@ window.ROTATION = {
      "slot": 259,
      "species": "Tentacool",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Liquid Ooze",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        26,
        31,
@@ -10701,9 +10701,9 @@ window.ROTATION = {
        31,
        29
       ],
-      "nature": "Rash",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
