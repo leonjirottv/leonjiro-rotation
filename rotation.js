@@ -5342,7 +5342,26 @@ window.ROTATION = {
     },
     {
      "slot": 237,
-     "species": null
+     "species": "Tyrantrum",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Strong Jaw",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 238,
@@ -5370,27 +5389,7 @@ window.ROTATION = {
     },
     {
      "slot": 244,
-     "species": "Tympole",
-     "level": 26,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Hydration",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       20,
-       23,
-       31,
-       31,
-       31
-      ],
-      "nature": "Relaxed",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 245,
@@ -10148,7 +10147,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Rapidash",
      "level": 55,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -10169,19 +10168,14 @@ window.ROTATION = {
     },
     {
      "slot": 200,
-     "species": null
-    },
-    {
-     "slot": 201,
      "species": "Relicanth",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Sturdy",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10190,10 +10184,14 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 201,
+     "species": null
     },
     {
      "slot": 202,
