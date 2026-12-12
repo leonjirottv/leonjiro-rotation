@@ -5388,7 +5388,26 @@ window.ROTATION = {
     },
     {
      "slot": 239,
-     "species": null
+     "species": "Unfezant",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Big Pecks",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 240,
@@ -5416,27 +5435,7 @@ window.ROTATION = {
     },
     {
      "slot": 246,
-     "species": "Umbreon",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Synchronize",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       2,
-       31,
-       31,
-       30
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 247,
@@ -10213,14 +10212,9 @@ window.ROTATION = {
     },
     {
      "slot": 202,
-     "species": null
-    },
-    {
-     "slot": 203,
      "species": "Reuniclus",
      "level": 56,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -10234,10 +10228,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 203,
+     "species": null
     },
     {
      "slot": 204,
