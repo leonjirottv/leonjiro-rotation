@@ -1634,8 +1634,8 @@ window.ROTATION = {
     {
      "slot": 73,
      "species": "Elekid",
-     "level": 39,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -1649,7 +1649,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11402,12 +11402,12 @@ window.ROTATION = {
      "slot": 288,
      "species": "Woobat",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Unaware",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        30,
        31,
@@ -11416,9 +11416,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
