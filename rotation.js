@@ -5344,7 +5344,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Tyrantrum",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -5365,7 +5365,26 @@ window.ROTATION = {
     },
     {
      "slot": 238,
-     "species": null
+     "species": "Umbreon",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 239,
@@ -5393,27 +5412,7 @@ window.ROTATION = {
     },
     {
      "slot": 245,
-     "species": "Tyrantrum",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Strong Jaw",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Lax",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 246,
@@ -10170,7 +10169,7 @@ window.ROTATION = {
      "slot": 200,
      "species": "Relicanth",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
