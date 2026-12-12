@@ -8585,13 +8585,13 @@ window.ROTATION = {
     {
      "slot": 171,
      "species": "NidoranM",
-     "level": null,
-     "hosted": 0,
+     "level": 38,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Modest",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8600,9 +8600,9 @@ window.ROTATION = {
        18,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
