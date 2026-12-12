@@ -5296,7 +5296,26 @@ window.ROTATION = {
     },
     {
      "slot": 235,
-     "species": null
+     "species": "Turtonator",
+     "level": 56,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Shell Armor",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       26,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 236,
@@ -5324,27 +5343,7 @@ window.ROTATION = {
     },
     {
      "slot": 242,
-     "species": "Trubbish",
-     "level": 26,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Aftermath",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       29,
-       27,
-       31,
-       16
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 243,
@@ -10104,7 +10103,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
