@@ -5204,7 +5204,26 @@ window.ROTATION = {
     },
     {
      "slot": 231,
-     "species": null
+     "species": "Torkoal",
+     "level": 58,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Drought",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 232,
@@ -5232,11 +5251,7 @@ window.ROTATION = {
     },
     {
      "slot": 238,
-     "species": "Togepi",
-     "level": 16,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 239,
