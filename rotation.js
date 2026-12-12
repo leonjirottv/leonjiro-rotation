@@ -4951,7 +4951,26 @@ window.ROTATION = {
     },
     {
      "slot": 220,
-     "species": null
+     "species": "Staryu",
+     "level": 35,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Naive",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       31,
+       24,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 221,
@@ -4975,27 +4994,7 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": "Starmie",
-     "level": 58,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Timid",
-      "ability": "Analytic",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 227,
@@ -9685,19 +9684,14 @@ window.ROTATION = {
     },
     {
      "slot": 182,
-     "species": null
-    },
-    {
-     "slot": 183,
      "species": "Pancham",
      "level": 28,
      "hosted": 2,
-     "approx": true,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Iron Fist",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        30,
        29,
@@ -9706,10 +9700,14 @@ window.ROTATION = {
        23,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 183,
+     "species": null
     },
     {
      "slot": 184,
