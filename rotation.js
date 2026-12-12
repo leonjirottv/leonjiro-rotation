@@ -1313,12 +1313,12 @@ window.ROTATION = {
      "slot": 59,
      "species": "Dewpider",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Water Bubble",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        15,
        31,
@@ -1327,9 +1327,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11087,12 +11087,12 @@ window.ROTATION = {
      "slot": 275,
      "species": "Venipede",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Swarm",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11101,9 +11101,9 @@ window.ROTATION = {
        27,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
