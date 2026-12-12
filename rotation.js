@@ -5434,7 +5434,26 @@ window.ROTATION = {
     },
     {
      "slot": 241,
-     "species": null
+     "species": "Venusaur",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 242,
@@ -5462,27 +5481,7 @@ window.ROTATION = {
     },
     {
      "slot": 248,
-     "species": "Vaporeon",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Water Absorb",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Sassy",
-      "shiny": "square",
-      "stars": 5
-     }
+     "species": null
     },
     {
      "slot": 249,
@@ -10257,18 +10256,13 @@ window.ROTATION = {
     },
     {
      "slot": 204,
-     "species": null
-    },
-    {
-     "slot": 205,
      "species": "Rhyperior",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Solid Rock",
+      "nature": "Serious",
+      "ability": "Lightning Rod",
       "abilityHidden": false,
       "ivs": [
        31,
@@ -10278,10 +10272,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 205,
+     "species": null
     },
     {
      "slot": 206,
