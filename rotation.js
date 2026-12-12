@@ -692,8 +692,24 @@ window.ROTATION = {
      "slot": 32,
      "species": "Bronzor",
      "level": 36,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Mild",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 33,
@@ -8683,7 +8699,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Octillery",
      "level": 47,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
