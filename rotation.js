@@ -5620,7 +5620,7 @@ window.ROTATION = {
      "slot": 249,
      "species": "Wimpod",
      "level": 15,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -5641,7 +5641,26 @@ window.ROTATION = {
     },
     {
      "slot": 250,
-     "species": null
+     "species": "Wingull",
+     "level": 25,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       22,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 251,
@@ -5673,27 +5692,7 @@ window.ROTATION = {
     },
     {
      "slot": 258,
-     "species": "Wimpod",
-     "level": 15,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Wimp Out",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       15,
-       31,
-       31,
-       29,
-       31,
-       31
-      ],
-      "nature": "Timid",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 259,
@@ -10519,15 +10518,30 @@ window.ROTATION = {
     },
     {
      "slot": 213,
-     "species": null
-    },
-    {
-     "slot": 214,
      "species": "Rotom",
      "level": 57,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 214,
+     "species": null
     },
     {
      "slot": 215,
