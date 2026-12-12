@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 260,
-   "known": 246,
+   "known": 247,
    "listChanged": "2026-12-11 21:49:25",
    "slots": [
     {
@@ -5020,7 +5020,26 @@ window.ROTATION = {
     },
     {
      "slot": 223,
-     "species": null
+     "species": "Stunfisk",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Mimicry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       21
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 224,
@@ -9751,19 +9770,14 @@ window.ROTATION = {
     },
     {
      "slot": 185,
-     "species": null
-    },
-    {
-     "slot": 186,
      "species": "Phantump",
      "level": 29,
      "hosted": 2,
-     "approx": true,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Natural Cure",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
        30,
@@ -9772,10 +9786,14 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 186,
+     "species": null
     },
     {
      "slot": 187,
