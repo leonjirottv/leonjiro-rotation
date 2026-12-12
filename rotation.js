@@ -5457,7 +5457,26 @@ window.ROTATION = {
     },
     {
      "slot": 242,
-     "species": null
+     "species": "Vespiquen",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Unnerve",
+      "abilityHidden": true,
+      "ivs": [
+       19,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 243,
@@ -5485,11 +5504,7 @@ window.ROTATION = {
     },
     {
      "slot": 249,
-     "species": "Venusaur",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 4
+     "species": null
     },
     {
      "slot": 250,
@@ -10258,7 +10273,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Rhyperior",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -10279,15 +10294,30 @@ window.ROTATION = {
     },
     {
      "slot": 205,
-     "species": null
+     "species": "Riolu",
+     "level": 16,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       30,
+       31,
+       31,
+       24,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 206,
-     "species": "Riolu",
-     "level": 20,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 207,
