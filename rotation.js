@@ -1152,7 +1152,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Cubchoo",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -1174,9 +1174,25 @@ window.ROTATION = {
     {
      "slot": 53,
      "species": "Cubone",
-     "level": 39,
-     "hosted": 2,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 54,
@@ -10917,12 +10933,12 @@ window.ROTATION = {
      "slot": 269,
      "species": "Tympole",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "Swift Swim",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        25,
        20,
@@ -10931,9 +10947,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Quirky",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
