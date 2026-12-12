@@ -5528,7 +5528,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "Wailord",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -10378,7 +10378,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Rockruff",
      "level": 49,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10399,15 +10399,30 @@ window.ROTATION = {
     },
     {
      "slot": 209,
-     "species": null
+     "species": "Rockruff",
+     "level": 46,
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       23,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 210,
-     "species": "Rockruff",
-     "level": 46,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": null
     },
     {
      "slot": 211,
@@ -11215,10 +11230,6 @@ window.ROTATION = {
     },
     {
      "slot": 252,
-     "species": null
-    },
-    {
-     "slot": 253,
      "species": "Steelix",
      "level": 59,
      "hosted": 2,
@@ -11240,6 +11251,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 253,
+     "species": null
     },
     {
      "slot": 254,
