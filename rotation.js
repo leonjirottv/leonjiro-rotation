@@ -4040,9 +4040,25 @@ window.ROTATION = {
     {
      "slot": 211,
      "species": "Sneasel",
-     "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "level": 20,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 212,
@@ -8669,21 +8685,21 @@ window.ROTATION = {
     },
     {
      "slot": 174,
-     "species": "Zigzagoon",
-     "level": 16,
-     "hosted": 5,
+     "species": "Corsola",
+     "level": 38,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Gluttony",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       29,
-       30,
-       27,
-       31
+       26,
+       31,
+       31,
+       0
       ],
       "stars": null,
       "shiny": "square",
