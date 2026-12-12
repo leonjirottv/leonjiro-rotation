@@ -356,7 +356,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Bagon",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -10349,7 +10349,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Sinistea",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Serious",
