@@ -922,7 +922,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Chewtle",
      "level": 28,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -10664,7 +10664,7 @@ window.ROTATION = {
      "slot": 258,
      "species": "Tauros",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
