@@ -5549,7 +5549,26 @@ window.ROTATION = {
     },
     {
      "slot": 246,
-     "species": null
+     "species": "Weavile",
+     "level": 56,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Pressure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 247,
@@ -5581,27 +5600,7 @@ window.ROTATION = {
     },
     {
      "slot": 254,
-     "species": "Wailord",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Oblivious",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Quiet",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 255,
@@ -10401,7 +10400,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Rockruff",
      "level": 46,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
