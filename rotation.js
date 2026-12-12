@@ -3880,7 +3880,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Sirfetchd",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -8646,13 +8646,13 @@ window.ROTATION = {
     },
     {
      "slot": 173,
-     "species": "Ninetales",
+     "species": "Dhelmise",
      "level": 59,
      "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Lax",
-      "ability": "Flash Fire",
+      "gender": "Genderless",
+      "nature": "Naughty",
+      "ability": "Steelworker",
       "abilityHidden": false,
       "ivs": [
        31,
@@ -8660,7 +8660,7 @@ window.ROTATION = {
        31,
        31,
        31,
-       31
+       21
       ],
       "stars": null,
       "shiny": "square",
