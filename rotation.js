@@ -1565,13 +1565,13 @@ window.ROTATION = {
     {
      "slot": 70,
      "species": "Durant",
-     "level": 56,
-     "hosted": 8,
+     "level": null,
+     "hosted": 10,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Hustle",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1580,9 +1580,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11317,12 +11317,12 @@ window.ROTATION = {
      "slot": 285,
      "species": "Wingull",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Hydration",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11331,9 +11331,9 @@ window.ROTATION = {
        27,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
