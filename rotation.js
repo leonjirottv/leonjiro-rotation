@@ -1036,8 +1036,8 @@ window.ROTATION = {
     {
      "slot": 47,
      "species": "Comfey",
-     "level": 55,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -1051,7 +1051,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10756,7 +10756,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
