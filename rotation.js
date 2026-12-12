@@ -400,26 +400,25 @@ window.ROTATION = {
     },
     {
      "slot": 18,
-     "species": "Barboach",
-     "level": 26,
+     "species": "Barbaracle",
+     "level": null,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Anticipation",
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Sniper",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       6,
-       16,
-       19,
        31,
-       30
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Brave",
+      "stars": 5,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10408,31 +10407,30 @@ window.ROTATION = {
     },
     {
      "slot": 237,
-     "species": null
+     "species": "Skarmory",
+     "level": 57,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 238,
-     "species": "Sizzlipede",
-     "level": 28,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Flash Fire",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       21,
-       31,
-       17,
-       22,
-       17,
-       31
-      ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 239,
