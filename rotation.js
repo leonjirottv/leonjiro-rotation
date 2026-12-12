@@ -852,9 +852,25 @@ window.ROTATION = {
     {
      "slot": 39,
      "species": "Charizard",
-     "level": 58,
-     "hosted": 2,
-     "statsVariants": 8
+     "level": 57,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 40,
@@ -10563,7 +10579,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Sylveon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -10586,7 +10602,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Tangela",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
