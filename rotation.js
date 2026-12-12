@@ -34,7 +34,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -1037,7 +1037,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Comfey",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -10779,10 +10779,10 @@ window.ROTATION = {
      "slot": 263,
      "species": "Togekiss",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
+      "nature": "Serious",
       "ability": "Super Luck",
       "abilityHidden": true,
       "ivs": [
@@ -10793,7 +10793,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
