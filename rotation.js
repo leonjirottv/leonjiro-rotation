@@ -1519,8 +1519,8 @@ window.ROTATION = {
     {
      "slot": 68,
      "species": "Dunsparce",
-     "level": 59,
-     "hosted": 4,
+     "level": null,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -1534,7 +1534,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11271,7 +11271,7 @@ window.ROTATION = {
      "slot": 283,
      "species": "Whismur",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -11285,7 +11285,7 @@ window.ROTATION = {
        27,
        30
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
