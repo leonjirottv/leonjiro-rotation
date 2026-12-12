@@ -4928,7 +4928,26 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": null
+     "species": "Starmie",
+     "level": 58,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Quiet",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 220,
@@ -4952,27 +4971,7 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": "Spheal",
-     "level": 39,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Thick Fat",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       22
-      ],
-      "nature": "Serious",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 226,
@@ -9663,19 +9662,14 @@ window.ROTATION = {
     },
     {
      "slot": 181,
-     "species": null
-    },
-    {
-     "slot": 182,
      "species": "Palossand",
      "level": 58,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Water Compaction",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9684,10 +9678,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 182,
+     "species": null
     },
     {
      "slot": 183,
