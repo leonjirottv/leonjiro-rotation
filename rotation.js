@@ -3875,26 +3875,25 @@ window.ROTATION = {
     },
     {
      "slot": 200,
-     "species": "Seaking",
-     "level": 57,
+     "species": "Shinx",
+     "level": 38,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Lightning Rod",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Intimidate",
+      "abilityHidden": false,
       "ivs": [
        31,
-       31,
+       20,
        31,
        31,
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8662,24 +8661,23 @@ window.ROTATION = {
     },
     {
      "slot": 168,
-     "species": "Nickit",
-     "level": 18,
-     "hosted": 2,
-     "approx": true,
+     "species": "Nidoking",
+     "level": null,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Run Away",
-      "abilityHidden": false,
+      "nature": "Brave",
+      "ability": "Sheer Force",
+      "abilityHidden": true,
       "ivs": [
-       28,
-       0,
        31,
        31,
        31,
-       8
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
