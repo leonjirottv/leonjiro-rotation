@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 260,
-   "known": 244,
+   "known": 245,
    "listChanged": "2026-12-11 21:49:25",
    "slots": [
     {
@@ -4790,7 +4790,26 @@ window.ROTATION = {
     },
     {
      "slot": 213,
-     "species": null
+     "species": "Sneasel",
+     "level": 16,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       9,
+       11,
+       31,
+       9,
+       8,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 214,
@@ -9233,7 +9252,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Spritzee",
      "level": 20,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
