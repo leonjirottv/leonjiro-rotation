@@ -738,7 +738,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Bunnelby",
      "level": 20,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -752,7 +752,7 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10407,7 +10407,24 @@ window.ROTATION = {
      "slot": 251,
      "species": "Stoutland",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Scrappy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 252,
