@@ -1244,19 +1244,19 @@ window.ROTATION = {
      "slot": 56,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 5,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Lonely",
-      "ability": "Zen Mode",
-      "abilityHidden": true,
+      "nature": "Naughty",
+      "ability": "Hustle",
+      "abilityHidden": false,
       "ivs": [
-       26,
+       23,
+       27,
        31,
        31,
-       31,
-       28,
-       31
+       15,
+       20
       ],
       "stars": null,
       "shiny": "square",
@@ -11018,7 +11018,7 @@ window.ROTATION = {
      "slot": 272,
      "species": "Vanillite",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
