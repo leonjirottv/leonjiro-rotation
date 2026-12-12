@@ -264,7 +264,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Aron",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -10282,31 +10282,30 @@ window.ROTATION = {
     },
     {
      "slot": 232,
-     "species": null
+     "species": "Shuckle",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Contrary",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 233,
-     "species": "Shinx",
-     "level": 36,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Intimidate",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       23,
-       27,
-       31,
-       31,
-       24,
-       25
-      ],
-      "nature": "Adamant",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 234,
