@@ -3971,8 +3971,8 @@ window.ROTATION = {
     {
      "slot": 208,
      "species": "Skwovet",
-     "level": null,
-     "hosted": 0,
+     "level": 20,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3986,7 +3986,7 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8648,7 +8648,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Ninetales",
      "level": 57,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
