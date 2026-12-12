@@ -4792,7 +4792,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Falinks",
      "level": 48,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Sassy",
@@ -6916,7 +6916,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Charmander",
      "level": 27,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
