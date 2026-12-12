@@ -10339,15 +10339,30 @@ window.ROTATION = {
     },
     {
      "slot": 207,
-     "species": null
+     "species": "Rockruff",
+     "level": 49,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 208,
-     "species": "Rockruff",
-     "level": 49,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": null
     },
     {
      "slot": 209,
