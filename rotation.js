@@ -3336,7 +3336,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Relicanth",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -4910,10 +4910,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 14,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Synchronize",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        14,
        31,
@@ -4922,9 +4922,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Lonely",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -4933,10 +4933,10 @@ window.ROTATION = {
      "level": 57,
      "hosted": 14,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Pressure",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4945,21 +4945,21 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
      "slot": 3,
      "species": "Accelgor",
-     "level": 58,
-     "hosted": 14,
+     "level": null,
+     "hosted": 15,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Unburden",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4968,9 +4968,9 @@ window.ROTATION = {
        31,
        0
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
