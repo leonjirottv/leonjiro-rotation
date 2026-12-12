@@ -1428,12 +1428,12 @@ window.ROTATION = {
      "slot": 64,
      "species": "Drifloon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Aftermath",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        26,
@@ -1442,9 +1442,9 @@ window.ROTATION = {
        31,
        27
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11179,7 +11179,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Wailmer",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
