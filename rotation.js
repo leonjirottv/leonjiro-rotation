@@ -1175,7 +1175,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Cubone",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -10933,7 +10933,7 @@ window.ROTATION = {
      "slot": 269,
      "species": "Tympole",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -10956,12 +10956,12 @@ window.ROTATION = {
      "slot": 270,
      "species": "Tyrogue",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
       "ability": "Guts",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        0,
@@ -10970,9 +10970,9 @@ window.ROTATION = {
        31,
        8
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
