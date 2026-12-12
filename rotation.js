@@ -5252,7 +5252,7 @@ window.ROTATION = {
      "slot": 233,
      "species": "Tranquill",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -10080,19 +10080,14 @@ window.ROTATION = {
     },
     {
      "slot": 196,
-     "species": null
-    },
-    {
-     "slot": 197,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
       "ability": "Innards Out",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10101,10 +10096,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
+    },
+    {
+     "slot": 197,
+     "species": null
     },
     {
      "slot": 198,
