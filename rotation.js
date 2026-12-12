@@ -761,7 +761,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Carbink",
      "level": 55,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Relaxed",
@@ -784,8 +784,24 @@ window.ROTATION = {
      "slot": 36,
      "species": "Carvanha",
      "level": 38,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       8,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 37,
@@ -10446,7 +10462,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Stufful",
      "level": 27,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -10468,9 +10484,25 @@ window.ROTATION = {
     {
      "slot": 253,
      "species": "Swablu",
-     "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "level": 36,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 254,
