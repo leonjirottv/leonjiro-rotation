@@ -308,24 +308,23 @@ window.ROTATION = {
     },
     {
      "slot": 14,
-     "species": "Azurill",
-     "level": 28,
-     "hosted": 6,
-     "approx": true,
+     "species": "Axew",
+     "level": 29,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Gentle",
-      "ability": "Huge Power",
+      "nature": "Jolly",
+      "ability": "Rivalry",
       "abilityHidden": false,
       "ivs": [
-       24,
-       25,
+       26,
        31,
-       30,
-       7,
-       22
+       21,
+       31,
+       31,
+       29
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10304,31 +10303,30 @@ window.ROTATION = {
     },
     {
      "slot": 233,
-     "species": null
-    },
-    {
-     "slot": 234,
-     "species": "Shuckle",
+     "species": "Sigilyph",
      "level": null,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
+      "nature": "Lax",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
       "ivs": [
        31,
+       28,
        31,
        31,
        31,
-       31,
-       31
+       30
       ],
-      "stars": 5,
+      "stars": 4,
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 234,
+     "species": null
     },
     {
      "slot": 235,
