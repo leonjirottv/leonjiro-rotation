@@ -4039,20 +4039,20 @@ window.ROTATION = {
     },
     {
      "slot": 211,
-     "species": "Sneasel",
-     "level": 20,
-     "hosted": 2,
+     "species": "Abra",
+     "level": 25,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
+      "gender": "Female",
       "nature": "Timid",
-      "ability": "Keen Eye",
+      "ability": "Synchronize",
       "abilityHidden": false,
       "ivs": [
-       29,
+       13,
        31,
-       29,
-       20,
-       27,
+       31,
+       31,
+       31,
        31
       ],
       "stars": null,
@@ -8687,7 +8687,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Corsola",
      "level": 38,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -8709,13 +8709,13 @@ window.ROTATION = {
     {
      "slot": 175,
      "species": "Octillery",
-     "level": null,
-     "hosted": 0,
+     "level": 47,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Modest",
       "ability": "Suction Cups",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        24,
        31,
@@ -8724,9 +8724,9 @@ window.ROTATION = {
        31,
        27
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
