@@ -494,7 +494,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Beldum",
      "level": 27,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Hardy",
@@ -10515,31 +10515,30 @@ window.ROTATION = {
     },
     {
      "slot": 241,
-     "species": null
+     "species": "Smoochum",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Forewarn",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       12,
+       3,
+       31,
+       28,
+       10
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 242,
-     "species": "Slowpoke",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Regenerator",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       27,
-       31,
-       31,
-       29,
-       26,
-       31
-      ],
-      "nature": "Bold",
-      "shiny": "square",
-      "stars": 3
-     }
+     "species": null
     },
     {
      "slot": 243,
