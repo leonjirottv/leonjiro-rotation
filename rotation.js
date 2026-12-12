@@ -899,7 +899,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cherubi",
      "level": 35,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -922,8 +922,24 @@ window.ROTATION = {
      "slot": 42,
      "species": "Chewtle",
      "level": 28,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       22,
+       23,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 43,
@@ -10647,13 +10663,13 @@ window.ROTATION = {
     {
      "slot": 258,
      "species": "Tauros",
-     "level": null,
-     "hosted": 0,
+     "level": 58,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Anger Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10662,9 +10678,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
