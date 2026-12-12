@@ -5022,7 +5022,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Stunfisk",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -9793,19 +9793,14 @@ window.ROTATION = {
     },
     {
      "slot": 186,
-     "species": null
-    },
-    {
-     "slot": 187,
      "species": "Pidove",
      "level": 26,
      "hosted": 2,
-     "approx": true,
      "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Super Luck",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9814,10 +9809,14 @@ window.ROTATION = {
        31,
        23
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 187,
+     "species": null
     },
     {
      "slot": 188,
