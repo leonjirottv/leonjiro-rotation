@@ -5273,7 +5273,26 @@ window.ROTATION = {
     },
     {
      "slot": 234,
-     "species": null
+     "species": "Trubbish",
+     "level": 26,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Aftermath",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       27,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 235,
@@ -5301,27 +5320,7 @@ window.ROTATION = {
     },
     {
      "slot": 241,
-     "species": "Tranquill",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Super Luck",
-      "abilityHidden": false,
-      "ivs": [
-       18,
-       4,
-       11,
-       31,
-       31,
-       5
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 242,
@@ -10082,7 +10081,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -10103,19 +10102,14 @@ window.ROTATION = {
     },
     {
      "slot": 197,
-     "species": null
-    },
-    {
-     "slot": 198,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Intimidate",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10124,10 +10118,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Relaxed",
+      "stars": 4,
       "shiny": "square",
-      "stars": 4
+      "gmax": false
      }
+    },
+    {
+     "slot": 198,
+     "species": null
     },
     {
      "slot": 199,
