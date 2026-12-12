@@ -1220,22 +1220,22 @@ window.ROTATION = {
     {
      "slot": 55,
      "species": "Cutiefly",
-     "level": 25,
-     "hosted": 2,
+     "level": null,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Honey Gather",
+      "nature": "Gentle",
+      "ability": "Shield Dust",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
+       19,
        31,
-       1,
-       8,
-       31
+       25,
+       31,
+       24,
+       21
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10979,12 +10979,12 @@ window.ROTATION = {
      "slot": 271,
      "species": "Umbreon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Inner Focus",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10993,9 +10993,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
