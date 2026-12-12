@@ -448,7 +448,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Basculin",
      "level": 35,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -471,13 +471,12 @@ window.ROTATION = {
      "slot": 21,
      "species": "Beldum",
      "level": 27,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Hardy",
       "ability": "Clear Body",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        2,
        31,
@@ -486,9 +485,9 @@ window.ROTATION = {
        3,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10471,31 +10470,30 @@ window.ROTATION = {
     },
     {
      "slot": 239,
-     "species": null
-    },
-    {
-     "slot": 240,
-     "species": "Skorupi",
-     "level": 29,
+     "species": "Skrelp",
+     "level": null,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Sniper",
+      "nature": "Hardy",
+      "ability": "Poison Point",
       "abilityHidden": false,
       "ivs": [
+       26,
        31,
-       12,
        31,
-       28,
-       15,
-       24
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": 3,
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 240,
+     "species": null
     },
     {
      "slot": 241,
