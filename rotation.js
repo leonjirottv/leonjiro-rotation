@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 260,
-   "known": 251,
+   "known": 252,
    "listChanged": "2026-12-11 21:49:25",
    "slots": [
     {
@@ -5781,7 +5781,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Xatu",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -5802,7 +5802,26 @@ window.ROTATION = {
     },
     {
      "slot": 257,
-     "species": null
+     "species": "Yamask",
+     "level": 29,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Wandering Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       27,
+       31,
+       31,
+       31,
+       27
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 258,
@@ -10709,7 +10728,7 @@ window.ROTATION = {
      "slot": 218,
      "species": "Runerigus",
      "level": 59,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
