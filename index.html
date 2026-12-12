@@ -292,15 +292,34 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
     statusAge = Math.max(0, (Date.now()/1000 - st.generatedEpoch)/60);
     showAge(); render(); checkWatch();
   }
+  // Fast path: raw.githubusercontent caches a branch URL for 5 minutes (it ignores ?t=), so ask GitHub for the data branch's
+  // newest commit (cached ~60 s) and read the status file by that commit hash, which is never cached. If that fails (rate limit,
+  // offline) it falls back to the branch URL, then to ./status.json.
+  var REF_URL = 'https://api.github.com/repos/leonjirottv/leonjiro-rotation/git/ref/heads/data';
+  var RAW_BASE = 'https://raw.githubusercontent.com/leonjirottv/leonjiro-rotation/';
+  var lastLoad = 0;
   function loadStatus(i){
-    if(i >= STATUS_URLS.length){ showAge(); return; }
-    fetch(STATUS_URLS[i] + (i===0 ? '?t='+Date.now() : '?t='+Date.now()), {cache:'no-store'})
+    if(i === 0){
+      lastLoad = Date.now();
+      fetch(REF_URL, {cache:'no-store'})
+        .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function(j){ return fetch(RAW_BASE + j.object.sha + '/status.json'); })
+        .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+        .then(applyStatus)
+        .catch(function(){ loadStatus(1); });
+      return;
+    }
+    var k = i - 1;
+    if(k >= STATUS_URLS.length){ showAge(); return; }
+    fetch(STATUS_URLS[k] + '?t='+Date.now(), {cache:'no-store'})
       .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
       .then(applyStatus)
       .catch(function(){ loadStatus(i+1); });
   }
   setInterval(function(){ if(statusAge!==null){ statusAge += 0.5; showAge(); } }, 30000);
-  setInterval(function(){ loadStatus(0); }, 60000);
+  // About 48 checks an hour (GitHub allows 60/h per visitor), and none while the tab is in the background.
+  setInterval(function(){ if(document.visibilityState !== 'hidden') loadStatus(0); }, 75000);
+  document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'visible' && Date.now() - lastLoad > 45000) loadStatus(0); });
 
   function sprite(name, shiny){
     var img = new Image();
