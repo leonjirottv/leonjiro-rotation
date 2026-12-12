@@ -4767,7 +4767,26 @@ window.ROTATION = {
     },
     {
      "slot": 212,
-     "species": null
+     "species": "Sneasel",
+     "level": 20,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 213,
@@ -4795,27 +4814,7 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": "Smoochum",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Forewarn",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       31,
-       23,
-       31,
-       31,
-       31,
-       28
-      ],
-      "nature": "Quiet",
-      "shiny": "square",
-      "stars": 3
-     }
+     "species": null
     },
     {
      "slot": 220,
@@ -9234,7 +9233,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Spritzee",
      "level": 20,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
