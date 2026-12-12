@@ -784,7 +784,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Carvanha",
      "level": 38,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -10485,7 +10485,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Swablu",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
