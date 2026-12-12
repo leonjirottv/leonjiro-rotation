@@ -5135,7 +5135,26 @@ window.ROTATION = {
     },
     {
      "slot": 228,
-     "species": null
+     "species": "Togedemaru",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Sturdy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 229,
@@ -5159,11 +5178,7 @@ window.ROTATION = {
     },
     {
      "slot": 234,
-     "species": "Thievul",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 235,
@@ -9904,19 +9919,14 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": null
-    },
-    {
-     "slot": 192,
      "species": "Poliwrath",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Swift Swim",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9925,10 +9935,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 192,
+     "species": null
     },
     {
      "slot": 193,
