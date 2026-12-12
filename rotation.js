@@ -3948,13 +3948,13 @@ window.ROTATION = {
     {
      "slot": 207,
      "species": "Skorupi",
-     "level": null,
-     "hosted": 0,
+     "level": 28,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Impish",
       "ability": "Battle Armor",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
        28,
@@ -3963,9 +3963,9 @@ window.ROTATION = {
        16,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8648,7 +8648,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Ninetales",
      "level": 57,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
