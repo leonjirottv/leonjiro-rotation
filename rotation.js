@@ -4018,12 +4018,12 @@ window.ROTATION = {
      "slot": 210,
      "species": "Smoochum",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
       "ability": "Forewarn",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        23,
@@ -4032,9 +4032,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Quiet",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
@@ -8671,7 +8671,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Zigzagoon",
      "level": 16,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
