@@ -425,7 +425,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Barboach",
      "level": 26,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -448,22 +448,21 @@ window.ROTATION = {
      "slot": 20,
      "species": "Basculin",
      "level": 35,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Bold",
-      "ability": "Adaptability",
+      "nature": "Timid",
+      "ability": "Reckless",
       "abilityHidden": false,
       "ivs": [
        31,
+       25,
        31,
-       29,
-       12,
-       21,
-       0
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10451,7 +10450,7 @@ window.ROTATION = {
      "slot": 238,
      "species": "Skorupi",
      "level": 29,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
