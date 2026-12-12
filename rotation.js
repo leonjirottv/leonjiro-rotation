@@ -8687,7 +8687,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Corsola",
      "level": 38,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
