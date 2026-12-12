@@ -1717,7 +1717,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Gigalith",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10996,7 +10996,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Xatu",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
