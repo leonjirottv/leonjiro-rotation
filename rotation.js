@@ -3806,11 +3806,26 @@ window.ROTATION = {
     },
     {
      "slot": 197,
-     "species": "Shellos",
-     "level": 15,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": "Sharpedo",
+     "level": 59,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 198,
@@ -8543,7 +8558,7 @@ window.ROTATION = {
      "slot": 164,
      "species": "Munchlax",
      "level": 37,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -8566,9 +8581,24 @@ window.ROTATION = {
      "slot": 165,
      "species": "Munna",
      "level": null,
-     "hosted": 10,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       22,
+       31,
+       22,
+       30,
+       11
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 166,
