@@ -103,7 +103,7 @@ window.ROTATION = {
      "slot": 5,
      "species": "Aerodactyl",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -10131,19 +10131,14 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": null
-    },
-    {
-     "slot": 227,
      "species": "Seismitoad",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Water Absorb",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10152,10 +10147,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 227,
+     "species": null
     },
     {
      "slot": 228,
