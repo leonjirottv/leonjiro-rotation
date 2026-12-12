@@ -1592,12 +1592,12 @@ window.ROTATION = {
      "slot": 83,
      "species": "Flareon",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Flash Fire",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1606,9 +1606,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -11069,12 +11069,12 @@ window.ROTATION = {
      "slot": 296,
      "species": "Yamper",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Ball Fetch",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        21,
        31,
@@ -11083,9 +11083,9 @@ window.ROTATION = {
        17,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
