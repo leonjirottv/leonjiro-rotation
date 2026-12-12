@@ -876,7 +876,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Charmander",
      "level": 27,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -899,12 +899,12 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cherubi",
      "level": 35,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
       "ability": "Chlorophyll",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        28,
        31,
@@ -913,9 +913,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10624,13 +10624,13 @@ window.ROTATION = {
     {
      "slot": 257,
      "species": "Tangrowth",
-     "level": null,
-     "hosted": 0,
+     "level": 57,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Regenerator",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10639,9 +10639,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
