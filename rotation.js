@@ -5229,7 +5229,7 @@ window.ROTATION = {
      "slot": 232,
      "species": "Toxel",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -5250,7 +5250,26 @@ window.ROTATION = {
     },
     {
      "slot": 233,
-     "species": null
+     "species": "Tranquill",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Super Luck",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 234,
@@ -5278,11 +5297,7 @@ window.ROTATION = {
     },
     {
      "slot": 240,
-     "species": "Toxel",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 241,
@@ -5686,7 +5701,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 295,
-   "known": 285,
+   "known": 286,
    "listChanged": "2026-12-11 22:30:26",
    "slots": [
     {
@@ -9697,7 +9712,26 @@ window.ROTATION = {
     },
     {
      "slot": 180,
-     "species": null
+     "species": "Oranguru",
+     "level": 57,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Symbiosis",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 181,
@@ -10023,15 +10057,30 @@ window.ROTATION = {
     },
     {
      "slot": 195,
-     "species": null
+     "species": "Pumpkaboo",
+     "level": null,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       31,
+       31,
+       22,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 196,
-     "species": "Pumpkaboo",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 197,
@@ -10727,10 +10776,6 @@ window.ROTATION = {
     },
     {
      "slot": 236,
-     "species": null
-    },
-    {
-     "slot": 237,
      "species": "Silicobra",
      "level": 20,
      "hosted": 2,
@@ -10754,7 +10799,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 238,
+     "slot": 237,
      "species": "Sinistea",
      "level": 59,
      "hosted": 2,
@@ -10778,7 +10823,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 239,
+     "slot": 238,
      "species": "Sizzlipede",
      "level": 28,
      "hosted": 2,
@@ -10802,7 +10847,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 240,
+     "slot": 239,
      "species": "Skarmory",
      "level": 57,
      "hosted": 2,
@@ -10826,7 +10871,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 241,
+     "slot": 240,
      "species": "Skorupi",
      "level": 29,
      "hosted": 2,
@@ -10850,7 +10895,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 242,
+     "slot": 241,
      "species": "Skrelp",
      "level": null,
      "hosted": 2,
@@ -10874,7 +10919,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 243,
+     "slot": 242,
      "species": "Slowpoke",
      "level": null,
      "hosted": 2,
@@ -10898,7 +10943,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 244,
+     "slot": 243,
      "species": "Smoochum",
      "level": null,
      "hosted": 2,
@@ -10922,7 +10967,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 245,
+     "slot": 244,
      "species": "Snom",
      "level": 19,
      "hosted": 2,
@@ -10946,12 +10991,16 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 246,
+     "slot": 245,
      "species": "Snorunt",
      "level": 39,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 246,
+     "species": null
     },
     {
      "slot": 247,
