@@ -377,11 +377,26 @@ window.ROTATION = {
     },
     {
      "slot": 17,
-     "species": "Barbaracle",
+     "species": "Baltoy",
      "level": null,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Bashful",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       25,
+       25,
+       26,
+       7,
+       31,
+       20
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 18,
@@ -10370,31 +10385,30 @@ window.ROTATION = {
     },
     {
      "slot": 236,
-     "species": null
+     "species": "Sizzlipede",
+     "level": 28,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 237,
-     "species": "Sinistea",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Weak Armor",
-      "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Serious",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 238,
