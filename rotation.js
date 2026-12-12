@@ -4974,7 +4974,26 @@ window.ROTATION = {
     },
     {
      "slot": 221,
-     "species": null
+     "species": "Stonjourner",
+     "level": 59,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Power Spot",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 222,
@@ -4998,27 +5017,7 @@ window.ROTATION = {
     },
     {
      "slot": 227,
-     "species": "Staryu",
-     "level": 35,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Careful",
-      "ability": "Analytic",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       5,
-       5,
-       8,
-       24
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 228,
@@ -9709,7 +9708,7 @@ window.ROTATION = {
      "slot": 183,
      "species": "Pawniard",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -9730,19 +9729,14 @@ window.ROTATION = {
     },
     {
      "slot": 184,
-     "species": null
-    },
-    {
-     "slot": 185,
      "species": "Perrserker",
      "level": 59,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Steely Spirit",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9751,10 +9745,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 185,
+     "species": null
     },
     {
      "slot": 186,
