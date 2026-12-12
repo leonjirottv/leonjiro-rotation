@@ -8303,7 +8303,7 @@ window.ROTATION = {
      "slot": 242,
      "species": "Snom",
      "level": 19,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
