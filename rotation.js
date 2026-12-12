@@ -5687,7 +5687,26 @@ window.ROTATION = {
     },
     {
      "slot": 252,
-     "species": null
+     "species": "Woobat",
+     "level": 25,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Unaware",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       22,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 253,
@@ -5719,27 +5738,7 @@ window.ROTATION = {
     },
     {
      "slot": 260,
-     "species": "Wishiwashi",
-     "level": 59,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Schooling",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       29,
-       31,
-       31,
-       31
-      ],
-      "nature": "Quiet",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     }
    ]
   },
@@ -10563,15 +10562,30 @@ window.ROTATION = {
     },
     {
      "slot": 215,
-     "species": null
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 216,
-     "species": "Rotom",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 217,
@@ -11355,10 +11369,6 @@ window.ROTATION = {
     },
     {
      "slot": 255,
-     "species": null
-    },
-    {
-     "slot": 256,
      "species": "Swinub",
      "level": 27,
      "hosted": 2,
@@ -11380,6 +11390,10 @@ window.ROTATION = {
       "shiny": "square",
       "stars": null
      }
+    },
+    {
+     "slot": 256,
+     "species": null
     },
     {
      "slot": 257,
