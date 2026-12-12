@@ -5643,7 +5643,7 @@ window.ROTATION = {
      "slot": 250,
      "species": "Wingull",
      "level": 25,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -10541,15 +10541,30 @@ window.ROTATION = {
     },
     {
      "slot": 214,
-     "species": null
+     "species": "Rotom",
+     "level": 57,
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 215,
-     "species": "Rotom",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 216,
@@ -11325,10 +11340,6 @@ window.ROTATION = {
     },
     {
      "slot": 253,
-     "species": null
-    },
-    {
-     "slot": 254,
      "species": "Stufful",
      "level": 27,
      "hosted": 2,
@@ -11336,12 +11347,16 @@ window.ROTATION = {
      "statsVariants": 2
     },
     {
-     "slot": 255,
+     "slot": 254,
      "species": "Swablu",
      "level": 36,
      "hosted": 2,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 255,
+     "species": null
     },
     {
      "slot": 256,
