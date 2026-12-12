@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 260,
-   "known": 252,
+   "known": 253,
    "listChanged": "2026-12-11 21:49:25",
    "slots": [
     {
@@ -5825,7 +5825,26 @@ window.ROTATION = {
     },
     {
      "slot": 258,
-     "species": null
+     "species": "Yamper",
+     "level": 18,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Ball Fetch",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       17,
+       22,
+       17,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 259,
@@ -10772,19 +10791,14 @@ window.ROTATION = {
     },
     {
      "slot": 220,
-     "species": null
-    },
-    {
-     "slot": 221,
      "species": "Salandit",
      "level": null,
      "hosted": 2,
-     "approx": true,
      "stats": {
+      "gender": "Female",
+      "nature": "Brave",
       "ability": "Corrosion",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10793,10 +10807,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
+    },
+    {
+     "slot": 221,
+     "species": null
     },
     {
      "slot": 222,
