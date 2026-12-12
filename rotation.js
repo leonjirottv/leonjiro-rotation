@@ -5367,7 +5367,7 @@ window.ROTATION = {
      "slot": 238,
      "species": "Umbreon",
      "level": 56,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -10190,19 +10190,14 @@ window.ROTATION = {
     },
     {
      "slot": 201,
-     "species": null
-    },
-    {
-     "slot": 202,
      "species": "Remoraid",
      "level": 15,
      "hosted": 2,
-     "approx": true,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Sniper",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        22,
        31,
@@ -10211,10 +10206,14 @@ window.ROTATION = {
        21,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 202,
+     "species": null
     },
     {
      "slot": 203,
