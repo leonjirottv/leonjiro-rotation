@@ -5089,7 +5089,26 @@ window.ROTATION = {
     },
     {
      "slot": 226,
-     "species": null
+     "species": "Sylveon",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Cute Charm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 227,
@@ -5113,27 +5132,7 @@ window.ROTATION = {
     },
     {
      "slot": 232,
-     "species": "Swirlix",
-     "level": 27,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Sweet Veil",
-      "abilityHidden": false,
-      "ivs": [
-       3,
-       15,
-       31,
-       1,
-       8,
-       31
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 233,
@@ -9839,7 +9838,7 @@ window.ROTATION = {
      "slot": 188,
      "species": "Pincurchin",
      "level": 58,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
