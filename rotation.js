@@ -5618,7 +5618,26 @@ window.ROTATION = {
     },
     {
      "slot": 249,
-     "species": null
+     "species": "Wimpod",
+     "level": 15,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Wimp Out",
+      "abilityHidden": false,
+      "ivs": [
+       15,
+       31,
+       31,
+       29,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 250,
@@ -5650,27 +5669,7 @@ window.ROTATION = {
     },
     {
      "slot": 257,
-     "species": "Whismur",
-     "level": 28,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Soundproof",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       30,
-       30,
-       31,
-       27,
-       31,
-       29
-      ],
-      "nature": "Hardy",
-      "shiny": "square",
-      "stars": null
-     }
+     "species": null
     },
     {
      "slot": 258,
@@ -10499,7 +10498,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Roselia",
      "level": 36,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
