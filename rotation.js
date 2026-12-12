@@ -1129,7 +1129,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Cramorant",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -1152,12 +1152,12 @@ window.ROTATION = {
      "slot": 52,
      "species": "Cubchoo",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Slush Rush",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        30,
        31,
@@ -1166,9 +1166,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Mild",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -10894,7 +10894,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Trubbish",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -10908,7 +10908,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
