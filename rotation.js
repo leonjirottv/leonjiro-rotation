@@ -5411,7 +5411,26 @@ window.ROTATION = {
     },
     {
      "slot": 240,
-     "species": null
+     "species": "Vaporeon",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 241,
@@ -5439,27 +5458,7 @@ window.ROTATION = {
     },
     {
      "slot": 247,
-     "species": "Unfezant",
-     "level": 57,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Big Pecks",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 248,
@@ -10235,19 +10234,14 @@ window.ROTATION = {
     },
     {
      "slot": 203,
-     "species": null
-    },
-    {
-     "slot": 204,
      "species": "Rhyhorn",
      "level": 38,
      "hosted": 2,
-     "approx": true,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Rock Head",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10256,10 +10250,14 @@ window.ROTATION = {
        23,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 204,
+     "species": null
     },
     {
      "slot": 205,
