@@ -5181,7 +5181,26 @@ window.ROTATION = {
     },
     {
      "slot": 230,
-     "species": null
+     "species": "Togepi",
+     "level": 16,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       27,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 231,
@@ -5209,27 +5228,7 @@ window.ROTATION = {
     },
     {
      "slot": 237,
-     "species": "Togekiss",
-     "level": 56,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "gender": "Male",
-      "nature": "Modest",
-      "ability": "Super Luck",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 238,
@@ -9964,15 +9963,30 @@ window.ROTATION = {
     },
     {
      "slot": 193,
-     "species": null
-    },
-    {
-     "slot": 194,
      "species": "Psyduck",
      "level": 38,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Swift Swim",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       18,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 194,
+     "species": null
     },
     {
      "slot": 195,
