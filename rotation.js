@@ -5112,7 +5112,26 @@ window.ROTATION = {
     },
     {
      "slot": 227,
-     "species": null
+     "species": "Thievul",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 228,
@@ -5136,27 +5155,7 @@ window.ROTATION = {
     },
     {
      "slot": 233,
-     "species": "Sylveon",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "stats": {
-      "ability": "Cute Charm",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Hasty",
-      "shiny": "square",
-      "stars": 5
-     }
+     "species": null
     },
     {
      "slot": 234,
@@ -9882,14 +9881,9 @@ window.ROTATION = {
     },
     {
      "slot": 190,
-     "species": null
-    },
-    {
-     "slot": 191,
      "species": "Poliwag",
      "level": 27,
      "hosted": 2,
-     "approx": true,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9903,10 +9897,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 191,
+     "species": null
     },
     {
      "slot": 192,
