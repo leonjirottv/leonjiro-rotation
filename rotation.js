@@ -1543,7 +1543,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Duraludon",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -11294,12 +11294,12 @@ window.ROTATION = {
      "slot": 284,
      "species": "Wimpod",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "Wimp Out",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        28,
@@ -11308,9 +11308,9 @@ window.ROTATION = {
        24,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
