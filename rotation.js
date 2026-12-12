@@ -4838,7 +4838,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Snom",
      "level": 20,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -9552,7 +9552,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Octillery",
      "level": 47,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
