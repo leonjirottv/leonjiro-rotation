@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 260,
-   "known": 245,
+   "known": 246,
    "listChanged": "2026-12-11 21:49:25",
    "slots": [
     {
@@ -4905,7 +4905,26 @@ window.ROTATION = {
     },
     {
      "slot": 218,
-     "species": null
+     "species": "Spheal",
+     "level": 39,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Thick Fat",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       22
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 219,
@@ -9617,19 +9636,14 @@ window.ROTATION = {
     },
     {
      "slot": 179,
-     "species": null
-    },
-    {
-     "slot": 180,
      "species": "Oranguru",
      "level": 57,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Symbiosis",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9638,10 +9652,14 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
+    },
+    {
+     "slot": 180,
+     "species": null
     },
     {
      "slot": 181,
