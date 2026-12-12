@@ -4907,7 +4907,7 @@ window.ROTATION = {
      "slot": 218,
      "species": "Spheal",
      "level": 39,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -9638,7 +9638,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Oranguru",
      "level": 57,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
