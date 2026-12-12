@@ -3832,20 +3832,20 @@ window.ROTATION = {
     },
     {
      "slot": 202,
-     "species": "Silicobra",
-     "level": 20,
-     "hosted": 2,
+     "species": "Sinistea",
+     "level": 59,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Lax",
-      "ability": "Sand Spit",
+      "gender": "Genderless",
+      "nature": "Adamant",
+      "ability": "Weak Armor",
       "abilityHidden": false,
       "ivs": [
-       16,
        31,
-       29,
        31,
-       19,
+       31,
+       31,
+       31,
        31
       ],
       "stars": null,
@@ -8586,7 +8586,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "NidoranM",
      "level": 38,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -8608,13 +8608,13 @@ window.ROTATION = {
     {
      "slot": 172,
      "species": "Nincada",
-     "level": null,
-     "hosted": 0,
+     "level": 29,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Compound Eyes",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8623,9 +8623,9 @@ window.ROTATION = {
        29,
        31
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
