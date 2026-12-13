@@ -2052,7 +2052,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -3911,12 +3911,12 @@ window.ROTATION = {
      "slot": 188,
      "species": "Riolu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Steadfast",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        30,
@@ -3925,9 +3925,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8267,7 +8267,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
