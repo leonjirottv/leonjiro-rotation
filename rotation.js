@@ -2248,7 +2248,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Jolteon",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7262,7 +7262,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Gengar",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -8025,7 +8025,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Larvitar",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
