@@ -2530,7 +2530,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Hoothoot",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -9211,12 +9211,12 @@ window.ROTATION = {
      "slot": 141,
      "species": "Lileep",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Impish",
       "ability": "Suction Cups",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9225,9 +9225,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
