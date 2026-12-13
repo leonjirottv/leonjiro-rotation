@@ -2959,7 +2959,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Mantyke",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -7131,12 +7131,12 @@ window.ROTATION = {
      "slot": 85,
      "species": "Electivire",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Vital Spirit",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7145,9 +7145,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
