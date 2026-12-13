@@ -195,7 +195,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Applin",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -8525,7 +8525,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -8548,7 +8548,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Karrablast",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -8562,7 +8562,7 @@ window.ROTATION = {
        22,
        26
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
