@@ -2831,7 +2831,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Metagross",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -9488,12 +9488,12 @@ window.ROTATION = {
     {
      "slot": 213,
      "species": "Rhyperior",
-     "level": 57,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Solid Rock",
+      "nature": "Serious",
+      "ability": "Lightning Rod",
       "abilityHidden": false,
       "ivs": [
        31,
@@ -9503,7 +9503,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
