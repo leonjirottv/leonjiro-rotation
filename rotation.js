@@ -3097,7 +3097,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Milcery",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -3120,7 +3120,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Miltank",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -10676,7 +10676,7 @@ window.ROTATION = {
      "slot": 261,
      "species": "Steelix",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
