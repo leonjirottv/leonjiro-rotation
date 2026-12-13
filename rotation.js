@@ -2270,13 +2270,13 @@ window.ROTATION = {
     {
      "slot": 121,
      "species": "Jynx",
-     "level": 57,
-     "hosted": 4,
+     "level": null,
+     "hosted": 6,
      "stats": {
+      "gender": "Female",
+      "nature": "Bold",
       "ability": "Dry Skin",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2285,9 +2285,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7262,7 +7262,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Gengar",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
