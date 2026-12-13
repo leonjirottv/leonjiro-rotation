@@ -2618,7 +2618,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Kommoo",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -8205,7 +8205,7 @@ window.ROTATION = {
      "slot": 122,
      "species": "Honedge",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -8219,7 +8219,7 @@ window.ROTATION = {
        27,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
