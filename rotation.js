@@ -1960,7 +1960,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -1983,7 +1983,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Gothorita",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -1997,7 +1997,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9050,7 +9050,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Milotic",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
