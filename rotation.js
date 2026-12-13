@@ -195,7 +195,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Applin",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -2419,7 +2419,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Klinklang",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Bold",
@@ -5748,7 +5748,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bergmite",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
