@@ -1909,8 +1909,24 @@ window.ROTATION = {
      "slot": 99,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Shadow Tag",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 100,
@@ -5209,13 +5225,13 @@ window.ROTATION = {
     {
      "slot": 6,
      "species": "Altaria",
-     "level": 57,
-     "hosted": 2,
+     "level": null,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Cloud Nine",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5224,9 +5240,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
