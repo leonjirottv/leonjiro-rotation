@@ -2867,12 +2867,12 @@ window.ROTATION = {
      "slot": 144,
      "species": "Machop",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Rash",
       "ability": "Guts",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2881,9 +2881,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Rash",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -10628,7 +10628,7 @@ window.ROTATION = {
      "slot": 261,
      "species": "Steelix",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
