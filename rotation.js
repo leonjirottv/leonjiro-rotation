@@ -1983,7 +1983,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Gothorita",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -10689,21 +10689,21 @@ window.ROTATION = {
      "slot": 249,
      "species": "Skorupi",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Sniper",
+      "nature": "Lax",
+      "ability": "Battle Armor",
       "abilityHidden": false,
       "ivs": [
        31,
-       12,
        31,
-       28,
-       15,
-       24
+       19,
+       31,
+       23,
+       30
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
