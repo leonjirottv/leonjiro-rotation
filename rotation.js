@@ -4153,7 +4153,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Shellos",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -4984,7 +4984,7 @@ window.ROTATION = {
      "slot": 250,
      "species": "Unfezant",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -6597,7 +6597,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Corsola",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
