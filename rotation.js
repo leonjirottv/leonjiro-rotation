@@ -1702,7 +1702,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Frillish",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -11206,7 +11206,7 @@ window.ROTATION = {
      "slot": 304,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
