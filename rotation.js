@@ -710,7 +710,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Bunnelby",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -724,7 +724,7 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -3695,7 +3695,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Rufflet",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6080,12 +6080,12 @@ window.ROTATION = {
      "slot": 40,
      "species": "Charmander",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Blaze",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        30,
        31,
@@ -6094,9 +6094,9 @@ window.ROTATION = {
        22,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
