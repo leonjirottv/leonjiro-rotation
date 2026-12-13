@@ -2441,24 +2441,24 @@ window.ROTATION = {
     {
      "slot": 127,
      "species": "Klink",
-     "level": 16,
-     "hosted": 8,
+     "level": null,
+     "hosted": 2,
      "stats": {
-      "ability": "Minus",
-      "abilityHidden": false,
       "gender": "Genderless",
-      "gmax": false,
+      "nature": "Lax",
+      "ability": "Plus",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       20,
        31,
        31,
-       28
+       31,
+       31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7432,23 +7432,23 @@ window.ROTATION = {
      "slot": 108,
      "species": "Goomy",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Sap Sipper",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
-       25,
-       14,
-       30,
+       31,
+       31,
+       31,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10770,7 +10770,7 @@ window.ROTATION = {
      "slot": 277,
      "species": "Toxel",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
