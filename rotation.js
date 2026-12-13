@@ -4937,13 +4937,13 @@ window.ROTATION = {
     {
      "slot": 248,
      "species": "Tyrantrum",
-     "level": 59,
-     "hosted": 2,
+     "level": null,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Strong Jaw",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4952,9 +4952,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6505,7 +6505,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Comfey",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
