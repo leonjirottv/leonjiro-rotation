@@ -2178,9 +2178,25 @@ window.ROTATION = {
     {
      "slot": 117,
      "species": "Indeedee",
-     "level": 59,
-     "hosted": 6,
-     "statsVariants": 3
+     "level": null,
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 118,
@@ -6160,8 +6176,24 @@ window.ROTATION = {
      "slot": 52,
      "species": "Corsola",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       26,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 53,
