@@ -4321,7 +4321,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Skarmory",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -6039,7 +6039,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bergmite",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7918,7 +7918,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Growlithe",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
