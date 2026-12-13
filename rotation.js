@@ -2047,7 +2047,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Grubbin",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -2061,7 +2061,7 @@ window.ROTATION = {
        24,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5382,7 +5382,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Arctovish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -8681,12 +8681,12 @@ window.ROTATION = {
      "slot": 169,
      "species": "MrMime",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Screen Cleaner",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8695,9 +8695,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
