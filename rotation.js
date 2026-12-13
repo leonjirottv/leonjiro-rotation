@@ -2418,24 +2418,24 @@ window.ROTATION = {
     {
      "slot": 126,
      "species": "Klinklang",
-     "level": 58,
-     "hosted": 2,
+     "level": null,
+     "hosted": 1,
      "stats": {
-      "ability": "Plus",
-      "abilityHidden": false,
       "gender": "Genderless",
-      "gmax": false,
+      "nature": "Bold",
+      "ability": "Minus",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
+       20,
        31,
        31,
-       31,
-       31
+       28
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -5748,7 +5748,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bergmite",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
