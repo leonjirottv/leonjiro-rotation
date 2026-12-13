@@ -2982,12 +2982,12 @@ window.ROTATION = {
      "slot": 149,
      "species": "Mareanie",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Merciless",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        24,
        31,
@@ -2996,9 +2996,9 @@ window.ROTATION = {
        30,
        31
       ],
-      "nature": "Mild",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
@@ -10660,7 +10660,7 @@ window.ROTATION = {
      "slot": 261,
      "species": "Steelix",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
