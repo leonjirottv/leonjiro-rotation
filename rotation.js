@@ -2867,7 +2867,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Machop",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -2890,8 +2890,24 @@ window.ROTATION = {
      "slot": 145,
      "species": "Magikarp",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       20,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 146,
@@ -10734,7 +10750,7 @@ window.ROTATION = {
      "slot": 267,
      "species": "Tangela",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
