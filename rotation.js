@@ -2414,7 +2414,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Krabby",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -5506,7 +5506,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Azurill",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -8749,7 +8749,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "NidoranF",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
