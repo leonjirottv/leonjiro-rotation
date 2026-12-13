@@ -1909,7 +1909,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -1932,7 +1932,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Gothorita",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -1946,7 +1946,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5248,13 +5248,13 @@ window.ROTATION = {
     {
      "slot": 7,
      "species": "Anorith",
-     "level": 38,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Impish",
       "ability": "Battle Armor",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        24,
        31,
@@ -5263,9 +5263,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
