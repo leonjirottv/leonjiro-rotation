@@ -1799,7 +1799,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Gigalith",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
