@@ -80,7 +80,7 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aegislash",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -8634,7 +8634,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Klinklang",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -8657,7 +8657,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Koffing",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
