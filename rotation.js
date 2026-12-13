@@ -3396,8 +3396,24 @@ window.ROTATION = {
      "slot": 167,
      "species": "Ninetales",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 168,
@@ -9636,12 +9652,12 @@ window.ROTATION = {
      "slot": 199,
      "species": "Ponyta",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Rash",
       "ability": "Run Away",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        13,
        31,
@@ -9650,9 +9666,9 @@ window.ROTATION = {
        30,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
