@@ -754,7 +754,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Charizard",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -6818,7 +6818,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Naughty",
