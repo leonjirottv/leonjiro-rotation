@@ -3212,21 +3212,21 @@ window.ROTATION = {
      "slot": 159,
      "species": "Morelull",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
+      "nature": "Quirky",
       "ability": "Illuminate",
       "abilityHidden": false,
       "ivs": [
-       15,
-       1,
        31,
        31,
-       8,
-       31
+       31,
+       31,
+       30,
+       29
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10776,7 +10776,7 @@ window.ROTATION = {
      "slot": 266,
      "species": "Sylveon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
