@@ -2224,9 +2224,25 @@ window.ROTATION = {
     {
      "slot": 119,
      "species": "Jangmoo",
-     "level": 18,
-     "hosted": 4,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Bulletproof",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       0,
+       31,
+       31,
+       31,
+       8
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 120,
@@ -7229,21 +7245,21 @@ window.ROTATION = {
      "slot": 102,
      "species": "Gengar",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
+      "gender": "Male",
+      "nature": "Bold",
       "ability": "Cursed Body",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": true
      }
