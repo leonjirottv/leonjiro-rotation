@@ -1343,7 +1343,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Darumaka",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -2188,8 +2188,24 @@ window.ROTATION = {
      "slot": 104,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2
+     "hosted": 13,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 105,
@@ -12136,12 +12152,12 @@ window.ROTATION = {
      "slot": 299,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Shadow Tag",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12150,9 +12166,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
