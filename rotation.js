@@ -2522,12 +2522,12 @@ window.ROTATION = {
      "slot": 129,
      "species": "Kommoo",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Bulletproof",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Overcoat",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -2536,7 +2536,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5568,12 +5568,12 @@ window.ROTATION = {
      "slot": 17,
      "species": "Aurorus",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Refrigerate",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5582,9 +5582,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10654,7 +10654,7 @@ window.ROTATION = {
      "slot": 267,
      "species": "Tangela",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
