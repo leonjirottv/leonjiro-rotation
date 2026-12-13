@@ -2029,7 +2029,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Hitmonlee",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -9042,7 +9042,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "MimeJr",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
