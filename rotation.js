@@ -9902,14 +9902,14 @@ window.ROTATION = {
      "slot": 222,
      "species": "Roserade",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Gentle",
-      "ability": "Natural Cure",
-      "abilityHidden": false,
+      "nature": "Careful",
+      "ability": "Technician",
+      "abilityHidden": true,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
@@ -9917,7 +9917,7 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "none",
+      "shiny": "square",
       "gmax": false
      }
     },
