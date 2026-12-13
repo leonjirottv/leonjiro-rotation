@@ -2414,21 +2414,21 @@ window.ROTATION = {
      "slot": 130,
      "species": "Krabby",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Mild",
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Shell Armor",
       "abilityHidden": false,
       "ivs": [
-       14,
        31,
-       21,
+       20,
+       23,
        31,
-       24,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8749,7 +8749,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "NidoranF",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -9489,7 +9489,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Rhyperior",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
