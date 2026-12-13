@@ -2334,7 +2334,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Kirlia",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Telepathy",
       "abilityHidden": true,
@@ -4564,12 +4564,12 @@ window.ROTATION = {
      "slot": 247,
      "species": "Turtonator",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Shell Armor",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4578,9 +4578,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -4589,10 +4589,10 @@ window.ROTATION = {
      "level": 26,
      "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Hydration",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        20,
@@ -4601,9 +4601,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9902,7 +9902,7 @@ window.ROTATION = {
      "slot": 222,
      "species": "Roserade",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
