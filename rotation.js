@@ -79,9 +79,25 @@ window.ROTATION = {
     {
      "slot": 4,
      "species": "Aegislash",
-     "level": 57,
-     "hosted": 6,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Stance Change",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 5,
@@ -5830,7 +5846,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Blipbug",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -5853,12 +5869,12 @@ window.ROTATION = {
      "slot": 33,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Soundproof",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        31,
@@ -5867,9 +5883,9 @@ window.ROTATION = {
        28,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
