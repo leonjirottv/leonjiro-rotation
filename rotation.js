@@ -2553,7 +2553,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -9234,7 +9234,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Lillipup",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -9257,12 +9257,12 @@ window.ROTATION = {
      "slot": 143,
      "species": "Litwick",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Flame Body",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        23,
        27,
@@ -9271,9 +9271,9 @@ window.ROTATION = {
        15,
        20
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
