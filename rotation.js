@@ -1771,12 +1771,12 @@ window.ROTATION = {
      "slot": 93,
      "species": "Glaceon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Snow Cloak",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1785,9 +1785,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -5063,12 +5063,12 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Synchronize",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        14,
        31,
@@ -5077,9 +5077,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Lonely",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -11268,7 +11268,7 @@ window.ROTATION = {
      "slot": 306,
      "species": "Zubat",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
