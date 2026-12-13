@@ -2465,7 +2465,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Koffing",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -4776,7 +4776,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Wailmer",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -5955,7 +5955,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Carbink",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -11016,12 +11016,12 @@ window.ROTATION = {
      "slot": 287,
      "species": "Venipede",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Swarm",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11030,9 +11030,9 @@ window.ROTATION = {
        27,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
