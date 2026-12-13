@@ -3435,7 +3435,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Noibat",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -6551,7 +6551,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Corphish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
