@@ -1724,9 +1724,25 @@ window.ROTATION = {
     {
      "slot": 91,
      "species": "Frillish",
-     "level": 25,
-     "hosted": 2,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       13,
+       31,
+       22,
+       23,
+       28,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 92,
@@ -11229,21 +11245,21 @@ window.ROTATION = {
      "slot": 305,
      "species": "Zorua",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
+      "nature": "Quiet",
       "ability": "Illusion",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
+       24,
+       12,
        31,
-       5
+       31,
+       31,
+       13
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
