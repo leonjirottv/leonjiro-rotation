@@ -2796,7 +2796,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Mantyke",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -4568,7 +4568,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Turtonator",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -5715,7 +5715,24 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bergmite",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 28,
