@@ -2414,7 +2414,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Krabby",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -4931,9 +4931,25 @@ window.ROTATION = {
     {
      "slot": 266,
      "species": "Wynaut",
-     "level": 19,
-     "hosted": 2,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       28,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 267,
@@ -5506,7 +5522,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Azurill",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
