@@ -2293,11 +2293,11 @@ window.ROTATION = {
     {
      "slot": 122,
      "species": "Kangaskhan",
-     "level": 57,
-     "hosted": 4,
+     "level": null,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Impish",
       "ability": "Inner Focus",
       "abilityHidden": true,
       "ivs": [
@@ -2308,7 +2308,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5761,7 +5761,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Binacle",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -5775,7 +5775,7 @@ window.ROTATION = {
        21,
        16
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
