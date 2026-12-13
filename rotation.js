@@ -2052,8 +2052,24 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 11,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
@@ -8251,12 +8267,12 @@ window.ROTATION = {
      "slot": 124,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Competitive",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        23,
        31,
@@ -8265,9 +8281,9 @@ window.ROTATION = {
        31,
        29
       ],
-      "nature": "Modest",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
