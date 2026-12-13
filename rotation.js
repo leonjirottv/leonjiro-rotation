@@ -2029,7 +2029,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -3193,7 +3193,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Milcery",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -10583,7 +10583,7 @@ window.ROTATION = {
      "slot": 243,
      "species": "Shuckle",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
