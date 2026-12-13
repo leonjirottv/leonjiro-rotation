@@ -2000,9 +2000,25 @@ window.ROTATION = {
     {
      "slot": 103,
      "species": "Gourgeist",
-     "level": 58,
-     "hosted": 4,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
@@ -5303,13 +5319,13 @@ window.ROTATION = {
     {
      "slot": 8,
      "species": "Appletun",
-     "level": 59,
-     "hosted": 4,
+     "level": null,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Gluttony",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5318,9 +5334,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
