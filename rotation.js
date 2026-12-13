@@ -1891,7 +1891,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Gothita",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -1914,21 +1914,21 @@ window.ROTATION = {
      "slot": 97,
      "species": "Gothita",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Competitive",
       "abilityHidden": false,
       "ivs": [
+       29,
+       25,
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       24,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8026,12 +8026,12 @@ window.ROTATION = {
      "slot": 117,
      "species": "Helioptile",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Dry Skin",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8040,9 +8040,9 @@ window.ROTATION = {
        18,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
