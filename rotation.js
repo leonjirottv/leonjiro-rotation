@@ -2936,7 +2936,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Manectric",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -2959,7 +2959,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Mantyke",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -10766,7 +10766,7 @@ window.ROTATION = {
      "slot": 267,
      "species": "Tangela",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
