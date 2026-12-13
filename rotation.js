@@ -2133,7 +2133,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Impidimp",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -3439,68 +3439,36 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
-     "stats": {
-      "ability": "Hustle",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       26,
-       27,
-       16,
-       31,
-       31,
-       28
-      ],
-      "nature": "Serious",
-      "shiny": "square",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 186,
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
-     "stats": {
-      "ability": "Hustle",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       26,
-       27,
-       16,
-       31,
-       31,
-       28
-      ],
-      "nature": "Serious",
-      "shiny": "square",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 187,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Hustle",
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Sniper",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       26,
+       31,
+       31,
+       29,
+       30,
        27,
-       16,
-       31,
-       31,
-       28
+       31
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6176,7 +6144,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Corsola",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -6581,8 +6549,24 @@ window.ROTATION = {
      "slot": 71,
      "species": "Drampa",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Cloud Nine",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     }
     },
     {
      "slot": 72,
