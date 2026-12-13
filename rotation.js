@@ -1977,9 +1977,25 @@ window.ROTATION = {
     {
      "slot": 102,
      "species": "Gourgeist",
-     "level": 58,
-     "hosted": 8,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 103,
@@ -7435,7 +7451,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
