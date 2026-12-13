@@ -2461,7 +2461,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -2484,7 +2484,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Hitmonlee",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -10703,7 +10703,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Rhyperior",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
