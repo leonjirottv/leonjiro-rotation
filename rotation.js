@@ -2316,22 +2316,22 @@ window.ROTATION = {
     {
      "slot": 123,
      "species": "Karrablast",
-     "level": 25,
-     "hosted": 4,
+     "level": null,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
+      "nature": "Serious",
       "ability": "Shed Skin",
       "abilityHidden": false,
       "ivs": [
-       25,
+       31,
        18,
+       31,
        30,
-       30,
-       30,
+       21,
        31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5761,7 +5761,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Binacle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -5784,7 +5784,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Bisharp",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
