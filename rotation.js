@@ -1794,7 +1794,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Goldeen",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -1817,8 +1817,24 @@ window.ROTATION = {
      "slot": 95,
      "species": "Golurk",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 96,
@@ -5086,7 +5102,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
