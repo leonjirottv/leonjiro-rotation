@@ -3189,7 +3189,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Minccino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -10776,12 +10776,12 @@ window.ROTATION = {
      "slot": 266,
      "species": "Sylveon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Pixilate",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10790,9 +10790,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
