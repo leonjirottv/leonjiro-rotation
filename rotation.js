@@ -2188,7 +2188,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -6227,12 +6227,12 @@ window.ROTATION = {
      "slot": 16,
      "species": "Audino",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Healer",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6241,9 +6241,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
