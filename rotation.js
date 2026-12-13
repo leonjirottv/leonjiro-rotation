@@ -1839,8 +1839,8 @@ window.ROTATION = {
     {
      "slot": 96,
      "species": "Gothita",
-     "level": 25,
-     "hosted": 2,
+     "level": null,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -5147,13 +5147,13 @@ window.ROTATION = {
     {
      "slot": 4,
      "species": "Aerodactyl",
-     "level": 58,
-     "hosted": 2,
+     "level": null,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5162,9 +5162,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
