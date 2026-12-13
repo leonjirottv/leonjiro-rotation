@@ -2683,7 +2683,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Liepard",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -9556,7 +9556,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Rapidash",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
