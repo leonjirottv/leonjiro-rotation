@@ -2599,7 +2599,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Indeedee",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -2622,12 +2622,12 @@ window.ROTATION = {
      "slot": 118,
      "species": "Indeedee",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
-      "nature": "Lonely",
-      "ability": "Synchronize",
-      "abilityHidden": false,
+      "nature": "Brave",
+      "ability": "Psychic Surge",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -2636,7 +2636,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -9303,7 +9303,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Lucario",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
