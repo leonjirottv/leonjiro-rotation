@@ -2317,7 +2317,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Karrablast",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -2339,13 +2339,13 @@ window.ROTATION = {
     {
      "slot": 124,
      "species": "Kirlia",
-     "level": 48,
-     "hosted": 4,
+     "level": null,
+     "hosted": 5,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Telepathy",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2354,9 +2354,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -5784,7 +5784,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Bisharp",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
