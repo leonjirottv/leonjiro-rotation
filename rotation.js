@@ -5062,7 +5062,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 306,
-   "known": 1,
+   "known": 2,
    "listChanged": "2026-12-12 23:41:57",
    "slots": [
     {
@@ -5178,7 +5178,26 @@ window.ROTATION = {
     },
     {
      "slot": 24,
-     "species": null
+     "species": "Basculin",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Mold Breaker",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 25,
