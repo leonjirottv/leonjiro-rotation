@@ -2415,12 +2415,12 @@ window.ROTATION = {
      "slot": 109,
      "species": "Heatmor",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Flash Fire",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2429,9 +2429,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10623,7 +10623,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Rhyperior",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
