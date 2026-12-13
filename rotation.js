@@ -1783,7 +1783,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Gigalith",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -6041,7 +6041,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Charizard",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6055,7 +6055,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10997,7 +10997,7 @@ window.ROTATION = {
      "slot": 284,
      "species": "Vanillite",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
