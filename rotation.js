@@ -1051,7 +1051,7 @@ window.ROTATION = {
      "slot": 56,
      "species": "Cubchoo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -1134,12 +1134,12 @@ window.ROTATION = {
      "slot": 61,
      "species": "Darumaka",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Hustle",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        23,
        27,
@@ -1148,9 +1148,9 @@ window.ROTATION = {
        15,
        20
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7530,7 +7530,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Goomy",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
