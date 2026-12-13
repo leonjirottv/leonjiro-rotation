@@ -1028,7 +1028,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Crobat",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10997,7 +10997,7 @@ window.ROTATION = {
      "slot": 284,
      "species": "Vanillite",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -11011,7 +11011,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
