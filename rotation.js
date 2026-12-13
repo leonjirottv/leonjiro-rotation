@@ -3193,7 +3193,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Milcery",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -8159,12 +8159,12 @@ window.ROTATION = {
      "slot": 120,
      "species": "Hitmonchan",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Iron Fist",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        17,
@@ -8173,9 +8173,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
