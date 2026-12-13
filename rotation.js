@@ -3074,7 +3074,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Metagross",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
