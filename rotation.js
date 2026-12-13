@@ -2530,7 +2530,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Hoothoot",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -2553,7 +2553,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -9234,12 +9234,12 @@ window.ROTATION = {
      "slot": 142,
      "species": "Lillipup",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Serious",
       "ability": "Pickup",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9248,9 +9248,9 @@ window.ROTATION = {
        31,
        20
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
