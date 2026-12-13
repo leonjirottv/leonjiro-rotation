@@ -2461,7 +2461,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -9165,7 +9165,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Leafeon",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
