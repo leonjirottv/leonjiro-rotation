@@ -3966,12 +3966,12 @@ window.ROTATION = {
      "slot": 196,
      "species": "Salamence",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Intimidate",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3980,9 +3980,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6505,7 +6505,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Comfey",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -6528,21 +6528,21 @@ window.ROTATION = {
      "slot": 49,
      "species": "Conkeldurr",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
+      "nature": "Hardy",
       "ability": "Iron Fist",
       "abilityHidden": true,
       "ivs": [
        31,
+       30,
        31,
        31,
        31,
-       31,
-       0
+       30
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
