@@ -1771,7 +1771,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Glaceon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -1794,12 +1794,12 @@ window.ROTATION = {
      "slot": 94,
      "species": "Goldeen",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Swift Swim",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1808,9 +1808,9 @@ window.ROTATION = {
        27,
        23
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -5063,7 +5063,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -5085,13 +5085,13 @@ window.ROTATION = {
     {
      "slot": 2,
      "species": "Absol",
-     "level": 57,
-     "hosted": 14,
+     "level": null,
+     "hosted": 15,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Pressure",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5100,9 +5100,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
