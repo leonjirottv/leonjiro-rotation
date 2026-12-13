@@ -1318,7 +1318,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Druddigon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -1783,7 +1783,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Gigalith",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -6802,12 +6802,12 @@ window.ROTATION = {
      "slot": 63,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Naughty",
       "ability": "Steelworker",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6816,9 +6816,9 @@ window.ROTATION = {
        31,
        21
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
