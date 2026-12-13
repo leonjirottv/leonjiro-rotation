@@ -3143,7 +3143,24 @@ window.ROTATION = {
      "slot": 156,
      "species": "MimeJr",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Filter",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       31,
+       27
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 157,
@@ -7573,12 +7590,12 @@ window.ROTATION = {
      "slot": 105,
      "species": "Glaceon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Ice Body",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7587,9 +7604,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
