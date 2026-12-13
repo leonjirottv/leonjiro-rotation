@@ -5064,7 +5064,7 @@ window.ROTATION = {
      "slot": 250,
      "species": "Unfezant",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -8228,21 +8228,21 @@ window.ROTATION = {
      "slot": 123,
      "species": "Horsea",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Rash",
-      "ability": "Damp",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Sniper",
+      "abilityHidden": false,
       "ivs": [
+       9,
+       11,
        31,
-       27,
-       13,
-       31,
-       29,
-       1
+       9,
+       8,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
