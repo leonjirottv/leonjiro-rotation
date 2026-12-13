@@ -3920,7 +3920,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Rufflet",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6482,12 +6482,12 @@ window.ROTATION = {
      "slot": 47,
      "species": "Combee",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Honey Gather",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        29,
@@ -6496,9 +6496,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
