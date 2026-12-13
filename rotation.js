@@ -333,7 +333,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Audino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6669,7 +6669,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Clobbopus",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
