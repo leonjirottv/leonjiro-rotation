@@ -2047,7 +2047,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Grubbin",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -2070,12 +2070,12 @@ window.ROTATION = {
      "slot": 106,
      "species": "Hatenna",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Healer",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        19,
@@ -2084,9 +2084,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -5405,7 +5405,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -5419,7 +5419,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8681,7 +8681,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "MrMime",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
