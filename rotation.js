@@ -2032,7 +2032,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Hawlucha",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -7895,7 +7895,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -7918,8 +7918,24 @@ window.ROTATION = {
      "slot": 113,
      "species": "Growlithe",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       25,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 114,
