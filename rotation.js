@@ -2568,8 +2568,24 @@ window.ROTATION = {
      "slot": 131,
      "species": "Lapras",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 132,
@@ -7514,7 +7530,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Goomy",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
