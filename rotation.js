@@ -195,7 +195,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Applin",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -2465,7 +2465,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Koffing",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -11016,7 +11016,7 @@ window.ROTATION = {
      "slot": 287,
      "species": "Venipede",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
