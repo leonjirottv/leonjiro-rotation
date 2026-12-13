@@ -125,8 +125,8 @@ window.ROTATION = {
     {
      "slot": 6,
      "species": "Alakazam",
-     "level": 56,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -9016,7 +9016,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Krabby",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -9030,7 +9030,7 @@ window.ROTATION = {
        17,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
