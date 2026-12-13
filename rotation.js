@@ -2484,7 +2484,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Hitmonlee",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -10703,7 +10703,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Rhyperior",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
