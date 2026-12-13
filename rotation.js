@@ -1797,14 +1797,14 @@ window.ROTATION = {
     },
     {
      "slot": 92,
-     "species": "Gigalith",
+     "species": "Obstagoon",
      "level": null,
-     "hosted": 8,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Gentle",
-      "ability": "Sturdy",
-      "abilityHidden": false,
+      "nature": "Adamant",
+      "ability": "Defiant",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -1813,7 +1813,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -7872,21 +7872,21 @@ window.ROTATION = {
      "slot": 111,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
