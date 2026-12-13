@@ -2201,13 +2201,13 @@ window.ROTATION = {
     {
      "slot": 118,
      "species": "Inkay",
-     "level": 35,
-     "hosted": 4,
+     "level": null,
+     "hosted": 6,
      "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
       "ability": "Infiltrator",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        28,
        31,
@@ -2216,9 +2216,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7183,7 +7183,24 @@ window.ROTATION = {
      "slot": 100,
      "species": "Garchomp",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 101,
@@ -7235,7 +7252,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gible",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
