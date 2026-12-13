@@ -2248,12 +2248,12 @@ window.ROTATION = {
      "slot": 120,
      "species": "Jolteon",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Volt Absorb",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2262,9 +2262,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -2796,7 +2796,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Mantyke",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -8025,12 +8025,12 @@ window.ROTATION = {
      "slot": 138,
      "species": "Larvitar",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Guts",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8039,9 +8039,9 @@ window.ROTATION = {
        18,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
