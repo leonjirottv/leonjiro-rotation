@@ -1136,7 +1136,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Dracovish",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -1150,7 +1150,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4932,7 +4932,7 @@ window.ROTATION = {
      "slot": 266,
      "species": "Wynaut",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -5545,12 +5545,12 @@ window.ROTATION = {
      "slot": 21,
      "species": "Baltoy",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Bold",
       "ability": "Levitate",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        21,
        31,
@@ -5559,9 +5559,9 @@ window.ROTATION = {
        17,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
