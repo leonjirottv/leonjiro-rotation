@@ -1885,9 +1885,25 @@ window.ROTATION = {
     {
      "slot": 98,
      "species": "Gothitelle",
-     "level": 57,
-     "hosted": 2,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Shadow Tag",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 99,
@@ -5170,13 +5186,13 @@ window.ROTATION = {
     {
      "slot": 5,
      "species": "Aggron",
-     "level": 59,
-     "hosted": 2,
+     "level": null,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Sturdy",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5185,9 +5201,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
