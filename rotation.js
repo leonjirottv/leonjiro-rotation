@@ -3028,8 +3028,24 @@ window.ROTATION = {
      "slot": 151,
      "species": "Mawile",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 152,
@@ -6199,7 +6215,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cherrim",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -9234,7 +9250,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Onix",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
