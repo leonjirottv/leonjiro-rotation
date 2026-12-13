@@ -3903,8 +3903,24 @@ window.ROTATION = {
      "slot": 215,
      "species": "Sirfetchd",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Scrappy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 216,
@@ -5428,12 +5444,12 @@ window.ROTATION = {
      "slot": 18,
      "species": "Axew",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Mold Breaker",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        21,
        31,
@@ -5442,9 +5458,9 @@ window.ROTATION = {
        18,
        27
       ],
-      "nature": "Naive",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
