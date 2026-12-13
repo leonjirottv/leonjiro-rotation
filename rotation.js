@@ -2110,7 +2110,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -5568,12 +5568,12 @@ window.ROTATION = {
      "slot": 22,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
       "ability": "Sniper",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5582,9 +5582,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
