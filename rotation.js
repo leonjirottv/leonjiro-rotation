@@ -2006,7 +2006,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -2028,8 +2028,8 @@ window.ROTATION = {
     {
      "slot": 111,
      "species": "Hitmonlee",
-     "level": 48,
-     "hosted": 8,
+     "level": null,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -5934,7 +5934,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -9042,7 +9042,24 @@ window.ROTATION = {
      "slot": 165,
      "species": "MimeJr",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Filter",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       26,
+       27
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 166,
