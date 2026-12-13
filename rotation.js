@@ -2132,9 +2132,25 @@ window.ROTATION = {
     {
      "slot": 115,
      "species": "Impidimp",
-     "level": 36,
-     "hosted": 8,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Prankster",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       28,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 116,
@@ -6160,7 +6176,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Corsola",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
