@@ -2599,12 +2599,12 @@ window.ROTATION = {
      "slot": 117,
      "species": "Indeedee",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
-      "ability": "Psychic Surge",
-      "abilityHidden": true,
+      "nature": "Lonely",
+      "ability": "Synchronize",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -2613,7 +2613,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9280,7 +9280,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Lotad",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -9303,12 +9303,12 @@ window.ROTATION = {
      "slot": 145,
      "species": "Lucario",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Justified",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9317,9 +9317,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
