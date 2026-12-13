@@ -2660,12 +2660,12 @@ window.ROTATION = {
      "slot": 135,
      "species": "Lickitung",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Oblivious",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2674,9 +2674,9 @@ window.ROTATION = {
        31,
        21
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9556,12 +9556,12 @@ window.ROTATION = {
      "slot": 206,
      "species": "Rapidash",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Serious",
       "ability": "Anticipation",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9570,9 +9570,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
