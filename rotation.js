@@ -3051,7 +3051,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Meowstic",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3065,7 +3065,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11164,7 +11164,7 @@ window.ROTATION = {
      "slot": 285,
      "species": "Vanilluxe",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
