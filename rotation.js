@@ -6549,12 +6549,12 @@ window.ROTATION = {
      "slot": 71,
      "species": "Drampa",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Cloud Nine",
-      "abilityHidden": true,
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -6564,7 +6564,7 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "none",
+      "shiny": "square",
       "gmax": false
      }
     },
