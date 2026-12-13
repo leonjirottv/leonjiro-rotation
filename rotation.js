@@ -4568,7 +4568,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Turtonator",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -5715,7 +5715,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bergmite",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
