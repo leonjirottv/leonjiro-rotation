@@ -2023,9 +2023,25 @@ window.ROTATION = {
     {
      "slot": 104,
      "species": "Gourgeist",
-     "level": 58,
-     "hosted": 2,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 105,
@@ -5366,7 +5382,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Arctovish",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -5380,7 +5396,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10852,7 +10868,7 @@ window.ROTATION = {
      "slot": 283,
      "species": "Vanillite",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
