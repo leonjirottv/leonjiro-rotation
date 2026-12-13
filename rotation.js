@@ -1868,7 +1868,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Golurk",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -1891,7 +1891,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Gothita",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -8003,7 +8003,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Heatmor",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
