@@ -2706,7 +2706,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Lillipup",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -7104,7 +7104,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Emolga",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
