@@ -4378,12 +4378,12 @@ window.ROTATION = {
      "slot": 237,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Sturdy",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4392,9 +4392,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11206,7 +11206,7 @@ window.ROTATION = {
      "slot": 304,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
