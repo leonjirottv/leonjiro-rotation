@@ -2944,7 +2944,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Lapras",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -9671,21 +9671,21 @@ window.ROTATION = {
      "slot": 161,
      "species": "Mienfoo",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Bashful",
-      "ability": "Reckless",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Regenerator",
+      "abilityHidden": false,
       "ivs": [
-       17,
-       3,
-       17,
-       21,
        31,
+       31,
+       31,
+       31,
+       23,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
