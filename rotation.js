@@ -3537,7 +3537,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "Oddish",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -3606,7 +3606,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Onix",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -11851,7 +11851,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
