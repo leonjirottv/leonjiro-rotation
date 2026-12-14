@@ -2668,7 +2668,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -2691,7 +2691,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Jolteon",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -9372,7 +9372,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Lurantis",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -9395,7 +9395,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Luxio",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
