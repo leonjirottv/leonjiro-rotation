@@ -3928,8 +3928,24 @@ window.ROTATION = {
      "slot": 188,
      "species": "Remoraid",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       30,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 189,
@@ -10106,12 +10122,12 @@ window.ROTATION = {
      "slot": 205,
      "species": "Ralts",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Trace",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10120,9 +10136,9 @@ window.ROTATION = {
        18,
        29
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
