@@ -3560,12 +3560,12 @@ window.ROTATION = {
      "slot": 172,
      "species": "Omanyte",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Shell Armor",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3574,9 +3574,9 @@ window.ROTATION = {
        20,
        31
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11803,7 +11803,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
