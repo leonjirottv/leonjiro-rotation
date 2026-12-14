@@ -3399,8 +3399,24 @@ window.ROTATION = {
      "slot": 165,
      "species": "Nickit",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       20,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 166,
@@ -8454,7 +8470,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Larvitar",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
