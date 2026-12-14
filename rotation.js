@@ -3169,12 +3169,12 @@ window.ROTATION = {
      "slot": 155,
      "species": "Milcery",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Sweet Veil",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3183,9 +3183,9 @@ window.ROTATION = {
        25,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
