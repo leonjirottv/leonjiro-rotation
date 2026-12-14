@@ -379,7 +379,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Azurill",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -524,7 +524,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Beldum",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -10147,8 +10147,24 @@ window.ROTATION = {
      "slot": 244,
      "species": "Shellos",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Storm Drain",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       7,
+       27,
+       15,
+       19,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 245,
