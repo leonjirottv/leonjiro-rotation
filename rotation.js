@@ -3123,7 +3123,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Meowstic",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3146,12 +3146,12 @@ window.ROTATION = {
      "slot": 154,
      "species": "Metagross",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Bashful",
       "ability": "Light Metal",
       "abilityHidden": true,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3160,9 +3160,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9401,12 +9401,12 @@ window.ROTATION = {
      "slot": 182,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Defiant",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9415,9 +9415,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
