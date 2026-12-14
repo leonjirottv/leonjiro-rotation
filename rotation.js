@@ -3629,7 +3629,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Palossand",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -3652,7 +3652,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Pangoro",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
