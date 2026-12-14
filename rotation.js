@@ -930,7 +930,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Cleffa",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -1908,7 +1908,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Golisopod",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -10032,8 +10032,24 @@ window.ROTATION = {
      "slot": 220,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       19,
+       31,
+       11,
+       31,
+       24,
+       21
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 221,
