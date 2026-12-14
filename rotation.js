@@ -5477,7 +5477,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Turtonator",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9441,7 +9441,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Magby",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
