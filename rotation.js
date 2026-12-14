@@ -3537,7 +3537,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "Oddish",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
