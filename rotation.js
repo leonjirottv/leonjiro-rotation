@@ -3882,22 +3882,38 @@ window.ROTATION = {
      "slot": 186,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       27,
+       31,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 187,
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 3
     },
     {
      "slot": 188,
      "species": "Remoraid",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 3
     },
     {
      "slot": 189,
@@ -10028,12 +10044,12 @@ window.ROTATION = {
      "slot": 203,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
       "ability": "Innards Out",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10042,9 +10058,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
