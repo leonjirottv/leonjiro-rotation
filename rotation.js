@@ -3980,12 +3980,12 @@ window.ROTATION = {
      "slot": 216,
      "species": "Shelmet",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Docile",
       "ability": "Shell Armor",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3994,9 +3994,9 @@ window.ROTATION = {
        27,
        29
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7698,13 +7698,13 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": "Gible",
+     "species": "Haxorus",
      "level": null,
      "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Sand Veil",
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Rivalry",
       "abilityHidden": false,
       "ivs": [
        31,
@@ -7715,7 +7715,7 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "none",
       "gmax": false
      }
     },
