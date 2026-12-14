@@ -287,23 +287,23 @@ window.ROTATION = {
      "slot": 13,
      "species": "Aron",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Sturdy",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Lax",
+      "ability": "Rock Head",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       28,
+       31,
        31,
        31
       ],
-      "nature": "Gentle",
-      "shiny": "square",
-      "stars": 3
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -10101,12 +10101,12 @@ window.ROTATION = {
      "slot": 242,
      "species": "Sharpedo",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Rough Skin",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10115,9 +10115,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
