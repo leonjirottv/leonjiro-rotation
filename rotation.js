@@ -2374,12 +2374,12 @@ window.ROTATION = {
      "slot": 126,
      "species": "Kirlia",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Telepathy",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2388,9 +2388,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9666,8 +9666,24 @@ window.ROTATION = {
      "slot": 216,
      "species": "Riolu",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       18,
+       4,
+       11,
+       31,
+       5
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 217,
