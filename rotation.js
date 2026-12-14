@@ -3422,12 +3422,12 @@ window.ROTATION = {
      "slot": 166,
      "species": "NidoranF",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3436,9 +3436,9 @@ window.ROTATION = {
        31,
        16
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7018,7 +7018,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Dreepy",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -8470,7 +8470,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Larvitar",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
