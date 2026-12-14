@@ -3107,22 +3107,22 @@ window.ROTATION = {
      "slot": 173,
      "species": "Noibat",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
-      "gender": "Male",
-      "nature": "Calm",
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Frisk",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       27,
        31,
-       28
+       31,
+       31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -10435,7 +10435,7 @@ window.ROTATION = {
      "slot": 238,
      "species": "Scizor",
      "level": null,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
