@@ -2737,7 +2737,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -5477,7 +5477,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Turtonator",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9441,7 +9441,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Magby",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -9464,8 +9464,24 @@ window.ROTATION = {
      "slot": 152,
      "species": "Magikarp",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       20,
+       31,
+       22,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 153,
