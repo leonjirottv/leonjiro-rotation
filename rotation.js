@@ -577,7 +577,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bisharp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -1266,7 +1266,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Dratini",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
