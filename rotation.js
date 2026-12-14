@@ -3602,7 +3602,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Roselia",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -9896,7 +9896,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Reuniclus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
