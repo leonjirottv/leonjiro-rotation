@@ -1800,24 +1800,24 @@ window.ROTATION = {
     },
     {
      "slot": 90,
-     "species": "Foongus",
+     "species": "Tangela",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Regenerator",
-      "abilityHidden": true,
+      "nature": "Calm",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
       "ivs": [
-       29,
+       24,
        31,
-       29,
-       20,
-       27,
+       31,
+       13,
+       7,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "none",
       "gmax": false
      }
     },
@@ -8485,21 +8485,21 @@ window.ROTATION = {
      "slot": 152,
      "species": "Magby",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
-      "nature": "Quiet",
+      "nature": "Hasty",
       "ability": "Flame Body",
       "abilityHidden": false,
       "ivs": [
-       21,
-       12,
-       3,
        31,
-       28,
-       10
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10095,7 +10095,7 @@ window.ROTATION = {
      "slot": 229,
      "species": "Runerigus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
