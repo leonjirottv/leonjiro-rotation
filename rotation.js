@@ -3679,7 +3679,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Rotom",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Mild",
@@ -9604,7 +9604,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Rhyperior",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -9627,8 +9627,24 @@ window.ROTATION = {
      "slot": 215,
      "species": "Riolu",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       30,
+       31,
+       31,
+       24,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 216,
