@@ -2824,7 +2824,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Lopunny",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2838,7 +2838,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9023,7 +9023,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Morpeko",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
