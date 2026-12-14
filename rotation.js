@@ -2806,7 +2806,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Klefki",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -2829,30 +2829,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Klinklang",
      "level": null,
-     "hosted": 0,
-     "stats": {
-      "ability": "Plus",
-      "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Lax",
-      "shiny": "square",
-      "stars": null
-     }
-    },
-    {
-     "slot": 128,
-     "species": "Klink",
-     "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Bold",
@@ -2869,6 +2846,29 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
+     }
+    },
+    {
+     "slot": 128,
+     "species": "Klink",
+     "level": null,
+     "hosted": 0,
+     "stats": {
+      "ability": "Minus",
+      "abilityHidden": false,
+      "gender": "Genderless",
+      "gmax": false,
+      "ivs": [
+       31,
+       31,
+       20,
+       31,
+       31,
+       28
+      ],
+      "nature": "Bold",
+      "shiny": "square",
+      "stars": null
      }
     },
     {
@@ -9533,7 +9533,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Mamoswine",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -9556,7 +9556,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Mantine",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
