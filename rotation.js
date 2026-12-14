@@ -1533,7 +1533,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Elekid",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7355,7 +7355,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gengar",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
