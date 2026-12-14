@@ -3797,7 +3797,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Salamence",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -11599,7 +11599,7 @@ window.ROTATION = {
      "slot": 300,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
