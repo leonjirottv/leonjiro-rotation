@@ -3652,7 +3652,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Pangoro",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
