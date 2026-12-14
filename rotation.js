@@ -3692,12 +3692,12 @@ window.ROTATION = {
      "slot": 184,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Innards Out",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        25,
@@ -3706,9 +3706,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9362,7 +9362,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Ninetales",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
