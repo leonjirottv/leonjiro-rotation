@@ -2203,7 +2203,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Honedge",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -2985,7 +2985,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Magnezone",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -6129,7 +6129,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
