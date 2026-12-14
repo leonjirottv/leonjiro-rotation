@@ -3721,12 +3721,12 @@ window.ROTATION = {
      "slot": 179,
      "species": "Pichu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
       "ability": "Static",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        22,
@@ -3735,9 +3735,9 @@ window.ROTATION = {
        30,
        11
       ],
-      "nature": "Jolly",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
