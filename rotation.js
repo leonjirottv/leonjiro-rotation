@@ -3215,7 +3215,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "MimeJr",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
