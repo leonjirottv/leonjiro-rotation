@@ -3993,7 +3993,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Rufflet",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
