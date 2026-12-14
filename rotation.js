@@ -4042,12 +4042,12 @@ window.ROTATION = {
      "slot": 218,
      "species": "Shuckle",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
+      "nature": "Lax",
+      "ability": "Gluttony",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4056,7 +4056,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6199,7 +6199,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Cleffa",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -6703,12 +6703,12 @@ window.ROTATION = {
      "slot": 69,
      "species": "Dragonite",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Bold",
       "ability": "Multiscale",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6717,9 +6717,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
