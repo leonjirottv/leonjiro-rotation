@@ -3905,8 +3905,24 @@ window.ROTATION = {
      "slot": 187,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       26,
+       27,
+       16,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 188,
@@ -10067,7 +10083,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
