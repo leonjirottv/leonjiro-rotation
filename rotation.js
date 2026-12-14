@@ -4180,12 +4180,12 @@ window.ROTATION = {
      "slot": 224,
      "species": "Skorupi",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Impish",
       "ability": "Battle Armor",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
        28,
@@ -4194,9 +4194,9 @@ window.ROTATION = {
        16,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10363,7 +10363,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Skarmory",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -10386,21 +10386,21 @@ window.ROTATION = {
      "slot": 253,
      "species": "Skorupi",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Sniper",
+      "nature": "Lax",
+      "ability": "Battle Armor",
       "abilityHidden": false,
       "ivs": [
        31,
-       12,
        31,
-       28,
-       15,
-       24
+       19,
+       31,
+       23,
+       30
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
