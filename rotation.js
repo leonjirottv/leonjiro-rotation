@@ -4498,7 +4498,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Snorlax",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -9842,7 +9842,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Poliwag",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9856,7 +9856,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
