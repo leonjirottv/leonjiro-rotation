@@ -2898,7 +2898,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Kommoo",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -2921,7 +2921,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Krabby",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -9625,12 +9625,12 @@ window.ROTATION = {
      "slot": 159,
      "species": "Mareanie",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "Regenerator",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9639,9 +9639,9 @@ window.ROTATION = {
        23,
        30
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
