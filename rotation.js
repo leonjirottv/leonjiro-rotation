@@ -3974,7 +3974,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Rockruff",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -3996,9 +3996,25 @@ window.ROTATION = {
     {
      "slot": 191,
      "species": "Roggenrola",
-     "level": 18,
-     "hosted": 4,
-     "statsVariants": 2
+     "level": null,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       17,
+       29,
+       31,
+       31,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 192,
@@ -10191,7 +10207,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Remoraid",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
