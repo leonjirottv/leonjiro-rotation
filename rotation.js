@@ -3997,7 +3997,7 @@ window.ROTATION = {
      "slot": 191,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -10230,23 +10230,23 @@ window.ROTATION = {
      "slot": 209,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Sniper",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Impish",
+      "ability": "Hustle",
+      "abilityHidden": false,
       "ivs": [
-       22,
        31,
-       7,
-       23,
-       21,
+       31,
+       30,
+       30,
+       31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10254,23 +10254,7 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
-     "stats": {
-      "ability": "Sniper",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       22,
-       31,
-       7,
-       23,
-       21,
-       31
-      ],
-      "nature": "Timid",
-      "shiny": "square",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 211,
