@@ -3813,7 +3813,7 @@ window.ROTATION = {
      "slot": 183,
      "species": "Psyduck",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -7075,7 +7075,7 @@ window.ROTATION = {
      "slot": 71,
      "species": "Dratini",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -9982,8 +9982,24 @@ window.ROTATION = {
      "slot": 201,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 202,
