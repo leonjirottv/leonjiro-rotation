@@ -2109,7 +2109,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Haxorus",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
