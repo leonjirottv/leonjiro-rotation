@@ -4019,13 +4019,13 @@ window.ROTATION = {
     {
      "slot": 192,
      "species": "Roselia",
-     "level": 36,
-     "hosted": 2,
+     "level": null,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        29,
@@ -4034,9 +4034,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
