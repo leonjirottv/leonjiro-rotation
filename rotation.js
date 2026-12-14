@@ -1266,7 +1266,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Dratini",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -9888,7 +9888,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Ponyta",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
