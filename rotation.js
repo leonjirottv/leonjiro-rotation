@@ -2916,7 +2916,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Machamp",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -2939,12 +2939,12 @@ window.ROTATION = {
      "slot": 145,
      "species": "Machop",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Rash",
       "ability": "Guts",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2953,9 +2953,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Rash",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -9169,12 +9169,12 @@ window.ROTATION = {
      "slot": 174,
      "species": "Natu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Early Bird",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        26,
        31,
@@ -9183,9 +9183,9 @@ window.ROTATION = {
        31,
        29
       ],
-      "nature": "Rash",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
