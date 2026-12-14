@@ -3008,7 +3008,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Manectric",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -3031,12 +3031,12 @@ window.ROTATION = {
      "slot": 149,
      "species": "Mantyke",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3045,9 +3045,9 @@ window.ROTATION = {
        23,
        25
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9316,12 +9316,12 @@ window.ROTATION = {
      "slot": 179,
      "species": "NidoranM",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Modest",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9330,9 +9330,9 @@ window.ROTATION = {
        18,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
