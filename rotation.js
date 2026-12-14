@@ -2939,7 +2939,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Machop",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -9169,7 +9169,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Natu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -9192,7 +9192,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Nickit",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -9206,7 +9206,7 @@ window.ROTATION = {
        31,
        8
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
