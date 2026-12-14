@@ -29,6 +29,7 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
 .tab{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:9px 16px;border-radius:999px;font:inherit;cursor:pointer}
 .tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 .tab small{opacity:.8;margin-left:6px}
+a.tab{text-decoration:none;display:inline-block}
 .now{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--now);border-radius:12px;padding:14px 16px;margin-bottom:14px}
 .now.paused{border-left-color:var(--warn)}
 .now b{font-size:1.1rem}
@@ -372,6 +373,10 @@ header p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
       b.onclick = function(){ active=x.id; render(); };
       t.appendChild(b);
     });
+    var rq = mk('a','tab','What can I request?');
+    rq.href = './can-i-request.html';
+    rq.appendChild(mk('small',null,'search any Pokemon'));
+    t.appendChild(rq);
   }
 
   var CRYS = {0:'', 1:'Black Crystal', 2:'Event', 3:'Mighty (7★)'};

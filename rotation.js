@@ -80,8 +80,24 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aegislash",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2
+     "hosted": 16,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Stance Change",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 5,
@@ -6992,21 +7008,21 @@ window.ROTATION = {
      "slot": 87,
      "species": "Elekid",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Sassy",
+      "nature": "Hasty",
       "ability": "Static",
       "abilityHidden": false,
       "ivs": [
-       25,
        31,
        31,
        31,
        31,
-       29
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
