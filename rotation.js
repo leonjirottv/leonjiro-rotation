@@ -3192,7 +3192,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Miltank",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -7595,7 +7595,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Gengar",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
