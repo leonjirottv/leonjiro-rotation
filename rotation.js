@@ -3579,7 +3579,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -3602,7 +3602,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Roselia",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -9896,7 +9896,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Reuniclus",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -9910,7 +9910,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
