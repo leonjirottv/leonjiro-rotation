@@ -2668,7 +2668,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -9372,12 +9372,12 @@ window.ROTATION = {
      "slot": 148,
      "species": "Lurantis",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Serious",
       "ability": "Contrary",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9386,9 +9386,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
