@@ -2962,8 +2962,24 @@ window.ROTATION = {
      "slot": 146,
      "species": "Magikarp",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       20,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 147,
@@ -9192,7 +9208,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Nickit",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
