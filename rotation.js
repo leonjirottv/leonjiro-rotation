@@ -3031,7 +3031,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Mantyke",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -9339,12 +9339,12 @@ window.ROTATION = {
      "slot": 180,
      "species": "Nincada",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Compound Eyes",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9353,9 +9353,9 @@ window.ROTATION = {
        29,
        31
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
