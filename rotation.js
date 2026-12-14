@@ -1266,7 +1266,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Dratini",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
