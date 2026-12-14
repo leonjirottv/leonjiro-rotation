@@ -1220,7 +1220,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Dracovish",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -9091,7 +9091,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Munchlax",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
