@@ -3307,8 +3307,24 @@ window.ROTATION = {
      "slot": 161,
      "species": "Morpeko",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Hunger Switch",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 162,
