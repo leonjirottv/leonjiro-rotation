@@ -2507,7 +2507,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Honedge",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -9648,7 +9648,24 @@ window.ROTATION = {
      "slot": 160,
      "species": "Marowak",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 161,
