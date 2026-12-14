@@ -4134,12 +4134,12 @@ window.ROTATION = {
      "slot": 222,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Flash Fire",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        29,
@@ -4148,9 +4148,9 @@ window.ROTATION = {
        22,
        31
       ],
-      "nature": "Rash",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -10317,12 +10317,12 @@ window.ROTATION = {
      "slot": 250,
      "species": "Sinistea",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Serious",
       "ability": "Weak Armor",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10331,9 +10331,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
