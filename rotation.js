@@ -126,7 +126,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alakazam",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -3422,7 +3422,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "NidoranF",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7018,7 +7018,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Dreepy",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
