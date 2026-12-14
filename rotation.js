@@ -3744,7 +3744,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Pidove",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -3758,7 +3758,7 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
