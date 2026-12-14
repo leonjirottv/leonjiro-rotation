@@ -3077,12 +3077,12 @@ window.ROTATION = {
      "slot": 151,
      "species": "Marowak",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Battle Armor",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Rock Head",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -3091,7 +3091,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9339,7 +9339,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Nincada",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
