@@ -34,7 +34,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -4111,7 +4111,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Sirfetchd",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -10271,12 +10271,12 @@ window.ROTATION = {
      "slot": 248,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Magic Guard",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        28,
@@ -10285,9 +10285,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Lax",
+      "stars": 4,
       "shiny": "square",
-      "stars": 4
+      "gmax": false
      }
     },
     {
