@@ -2109,7 +2109,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Haxorus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -3957,8 +3957,24 @@ window.ROTATION = {
      "slot": 215,
      "species": "Shellos",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Sticky Hold",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       27,
+       25,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 216,
@@ -7682,13 +7698,13 @@ window.ROTATION = {
     },
     {
      "slot": 118,
-     "species": "Haxorus",
+     "species": "Gible",
      "level": null,
-     "hosted": 3,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Rivalry",
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sand Veil",
       "abilityHidden": false,
       "ivs": [
        31,
@@ -7699,7 +7715,7 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "none",
+      "shiny": "square",
       "gmax": false
      }
     },
