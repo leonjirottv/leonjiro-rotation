@@ -3928,7 +3928,7 @@ window.ROTATION = {
      "slot": 188,
      "species": "Remoraid",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10122,7 +10122,7 @@ window.ROTATION = {
      "slot": 205,
      "species": "Ralts",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -10145,7 +10145,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Rapidash",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
