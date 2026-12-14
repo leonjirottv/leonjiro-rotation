@@ -1167,8 +1167,24 @@ window.ROTATION = {
      "slot": 61,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Zen Mode",
+      "abilityHidden": true,
+      "ivs": [
+       26,
+       31,
+       31,
+       31,
+       28,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 62,
@@ -10079,12 +10095,12 @@ window.ROTATION = {
      "slot": 229,
      "species": "Runerigus",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
       "ability": "Wandering Spirit",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10093,9 +10109,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
