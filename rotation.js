@@ -3698,7 +3698,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Petilil",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
