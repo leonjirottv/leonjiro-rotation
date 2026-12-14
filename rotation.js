@@ -2783,7 +2783,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Kirlia",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -9510,12 +9510,12 @@ window.ROTATION = {
      "slot": 154,
      "species": "Magnemite",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Bold",
       "ability": "Magnet Pull",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        17,
        31,
@@ -9524,9 +9524,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
