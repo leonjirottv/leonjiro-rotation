@@ -3491,12 +3491,12 @@ window.ROTATION = {
      "slot": 169,
      "species": "Noibat",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Frisk",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3505,9 +3505,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9711,7 +9711,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Phantump",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
