@@ -2272,7 +2272,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Impidimp",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -6970,12 +6970,12 @@ window.ROTATION = {
      "slot": 72,
      "species": "Dreepy",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Cursed Body",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6984,9 +6984,9 @@ window.ROTATION = {
        31,
        26
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9601,7 +9601,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Pawniard",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
