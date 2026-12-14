@@ -3082,7 +3082,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Lillipup",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -9786,10 +9786,10 @@ window.ROTATION = {
      "slot": 166,
      "species": "Mimikyu",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Disguise",
       "abilityHidden": true,
       "ivs": [
@@ -9798,9 +9798,9 @@ window.ROTATION = {
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
