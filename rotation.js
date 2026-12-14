@@ -1869,7 +1869,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Golisopod",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -9757,7 +9757,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Pikachu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -9771,7 +9771,7 @@ window.ROTATION = {
        27,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
