@@ -3100,7 +3100,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Mawile",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -3123,7 +3123,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Meowstic",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3137,7 +3137,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6763,7 +6763,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Naughty",
