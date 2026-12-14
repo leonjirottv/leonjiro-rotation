@@ -4065,8 +4065,24 @@ window.ROTATION = {
      "slot": 219,
      "species": "Silicobra",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Sand Spit",
+      "abilityHidden": false,
+      "ivs": [
+       16,
+       31,
+       29,
+       31,
+       19,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 220,
@@ -10170,7 +10186,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "Shiinotic",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
