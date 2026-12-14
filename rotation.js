@@ -3330,12 +3330,12 @@ window.ROTATION = {
      "slot": 162,
      "species": "MrMime",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Screen Cleaner",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3344,9 +3344,9 @@ window.ROTATION = {
        27,
        24
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9509,7 +9509,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Oranguru",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
