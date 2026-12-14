@@ -2436,7 +2436,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Kirlia",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -10409,12 +10409,12 @@ window.ROTATION = {
      "slot": 254,
      "species": "Skrelp",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        26,
        31,
@@ -10423,9 +10423,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
