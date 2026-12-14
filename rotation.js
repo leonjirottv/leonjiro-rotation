@@ -3563,7 +3563,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Roserade",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -5134,7 +5134,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 312,
-   "known": 183,
+   "known": 184,
    "listChanged": "2026-12-14 14:08:04",
    "slots": [
     {
@@ -9221,7 +9221,26 @@ window.ROTATION = {
     },
     {
      "slot": 237,
-     "species": null
+     "species": "Sandygast",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Sand Veil",
+      "abilityHidden": true,
+      "ivs": [
+       29,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 238,
