@@ -2852,23 +2852,23 @@ window.ROTATION = {
      "slot": 128,
      "species": "Klink",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
-      "ability": "Minus",
-      "abilityHidden": false,
       "gender": "Genderless",
-      "gmax": false,
+      "nature": "Lax",
+      "ability": "Plus",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       20,
        31,
        31,
-       28
+       31,
+       31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9579,12 +9579,12 @@ window.ROTATION = {
      "slot": 157,
      "species": "Mantyke",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        23,
        31,
@@ -9593,9 +9593,9 @@ window.ROTATION = {
        7,
        23
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
