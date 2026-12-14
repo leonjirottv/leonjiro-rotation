@@ -3036,7 +3036,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Lickitung",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -9740,7 +9740,7 @@ window.ROTATION = {
      "slot": 164,
      "species": "Miltank",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -9763,12 +9763,12 @@ window.ROTATION = {
      "slot": 165,
      "species": "MimeJr",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
       "ability": "Filter",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9777,9 +9777,9 @@ window.ROTATION = {
        26,
        27
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
