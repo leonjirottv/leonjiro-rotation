@@ -10363,21 +10363,21 @@ window.ROTATION = {
      "slot": 252,
      "species": "Skarmory",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Sturdy",
-      "abilityHidden": false,
+      "nature": "Naughty",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       31
+       28
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
