@@ -1869,7 +1869,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Golisopod",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -4498,7 +4498,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Snorlax",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -9842,7 +9842,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Poliwag",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9865,12 +9865,12 @@ window.ROTATION = {
      "slot": 198,
      "species": "Poliwrath",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Swift Swim",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9879,9 +9879,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
