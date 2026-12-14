@@ -577,7 +577,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bisharp",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
