@@ -4602,12 +4602,12 @@ window.ROTATION = {
      "slot": 234,
      "species": "Stunky",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
       "ability": "Stench",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        28,
@@ -4616,9 +4616,9 @@ window.ROTATION = {
        27,
        26
       ],
-      "nature": "Gentle",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -10906,12 +10906,12 @@ window.ROTATION = {
      "slot": 260,
      "species": "Staryu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Mild",
       "ability": "Natural Cure",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10920,9 +10920,9 @@ window.ROTATION = {
        22,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
