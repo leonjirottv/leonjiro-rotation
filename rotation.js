@@ -3261,12 +3261,12 @@ window.ROTATION = {
      "slot": 159,
      "species": "Minccino",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Technician",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        30,
        31,
@@ -3275,9 +3275,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Mild",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -9888,7 +9888,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Rapidash",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
