@@ -2594,7 +2594,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Kommoo",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -9757,7 +9757,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Pikachu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -9780,12 +9780,12 @@ window.ROTATION = {
      "slot": 195,
      "species": "Pincurchin",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Electric Surge",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9794,9 +9794,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
