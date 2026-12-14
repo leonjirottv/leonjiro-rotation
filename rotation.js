@@ -333,7 +333,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Audino",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -10883,7 +10883,7 @@ window.ROTATION = {
      "slot": 259,
      "species": "Starmie",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
