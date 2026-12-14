@@ -2760,7 +2760,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Karrablast",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -9487,7 +9487,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Magmortar",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
