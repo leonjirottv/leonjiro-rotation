@@ -785,12 +785,12 @@ window.ROTATION = {
      "slot": 43,
      "species": "Charmander",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Blaze",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -799,9 +799,9 @@ window.ROTATION = {
        11,
        30
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -3307,7 +3307,7 @@ window.ROTATION = {
      "slot": 161,
      "species": "Morpeko",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -9486,7 +9486,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Onix",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
