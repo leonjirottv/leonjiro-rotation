@@ -3848,7 +3848,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Sandile",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7022,7 +7022,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Electivire",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Vital Spirit",
       "abilityHidden": true,
@@ -7045,7 +7045,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Elekid",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7091,7 +7091,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Emolga",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7350,7 +7350,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Garchomp",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Sand Veil",
       "abilityHidden": false,
@@ -7396,7 +7396,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gengar",
      "level": null,
-     "hosted": 0,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -7419,7 +7419,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Gible",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -7442,7 +7442,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Gible",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -7471,7 +7471,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Glaceon",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "ability": "Ice Body",
       "abilityHidden": true,
@@ -7540,7 +7540,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Goomy",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -7593,7 +7593,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -9798,8 +9798,24 @@ window.ROTATION = {
      "slot": 225,
      "species": "Roserade",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Technician",
+      "abilityHidden": true,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 226,
@@ -9840,7 +9856,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Runerigus",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Wandering Spirit",
       "abilityHidden": false,
@@ -9945,7 +9961,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Scizor",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -10136,7 +10152,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Shuckle",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -10274,7 +10290,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Skorupi",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -10297,7 +10313,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Skrelp",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Poison Point",
       "abilityHidden": false,
@@ -10396,7 +10412,7 @@ window.ROTATION = {
      "slot": 258,
      "species": "Snover",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Snow Warning",
       "abilityHidden": false,
@@ -10488,7 +10504,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Starmie",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
       "ability": "Illuminate",
       "abilityHidden": false,
@@ -10511,7 +10527,7 @@ window.ROTATION = {
      "slot": 263,
      "species": "Staryu",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Natural Cure",
       "abilityHidden": false,
@@ -10534,7 +10550,7 @@ window.ROTATION = {
      "slot": 264,
      "species": "Steelix",
      "level": null,
-     "hosted": 0,
+     "hosted": 8,
      "stats": {
       "ability": "Sturdy",
       "abilityHidden": false,
