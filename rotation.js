@@ -34,7 +34,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -10294,7 +10294,7 @@ window.ROTATION = {
      "slot": 249,
      "species": "Silicobra",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10308,7 +10308,7 @@ window.ROTATION = {
        19,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
