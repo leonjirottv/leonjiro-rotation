@@ -3013,7 +3013,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Lickilicky",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -9717,7 +9717,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Milotic",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
