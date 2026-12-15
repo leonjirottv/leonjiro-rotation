@@ -264,7 +264,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Cradily",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -3014,7 +3014,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Milcery",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6624,7 +6624,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Corsola",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
