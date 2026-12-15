@@ -3279,7 +3279,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Noibat",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11512,12 +11512,12 @@ window.ROTATION = {
      "slot": 295,
      "species": "Vullaby",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Big Pecks",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11526,9 +11526,9 @@ window.ROTATION = {
        18,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
