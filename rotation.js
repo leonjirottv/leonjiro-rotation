@@ -333,7 +333,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Audino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -356,21 +356,21 @@ window.ROTATION = {
      "slot": 16,
      "species": "Axew",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
-      "ability": "Mold Breaker",
+      "nature": "Jolly",
+      "ability": "Rivalry",
       "abilityHidden": false,
       "ivs": [
-       25,
+       26,
        31,
-       4,
-       16,
-       23,
-       31
+       21,
+       31,
+       31,
+       29
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11379,7 +11379,7 @@ window.ROTATION = {
      "slot": 285,
      "species": "Tympole",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
