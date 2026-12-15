@@ -195,12 +195,12 @@ window.ROTATION = {
      "slot": 9,
      "species": "Applin",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Ripen",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -209,9 +209,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -5969,12 +5969,12 @@ window.ROTATION = {
      "slot": 21,
      "species": "Baltoy",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Bold",
       "ability": "Levitate",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        21,
        31,
@@ -5983,9 +5983,9 @@ window.ROTATION = {
        17,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
