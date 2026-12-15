@@ -3189,7 +3189,7 @@ window.ROTATION = {
      "slot": 167,
      "species": "Munchlax",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7064,7 +7064,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Eiscue",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -10832,12 +10832,12 @@ window.ROTATION = {
      "slot": 271,
      "species": "Tangela",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Regenerator",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10846,9 +10846,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Relaxed",
+      "stars": 4,
       "shiny": "square",
-      "stars": 4
+      "gmax": false
      }
     },
     {
