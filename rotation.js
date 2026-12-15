@@ -5054,7 +5054,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Wailmer",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -9926,7 +9926,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Rhyperior",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
