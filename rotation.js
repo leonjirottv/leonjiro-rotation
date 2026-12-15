@@ -287,7 +287,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Aron",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -6130,12 +6130,12 @@ window.ROTATION = {
      "slot": 28,
      "species": "Bewear",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6144,9 +6144,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -9933,7 +9933,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Relicanth",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
