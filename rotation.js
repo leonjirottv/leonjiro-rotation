@@ -1671,22 +1671,22 @@ window.ROTATION = {
      "slot": 85,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Steadfast",
-      "abilityHidden": false,
+      "nature": "Careful",
+      "ability": "Scrappy",
+      "abilityHidden": true,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -3696,7 +3696,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Roselia",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -9933,7 +9933,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Relicanth",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
