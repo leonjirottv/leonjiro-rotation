@@ -4594,23 +4594,23 @@ window.ROTATION = {
      "slot": 242,
      "species": "Tangela",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Chlorophyll",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Regenerator",
+      "abilityHidden": true,
       "ivs": [
-       24,
        31,
        31,
-       13,
-       7,
+       31,
+       30,
+       31,
        31
       ],
-      "nature": "Calm",
-      "shiny": "none",
-      "stars": null
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
      }
     },
     {
@@ -6438,12 +6438,12 @@ window.ROTATION = {
      "slot": 54,
      "species": "Cottonee",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "Prankster",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6452,9 +6452,9 @@ window.ROTATION = {
        29,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
