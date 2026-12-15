@@ -1183,21 +1183,21 @@ window.ROTATION = {
      "slot": 61,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Honey Gather",
+      "nature": "Gentle",
+      "ability": "Shield Dust",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
+       19,
        31,
-       1,
-       8,
-       31
+       25,
+       31,
+       24,
+       21
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4382,7 +4382,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Stonjourner",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
