@@ -5054,21 +5054,21 @@ window.ROTATION = {
      "slot": 262,
      "species": "Wailmer",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Pressure",
-      "abilityHidden": true,
+      "nature": "Naive",
+      "ability": "Oblivious",
+      "abilityHidden": false,
       "ivs": [
        31,
-       5,
-       8,
-       24,
-       23,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7580,7 +7580,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gengar",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
