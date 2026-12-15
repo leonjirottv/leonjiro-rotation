@@ -1092,7 +1092,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Cinccino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -6727,12 +6727,12 @@ window.ROTATION = {
      "slot": 44,
      "species": "Cinccino",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Skill Link",
-      "abilityHidden": true,
+      "nature": "Lax",
+      "ability": "Technician",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -6741,7 +6741,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
