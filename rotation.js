@@ -540,7 +540,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Beldum",
      "level": null,
-     "hosted": 20,
+     "hosted": 21,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -632,7 +632,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Bisharp",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -6261,7 +6261,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Bisharp",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -8150,7 +8150,7 @@ window.ROTATION = {
      "slot": 122,
      "species": "Heracross",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
