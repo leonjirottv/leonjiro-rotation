@@ -1144,7 +1144,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Cufant",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -8719,7 +8719,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Magby",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
