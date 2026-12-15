@@ -4479,7 +4479,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Stoutland",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -4502,7 +4502,7 @@ window.ROTATION = {
      "slot": 238,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -4516,7 +4516,7 @@ window.ROTATION = {
        31,
        21
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10740,8 +10740,24 @@ window.ROTATION = {
      "slot": 267,
      "species": "Stufful",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       18,
+       10,
+       27,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 268,
