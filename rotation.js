@@ -11558,7 +11558,7 @@ window.ROTATION = {
      "slot": 297,
      "species": "Walrein",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
