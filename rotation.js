@@ -3772,8 +3772,24 @@ window.ROTATION = {
      "slot": 200,
      "species": "Rufflet",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 201,
@@ -11820,12 +11836,12 @@ window.ROTATION = {
      "slot": 307,
      "species": "Xatu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Early Bird",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        29,
        31,
@@ -11834,9 +11850,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
