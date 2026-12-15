@@ -4456,12 +4456,12 @@ window.ROTATION = {
      "slot": 236,
      "species": "Stonjourner",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
+      "nature": "Lax",
       "ability": "Power Spot",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4470,7 +4470,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10717,12 +10717,12 @@ window.ROTATION = {
      "slot": 266,
      "species": "Stoutland",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
       "ability": "Scrappy",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10731,9 +10731,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
