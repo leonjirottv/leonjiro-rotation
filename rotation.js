@@ -4410,7 +4410,7 @@ window.ROTATION = {
      "slot": 234,
      "species": "Starmie",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -4433,21 +4433,21 @@ window.ROTATION = {
      "slot": 235,
      "species": "Staryu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
-      "nature": "Careful",
-      "ability": "Analytic",
-      "abilityHidden": true,
+      "nature": "Naive",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
       "ivs": [
+       25,
+       31,
+       24,
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10671,7 +10671,7 @@ window.ROTATION = {
      "slot": 264,
      "species": "Staryu",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Mild",
