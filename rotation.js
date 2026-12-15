@@ -5086,7 +5086,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Wailmer",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -11836,7 +11836,7 @@ window.ROTATION = {
      "slot": 307,
      "species": "Xatu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
