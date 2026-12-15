@@ -5362,7 +5362,7 @@ window.ROTATION = {
      "slot": 274,
      "species": "Xatu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -11882,12 +11882,12 @@ window.ROTATION = {
      "slot": 309,
      "species": "Yamper",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Ball Fetch",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        21,
        31,
@@ -11896,9 +11896,9 @@ window.ROTATION = {
        17,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
