@@ -977,8 +977,24 @@ window.ROTATION = {
      "slot": 43,
      "species": "Charizard",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 8
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": true
+     }
     },
     {
      "slot": 44,
@@ -6557,8 +6573,24 @@ window.ROTATION = {
      "slot": 38,
      "species": "Chansey",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 39,
