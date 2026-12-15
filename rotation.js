@@ -4824,12 +4824,12 @@ window.ROTATION = {
      "slot": 252,
      "species": "Turtonator",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Shell Armor",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4838,9 +4838,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11103,7 +11103,7 @@ window.ROTATION = {
      "slot": 280,
      "species": "Togepi",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -11126,8 +11126,24 @@ window.ROTATION = {
      "slot": 281,
      "species": "Toxel",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       22,
+       26,
+       31,
+       22,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 282,
