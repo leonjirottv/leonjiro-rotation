@@ -862,7 +862,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bunnelby",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -876,7 +876,7 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -3119,7 +3119,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Meowth",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -10205,7 +10205,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
