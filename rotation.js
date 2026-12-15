@@ -4709,8 +4709,24 @@ window.ROTATION = {
      "slot": 247,
      "species": "Togepi",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       31,
+       30,
+       31,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 248,
@@ -10979,7 +10995,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Timburr",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
