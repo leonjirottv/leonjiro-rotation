@@ -3719,7 +3719,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Roserade",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -9933,7 +9933,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Relicanth",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
