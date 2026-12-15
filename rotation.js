@@ -747,7 +747,7 @@ window.ROTATION = {
      "slot": 33,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -9755,7 +9755,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Politoed",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9769,7 +9769,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
