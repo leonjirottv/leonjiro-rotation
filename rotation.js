@@ -5169,7 +5169,7 @@ window.ROTATION = {
      "slot": 267,
      "species": "Wimpod",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -5192,12 +5192,12 @@ window.ROTATION = {
      "slot": 268,
      "species": "Wingull",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Keen Eye",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        30,
        31,
@@ -5206,9 +5206,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7635,7 +7635,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Gible",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -9493,23 +9493,23 @@ window.ROTATION = {
      "slot": 194,
      "species": "Pawniard",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Defiant",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       18,
+       31,
        31
       ],
-      "nature": "Modest",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
