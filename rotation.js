@@ -4755,8 +4755,24 @@ window.ROTATION = {
      "slot": 249,
      "species": "Toxel",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       15,
+       21,
+       30,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 250,
@@ -11041,10 +11057,10 @@ window.ROTATION = {
      "slot": 278,
      "species": "Togekiss",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
+      "nature": "Serious",
       "ability": "Super Luck",
       "abilityHidden": true,
       "ivs": [
@@ -11055,7 +11071,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
