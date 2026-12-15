@@ -4847,7 +4847,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Tympole",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -11149,12 +11149,12 @@ window.ROTATION = {
      "slot": 282,
      "species": "Trapinch",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Sheer Force",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        27,
        31,
@@ -11163,9 +11163,9 @@ window.ROTATION = {
        30,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
