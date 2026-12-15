@@ -1069,22 +1069,22 @@ window.ROTATION = {
      "slot": 47,
      "species": "Chinchou",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
+      "gender": "Male",
       "nature": "Quiet",
-      "ability": "Illuminate",
+      "ability": "Volt Absorb",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       30,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": 3,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6681,12 +6681,12 @@ window.ROTATION = {
      "slot": 42,
      "species": "Cherubi",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Chlorophyll",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        31,
@@ -6695,9 +6695,9 @@ window.ROTATION = {
        29,
        16
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
