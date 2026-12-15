@@ -586,7 +586,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Bewear",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -607,10 +607,26 @@ window.ROTATION = {
     },
     {
      "slot": 27,
-     "species": "Binacle",
+     "species": "Roggenrola",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       28,
+       8,
+       31,
+       21,
+       16
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 28,
