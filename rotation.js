@@ -7580,7 +7580,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gengar",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
