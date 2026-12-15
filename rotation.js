@@ -172,12 +172,12 @@ window.ROTATION = {
      "slot": 8,
      "species": "Anorith",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Bold",
       "ability": "Battle Armor",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -186,9 +186,9 @@ window.ROTATION = {
        31,
        29
       ],
-      "nature": "Bold",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -11696,21 +11696,21 @@ window.ROTATION = {
      "slot": 303,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
+      "nature": "Docile",
       "ability": "Schooling",
       "abilityHidden": false,
       "ivs": [
        31,
+       30,
        31,
-       9,
-       10,
+       31,
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
