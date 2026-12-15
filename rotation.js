@@ -5385,7 +5385,7 @@ window.ROTATION = {
      "slot": 275,
      "species": "Yamask",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7683,7 +7683,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Gible",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -9541,7 +9541,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Pawniard",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
