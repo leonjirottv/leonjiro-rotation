@@ -103,12 +103,12 @@ window.ROTATION = {
      "slot": 5,
      "species": "Aerodactyl",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Docile",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -117,9 +117,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -5877,7 +5877,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Aurorus",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -5900,12 +5900,12 @@ window.ROTATION = {
      "slot": 18,
      "species": "Axew",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Mold Breaker",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        21,
        31,
@@ -5914,9 +5914,9 @@ window.ROTATION = {
        18,
        27
       ],
-      "nature": "Naive",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
