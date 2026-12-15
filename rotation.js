@@ -954,8 +954,24 @@ window.ROTATION = {
      "slot": 42,
      "species": "Charizard",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 8
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 43,
@@ -6512,7 +6528,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Carbink",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
