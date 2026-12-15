@@ -5261,7 +5261,7 @@ window.ROTATION = {
      "slot": 271,
      "species": "Wooloo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -9493,7 +9493,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Pawniard",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -11650,12 +11650,12 @@ window.ROTATION = {
      "slot": 301,
      "species": "Wimpod",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "Wimp Out",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        28,
@@ -11664,9 +11664,9 @@ window.ROTATION = {
        24,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
