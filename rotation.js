@@ -4617,8 +4617,24 @@ window.ROTATION = {
      "slot": 243,
      "species": "Thievul",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 244,
@@ -10832,7 +10848,7 @@ window.ROTATION = {
      "slot": 271,
      "species": "Tangela",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
