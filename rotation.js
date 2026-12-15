@@ -4318,12 +4318,12 @@ window.ROTATION = {
      "slot": 230,
      "species": "Snom",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
       "ability": "Shield Dust",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4332,9 +4332,9 @@ window.ROTATION = {
        28,
        26
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10579,7 +10579,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Solosis",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
