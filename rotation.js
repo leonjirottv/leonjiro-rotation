@@ -5086,7 +5086,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Wailmer",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -5492,7 +5492,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -7683,7 +7683,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Gible",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
