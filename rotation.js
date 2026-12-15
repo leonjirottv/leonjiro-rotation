@@ -172,7 +172,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Anorith",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -5284,12 +5284,12 @@ window.ROTATION = {
      "slot": 272,
      "species": "Wooper",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5298,9 +5298,9 @@ window.ROTATION = {
        26,
        27
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11696,7 +11696,7 @@ window.ROTATION = {
      "slot": 303,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
