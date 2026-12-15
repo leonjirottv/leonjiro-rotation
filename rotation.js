@@ -5086,7 +5086,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Wailmer",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -5492,12 +5492,12 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Synchronize",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        14,
        31,
@@ -5506,9 +5506,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Lonely",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
