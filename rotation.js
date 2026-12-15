@@ -4640,12 +4640,12 @@ window.ROTATION = {
      "slot": 244,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Sturdy",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4654,9 +4654,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10894,7 +10894,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Tauros",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
