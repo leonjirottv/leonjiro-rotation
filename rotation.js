@@ -3052,7 +3052,7 @@ window.ROTATION = {
      "slot": 159,
      "species": "Milcery",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7650,21 +7650,21 @@ window.ROTATION = {
     },
     {
      "slot": 101,
-     "species": "Zubat",
+     "species": "Crustle",
      "level": null,
-     "hosted": 2,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Mild",
-      "ability": "Infiltrator",
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Weak Armor",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
-       28,
-       31
+       31,
+       28
       ],
       "stars": null,
       "shiny": "square",
