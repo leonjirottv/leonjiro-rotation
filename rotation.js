@@ -416,7 +416,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Baltoy",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -439,8 +439,24 @@ window.ROTATION = {
      "slot": 21,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 22,
@@ -5852,12 +5868,12 @@ window.ROTATION = {
      "slot": 31,
      "species": "Blastoise",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
       "ability": "Rain Dish",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5866,9 +5882,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
