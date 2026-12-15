@@ -218,7 +218,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Arctovish",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -5992,7 +5992,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -6937,12 +6937,12 @@ window.ROTATION = {
      "slot": 68,
      "species": "Dragapult",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Cursed Body",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        31,
@@ -6951,9 +6951,9 @@ window.ROTATION = {
        28,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
