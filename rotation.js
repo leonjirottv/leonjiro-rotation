@@ -5385,12 +5385,12 @@ window.ROTATION = {
      "slot": 275,
      "species": "Yamask",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Wandering Spirit",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        27,
@@ -5399,9 +5399,9 @@ window.ROTATION = {
        31,
        27
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9541,7 +9541,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Pawniard",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
