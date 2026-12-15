@@ -862,7 +862,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bunnelby",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
