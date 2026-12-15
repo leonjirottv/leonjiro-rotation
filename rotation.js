@@ -356,7 +356,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Axew",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -379,7 +379,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Azurill",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -9933,7 +9933,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Relicanth",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -11379,7 +11379,7 @@ window.ROTATION = {
      "slot": 285,
      "species": "Tympole",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
