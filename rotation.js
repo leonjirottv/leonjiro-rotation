@@ -4640,7 +4640,7 @@ window.ROTATION = {
      "slot": 244,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -4663,12 +4663,12 @@ window.ROTATION = {
      "slot": 245,
      "species": "Togekiss",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
-      "ability": "Super Luck",
-      "abilityHidden": true,
+      "nature": "Jolly",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4677,7 +4677,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10917,12 +10917,12 @@ window.ROTATION = {
      "slot": 274,
      "species": "Tentacool",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Liquid Ooze",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        26,
        31,
@@ -10931,9 +10931,9 @@ window.ROTATION = {
        31,
        29
       ],
-      "nature": "Rash",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
