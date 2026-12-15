@@ -586,12 +586,12 @@ window.ROTATION = {
      "slot": 26,
      "species": "Bewear",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Fluffy",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -600,9 +600,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7506,20 +7506,20 @@ window.ROTATION = {
     },
     {
      "slot": 101,
-     "species": "Tauros",
+     "species": "Zubat",
      "level": null,
      "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Anger Point",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Infiltrator",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
-       31,
+       28,
        31
       ],
       "stars": null,
