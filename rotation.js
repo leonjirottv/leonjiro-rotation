@@ -4778,7 +4778,7 @@ window.ROTATION = {
      "slot": 250,
      "species": "Tranquill",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -11080,7 +11080,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Togepi",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
