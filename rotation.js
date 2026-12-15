@@ -1915,7 +1915,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Golisopod",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -6937,7 +6937,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Dragapult",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
