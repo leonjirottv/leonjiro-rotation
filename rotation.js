@@ -524,7 +524,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Beldum",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -11905,21 +11905,21 @@ window.ROTATION = {
      "slot": 310,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Gluttony",
+      "nature": "Mild",
+      "ability": "Ball Fetch",
       "abilityHidden": false,
       "ivs": [
-       29,
+       21,
        31,
-       29,
-       20,
-       27,
+       17,
+       22,
+       17,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
