@@ -4893,7 +4893,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Tyrunt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7548,7 +7548,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gengar",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
