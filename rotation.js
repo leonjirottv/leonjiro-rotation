@@ -4387,12 +4387,12 @@ window.ROTATION = {
      "slot": 233,
      "species": "Spheal",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Serious",
       "ability": "Thick Fat",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4401,9 +4401,9 @@ window.ROTATION = {
        31,
        22
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10648,12 +10648,12 @@ window.ROTATION = {
      "slot": 263,
      "species": "Starmie",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
       "ability": "Illuminate",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10662,9 +10662,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
