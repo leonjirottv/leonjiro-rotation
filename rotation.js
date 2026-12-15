@@ -5307,8 +5307,24 @@ window.ROTATION = {
      "slot": 273,
      "species": "Wynaut",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       28,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 274,
@@ -11742,12 +11758,12 @@ window.ROTATION = {
      "slot": 305,
      "species": "Woobat",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Unaware",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        30,
        31,
@@ -11756,9 +11772,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
