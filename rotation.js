@@ -4925,7 +4925,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Tyrunt",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -5607,7 +5607,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Altaria",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -5630,12 +5630,12 @@ window.ROTATION = {
      "slot": 7,
      "species": "Anorith",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Impish",
       "ability": "Battle Armor",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        24,
        31,
@@ -5644,9 +5644,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
