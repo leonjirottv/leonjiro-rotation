@@ -885,7 +885,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Carbink",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Relaxed",
@@ -6457,7 +6457,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Budew",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
