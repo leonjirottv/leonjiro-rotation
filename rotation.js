@@ -4548,21 +4548,21 @@ window.ROTATION = {
      "slot": 240,
      "species": "Swirlix",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
+      "nature": "Sassy",
       "ability": "Sweet Veil",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
-       31,
-       1,
-       8,
+       2,
+       25,
+       14,
+       7,
+       5,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10786,12 +10786,12 @@ window.ROTATION = {
      "slot": 269,
      "species": "Swinub",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Oblivious",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        26,
        24,
@@ -10800,9 +10800,9 @@ window.ROTATION = {
        31,
        22
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
