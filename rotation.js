@@ -241,7 +241,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -255,7 +255,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6015,12 +6015,12 @@ window.ROTATION = {
      "slot": 23,
      "species": "Barboach",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Anticipation",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        6,
@@ -6029,9 +6029,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
