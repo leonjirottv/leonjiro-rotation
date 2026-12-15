@@ -4226,21 +4226,21 @@ window.ROTATION = {
      "slot": 226,
      "species": "Slurpuff",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Unburden",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10432,7 +10432,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
