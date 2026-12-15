@@ -4341,7 +4341,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Snorlax",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -7110,12 +7110,12 @@ window.ROTATION = {
      "slot": 86,
      "species": "Electivire",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Vital Spirit",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7124,9 +7124,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
