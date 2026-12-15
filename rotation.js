@@ -4525,12 +4525,12 @@ window.ROTATION = {
      "slot": 239,
      "species": "Stunky",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
       "ability": "Stench",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        28,
@@ -4539,9 +4539,9 @@ window.ROTATION = {
        27,
        26
       ],
-      "nature": "Gentle",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
@@ -10763,7 +10763,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Swablu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
