@@ -4203,7 +4203,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Skwovet",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4217,7 +4217,7 @@ window.ROTATION = {
        31,
        5
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10409,7 +10409,7 @@ window.ROTATION = {
      "slot": 254,
      "species": "Skrelp",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -10432,12 +10432,12 @@ window.ROTATION = {
      "slot": 255,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Bold",
       "ability": "Regenerator",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        27,
        31,
@@ -10446,9 +10446,9 @@ window.ROTATION = {
        26,
        31
       ],
-      "nature": "Bold",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
