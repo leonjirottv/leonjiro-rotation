@@ -1622,12 +1622,12 @@ window.ROTATION = {
      "slot": 78,
      "species": "Electrike",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Impish",
       "ability": "Static",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
        28,
@@ -1636,9 +1636,9 @@ window.ROTATION = {
        16,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -3057,7 +3057,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Mawile",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -7291,7 +7291,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Duraludon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -8037,8 +8037,24 @@ window.ROTATION = {
      "slot": 115,
      "species": "Growlithe",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       25,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 116,
