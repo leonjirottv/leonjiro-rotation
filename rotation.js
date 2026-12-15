@@ -4295,7 +4295,7 @@ window.ROTATION = {
      "slot": 229,
      "species": "Sneasel",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -10556,7 +10556,7 @@ window.ROTATION = {
      "slot": 259,
      "species": "Snover",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -10579,7 +10579,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Solosis",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -10593,7 +10593,7 @@ window.ROTATION = {
        8,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
