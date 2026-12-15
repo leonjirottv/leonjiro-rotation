@@ -4249,12 +4249,12 @@ window.ROTATION = {
      "slot": 227,
      "species": "Smoochum",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
       "ability": "Forewarn",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        23,
@@ -4263,9 +4263,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Quiet",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
@@ -10455,12 +10455,12 @@ window.ROTATION = {
      "slot": 256,
      "species": "Smoochum",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
       "ability": "Forewarn",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        21,
        12,
@@ -10469,9 +10469,9 @@ window.ROTATION = {
        28,
        10
       ],
-      "nature": "Quiet",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
