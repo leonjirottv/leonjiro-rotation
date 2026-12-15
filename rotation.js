@@ -4732,7 +4732,7 @@ window.ROTATION = {
      "slot": 248,
      "species": "Torkoal",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
