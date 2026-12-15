@@ -4916,7 +4916,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Umbreon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -11218,7 +11218,7 @@ window.ROTATION = {
      "slot": 285,
      "species": "Tympole",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
