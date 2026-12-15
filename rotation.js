@@ -287,7 +287,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Aron",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -3014,7 +3014,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Milcery",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11627,7 +11627,7 @@ window.ROTATION = {
      "slot": 300,
      "species": "Whismur",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -11641,7 +11641,7 @@ window.ROTATION = {
        27,
        30
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
