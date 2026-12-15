@@ -3719,7 +3719,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Roserade",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -11797,12 +11797,12 @@ window.ROTATION = {
      "slot": 306,
      "species": "Wynaut",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Shadow Tag",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        3,
        18,
@@ -11811,9 +11811,9 @@ window.ROTATION = {
        31,
        5
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
