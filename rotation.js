@@ -5031,7 +5031,7 @@ window.ROTATION = {
      "slot": 261,
      "species": "Vulpix",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -5123,7 +5123,7 @@ window.ROTATION = {
      "slot": 265,
      "species": "Weavile",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -11466,10 +11466,10 @@ window.ROTATION = {
      "slot": 293,
      "species": "Venusaur",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Chlorophyll",
       "abilityHidden": true,
       "ivs": [
@@ -11480,7 +11480,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
