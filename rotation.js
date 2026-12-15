@@ -2041,7 +2041,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Gothita",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -6323,7 +6323,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Blipbug",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
