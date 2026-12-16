@@ -4897,23 +4897,23 @@ window.ROTATION = {
      "slot": 274,
      "species": "Woobat",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
-      "ability": "Unaware",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Mild",
+      "ability": "Klutz",
+      "abilityHidden": false,
       "ivs": [
-       30,
-       31,
-       22,
+       29,
        31,
        31,
-       30
+       31,
+       31,
+       28
       ],
-      "nature": "Sassy",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -6535,7 +6535,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Dewpider",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
