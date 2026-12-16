@@ -1483,12 +1483,12 @@ window.ROTATION = {
      "slot": 65,
      "species": "Dewpider",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Water Bubble",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        15,
        31,
@@ -1497,9 +1497,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7035,7 +7035,7 @@ window.ROTATION = {
      "slot": 56,
      "species": "Croagunk",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
