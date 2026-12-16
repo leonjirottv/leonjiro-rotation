@@ -3954,23 +3954,23 @@ window.ROTATION = {
      "slot": 194,
      "species": "Riolu",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Steadfast",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Sassy",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
       "ivs": [
        31,
-       30,
        31,
        31,
+       25,
        31,
        31
       ],
-      "nature": "Calm",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -5812,7 +5812,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 282,
+   "known": 283,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -7533,7 +7533,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Druddigon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -7554,7 +7554,26 @@ window.ROTATION = {
     },
     {
      "slot": 76,
-     "species": null
+     "species": "Dugtrio",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 77,
