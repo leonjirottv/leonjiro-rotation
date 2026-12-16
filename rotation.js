@@ -2786,23 +2786,23 @@ window.ROTATION = {
      "slot": 130,
      "species": "Klink",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Minus",
-      "abilityHidden": false,
       "gender": "Genderless",
-      "gmax": false,
+      "nature": "Docile",
+      "ability": "Plus",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       20,
        31,
        31,
-       28
+       28,
+       31
       ],
-      "nature": "Bold",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -8425,7 +8425,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
