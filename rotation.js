@@ -1391,22 +1391,22 @@ window.ROTATION = {
      "slot": 61,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Gentle",
-      "ability": "Shield Dust",
+      "nature": "Bold",
+      "ability": "Honey Gather",
       "abilityHidden": false,
       "ivs": [
-       19,
        31,
-       25,
        31,
-       24,
-       21
+       31,
+       31,
+       31,
+       26
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6927,7 +6927,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Corsola",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
