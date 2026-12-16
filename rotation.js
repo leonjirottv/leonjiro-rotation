@@ -2791,12 +2791,12 @@ window.ROTATION = {
      "slot": 133,
      "species": "Kommoo",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Bulletproof",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Overcoat",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -2805,7 +2805,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7264,24 +7264,23 @@ window.ROTATION = {
      "slot": 64,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Modest",
       "ability": "Steelworker",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       21
+       31
       ],
-      "nature": "Naughty",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
