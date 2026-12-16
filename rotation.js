@@ -2229,7 +2229,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Jellicent",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -6441,7 +6441,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
