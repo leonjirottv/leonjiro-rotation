@@ -4515,7 +4515,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Turtonator",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -9408,7 +9408,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -9468,7 +9468,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
