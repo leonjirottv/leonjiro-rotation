@@ -2219,7 +2219,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Golisopod",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -8494,7 +8494,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -8517,9 +8517,24 @@ window.ROTATION = {
      "slot": 115,
      "species": "Growlithe",
      "level": null,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 116,
