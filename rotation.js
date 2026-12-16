@@ -1148,7 +1148,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -10356,7 +10356,7 @@ window.ROTATION = {
      "slot": 254,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
