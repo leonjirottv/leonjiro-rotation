@@ -954,7 +954,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Charizard",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -8602,7 +8602,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Haxorus",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -8623,26 +8623,25 @@ window.ROTATION = {
     },
     {
      "slot": 119,
-     "species": "Helioptile",
+     "species": "Heatmor",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
-      "ability": "Dry Skin",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Naughty",
+      "ability": "Gluttony",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       18,
+       31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
