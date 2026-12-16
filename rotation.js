@@ -2242,7 +2242,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Golurk",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -2265,7 +2265,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Gothita",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -8556,23 +8556,22 @@ window.ROTATION = {
      "slot": 116,
      "species": "Grubbin",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
-      "gender": "Male",
-      "nature": "Quirky",
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Swarm",
       "abilityHidden": false,
       "ivs": [
        31,
-       28,
-       19,
        31,
-       24,
-       31
+       31,
+       31,
+       31,
+       25
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
