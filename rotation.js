@@ -2794,23 +2794,23 @@ window.ROTATION = {
      "slot": 122,
      "species": "Inkay",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Infiltrator",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       28,
        31,
        31,
-       25,
+       31,
+       30,
        31,
        31
       ],
-      "nature": "Bashful",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -7123,7 +7123,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Combee",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -7146,22 +7146,22 @@ window.ROTATION = {
      "slot": 49,
      "species": "Comfey",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
-      "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Flower Veil",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Hasty",
+      "ability": "Natural Cure",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       30,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
