@@ -425,7 +425,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Bagon",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -5812,7 +5812,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 286,
+   "known": 287,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -7671,7 +7671,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Dwebble",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -7692,7 +7692,26 @@ window.ROTATION = {
     },
     {
      "slot": 82,
-     "species": null
+     "species": "Eevee",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Anticipation",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 83,
