@@ -1966,7 +1966,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Feebas",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -3127,8 +3127,24 @@ window.ROTATION = {
      "slot": 149,
      "species": "Magikarp",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       29,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 150,
@@ -7894,7 +7910,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Escavalier",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
