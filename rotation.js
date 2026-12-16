@@ -1414,8 +1414,24 @@ window.ROTATION = {
      "slot": 62,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Gorilla Tactics",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 63,
@@ -6950,8 +6966,24 @@ window.ROTATION = {
      "slot": 53,
      "species": "Corsola",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2
+     "hosted": 14,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 54,
