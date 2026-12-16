@@ -4899,23 +4899,23 @@ window.ROTATION = {
      "slot": 272,
      "species": "Wingull",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
-      "ability": "Keen Eye",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Mild",
+      "ability": "Hydration",
+      "abilityHidden": false,
       "ivs": [
-       30,
-       31,
-       22,
+       29,
        31,
        31,
-       30
+       31,
+       31,
+       28
       ],
-      "nature": "Sassy",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -6653,7 +6653,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -6676,12 +6676,12 @@ window.ROTATION = {
      "slot": 68,
      "species": "Dragalge",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Poison Touch",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6690,9 +6690,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
