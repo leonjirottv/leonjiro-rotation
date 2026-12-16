@@ -3954,7 +3954,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Riolu",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7625,13 +7625,12 @@ window.ROTATION = {
      "slot": 79,
      "species": "Duraludon",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Stalwart",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -7640,9 +7639,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": true
      }
     },
     {
