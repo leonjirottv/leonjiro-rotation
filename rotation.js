@@ -2541,7 +2541,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Haxorus",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -4508,22 +4508,22 @@ window.ROTATION = {
      "slot": 216,
      "species": "Shellos",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Sticky Hold",
+      "nature": "Relaxed",
+      "ability": "Storm Drain",
       "abilityHidden": false,
       "ivs": [
+       23,
        31,
-       27,
-       25,
+       31,
        31,
        31,
        31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6800,7 +6800,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Carbink",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
