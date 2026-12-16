@@ -2174,7 +2174,24 @@ window.ROTATION = {
      "slot": 125,
      "species": "Jellicent",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Cursed Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 126,
@@ -9573,7 +9590,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Seismitoad",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
