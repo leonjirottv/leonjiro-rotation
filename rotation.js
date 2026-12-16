@@ -492,7 +492,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Beldum",
      "level": null,
-     "hosted": 30,
+     "hosted": 31,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -4545,7 +4545,7 @@ window.ROTATION = {
      "slot": 258,
      "species": "Tyrantrum",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -6271,7 +6271,7 @@ window.ROTATION = {
      "slot": 56,
      "species": "Cradily",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -6294,22 +6294,22 @@ window.ROTATION = {
      "slot": 57,
      "species": "Croagunk",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Impish",
-      "ability": "Dry Skin",
+      "nature": "Mild",
+      "ability": "Anticipation",
       "abilityHidden": false,
       "ivs": [
-       9,
-       11,
        31,
-       9,
-       8,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7060,7 +7060,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Gengar",
      "level": null,
-     "hosted": 28,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
