@@ -5730,22 +5730,22 @@ window.ROTATION = {
      "slot": 274,
      "species": "Wynaut",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
-      "gender": "Female",
-      "nature": "Impish",
+      "gender": "Male",
+      "nature": "Quiet",
       "ability": "Shadow Tag",
       "abilityHidden": false,
       "ivs": [
-       28,
        31,
-       28,
-       27,
        31,
+       31,
+       26,
+       29,
        31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -5876,7 +5876,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 304,
+   "known": 305,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -8492,7 +8492,26 @@ window.ROTATION = {
     },
     {
      "slot": 114,
-     "species": null
+     "species": "Gourgeist",
+     "level": null,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 115,
