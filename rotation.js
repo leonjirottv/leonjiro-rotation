@@ -2196,7 +2196,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Goldeen",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2694,10 +2694,10 @@ window.ROTATION = {
      "slot": 126,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Impish",
       "ability": "Inner Focus",
       "abilityHidden": true,
       "ivs": [
@@ -2708,7 +2708,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5876,7 +5876,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 303,
+   "known": 304,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -8354,7 +8354,26 @@ window.ROTATION = {
     },
     {
      "slot": 108,
-     "species": null
+     "species": "Goldeen",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 109,
