@@ -2610,7 +2610,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -6921,22 +6921,22 @@ window.ROTATION = {
      "slot": 42,
      "species": "Cherubi",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
-      "gender": "Male",
-      "nature": "Calm",
+      "gender": "Female",
+      "nature": "Hasty",
       "ability": "Chlorophyll",
-      "abilityHidden": false,
+      "abilityHidden": true,
       "ivs": [
-       28,
        31,
        31,
        31,
-       29,
-       16
+       31,
+       31,
+       28
       ],
-      "stars": null,
-      "shiny": "square",
+      "stars": 3,
+      "shiny": "star",
       "gmax": false
      }
     },
