@@ -1437,7 +1437,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Darumaka",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -1460,7 +1460,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Deino",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -7012,7 +7012,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Cradily",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -7026,7 +7026,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
