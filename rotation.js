@@ -2751,7 +2751,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Klinklang",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -10672,7 +10672,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
