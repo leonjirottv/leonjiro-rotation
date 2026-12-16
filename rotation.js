@@ -2656,23 +2656,23 @@ window.ROTATION = {
      "slot": 116,
      "species": "Honedge",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "No Guard",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
+       29,
        31,
-       28,
        31,
-       30,
+       31,
        31
       ],
-      "nature": "Quirky",
-      "shiny": "square",
-      "stars": null
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -6990,7 +6990,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Cleffa",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
