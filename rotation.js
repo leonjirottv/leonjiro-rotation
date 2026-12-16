@@ -4761,21 +4761,21 @@ window.ROTATION = {
      "slot": 266,
      "species": "Wailmer",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Pressure",
-      "abilityHidden": true,
+      "nature": "Naive",
+      "ability": "Oblivious",
+      "abilityHidden": false,
       "ivs": [
        31,
-       5,
-       8,
-       24,
-       23,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6512,7 +6512,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Dedenne",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -9593,7 +9593,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
