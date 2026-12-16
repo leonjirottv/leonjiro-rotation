@@ -4637,12 +4637,12 @@ window.ROTATION = {
      "slot": 262,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4651,9 +4651,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -6386,7 +6386,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Cursola",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
