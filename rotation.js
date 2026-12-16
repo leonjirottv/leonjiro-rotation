@@ -2495,7 +2495,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Hatenna",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -7933,7 +7933,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Electivire",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -10078,7 +10078,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Nidoking",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
