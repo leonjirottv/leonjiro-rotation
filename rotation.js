@@ -425,7 +425,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Bagon",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -3954,7 +3954,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Riolu",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7694,7 +7694,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Eevee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
