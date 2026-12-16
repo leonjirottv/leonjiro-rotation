@@ -1966,21 +1966,21 @@ window.ROTATION = {
      "slot": 86,
      "species": "Feebas",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Swift Swim",
-      "abilityHidden": false,
+      "nature": "Gentle",
+      "ability": "Adaptability",
+      "abilityHidden": true,
       "ivs": [
-       13,
-       22,
-       14,
-       24,
-       17,
+       31,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5828,7 +5828,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 290,
+   "known": 291,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -7871,7 +7871,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Emolga",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7892,7 +7892,26 @@ window.ROTATION = {
     },
     {
      "slot": 90,
-     "species": null
+     "species": "Escavalier",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Overcoat",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 91,
