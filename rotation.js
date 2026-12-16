@@ -2311,7 +2311,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
