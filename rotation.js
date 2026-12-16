@@ -4522,23 +4522,23 @@ window.ROTATION = {
      "slot": 257,
      "species": "Tympole",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
-      "ability": "Hydration",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Impish",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
       "ivs": [
+       30,
        31,
-       20,
-       23,
+       30,
        31,
        31,
        31
       ],
-      "nature": "Relaxed",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -7836,7 +7836,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Lunatone",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
