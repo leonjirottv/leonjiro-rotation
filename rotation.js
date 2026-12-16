@@ -4591,21 +4591,21 @@ window.ROTATION = {
      "slot": 260,
      "species": "Umbreon",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
-      "gender": "Male",
-      "nature": "Careful",
+      "gender": "Female",
+      "nature": "Impish",
       "ability": "Synchronize",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       2,
        31,
        31,
-       30
+       31,
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6363,7 +6363,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Cryogonal",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
