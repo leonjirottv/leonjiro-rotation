@@ -2150,7 +2150,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Gigalith",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -5876,7 +5876,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 302,
+   "known": 303,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -8308,7 +8308,26 @@ window.ROTATION = {
     },
     {
      "slot": 106,
-     "species": null
+     "species": "Gigalith",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 107,
