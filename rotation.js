@@ -4784,22 +4784,22 @@ window.ROTATION = {
      "slot": 228,
      "species": "Smoochum",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Forewarn",
+      "nature": "Lonely",
+      "ability": "Oblivious",
       "abilityHidden": false,
       "ivs": [
        31,
-       23,
        31,
        31,
        31,
-       28
+       31,
+       30
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6898,7 +6898,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cherrim",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
