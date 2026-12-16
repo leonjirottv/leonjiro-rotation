@@ -3590,7 +3590,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Noibat",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -5812,7 +5812,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 280,
+   "known": 281,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -7508,7 +7508,26 @@ window.ROTATION = {
     },
     {
      "slot": 74,
-     "species": null
+     "species": "Drifloon",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 75,
