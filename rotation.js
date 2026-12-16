@@ -2219,7 +2219,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Golisopod",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -2242,8 +2242,24 @@ window.ROTATION = {
      "slot": 98,
      "species": "Golurk",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 99,
@@ -8517,7 +8533,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Growlithe",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
