@@ -1251,13 +1251,13 @@ window.ROTATION = {
     },
     {
      "slot": 55,
-     "species": "Cradily",
+     "species": "Armaldo",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
-      "ability": "Storm Drain",
+      "ability": "Swift Swim",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -1267,7 +1267,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6796,7 +6796,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Cloyster",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -6810,7 +6810,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
