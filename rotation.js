@@ -4945,7 +4945,7 @@ window.ROTATION = {
      "slot": 274,
      "species": "Woobat",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -6738,12 +6738,12 @@ window.ROTATION = {
      "slot": 70,
      "species": "Dragonite",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Bold",
       "ability": "Multiscale",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6752,9 +6752,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
