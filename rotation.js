@@ -5325,7 +5325,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7719,7 +7719,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Gible",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -8655,23 +8655,23 @@ window.ROTATION = {
      "slot": 152,
      "species": "Lurantis",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
-      "ability": "Contrary",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Lonely",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       28
+       31
       ],
-      "nature": "Serious",
-      "shiny": "square",
-      "stars": null
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
