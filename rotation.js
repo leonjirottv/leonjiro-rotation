@@ -1148,7 +1148,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -5033,7 +5033,7 @@ window.ROTATION = {
      "slot": 282,
      "species": "Zorua",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -9446,7 +9446,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Politoed",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
