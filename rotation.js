@@ -3590,7 +3590,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Noibat",
      "level": null,
-     "hosted": 5,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7487,13 +7487,12 @@ window.ROTATION = {
      "slot": 73,
      "species": "Dreepy",
      "level": null,
-     "hosted": 10,
-     "approx": true,
+     "hosted": 12,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Cursed Body",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7502,9 +7501,9 @@ window.ROTATION = {
        31,
        26
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
