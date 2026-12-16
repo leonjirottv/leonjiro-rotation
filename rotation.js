@@ -1575,7 +1575,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Dreepy",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -7081,23 +7081,23 @@ window.ROTATION = {
      "slot": 58,
      "species": "Crustle",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Weak Armor",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       28
+       31
       ],
-      "nature": "Naughty",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
