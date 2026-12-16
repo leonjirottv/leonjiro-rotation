@@ -2019,12 +2019,12 @@ window.ROTATION = {
      "slot": 89,
      "species": "Fletchling",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Big Pecks",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2033,9 +2033,9 @@ window.ROTATION = {
        16,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7556,7 +7556,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Dugtrio",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -7579,8 +7579,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Dunsparce",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -7594,7 +7593,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
