@@ -3954,7 +3954,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Riolu",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -5812,7 +5812,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 287,
+   "known": 288,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -7715,7 +7715,26 @@ window.ROTATION = {
     },
     {
      "slot": 83,
-     "species": null
+     "species": "Eevee",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Adaptability",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 84,
