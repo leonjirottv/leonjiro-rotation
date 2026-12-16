@@ -3127,7 +3127,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Magikarp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -5844,7 +5844,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 291,
+   "known": 292,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -7931,7 +7931,26 @@ window.ROTATION = {
     },
     {
      "slot": 91,
-     "species": null
+     "species": "Espeon",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Magic Bounce",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 92,
