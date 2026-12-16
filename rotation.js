@@ -492,7 +492,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Beldum",
      "level": null,
-     "hosted": 32,
+     "hosted": 34,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -6340,8 +6340,24 @@ window.ROTATION = {
      "slot": 59,
      "species": "Crustle",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 60,
@@ -7083,7 +7099,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Gible",
      "level": null,
-     "hosted": 18,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
