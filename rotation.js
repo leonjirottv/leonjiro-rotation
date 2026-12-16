@@ -4591,7 +4591,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Umbreon",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -9158,12 +9158,12 @@ window.ROTATION = {
      "slot": 204,
      "species": "Politoed",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
-      "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Water Absorb",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Drizzle",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -9172,8 +9172,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "star",
+      "stars": null,
+      "shiny": "square",
       "gmax": false
      }
     },
