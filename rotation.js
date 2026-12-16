@@ -1805,7 +1805,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Elekid",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -2019,7 +2019,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Fletchling",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7579,7 +7579,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Dunsparce",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
