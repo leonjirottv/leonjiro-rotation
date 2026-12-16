@@ -977,7 +977,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Charizard",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -8646,11 +8646,26 @@ window.ROTATION = {
     },
     {
      "slot": 120,
-     "species": "Heracross",
+     "species": "Helioptile",
      "level": null,
      "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Dry Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 121,
