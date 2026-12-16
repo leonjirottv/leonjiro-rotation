@@ -4876,23 +4876,23 @@ window.ROTATION = {
      "slot": 271,
      "species": "Wimpod",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Wimp Out",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       15,
        31,
-       31,
+       28,
        29,
+       31,
        31,
        31
       ],
-      "nature": "Timid",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -5128,7 +5128,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 318,
-   "known": 318,
+   "known": 307,
    "listChanged": "2026-12-16 12:34:55",
    "slots": [
     {
@@ -5708,6 +5708,10 @@ window.ROTATION = {
     },
     {
      "slot": 26,
+     "species": null
+    },
+    {
+     "slot": 27,
      "species": "Beldum",
      "level": null,
      "hosted": 10,
@@ -5730,7 +5734,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 27,
+     "slot": 28,
      "species": "Bergmite",
      "level": null,
      "hosted": 18,
@@ -5753,7 +5757,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 28,
+     "slot": 29,
      "species": "Bewear",
      "level": null,
      "hosted": 4,
@@ -5776,7 +5780,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 29,
+     "slot": 30,
      "species": "Binacle",
      "level": null,
      "hosted": 4,
@@ -5799,7 +5803,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 30,
+     "slot": 31,
      "species": "Bisharp",
      "level": null,
      "hosted": 8,
@@ -5822,7 +5826,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 31,
+     "slot": 32,
      "species": "Blastoise",
      "level": null,
      "hosted": 4,
@@ -5845,7 +5849,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 32,
+     "slot": 33,
      "species": "Blipbug",
      "level": null,
      "hosted": 4,
@@ -5868,7 +5872,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 33,
+     "slot": 34,
      "species": "Bouffalant",
      "level": null,
      "hosted": 4,
@@ -5891,7 +5895,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 34,
+     "slot": 35,
      "species": "Bounsweet",
      "level": null,
      "hosted": 8,
@@ -5914,7 +5918,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 35,
+     "slot": 36,
      "species": "Budew",
      "level": null,
      "hosted": 6,
@@ -5937,7 +5941,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 36,
+     "slot": 37,
      "species": "Carbink",
      "level": null,
      "hosted": 6,
@@ -5958,12 +5962,6 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
-    },
-    {
-     "slot": 37,
-     "species": "Centiskorch",
-     "level": null,
-     "hosted": 0
     },
     {
      "slot": 38,
@@ -6613,7 +6611,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Dracovish",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -7074,6 +7072,7 @@ window.ROTATION = {
      "species": "Eldegoss",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "stats": {
       "ability": "Cotton Down",
       "abilityHidden": false,
@@ -7097,6 +7096,7 @@ window.ROTATION = {
      "species": "Electivire",
      "level": null,
      "hosted": 16,
+     "approx": true,
      "stats": {
       "ability": "Vital Spirit",
       "abilityHidden": true,
@@ -7120,6 +7120,7 @@ window.ROTATION = {
      "species": "Elekid",
      "level": null,
      "hosted": 6,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7143,6 +7144,7 @@ window.ROTATION = {
      "species": "Elgyem",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "statsVariants": 2
     },
     {
@@ -7150,6 +7152,7 @@ window.ROTATION = {
      "species": "Emolga",
      "level": null,
      "hosted": 6,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7173,6 +7176,7 @@ window.ROTATION = {
      "species": "Escavalier",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "statsVariants": 2
     },
     {
@@ -7180,6 +7184,7 @@ window.ROTATION = {
      "species": "Espeon",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -7203,6 +7208,7 @@ window.ROTATION = {
      "species": "Espurr",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -7223,28 +7229,22 @@ window.ROTATION = {
     },
     {
      "slot": 94,
-     "species": "Excadrill",
-     "level": null,
-     "hosted": 0
-    },
-    {
-     "slot": 95,
      "species": "Exploud",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
+     "approx": true,
      "statsVariants": 2
     },
     {
-     "slot": 96,
-     "species": "Farfetchd",
-     "level": null,
-     "hosted": 0
+     "slot": 95,
+     "species": null
     },
     {
-     "slot": 97,
+     "slot": 96,
      "species": "Feebas",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "approx": true,
      "stats": {
       "ability": "Adaptability",
       "abilityHidden": true,
@@ -7264,10 +7264,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 98,
+     "slot": 97,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "approx": true,
      "stats": {
       "ability": "Iron Barbs",
       "abilityHidden": false,
@@ -7287,10 +7288,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 99,
+     "slot": 98,
      "species": "Flareon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "approx": true,
      "stats": {
       "ability": "Flash Fire",
       "abilityHidden": false,
@@ -7310,24 +7312,27 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 100,
+     "slot": 99,
      "species": "Foongus",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "approx": true,
+     "statsVariants": 2
+    },
+    {
+     "slot": 100,
+     "species": "Frillish",
+     "level": null,
+     "hosted": 2,
+     "approx": true,
      "statsVariants": 2
     },
     {
      "slot": 101,
-     "species": "Frillish",
-     "level": null,
-     "hosted": 0,
-     "statsVariants": 2
-    },
-    {
-     "slot": 102,
      "species": "Froslass",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "approx": true,
      "stats": {
       "ability": "Snow Cloak",
       "abilityHidden": false,
@@ -7347,10 +7352,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 103,
+     "slot": 102,
      "species": "Garchomp",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
+     "approx": true,
      "stats": {
       "ability": "Sand Veil",
       "abilityHidden": false,
@@ -7370,10 +7376,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 104,
+     "slot": 103,
      "species": "Gastly",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "approx": true,
      "stats": {
       "ability": "Levitate",
       "abilityHidden": false,
@@ -7393,10 +7400,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 105,
+     "slot": 104,
      "species": "Gengar",
      "level": null,
-     "hosted": 0,
+     "hosted": 28,
+     "approx": true,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -7416,10 +7424,35 @@ window.ROTATION = {
      }
     },
     {
+     "slot": 105,
+     "species": "Gible",
+     "level": null,
+     "hosted": 18,
+     "approx": true,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       4,
+       11,
+       31,
+       31,
+       5
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
      "slot": 106,
      "species": "Gible",
      "level": null,
      "hosted": 12,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -7440,32 +7473,14 @@ window.ROTATION = {
     },
     {
      "slot": 107,
-     "species": "Gible",
-     "level": null,
-     "hosted": 0,
-     "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Sand Veil",
-      "abilityHidden": false,
-      "ivs": [
-       18,
-       4,
-       11,
-       31,
-       31,
-       5
-      ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
-     }
+     "species": null
     },
     {
      "slot": 108,
      "species": "Gigalith",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "stats": {
       "ability": "Sturdy",
       "abilityHidden": false,
@@ -7489,6 +7504,7 @@ window.ROTATION = {
      "species": "Glaceon",
      "level": null,
      "hosted": 6,
+     "approx": true,
      "stats": {
       "ability": "Ice Body",
       "abilityHidden": true,
@@ -7512,6 +7528,7 @@ window.ROTATION = {
      "species": "Goldeen",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "statsVariants": 2
     },
     {
@@ -7519,6 +7536,7 @@ window.ROTATION = {
      "species": "Golett",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "statsVariants": 2
     },
     {
@@ -7526,6 +7544,7 @@ window.ROTATION = {
      "species": "Goomy",
      "level": null,
      "hosted": 10,
+     "approx": true,
      "statsVariants": 2
     },
     {
@@ -7533,6 +7552,7 @@ window.ROTATION = {
      "species": "Gourgeist",
      "level": null,
      "hosted": 4,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -7556,6 +7576,7 @@ window.ROTATION = {
      "species": "Gourgeist",
      "level": null,
      "hosted": 4,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -7579,6 +7600,7 @@ window.ROTATION = {
      "species": "Gourgeist",
      "level": null,
      "hosted": 4,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -7602,6 +7624,7 @@ window.ROTATION = {
      "species": "Gourgeist",
      "level": null,
      "hosted": 4,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -7625,6 +7648,7 @@ window.ROTATION = {
      "species": "Growlithe",
      "level": null,
      "hosted": 6,
+     "approx": true,
      "statsVariants": 2
     },
     {
@@ -7632,6 +7656,7 @@ window.ROTATION = {
      "species": "Grubbin",
      "level": null,
      "hosted": 4,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -7655,6 +7680,7 @@ window.ROTATION = {
      "species": "Hatterene",
      "level": null,
      "hosted": 8,
+     "approx": true,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -7678,6 +7704,7 @@ window.ROTATION = {
      "species": "Haxorus",
      "level": null,
      "hosted": 6,
+     "approx": true,
      "stats": {
       "ability": "Rivalry",
       "abilityHidden": false,
@@ -7701,6 +7728,7 @@ window.ROTATION = {
      "species": "Heatmor",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "stats": {
       "ability": "Gluttony",
       "abilityHidden": false,
@@ -7724,50 +7752,27 @@ window.ROTATION = {
      "species": "Helioptile",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "statsVariants": 2
     },
     {
      "slot": 123,
-     "species": "Heracross",
-     "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 124,
      "species": "Heracross",
      "level": null,
      "hosted": 2,
+     "approx": true,
      "statsVariants": 2
     },
     {
      "slot": 125,
-     "species": "Hitmonchan",
-     "level": null,
-     "hosted": 0,
-     "stats": {
-      "ability": "Iron Fist",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       28,
-       17,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Lonely",
-      "shiny": "square",
-      "stars": null
-     }
-    },
-    {
-     "slot": 126,
      "species": "Hitmontop",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "approx": true,
      "stats": {
       "ability": "Steadfast",
       "abilityHidden": true,
@@ -7787,10 +7792,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 127,
+     "slot": 126,
      "species": "Honedge",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -7810,10 +7816,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 128,
+     "slot": 127,
      "species": "Horsea",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "approx": true,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -7831,6 +7838,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 128,
+     "species": null
     },
     {
      "slot": 129,
@@ -7926,29 +7937,6 @@ window.ROTATION = {
     },
     {
      "slot": 133,
-     "species": "Kabutops",
-     "level": null,
-     "hosted": 0,
-     "stats": {
-      "gender": "Male",
-      "nature": "Sassy",
-      "ability": "Weak Armor",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
-     }
-    },
-    {
-     "slot": 134,
      "species": "Kabuto",
      "level": null,
      "hosted": 2,
@@ -7964,6 +7952,29 @@ window.ROTATION = {
        19,
        31,
        30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 134,
+     "species": "Kabutops",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
       ],
       "stars": null,
       "shiny": "square",
@@ -8041,25 +8052,25 @@ window.ROTATION = {
     },
     {
      "slot": 138,
-     "species": "Klefki",
+     "species": "Kingdra",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Prankster",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Lonely",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
       "ivs": [
        31,
-       31,
+       30,
        31,
        31,
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8340,9 +8351,26 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": "Ludicolo",
+     "species": "Lotad",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       16,
+       17,
+       6,
+       24,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     }
     },
     {
      "slot": 152,
@@ -8415,6 +8443,10 @@ window.ROTATION = {
     },
     {
      "slot": 155,
+     "species": null
+    },
+    {
+     "slot": 156,
      "species": "Lycanroc",
      "level": null,
      "hosted": 2,
@@ -8437,7 +8469,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 156,
+     "slot": 157,
      "species": "Magby",
      "level": null,
      "hosted": 12,
@@ -8460,7 +8492,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 157,
+     "slot": 158,
      "species": "Magikarp",
      "level": null,
      "hosted": 2,
@@ -8483,7 +8515,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 158,
+     "slot": 159,
      "species": "Magmortar",
      "level": null,
      "hosted": 2,
@@ -8506,7 +8538,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 159,
+     "slot": 160,
      "species": "Magnemite",
      "level": null,
      "hosted": 2,
@@ -8526,29 +8558,6 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
-    },
-    {
-     "slot": 160,
-     "species": "Mamoswine",
-     "level": null,
-     "hosted": 0,
-     "stats": {
-      "ability": "Oblivious",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       21,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Hasty",
-      "shiny": "square",
-      "stars": null
      }
     },
     {
@@ -8576,6 +8585,29 @@ window.ROTATION = {
     },
     {
      "slot": 162,
+     "species": "Mantine",
+     "level": null,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 163,
      "species": "Mantyke",
      "level": null,
      "hosted": 4,
@@ -8598,7 +8630,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 163,
+     "slot": 164,
      "species": "Maractus",
      "level": null,
      "hosted": 4,
@@ -8621,7 +8653,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 164,
+     "slot": 165,
      "species": "Mareanie",
      "level": null,
      "hosted": 2,
@@ -8641,29 +8673,6 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
-    },
-    {
-     "slot": 165,
-     "species": "Marowak",
-     "level": null,
-     "hosted": 0,
-     "stats": {
-      "ability": "Rock Head",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Gentle",
-      "shiny": "square",
-      "stars": null
      }
     },
     {
@@ -8921,9 +8930,7 @@ window.ROTATION = {
     },
     {
      "slot": 177,
-     "species": "Mudsdale",
-     "level": null,
-     "hosted": 0
+     "species": null
     },
     {
      "slot": 178,
@@ -9157,12 +9164,6 @@ window.ROTATION = {
     },
     {
      "slot": 188,
-     "species": "Noibat",
-     "level": null,
-     "hosted": 0
-    },
-    {
-     "slot": 189,
      "species": "Obstagoon",
      "level": null,
      "hosted": 2,
@@ -9178,6 +9179,29 @@ window.ROTATION = {
        31,
        31,
        31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 189,
+     "species": "Octillery",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Suction Cups",
+      "abilityHidden": false,
+      "ivs": [
+       24,
+       31,
+       31,
+       31,
+       31,
+       27
       ],
       "stars": null,
       "shiny": "square",
@@ -9209,29 +9233,6 @@ window.ROTATION = {
     },
     {
      "slot": 191,
-     "species": "Oddish",
-     "level": null,
-     "hosted": 0,
-     "stats": {
-      "gender": "Male",
-      "nature": "Brave",
-      "ability": "Chlorophyll",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       28,
-       6,
-       16,
-       19,
-       30
-      ],
-      "stars": 1,
-      "shiny": "square",
-      "gmax": false
-     }
-    },
-    {
-     "slot": 192,
      "species": "Onix",
      "level": null,
      "hosted": 6,
@@ -9254,7 +9255,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 193,
+     "slot": 192,
      "species": "Oranguru",
      "level": null,
      "hosted": 2,
@@ -9275,6 +9276,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 193,
+     "species": null
     },
     {
      "slot": 194,
@@ -9531,29 +9536,6 @@ window.ROTATION = {
     },
     {
      "slot": 205,
-     "species": "Poliwag",
-     "level": null,
-     "hosted": 0,
-     "stats": {
-      "gender": "Female",
-      "nature": "Mild",
-      "ability": "Water Absorb",
-      "abilityHidden": false,
-      "ivs": [
-       25,
-       29,
-       31,
-       20,
-       31,
-       31
-      ],
-      "stars": 2,
-      "shiny": "square",
-      "gmax": false
-     }
-    },
-    {
-     "slot": 206,
      "species": "Poliwrath",
      "level": null,
      "hosted": 2,
@@ -9576,7 +9558,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 207,
+     "slot": 206,
      "species": "Ponyta",
      "level": null,
      "hosted": 4,
@@ -9597,6 +9579,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 207,
+     "species": null
     },
     {
      "slot": 208,
@@ -9669,20 +9655,6 @@ window.ROTATION = {
     },
     {
      "slot": 211,
-     "species": "Pumpkaboo",
-     "level": null,
-     "hosted": 0,
-     "statsVariants": 3
-    },
-    {
-     "slot": 212,
-     "species": "Pumpkaboo",
-     "level": null,
-     "hosted": 0,
-     "statsVariants": 3
-    },
-    {
-     "slot": 213,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 2,
@@ -9700,6 +9672,52 @@ window.ROTATION = {
        31
       ],
       "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 212,
+     "species": "Qwilfish",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Intimidate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 213,
+     "species": "Ralts",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Trace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       18,
+       29
+      ],
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9729,52 +9747,6 @@ window.ROTATION = {
     },
     {
      "slot": 215,
-     "species": "Ralts",
-     "level": null,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Trace",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       18,
-       29
-      ],
-      "stars": null,
-      "shiny": "square",
-      "gmax": false
-     }
-    },
-    {
-     "slot": 216,
-     "species": "Rapidash",
-     "level": null,
-     "hosted": 0,
-     "stats": {
-      "ability": "Anticipation",
-      "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Serious",
-      "shiny": "square",
-      "stars": null
-     }
-    },
-    {
-     "slot": 217,
      "species": "Relicanth",
      "level": null,
      "hosted": 20,
@@ -9790,6 +9762,52 @@ window.ROTATION = {
        31,
        31,
        28
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 216,
+     "species": "Remoraid",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       22,
+       31,
+       7,
+       23,
+       21,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 217,
+     "species": "Remoraid",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       30,
+       31,
+       31
       ],
       "stars": null,
       "shiny": "square",
@@ -9821,52 +9839,6 @@ window.ROTATION = {
     },
     {
      "slot": 219,
-     "species": "Remoraid",
-     "level": null,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Timid",
-      "ability": "Sniper",
-      "abilityHidden": false,
-      "ivs": [
-       22,
-       31,
-       7,
-       23,
-       21,
-       31
-      ],
-      "stars": null,
-      "shiny": "square",
-      "gmax": false
-     }
-    },
-    {
-     "slot": 220,
-     "species": "Remoraid",
-     "level": null,
-     "hosted": 2,
-     "stats": {
-      "gender": "Female",
-      "nature": "Impish",
-      "ability": "Hustle",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       30,
-       30,
-       31,
-       31
-      ],
-      "stars": null,
-      "shiny": "square",
-      "gmax": false
-     }
-    },
-    {
-     "slot": 221,
      "species": "Reuniclus",
      "level": null,
      "hosted": 2,
@@ -9889,7 +9861,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 222,
+     "slot": 220,
      "species": "Rhyhorn",
      "level": null,
      "hosted": 4,
@@ -9912,7 +9884,11 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 223,
+     "slot": 221,
+     "species": null
+    },
+    {
+     "slot": 222,
      "species": "Rhyperior",
      "level": null,
      "hosted": 8,
@@ -9927,6 +9903,29 @@ window.ROTATION = {
        31,
        31,
        31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 223,
+     "species": "Riolu",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       30,
+       31,
+       31,
+       24,
        31
       ],
       "stars": null,
@@ -9959,20 +9958,20 @@ window.ROTATION = {
     },
     {
      "slot": 225,
-     "species": "Riolu",
+     "species": "Rockruff",
      "level": null,
      "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Quirky",
-      "ability": "Steadfast",
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Keen Eye",
       "abilityHidden": false,
       "ivs": [
-       30,
-       30,
        31,
        31,
-       24,
+       31,
+       31,
+       23,
        31
       ],
       "stars": null,
@@ -10028,29 +10027,6 @@ window.ROTATION = {
     },
     {
      "slot": 228,
-     "species": "Rockruff",
-     "level": null,
-     "hosted": 2,
-     "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Keen Eye",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       23,
-       31
-      ],
-      "stars": null,
-      "shiny": "square",
-      "gmax": false
-     }
-    },
-    {
-     "slot": 229,
      "species": "Roggenrola",
      "level": null,
      "hosted": 2,
@@ -10073,7 +10049,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 230,
+     "slot": 229,
      "species": "Rookidee",
      "level": null,
      "hosted": 2,
@@ -10096,7 +10072,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 231,
+     "slot": 230,
      "species": "Roselia",
      "level": null,
      "hosted": 2,
@@ -10119,7 +10095,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 232,
+     "slot": 231,
      "species": "Roserade",
      "level": null,
      "hosted": 6,
@@ -10130,6 +10106,29 @@ window.ROTATION = {
       "abilityHidden": true,
       "ivs": [
        30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 232,
+     "species": "Rotom",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
        31,
        31,
        31,
@@ -10235,29 +10234,6 @@ window.ROTATION = {
     },
     {
      "slot": 237,
-     "species": "Rotom",
-     "level": null,
-     "hosted": 2,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Impish",
-      "ability": "Levitate",
-      "abilityHidden": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": null,
-      "shiny": "square",
-      "gmax": false
-     }
-    },
-    {
-     "slot": 238,
      "species": "Runerigus",
      "level": null,
      "hosted": 4,
@@ -10270,6 +10246,29 @@ window.ROTATION = {
        31,
        31,
        23,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 238,
+     "species": "Sableye",
+     "level": null,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Prankster",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
        31,
        31,
        31
@@ -10304,29 +10303,6 @@ window.ROTATION = {
     },
     {
      "slot": 240,
-     "species": "Salandit",
-     "level": null,
-     "hosted": 0,
-     "stats": {
-      "ability": "Corrosion",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       28,
-       31,
-       31,
-       31
-      ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": 3
-     }
-    },
-    {
-     "slot": 241,
      "species": "Salazzle",
      "level": null,
      "hosted": 2,
@@ -10349,7 +10325,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 242,
+     "slot": 241,
      "species": "Sandaconda",
      "level": null,
      "hosted": 4,
@@ -10372,7 +10348,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 243,
+     "slot": 242,
      "species": "Sandygast",
      "level": null,
      "hosted": 2,
@@ -10395,7 +10371,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 244,
+     "slot": 243,
      "species": "Scizor",
      "level": null,
      "hosted": 13,
@@ -10418,7 +10394,7 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 245,
+     "slot": 244,
      "species": "Scyther",
      "level": null,
      "hosted": 2,
@@ -10439,6 +10415,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 245,
+     "species": null
     },
     {
      "slot": 246,
@@ -12052,23 +12032,23 @@ window.ROTATION = {
     },
     {
      "slot": 316,
-     "species": "Zigzagoon",
+     "species": "Yamper",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Gluttony",
+      "nature": "Mild",
+      "ability": "Ball Fetch",
       "abilityHidden": false,
       "ivs": [
-       29,
+       21,
        31,
-       29,
-       20,
-       27,
+       17,
+       22,
+       17,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -12123,7 +12103,7 @@ window.ROTATION = {
   }
  ]
 };
-window.CATCH_RATES = {"Abra":200,"Absol":30,"Accelgor":75,"Aegislash":45,"Aerodactyl":45,"Aggron":45,"Alakazam":50,"Alcremie":100,"Altaria":45,"Anorith":45,"Appletun":45,"Applin":255,"Arctovish":45,"Arctozolt":45,"Armaldo":45,"Aromatisse":140,"Aron":180,"Arrokuda":255,"Audino":255,"Aurorus":45,"Axew":75,"Azumarill":75,"Azurill":150,"Bagon":45,"Baltoy":255,"Barbaracle":45,"Barboach":190,"Basculin":25,"Beartic":60,"Beldum":3,"Bergmite":190,"Bewear":70,"Binacle":120,"Bisharp":45,"Blastoise":45,"Blipbug":255,"Boltund":45,"Bonsly":255,"Bouffalant":45,"Bounsweet":235,"Braviary":60,"Bronzor":255,"Budew":255,"Buneary":190,"Bunnelby":255,"Carbink":60,"Carvanha":225,"Centiskorch":75,"Chandelure":45,"Chansey":30,"Charizard":45,"Charmander":45,"Cherrim":75,"Cherubi":190,"Chewtle":255,"Chinchou":190,"Cinccino":60,"Clauncher":225,"Cleffa":150,"Clobbopus":180,"Cloyster":60,"Combee":120,"Comfey":60,"Conkeldurr":45,"Corphish":205,"Corsola":60,"Cottonee":190,"Cradily":45,"Cramorant":45,"Croagunk":140,"Crobat":90,"Crustle":75,"Cryogonal":25,"Cubchoo":120,"Cubone":190,"Cufant":190,"Cursola":30,"Cutiefly":190,"Darmanitan":60,"Darumaka":120,"Dedenne":180,"Deino":45,"Dewpider":200,"Dhelmise":25,"Dracovish":45,"Dracozolt":45,"Dragalge":55,"Dragapult":45,"Dragonite":45,"Drakloak":45,"Drampa":70,"Dratini":45,"Dreepy":45,"Drifloon":125,"Druddigon":45,"Dubwool":127,"Dugtrio":50,"Dunsparce":190,"Duosion":100,"Duraludon":45,"Durant":90,"Duskull":190,"Dwebble":190,"Eevee":45,"Eiscue":60,"Eldegoss":75,"Electivire":30,"Electrike":120,"Elekid":45,"Elgyem":255,"Emolga":200,"Escavalier":75,"Espeon":45,"Espurr":190,"Excadrill":60,"Exeggcute":90,"Exploud":45,"Falinks":45,"Farfetchd":45,"Feebas":255,"Ferroseed":255,"Flapple":45,"Flareon":45,"Fletchling":255,"Fomantis":190,"Foongus":190,"Frillish":190,"Froslass":75,"Garchomp":45,"Gastly":190,"Gengar":45,"Gible":45,"Gigalith":45,"Glaceon":45,"Goldeen":225,"Golett":190,"Golisopod":45,"Golurk":90,"Goomy":45,"Gothita":200,"Gothitelle":50,"Gothorita":100,"Gourgeist":60,"Growlithe":190,"Grubbin":255,"Hatenna":235,"Hatterene":45,"Hawlucha":100,"Haxorus":45,"Heatmor":90,"Helioptile":190,"Heracross":45,"Hippopotas":140,"Hitmonchan":45,"Hitmonlee":45,"Hitmontop":45,"Honedge":180,"Hoothoot":255,"Horsea":225,"Hydreigon":45,"Igglybuff":170,"Impidimp":255,"Indeedee":30,"Inkay":190,"Jangmoo":45,"Jellicent":60,"Jolteon":45,"Jynx":45,"Kabuto":45,"Kabutops":45,"Kangaskhan":45,"Karrablast":200,"Kingdra":45,"Kirlia":120,"Klefki":75,"Klink":130,"Klinklang":30,"Koffing":190,"Kommoo":45,"Krabby":225,"Lapras":45,"Larvesta":45,"Larvitar":45,"Leafeon":45,"Lickilicky":30,"Lickitung":45,"Liepard":90,"Lileep":45,"Lillipup":255,"Linoone":90,"Litwick":190,"Lopunny":60,"Lotad":255,"Lucario":45,"Ludicolo":45,"Lunatone":45,"Lurantis":75,"Luxio":120,"Lycanroc":90,"Machamp":45,"Machop":180,"Magby":45,"Magikarp":255,"Magmortar":30,"Magnemite":190,"Magnezone":30,"Mamoswine":50,"Manectric":45,"Mantine":25,"Mantyke":25,"Maractus":255,"Mareanie":190,"Marowak":75,"Mawile":45,"Meowstic":75,"Meowth":255,"Metagross":3,"Mienfoo":180,"Mienshao":45,"Milcery":200,"Milotic":60,"Miltank":45,"MimeJr":145,"Mimikyu":45,"Minccino":255,"Morelull":190,"Morpeko":180,"MrMime":45,"Mudbray":190,"Mudsdale":60,"Munchlax":50,"Munna":190,"Natu":190,"Nickit":255,"Nidoking":45,"Nidoqueen":45,"NidoranF":235,"NidoranM":235,"Nincada":255,"Ninetales":75,"Noibat":190,"Obstagoon":45,"Octillery":75,"Oddish":255,"Omanyte":45,"Omastar":45,"Onix":45,"Oranguru":45,"Orbeetle":45,"Palossand":60,"Pancham":220,"Pangoro":65,"Passimian":45,"Pawniard":120,"Perrserker":90,"Petilil":190,"Phantump":120,"Pichu":190,"Pidove":255,"Pikachu":190,"Pincurchin":75,"Pinsir":45,"Politoed":45,"Poliwag":255,"Poliwrath":45,"Ponyta":190,"Psyduck":190,"Pumpkaboo":120,"Pyukumuku":60,"Qwilfish":45,"Ralts":235,"Rapidash":60,"Relicanth":25,"Remoraid":190,"Reuniclus":50,"Rhyhorn":120,"Rhyperior":30,"Riolu":75,"Rockruff":190,"Roggenrola":255,"Rookidee":255,"Roselia":150,"Roserade":75,"Rotom":45,"Rufflet":190,"Runerigus":90,"Sableye":45,"Salamence":45,"Salandit":120,"Salazzle":45,"Sandaconda":120,"Sandile":180,"Sandshrew":255,"Sandygast":140,"Sawk":45,"Scizor":25,"Scrafty":90,"Scraggy":180,"Scyther":45,"Seaking":60,"Seedot":255,"Seismitoad":45,"Sharpedo":60,"Shellder":190,"Shellos":190,"Shelmet":200,"Shiinotic":75,"Shinx":235,"Shuckle":190,"Sigilyph":45,"Silicobra":255,"Sinistea":120,"Sirfetchd":45,"Sizzlipede":190,"Skarmory":25,"Skorupi":120,"Skrelp":225,"Skwovet":255,"Slowpoke":190,"Slurpuff":140,"Smoochum":45,"Sneasel":60,"Snom":190,"Snorlax":25,"Snorunt":190,"Snover":120,"Solosis":200,"Solrock":45,"Spheal":255,"Spritzee":200,"Starmie":60,"Staryu":225,"Steelix":25,"Stonjourner":60,"Stoutland":45,"Stufful":140,"Stunfisk":75,"Stunky":225,"Swablu":255,"Swinub":225,"Swirlix":200,"Sylveon":45,"Tangela":45,"Tangrowth":30,"Tauros":45,"Tentacool":190,"Thievul":127,"Throh":45,"Timburr":180,"Togedemaru":180,"Togekiss":30,"Togepi":190,"Torkoal":90,"Toxel":75,"Tranquill":120,"Trapinch":255,"Trevenant":60,"Trubbish":190,"Turtonator":70,"Tympole":255,"Tyrantrum":45,"Tyrogue":75,"Tyrunt":45,"Umbreon":45,"Unfezant":45,"Vanillite":255,"Vanilluxe":45,"Vaporeon":45,"Venipede":255,"Venusaur":45,"Vespiquen":45,"Vullaby":190,"Vulpix":190,"Wailmer":125,"Wailord":60,"Walrein":45,"Weavile":45,"Weezing":60,"Whismur":190,"Wimpod":90,"Wingull":190,"Wishiwashi":60,"Wobbuffet":45,"Woobat":190,"Wooloo":255,"Wooper":255,"Wynaut":125,"Xatu":75,"Yamask":190,"Yamper":255,"Zigzagoon":255,"Zorua":75,"Zubat":255};
-window.CATCH_INFO = {"Abra":{"s":90,"t":["Psychic"],"w":19.5},"Absol":{"s":75,"t":["Dark"],"w":47.0},"Accelgor":{"s":145,"t":["Bug"],"w":25.3},"Aegislash":{"s":60,"t":["Steel","Ghost"],"w":53.0},"Aerodactyl":{"s":130,"t":["Rock","Flying"],"w":59.0},"Aggron":{"s":50,"t":["Steel","Rock"],"w":360.0},"Alakazam":{"s":120,"t":["Psychic"],"w":48.0},"Alcremie":{"s":64,"t":["Fairy"],"w":0.5},"Altaria":{"s":80,"t":["Dragon","Flying"],"w":20.6},"Anorith":{"s":75,"t":["Rock","Bug"],"w":12.5},"Appletun":{"s":30,"t":["Grass","Dragon"],"w":13.0},"Applin":{"s":20,"t":["Grass","Dragon"],"w":0.5},"Arctovish":{"s":55,"t":["Water","Ice"],"w":175.0},"Arctozolt":{"s":55,"t":["Electric","Ice"],"w":150.0},"Armaldo":{"s":45,"t":["Rock","Bug"],"w":68.2},"Aromatisse":{"s":29,"t":["Fairy"],"w":15.5},"Aron":{"s":30,"t":["Steel","Rock"],"w":60.0},"Arrokuda":{"s":66,"t":["Water"],"w":1.0},"Audino":{"s":50,"t":["Normal"],"w":31.0},"Aurorus":{"s":58,"t":["Rock","Ice"],"w":225.0},"Axew":{"s":57,"t":["Dragon"],"w":18.0},"Azumarill":{"s":50,"t":["Water","Fairy"],"w":28.5},"Azurill":{"s":20,"t":["Normal","Fairy"],"w":2.0},"Bagon":{"s":50,"t":["Dragon"],"w":42.1},"Baltoy":{"s":55,"t":["Ground","Psychic"],"w":21.5},"Barbaracle":{"s":68,"t":["Rock","Water"],"w":96.0},"Barboach":{"s":60,"t":["Water","Ground"],"w":1.9},"Basculin":{"s":98,"t":["Water"],"w":18.0},"Beartic":{"s":50,"t":["Ice"],"w":260.0},"Beldum":{"s":30,"t":["Steel","Psychic"],"w":95.2},"Bergmite":{"s":28,"t":["Ice"],"w":99.5},"Bewear":{"s":60,"t":["Normal","Fighting"],"w":135.0},"Binacle":{"s":50,"t":["Rock","Water"],"w":31.0},"Bisharp":{"s":70,"t":["Dark","Steel"],"w":70.0},"Blastoise":{"s":78,"t":["Water"],"w":85.5},"Blipbug":{"s":45,"t":["Bug"],"w":8.0},"Boltund":{"s":121,"t":["Electric"],"w":34.0},"Bonsly":{"s":10,"t":["Rock"],"w":15.0},"Bouffalant":{"s":55,"t":["Normal"],"w":94.6},"Bounsweet":{"s":32,"t":["Grass"],"w":3.2},"Braviary":{"s":80,"t":["Normal","Flying"],"w":41.0},"Bronzor":{"s":23,"t":["Steel","Psychic"],"w":60.5},"Budew":{"s":55,"t":["Grass","Poison"],"w":1.2},"Buneary":{"s":85,"t":["Normal"],"w":5.5},"Bunnelby":{"s":57,"t":["Normal"],"w":5.0},"Carbink":{"s":50,"t":["Rock","Fairy"],"w":5.7},"Carvanha":{"s":65,"t":["Water","Dark"],"w":20.8},"Centiskorch":{"s":65,"t":["Fire","Bug"],"w":120.0},"Chandelure":{"s":80,"t":["Ghost","Fire"],"w":34.3},"Chansey":{"s":50,"t":["Normal"],"w":34.6},"Charizard":{"s":100,"t":["Fire","Flying"],"w":90.5},"Charmander":{"s":65,"t":["Fire"],"w":8.5},"Cherrim":{"s":85,"t":["Grass"],"w":9.3},"Cherubi":{"s":35,"t":["Grass"],"w":3.3},"Chewtle":{"s":44,"t":["Water"],"w":8.5},"Chinchou":{"s":67,"t":["Water","Electric"],"w":12.0},"Cinccino":{"s":115,"t":["Normal"],"w":7.5},"Clauncher":{"s":44,"t":["Water"],"w":8.3},"Cleffa":{"s":15,"t":["Fairy"],"w":3.0},"Clobbopus":{"s":32,"t":["Fighting"],"w":4.0},"Cloyster":{"s":70,"t":["Water","Ice"],"w":132.5},"Combee":{"s":70,"t":["Bug","Flying"],"w":5.5},"Comfey":{"s":100,"t":["Fairy"],"w":0.3},"Conkeldurr":{"s":45,"t":["Fighting"],"w":87.0},"Corphish":{"s":35,"t":["Water"],"w":11.5},"Corsola":{"s":35,"t":["Water","Rock"],"w":5.0},"Cottonee":{"s":66,"t":["Grass","Fairy"],"w":0.6},"Cradily":{"s":43,"t":["Rock","Grass"],"w":60.4},"Cramorant":{"s":85,"t":["Flying","Water"],"w":18.0},"Croagunk":{"s":50,"t":["Poison","Fighting"],"w":23.0},"Crobat":{"s":130,"t":["Poison","Flying"],"w":75.0},"Crustle":{"s":45,"t":["Bug","Rock"],"w":200.0},"Cryogonal":{"s":105,"t":["Ice"],"w":148.0},"Cubchoo":{"s":40,"t":["Ice"],"w":8.5},"Cubone":{"s":35,"t":["Ground"],"w":6.5},"Cufant":{"s":40,"t":["Steel"],"w":100.0},"Cursola":{"s":30,"t":["Ghost"],"w":0.4},"Cutiefly":{"s":84,"t":["Bug","Fairy"],"w":0.2},"Darmanitan":{"s":95,"t":["Fire"],"w":92.9},"Darumaka":{"s":50,"t":["Fire"],"w":37.5},"Dedenne":{"s":101,"t":["Electric","Fairy"],"w":2.2},"Deino":{"s":38,"t":["Dark","Dragon"],"w":17.3},"Dewpider":{"s":27,"t":["Water","Bug"],"w":4.0},"Dhelmise":{"s":40,"t":["Ghost","Grass"],"w":210.0},"Dracovish":{"s":75,"t":["Water","Dragon"],"w":215.0},"Dracozolt":{"s":75,"t":["Electric","Dragon"],"w":190.0},"Dragalge":{"s":44,"t":["Poison","Dragon"],"w":81.5},"Dragapult":{"s":142,"t":["Dragon","Ghost"],"w":50.0},"Dragonite":{"s":80,"t":["Dragon","Flying"],"w":210.0},"Drakloak":{"s":102,"t":["Dragon","Ghost"],"w":11.0},"Drampa":{"s":36,"t":["Normal","Dragon"],"w":185.0},"Dratini":{"s":50,"t":["Dragon"],"w":3.3},"Dreepy":{"s":82,"t":["Dragon","Ghost"],"w":2.0},"Drifloon":{"s":70,"t":["Ghost","Flying"],"w":1.2},"Druddigon":{"s":48,"t":["Dragon"],"w":139.0},"Dubwool":{"s":88,"t":["Normal"],"w":43.0},"Dugtrio":{"s":120,"t":["Ground"],"w":33.3},"Dunsparce":{"s":45,"t":["Normal"],"w":14.0},"Duosion":{"s":30,"t":["Psychic"],"w":8.0},"Duraludon":{"s":85,"t":["Steel","Dragon"],"w":40.0},"Durant":{"s":109,"t":["Bug","Steel"],"w":33.0},"Duskull":{"s":25,"t":["Ghost"],"w":15.0},"Dwebble":{"s":55,"t":["Bug","Rock"],"w":14.5},"Eevee":{"s":55,"t":["Normal"],"w":6.5},"Eiscue":{"s":50,"t":["Ice"],"w":89.0},"Eldegoss":{"s":60,"t":["Grass"],"w":2.5},"Electivire":{"s":95,"t":["Electric"],"w":138.6},"Electrike":{"s":65,"t":["Electric"],"w":15.2},"Elekid":{"s":95,"t":["Electric"],"w":23.5},"Elgyem":{"s":30,"t":["Psychic"],"w":9.0},"Emolga":{"s":103,"t":["Electric","Flying"],"w":5.0},"Escavalier":{"s":20,"t":["Bug","Steel"],"w":33.0},"Espeon":{"s":110,"t":["Psychic"],"w":26.5},"Espurr":{"s":68,"t":["Psychic"],"w":3.5},"Excadrill":{"s":88,"t":["Ground","Steel"],"w":40.4},"Exeggcute":{"s":40,"t":["Grass","Psychic"],"w":2.5},"Exploud":{"s":68,"t":["Normal"],"w":84.0},"Falinks":{"s":75,"t":["Fighting"],"w":62.0},"Farfetchd":{"s":60,"t":["Normal","Flying"],"w":15.0},"Feebas":{"s":80,"t":["Water"],"w":7.4},"Ferroseed":{"s":10,"t":["Grass","Steel"],"w":18.8},"Flapple":{"s":70,"t":["Grass","Dragon"],"w":1.0},"Flareon":{"s":65,"t":["Fire"],"w":25.0},"Fletchling":{"s":62,"t":["Normal","Flying"],"w":1.7},"Fomantis":{"s":35,"t":["Grass"],"w":1.5},"Foongus":{"s":15,"t":["Grass","Poison"],"w":1.0},"Frillish":{"s":40,"t":["Water","Ghost"],"w":33.0},"Froslass":{"s":110,"t":["Ice","Ghost"],"w":26.6},"Garchomp":{"s":102,"t":["Dragon","Ground"],"w":95.0},"Gastly":{"s":80,"t":["Ghost","Poison"],"w":0.1},"Gengar":{"s":110,"t":["Ghost","Poison"],"w":40.5},"Gible":{"s":42,"t":["Dragon","Ground"],"w":20.5},"Gigalith":{"s":25,"t":["Rock"],"w":260.0},"Glaceon":{"s":65,"t":["Ice"],"w":25.9},"Goldeen":{"s":63,"t":["Water"],"w":15.0},"Golett":{"s":35,"t":["Ground","Ghost"],"w":92.0},"Golisopod":{"s":40,"t":["Bug","Water"],"w":108.0},"Golurk":{"s":55,"t":["Ground","Ghost"],"w":330.0},"Goomy":{"s":40,"t":["Dragon"],"w":2.8},"Gothita":{"s":45,"t":["Psychic"],"w":5.8},"Gothitelle":{"s":65,"t":["Psychic"],"w":44.0},"Gothorita":{"s":55,"t":["Psychic"],"w":18.0},"Gourgeist":{"s":84,"t":["Ghost","Grass"],"w":12.5},"Growlithe":{"s":60,"t":["Fire"],"w":19.0},"Grubbin":{"s":46,"t":["Bug"],"w":4.4},"Hatenna":{"s":39,"t":["Psychic"],"w":3.4},"Hatterene":{"s":29,"t":["Psychic","Fairy"],"w":5.1},"Hawlucha":{"s":118,"t":["Fighting","Flying"],"w":21.5},"Haxorus":{"s":97,"t":["Dragon"],"w":105.5},"Heatmor":{"s":65,"t":["Fire"],"w":58.0},"Helioptile":{"s":70,"t":["Electric","Normal"],"w":6.0},"Heracross":{"s":85,"t":["Bug","Fighting"],"w":54.0},"Hippopotas":{"s":32,"t":["Ground"],"w":49.5},"Hitmonchan":{"s":76,"t":["Fighting"],"w":50.2},"Hitmonlee":{"s":87,"t":["Fighting"],"w":49.8},"Hitmontop":{"s":70,"t":["Fighting"],"w":48.0},"Honedge":{"s":28,"t":["Steel","Ghost"],"w":2.0},"Hoothoot":{"s":50,"t":["Normal","Flying"],"w":21.2},"Horsea":{"s":60,"t":["Water"],"w":8.0},"Hydreigon":{"s":98,"t":["Dark","Dragon"],"w":160.0},"Igglybuff":{"s":15,"t":["Normal","Fairy"],"w":1.0},"Impidimp":{"s":50,"t":["Dark","Fairy"],"w":5.5},"Indeedee":{"s":95,"t":["Psychic","Normal"],"w":28.0},"Inkay":{"s":45,"t":["Dark","Psychic"],"w":3.5},"Jangmoo":{"s":45,"t":["Dragon"],"w":29.7},"Jellicent":{"s":60,"t":["Water","Ghost"],"w":135.0},"Jolteon":{"s":130,"t":["Electric"],"w":24.5},"Jynx":{"s":95,"t":["Ice","Psychic"],"w":40.6},"Kabuto":{"s":55,"t":["Rock","Water"],"w":11.5},"Kabutops":{"s":80,"t":["Rock","Water"],"w":40.5},"Kangaskhan":{"s":90,"t":["Normal"],"w":80.0},"Karrablast":{"s":60,"t":["Bug"],"w":5.9},"Kingdra":{"s":85,"t":["Water","Dragon"],"w":152.0},"Kirlia":{"s":50,"t":["Psychic","Fairy"],"w":20.2},"Klefki":{"s":75,"t":["Steel","Fairy"],"w":3.0},"Klink":{"s":30,"t":["Steel"],"w":21.0},"Klinklang":{"s":90,"t":["Steel"],"w":81.0},"Koffing":{"s":35,"t":["Poison"],"w":1.0},"Kommoo":{"s":85,"t":["Dragon","Fighting"],"w":78.2},"Krabby":{"s":50,"t":["Water"],"w":6.5},"Lapras":{"s":60,"t":["Water","Ice"],"w":220.0},"Larvesta":{"s":60,"t":["Bug","Fire"],"w":28.8},"Larvitar":{"s":41,"t":["Rock","Ground"],"w":72.0},"Leafeon":{"s":95,"t":["Grass"],"w":25.5},"Lickilicky":{"s":50,"t":["Normal"],"w":140.0},"Lickitung":{"s":30,"t":["Normal"],"w":65.5},"Liepard":{"s":106,"t":["Dark"],"w":37.5},"Lileep":{"s":23,"t":["Rock","Grass"],"w":23.8},"Lillipup":{"s":55,"t":["Normal"],"w":4.1},"Linoone":{"s":100,"t":["Normal"],"w":32.5},"Litwick":{"s":20,"t":["Ghost","Fire"],"w":3.1},"Lopunny":{"s":105,"t":["Normal"],"w":33.3},"Lotad":{"s":30,"t":["Water","Grass"],"w":2.6},"Lucario":{"s":90,"t":["Fighting","Steel"],"w":54.0},"Ludicolo":{"s":70,"t":["Water","Grass"],"w":55.0},"Lunatone":{"s":70,"t":["Rock","Psychic"],"w":168.0},"Lurantis":{"s":45,"t":["Grass"],"w":18.5},"Luxio":{"s":60,"t":["Electric"],"w":30.5},"Lycanroc":{"s":112,"t":["Rock"],"w":25.0},"Machamp":{"s":55,"t":["Fighting"],"w":130.0},"Machop":{"s":35,"t":["Fighting"],"w":19.5},"Magby":{"s":83,"t":["Fire"],"w":21.4},"Magikarp":{"s":80,"t":["Water"],"w":10.0},"Magmortar":{"s":83,"t":["Fire"],"w":68.0},"Magnemite":{"s":45,"t":["Electric","Steel"],"w":6.0},"Magnezone":{"s":60,"t":["Electric","Steel"],"w":180.0},"Mamoswine":{"s":80,"t":["Ice","Ground"],"w":291.0},"Manectric":{"s":105,"t":["Electric"],"w":40.2},"Mantine":{"s":70,"t":["Water","Flying"],"w":220.0},"Mantyke":{"s":50,"t":["Water","Flying"],"w":65.0},"Maractus":{"s":60,"t":["Grass"],"w":28.0},"Mareanie":{"s":45,"t":["Poison","Water"],"w":8.0},"Marowak":{"s":45,"t":["Ground"],"w":45.0},"Mawile":{"s":50,"t":["Steel","Fairy"],"w":11.5},"Meowstic":{"s":104,"t":["Psychic"],"w":8.5},"Meowth":{"s":90,"t":["Normal"],"w":4.2},"Metagross":{"s":70,"t":["Steel","Psychic"],"w":550.0},"Mienfoo":{"s":65,"t":["Fighting"],"w":20.0},"Mienshao":{"s":105,"t":["Fighting"],"w":35.5},"Milcery":{"s":34,"t":["Fairy"],"w":0.3},"Milotic":{"s":81,"t":["Water"],"w":162.0},"Miltank":{"s":100,"t":["Normal"],"w":75.5},"MimeJr":{"s":60,"t":["Psychic","Fairy"],"w":13.0},"Mimikyu":{"s":96,"t":["Ghost","Fairy"],"w":0.7},"Minccino":{"s":75,"t":["Normal"],"w":5.8},"Morelull":{"s":15,"t":["Grass","Fairy"],"w":1.5},"Morpeko":{"s":97,"t":["Electric","Dark"],"w":3.0},"MrMime":{"s":90,"t":["Psychic","Fairy"],"w":54.5},"Mudbray":{"s":45,"t":["Ground"],"w":110.0},"Mudsdale":{"s":35,"t":["Ground"],"w":920.0},"Munchlax":{"s":5,"t":["Normal"],"w":105.0},"Munna":{"s":24,"t":["Psychic"],"w":23.3},"Natu":{"s":70,"t":["Psychic","Flying"],"w":2.0},"Nickit":{"s":50,"t":["Dark"],"w":8.9},"Nidoking":{"s":85,"t":["Poison","Ground"],"w":62.0},"Nidoqueen":{"s":76,"t":["Poison","Ground"],"w":60.0},"NidoranF":{"s":41,"t":["Poison"],"w":7.0},"NidoranM":{"s":50,"t":["Poison"],"w":9.0},"Nincada":{"s":40,"t":["Bug","Ground"],"w":5.5},"Ninetales":{"s":100,"t":["Fire"],"w":19.9},"Noibat":{"s":55,"t":["Flying","Dragon"],"w":8.0},"Obstagoon":{"s":95,"t":["Dark","Normal"],"w":46.0},"Octillery":{"s":45,"t":["Water"],"w":28.5},"Oddish":{"s":30,"t":["Grass","Poison"],"w":5.4},"Omanyte":{"s":35,"t":["Rock","Water"],"w":7.5},"Omastar":{"s":55,"t":["Rock","Water"],"w":35.0},"Onix":{"s":70,"t":["Rock","Ground"],"w":210.0},"Oranguru":{"s":60,"t":["Normal","Psychic"],"w":76.0},"Orbeetle":{"s":90,"t":["Bug","Psychic"],"w":40.8},"Palossand":{"s":35,"t":["Ghost","Ground"],"w":250.0},"Pancham":{"s":43,"t":["Fighting"],"w":8.0},"Pangoro":{"s":58,"t":["Fighting","Dark"],"w":136.0},"Passimian":{"s":80,"t":["Fighting"],"w":82.8},"Pawniard":{"s":60,"t":["Dark","Steel"],"w":10.2},"Perrserker":{"s":50,"t":["Steel"],"w":28.0},"Petilil":{"s":30,"t":["Grass"],"w":6.6},"Phantump":{"s":38,"t":["Ghost","Grass"],"w":7.0},"Pichu":{"s":60,"t":["Electric"],"w":2.0},"Pidove":{"s":43,"t":["Normal","Flying"],"w":2.1},"Pikachu":{"s":90,"t":["Electric"],"w":6.0},"Pincurchin":{"s":15,"t":["Electric"],"w":1.0},"Pinsir":{"s":85,"t":["Bug"],"w":55.0},"Politoed":{"s":70,"t":["Water"],"w":33.9},"Poliwag":{"s":90,"t":["Water"],"w":12.4},"Poliwrath":{"s":70,"t":["Water","Fighting"],"w":54.0},"Ponyta":{"s":90,"t":["Fire"],"w":30.0},"Psyduck":{"s":55,"t":["Water"],"w":19.6},"Pumpkaboo":{"s":51,"t":["Ghost","Grass"],"w":5.0},"Pyukumuku":{"s":5,"t":["Water"],"w":1.2},"Qwilfish":{"s":85,"t":["Water","Poison"],"w":3.9},"Ralts":{"s":40,"t":["Psychic","Fairy"],"w":6.6},"Rapidash":{"s":105,"t":["Fire"],"w":95.0},"Relicanth":{"s":55,"t":["Water","Rock"],"w":23.4},"Remoraid":{"s":65,"t":["Water"],"w":12.0},"Reuniclus":{"s":30,"t":["Psychic"],"w":20.1},"Rhyhorn":{"s":25,"t":["Ground","Rock"],"w":115.0},"Rhyperior":{"s":40,"t":["Ground","Rock"],"w":282.8},"Riolu":{"s":60,"t":["Fighting"],"w":20.2},"Rockruff":{"s":60,"t":["Rock"],"w":9.2},"Roggenrola":{"s":15,"t":["Rock"],"w":18.0},"Rookidee":{"s":57,"t":["Flying"],"w":1.8},"Roselia":{"s":65,"t":["Grass","Poison"],"w":2.0},"Roserade":{"s":90,"t":["Grass","Poison"],"w":14.5},"Rotom":{"s":91,"t":["Electric","Ghost"],"w":0.3},"Rufflet":{"s":60,"t":["Normal","Flying"],"w":10.5},"Runerigus":{"s":30,"t":["Ground","Ghost"],"w":66.6},"Sableye":{"s":50,"t":["Dark","Ghost"],"w":11.0},"Salamence":{"s":100,"t":["Dragon","Flying"],"w":102.6},"Salandit":{"s":77,"t":["Poison","Fire"],"w":4.8},"Salazzle":{"s":117,"t":["Poison","Fire"],"w":22.2},"Sandaconda":{"s":71,"t":["Ground"],"w":65.5},"Sandile":{"s":65,"t":["Ground","Dark"],"w":15.2},"Sandshrew":{"s":40,"t":["Ground"],"w":12.0},"Sandygast":{"s":15,"t":["Ghost","Ground"],"w":70.0},"Sawk":{"s":85,"t":["Fighting"],"w":51.0},"Scizor":{"s":65,"t":["Bug","Steel"],"w":118.0},"Scrafty":{"s":58,"t":["Dark","Fighting"],"w":30.0},"Scraggy":{"s":48,"t":["Dark","Fighting"],"w":11.8},"Scyther":{"s":105,"t":["Bug","Flying"],"w":56.0},"Seaking":{"s":68,"t":["Water"],"w":39.0},"Seedot":{"s":30,"t":["Grass"],"w":4.0},"Seismitoad":{"s":74,"t":["Water","Ground"],"w":62.0},"Sharpedo":{"s":95,"t":["Water","Dark"],"w":88.8},"Shellder":{"s":40,"t":["Water"],"w":4.0},"Shellos":{"s":34,"t":["Water"],"w":6.3},"Shelmet":{"s":25,"t":["Bug"],"w":7.7},"Shiinotic":{"s":30,"t":["Grass","Fairy"],"w":11.5},"Shinx":{"s":45,"t":["Electric"],"w":9.5},"Shuckle":{"s":5,"t":["Bug","Rock"],"w":20.5},"Sigilyph":{"s":97,"t":["Psychic","Flying"],"w":14.0},"Silicobra":{"s":46,"t":["Ground"],"w":7.6},"Sinistea":{"s":50,"t":["Ghost"],"w":0.2},"Sirfetchd":{"s":65,"t":["Fighting"],"w":117.0},"Sizzlipede":{"s":45,"t":["Fire","Bug"],"w":1.0},"Skarmory":{"s":70,"t":["Steel","Flying"],"w":50.5},"Skorupi":{"s":65,"t":["Poison","Bug"],"w":12.0},"Skrelp":{"s":30,"t":["Poison","Water"],"w":7.3},"Skwovet":{"s":25,"t":["Normal"],"w":2.5},"Slowpoke":{"s":15,"t":["Water","Psychic"],"w":36.0},"Slurpuff":{"s":72,"t":["Fairy"],"w":5.0},"Smoochum":{"s":65,"t":["Ice","Psychic"],"w":6.0},"Sneasel":{"s":115,"t":["Dark","Ice"],"w":28.0},"Snom":{"s":20,"t":["Ice","Bug"],"w":3.8},"Snorlax":{"s":30,"t":["Normal"],"w":460.0},"Snorunt":{"s":50,"t":["Ice"],"w":16.8},"Snover":{"s":40,"t":["Grass","Ice"],"w":50.5},"Solosis":{"s":20,"t":["Psychic"],"w":1.0},"Solrock":{"s":70,"t":["Rock","Psychic"],"w":154.0},"Spheal":{"s":25,"t":["Ice","Water"],"w":39.5},"Spritzee":{"s":23,"t":["Fairy"],"w":0.5},"Starmie":{"s":115,"t":["Water","Psychic"],"w":80.0},"Staryu":{"s":85,"t":["Water"],"w":34.5},"Steelix":{"s":30,"t":["Steel","Ground"],"w":400.0},"Stonjourner":{"s":70,"t":["Rock"],"w":520.0},"Stoutland":{"s":80,"t":["Normal"],"w":61.0},"Stufful":{"s":50,"t":["Normal","Fighting"],"w":6.8},"Stunfisk":{"s":32,"t":["Ground","Electric"],"w":11.0},"Stunky":{"s":74,"t":["Poison","Dark"],"w":19.2},"Swablu":{"s":50,"t":["Normal","Flying"],"w":1.2},"Swinub":{"s":50,"t":["Ice","Ground"],"w":6.5},"Swirlix":{"s":49,"t":["Fairy"],"w":3.5},"Sylveon":{"s":60,"t":["Fairy"],"w":23.5},"Tangela":{"s":60,"t":["Grass"],"w":35.0},"Tangrowth":{"s":50,"t":["Grass"],"w":128.6},"Tauros":{"s":110,"t":["Normal"],"w":88.4},"Tentacool":{"s":70,"t":["Water","Poison"],"w":45.5},"Thievul":{"s":90,"t":["Dark"],"w":19.9},"Throh":{"s":45,"t":["Fighting"],"w":55.5},"Timburr":{"s":35,"t":["Fighting"],"w":12.5},"Togedemaru":{"s":96,"t":["Electric","Steel"],"w":3.3},"Togekiss":{"s":80,"t":["Fairy","Flying"],"w":38.0},"Togepi":{"s":20,"t":["Fairy"],"w":1.5},"Torkoal":{"s":20,"t":["Fire"],"w":80.4},"Toxel":{"s":40,"t":["Electric","Poison"],"w":11.0},"Tranquill":{"s":65,"t":["Normal","Flying"],"w":15.0},"Trapinch":{"s":10,"t":["Ground"],"w":15.0},"Trevenant":{"s":56,"t":["Ghost","Grass"],"w":71.0},"Trubbish":{"s":65,"t":["Poison"],"w":31.0},"Turtonator":{"s":36,"t":["Fire","Dragon"],"w":212.0},"Tympole":{"s":64,"t":["Water"],"w":4.5},"Tyrantrum":{"s":71,"t":["Rock","Dragon"],"w":270.0},"Tyrogue":{"s":35,"t":["Fighting"],"w":21.0},"Tyrunt":{"s":48,"t":["Rock","Dragon"],"w":26.0},"Umbreon":{"s":65,"t":["Dark"],"w":27.0},"Unfezant":{"s":93,"t":["Normal","Flying"],"w":29.0},"Vanillite":{"s":44,"t":["Ice"],"w":5.7},"Vanilluxe":{"s":79,"t":["Ice"],"w":57.5},"Vaporeon":{"s":65,"t":["Water"],"w":29.0},"Venipede":{"s":57,"t":["Bug","Poison"],"w":5.3},"Venusaur":{"s":80,"t":["Grass","Poison"],"w":100.0},"Vespiquen":{"s":40,"t":["Bug","Flying"],"w":38.5},"Vullaby":{"s":60,"t":["Dark","Flying"],"w":9.0},"Vulpix":{"s":65,"t":["Fire"],"w":9.9},"Wailmer":{"s":60,"t":["Water"],"w":130.0},"Wailord":{"s":60,"t":["Water"],"w":398.0},"Walrein":{"s":65,"t":["Ice","Water"],"w":150.6},"Weavile":{"s":125,"t":["Dark","Ice"],"w":34.0},"Weezing":{"s":60,"t":["Poison"],"w":9.5},"Whismur":{"s":28,"t":["Normal"],"w":16.3},"Wimpod":{"s":80,"t":["Bug","Water"],"w":12.0},"Wingull":{"s":85,"t":["Water","Flying"],"w":9.5},"Wishiwashi":{"s":40,"t":["Water"],"w":0.3},"Wobbuffet":{"s":33,"t":["Psychic"],"w":28.5},"Woobat":{"s":72,"t":["Psychic","Flying"],"w":2.1},"Wooloo":{"s":48,"t":["Normal"],"w":6.0},"Wooper":{"s":15,"t":["Water","Ground"],"w":8.5},"Wynaut":{"s":23,"t":["Psychic"],"w":14.0},"Xatu":{"s":95,"t":["Psychic","Flying"],"w":15.0},"Yamask":{"s":30,"t":["Ghost"],"w":1.5},"Yamper":{"s":26,"t":["Electric"],"w":13.5},"Zigzagoon":{"s":60,"t":["Normal"],"w":17.5},"Zorua":{"s":65,"t":["Dark"],"w":12.5},"Zubat":{"s":55,"t":["Poison","Flying"],"w":7.5}};
+window.CATCH_RATES = {"Abra":200,"Absol":30,"Accelgor":75,"Aegislash":45,"Aerodactyl":45,"Aggron":45,"Alakazam":50,"Alcremie":100,"Altaria":45,"Anorith":45,"Appletun":45,"Applin":255,"Arctovish":45,"Arctozolt":45,"Armaldo":45,"Aromatisse":140,"Aron":180,"Arrokuda":255,"Audino":255,"Aurorus":45,"Axew":75,"Azumarill":75,"Azurill":150,"Bagon":45,"Baltoy":255,"Barbaracle":45,"Barboach":190,"Basculin":25,"Beartic":60,"Beldum":3,"Bergmite":190,"Bewear":70,"Binacle":120,"Bisharp":45,"Blastoise":45,"Blipbug":255,"Boltund":45,"Bonsly":255,"Bouffalant":45,"Bounsweet":235,"Braviary":60,"Bronzor":255,"Budew":255,"Buneary":190,"Bunnelby":255,"Carbink":60,"Carvanha":225,"Chandelure":45,"Chansey":30,"Charizard":45,"Charmander":45,"Cherrim":75,"Cherubi":190,"Chewtle":255,"Chinchou":190,"Cinccino":60,"Clauncher":225,"Cleffa":150,"Clobbopus":180,"Cloyster":60,"Combee":120,"Comfey":60,"Conkeldurr":45,"Corphish":205,"Corsola":60,"Cottonee":190,"Cradily":45,"Cramorant":45,"Croagunk":140,"Crobat":90,"Crustle":75,"Cryogonal":25,"Cubchoo":120,"Cubone":190,"Cufant":190,"Cursola":30,"Cutiefly":190,"Darmanitan":60,"Darumaka":120,"Dedenne":180,"Deino":45,"Dewpider":200,"Dhelmise":25,"Dracovish":45,"Dracozolt":45,"Dragalge":55,"Dragapult":45,"Dragonite":45,"Drakloak":45,"Drampa":70,"Dratini":45,"Dreepy":45,"Drifloon":125,"Druddigon":45,"Dubwool":127,"Dugtrio":50,"Dunsparce":190,"Duosion":100,"Duraludon":45,"Durant":90,"Duskull":190,"Dwebble":190,"Eevee":45,"Eiscue":60,"Eldegoss":75,"Electivire":30,"Electrike":120,"Elekid":45,"Elgyem":255,"Emolga":200,"Escavalier":75,"Espeon":45,"Espurr":190,"Excadrill":60,"Exeggcute":90,"Exploud":45,"Falinks":45,"Farfetchd":45,"Feebas":255,"Ferroseed":255,"Flapple":45,"Flareon":45,"Fletchling":255,"Fomantis":190,"Foongus":190,"Frillish":190,"Froslass":75,"Garchomp":45,"Gastly":190,"Gengar":45,"Gible":45,"Gigalith":45,"Glaceon":45,"Goldeen":225,"Golett":190,"Golisopod":45,"Golurk":90,"Goomy":45,"Gothita":200,"Gothitelle":50,"Gothorita":100,"Gourgeist":60,"Growlithe":190,"Grubbin":255,"Hatenna":235,"Hatterene":45,"Hawlucha":100,"Haxorus":45,"Heatmor":90,"Helioptile":190,"Heracross":45,"Hippopotas":140,"Hitmonlee":45,"Hitmontop":45,"Honedge":180,"Hoothoot":255,"Horsea":225,"Hydreigon":45,"Igglybuff":170,"Impidimp":255,"Indeedee":30,"Inkay":190,"Jangmoo":45,"Jellicent":60,"Jolteon":45,"Jynx":45,"Kabuto":45,"Kabutops":45,"Kangaskhan":45,"Karrablast":200,"Kingdra":45,"Kirlia":120,"Klefki":75,"Klink":130,"Klinklang":30,"Koffing":190,"Kommoo":45,"Krabby":225,"Lapras":45,"Larvesta":45,"Larvitar":45,"Leafeon":45,"Lickilicky":30,"Lickitung":45,"Liepard":90,"Lileep":45,"Lillipup":255,"Linoone":90,"Litwick":190,"Lopunny":60,"Lotad":255,"Lucario":45,"Lunatone":45,"Lurantis":75,"Luxio":120,"Lycanroc":90,"Machamp":45,"Machop":180,"Magby":45,"Magikarp":255,"Magmortar":30,"Magnemite":190,"Magnezone":30,"Manectric":45,"Mantine":25,"Mantyke":25,"Maractus":255,"Mareanie":190,"Marowak":75,"Mawile":45,"Meowstic":75,"Meowth":255,"Metagross":3,"Mienfoo":180,"Mienshao":45,"Milcery":200,"Milotic":60,"Miltank":45,"MimeJr":145,"Mimikyu":45,"Minccino":255,"Morelull":190,"Morpeko":180,"MrMime":45,"Mudbray":190,"Munchlax":50,"Munna":190,"Natu":190,"Nickit":255,"Nidoking":45,"Nidoqueen":45,"NidoranF":235,"NidoranM":235,"Nincada":255,"Ninetales":75,"Noibat":190,"Obstagoon":45,"Octillery":75,"Oddish":255,"Omanyte":45,"Omastar":45,"Onix":45,"Oranguru":45,"Orbeetle":45,"Palossand":60,"Pancham":220,"Pangoro":65,"Passimian":45,"Pawniard":120,"Perrserker":90,"Petilil":190,"Phantump":120,"Pichu":190,"Pidove":255,"Pikachu":190,"Pincurchin":75,"Pinsir":45,"Politoed":45,"Poliwrath":45,"Ponyta":190,"Psyduck":190,"Pumpkaboo":120,"Pyukumuku":60,"Qwilfish":45,"Ralts":235,"Relicanth":25,"Remoraid":190,"Reuniclus":50,"Rhyhorn":120,"Rhyperior":30,"Riolu":75,"Rockruff":190,"Roggenrola":255,"Rookidee":255,"Roselia":150,"Roserade":75,"Rotom":45,"Rufflet":190,"Runerigus":90,"Sableye":45,"Salamence":45,"Salazzle":45,"Sandaconda":120,"Sandile":180,"Sandshrew":255,"Sandygast":140,"Sawk":45,"Scizor":25,"Scrafty":90,"Scraggy":180,"Scyther":45,"Seaking":60,"Seedot":255,"Seismitoad":45,"Sharpedo":60,"Shellder":190,"Shellos":190,"Shelmet":200,"Shiinotic":75,"Shinx":235,"Shuckle":190,"Sigilyph":45,"Silicobra":255,"Sinistea":120,"Sirfetchd":45,"Sizzlipede":190,"Skarmory":25,"Skorupi":120,"Skrelp":225,"Skwovet":255,"Slowpoke":190,"Slurpuff":140,"Smoochum":45,"Sneasel":60,"Snom":190,"Snorlax":25,"Snorunt":190,"Snover":120,"Solosis":200,"Solrock":45,"Spheal":255,"Spritzee":200,"Starmie":60,"Staryu":225,"Steelix":25,"Stonjourner":60,"Stoutland":45,"Stufful":140,"Stunfisk":75,"Stunky":225,"Swablu":255,"Swinub":225,"Swirlix":200,"Sylveon":45,"Tangela":45,"Tangrowth":30,"Tauros":45,"Tentacool":190,"Thievul":127,"Throh":45,"Timburr":180,"Togedemaru":180,"Togekiss":30,"Togepi":190,"Torkoal":90,"Toxel":75,"Tranquill":120,"Trapinch":255,"Trevenant":60,"Trubbish":190,"Turtonator":70,"Tympole":255,"Tyrantrum":45,"Tyrogue":75,"Tyrunt":45,"Umbreon":45,"Unfezant":45,"Vanillite":255,"Vanilluxe":45,"Vaporeon":45,"Venipede":255,"Venusaur":45,"Vespiquen":45,"Vullaby":190,"Vulpix":190,"Wailmer":125,"Wailord":60,"Walrein":45,"Weavile":45,"Weezing":60,"Whismur":190,"Wimpod":90,"Wingull":190,"Wishiwashi":60,"Wobbuffet":45,"Woobat":190,"Wooloo":255,"Wooper":255,"Wynaut":125,"Xatu":75,"Yamask":190,"Yamper":255,"Zigzagoon":255,"Zorua":75,"Zubat":255};
+window.CATCH_INFO = {"Abra":{"s":90,"t":["Psychic"],"w":19.5},"Absol":{"s":75,"t":["Dark"],"w":47.0},"Accelgor":{"s":145,"t":["Bug"],"w":25.3},"Aegislash":{"s":60,"t":["Steel","Ghost"],"w":53.0},"Aerodactyl":{"s":130,"t":["Rock","Flying"],"w":59.0},"Aggron":{"s":50,"t":["Steel","Rock"],"w":360.0},"Alakazam":{"s":120,"t":["Psychic"],"w":48.0},"Alcremie":{"s":64,"t":["Fairy"],"w":0.5},"Altaria":{"s":80,"t":["Dragon","Flying"],"w":20.6},"Anorith":{"s":75,"t":["Rock","Bug"],"w":12.5},"Appletun":{"s":30,"t":["Grass","Dragon"],"w":13.0},"Applin":{"s":20,"t":["Grass","Dragon"],"w":0.5},"Arctovish":{"s":55,"t":["Water","Ice"],"w":175.0},"Arctozolt":{"s":55,"t":["Electric","Ice"],"w":150.0},"Armaldo":{"s":45,"t":["Rock","Bug"],"w":68.2},"Aromatisse":{"s":29,"t":["Fairy"],"w":15.5},"Aron":{"s":30,"t":["Steel","Rock"],"w":60.0},"Arrokuda":{"s":66,"t":["Water"],"w":1.0},"Audino":{"s":50,"t":["Normal"],"w":31.0},"Aurorus":{"s":58,"t":["Rock","Ice"],"w":225.0},"Axew":{"s":57,"t":["Dragon"],"w":18.0},"Azumarill":{"s":50,"t":["Water","Fairy"],"w":28.5},"Azurill":{"s":20,"t":["Normal","Fairy"],"w":2.0},"Bagon":{"s":50,"t":["Dragon"],"w":42.1},"Baltoy":{"s":55,"t":["Ground","Psychic"],"w":21.5},"Barbaracle":{"s":68,"t":["Rock","Water"],"w":96.0},"Barboach":{"s":60,"t":["Water","Ground"],"w":1.9},"Basculin":{"s":98,"t":["Water"],"w":18.0},"Beartic":{"s":50,"t":["Ice"],"w":260.0},"Beldum":{"s":30,"t":["Steel","Psychic"],"w":95.2},"Bergmite":{"s":28,"t":["Ice"],"w":99.5},"Bewear":{"s":60,"t":["Normal","Fighting"],"w":135.0},"Binacle":{"s":50,"t":["Rock","Water"],"w":31.0},"Bisharp":{"s":70,"t":["Dark","Steel"],"w":70.0},"Blastoise":{"s":78,"t":["Water"],"w":85.5},"Blipbug":{"s":45,"t":["Bug"],"w":8.0},"Boltund":{"s":121,"t":["Electric"],"w":34.0},"Bonsly":{"s":10,"t":["Rock"],"w":15.0},"Bouffalant":{"s":55,"t":["Normal"],"w":94.6},"Bounsweet":{"s":32,"t":["Grass"],"w":3.2},"Braviary":{"s":80,"t":["Normal","Flying"],"w":41.0},"Bronzor":{"s":23,"t":["Steel","Psychic"],"w":60.5},"Budew":{"s":55,"t":["Grass","Poison"],"w":1.2},"Buneary":{"s":85,"t":["Normal"],"w":5.5},"Bunnelby":{"s":57,"t":["Normal"],"w":5.0},"Carbink":{"s":50,"t":["Rock","Fairy"],"w":5.7},"Carvanha":{"s":65,"t":["Water","Dark"],"w":20.8},"Chandelure":{"s":80,"t":["Ghost","Fire"],"w":34.3},"Chansey":{"s":50,"t":["Normal"],"w":34.6},"Charizard":{"s":100,"t":["Fire","Flying"],"w":90.5},"Charmander":{"s":65,"t":["Fire"],"w":8.5},"Cherrim":{"s":85,"t":["Grass"],"w":9.3},"Cherubi":{"s":35,"t":["Grass"],"w":3.3},"Chewtle":{"s":44,"t":["Water"],"w":8.5},"Chinchou":{"s":67,"t":["Water","Electric"],"w":12.0},"Cinccino":{"s":115,"t":["Normal"],"w":7.5},"Clauncher":{"s":44,"t":["Water"],"w":8.3},"Cleffa":{"s":15,"t":["Fairy"],"w":3.0},"Clobbopus":{"s":32,"t":["Fighting"],"w":4.0},"Cloyster":{"s":70,"t":["Water","Ice"],"w":132.5},"Combee":{"s":70,"t":["Bug","Flying"],"w":5.5},"Comfey":{"s":100,"t":["Fairy"],"w":0.3},"Conkeldurr":{"s":45,"t":["Fighting"],"w":87.0},"Corphish":{"s":35,"t":["Water"],"w":11.5},"Corsola":{"s":35,"t":["Water","Rock"],"w":5.0},"Cottonee":{"s":66,"t":["Grass","Fairy"],"w":0.6},"Cradily":{"s":43,"t":["Rock","Grass"],"w":60.4},"Cramorant":{"s":85,"t":["Flying","Water"],"w":18.0},"Croagunk":{"s":50,"t":["Poison","Fighting"],"w":23.0},"Crobat":{"s":130,"t":["Poison","Flying"],"w":75.0},"Crustle":{"s":45,"t":["Bug","Rock"],"w":200.0},"Cryogonal":{"s":105,"t":["Ice"],"w":148.0},"Cubchoo":{"s":40,"t":["Ice"],"w":8.5},"Cubone":{"s":35,"t":["Ground"],"w":6.5},"Cufant":{"s":40,"t":["Steel"],"w":100.0},"Cursola":{"s":30,"t":["Ghost"],"w":0.4},"Cutiefly":{"s":84,"t":["Bug","Fairy"],"w":0.2},"Darmanitan":{"s":95,"t":["Fire"],"w":92.9},"Darumaka":{"s":50,"t":["Fire"],"w":37.5},"Dedenne":{"s":101,"t":["Electric","Fairy"],"w":2.2},"Deino":{"s":38,"t":["Dark","Dragon"],"w":17.3},"Dewpider":{"s":27,"t":["Water","Bug"],"w":4.0},"Dhelmise":{"s":40,"t":["Ghost","Grass"],"w":210.0},"Dracovish":{"s":75,"t":["Water","Dragon"],"w":215.0},"Dracozolt":{"s":75,"t":["Electric","Dragon"],"w":190.0},"Dragalge":{"s":44,"t":["Poison","Dragon"],"w":81.5},"Dragapult":{"s":142,"t":["Dragon","Ghost"],"w":50.0},"Dragonite":{"s":80,"t":["Dragon","Flying"],"w":210.0},"Drakloak":{"s":102,"t":["Dragon","Ghost"],"w":11.0},"Drampa":{"s":36,"t":["Normal","Dragon"],"w":185.0},"Dratini":{"s":50,"t":["Dragon"],"w":3.3},"Dreepy":{"s":82,"t":["Dragon","Ghost"],"w":2.0},"Drifloon":{"s":70,"t":["Ghost","Flying"],"w":1.2},"Druddigon":{"s":48,"t":["Dragon"],"w":139.0},"Dubwool":{"s":88,"t":["Normal"],"w":43.0},"Dugtrio":{"s":120,"t":["Ground"],"w":33.3},"Dunsparce":{"s":45,"t":["Normal"],"w":14.0},"Duosion":{"s":30,"t":["Psychic"],"w":8.0},"Duraludon":{"s":85,"t":["Steel","Dragon"],"w":40.0},"Durant":{"s":109,"t":["Bug","Steel"],"w":33.0},"Duskull":{"s":25,"t":["Ghost"],"w":15.0},"Dwebble":{"s":55,"t":["Bug","Rock"],"w":14.5},"Eevee":{"s":55,"t":["Normal"],"w":6.5},"Eiscue":{"s":50,"t":["Ice"],"w":89.0},"Eldegoss":{"s":60,"t":["Grass"],"w":2.5},"Electivire":{"s":95,"t":["Electric"],"w":138.6},"Electrike":{"s":65,"t":["Electric"],"w":15.2},"Elekid":{"s":95,"t":["Electric"],"w":23.5},"Elgyem":{"s":30,"t":["Psychic"],"w":9.0},"Emolga":{"s":103,"t":["Electric","Flying"],"w":5.0},"Escavalier":{"s":20,"t":["Bug","Steel"],"w":33.0},"Espeon":{"s":110,"t":["Psychic"],"w":26.5},"Espurr":{"s":68,"t":["Psychic"],"w":3.5},"Excadrill":{"s":88,"t":["Ground","Steel"],"w":40.4},"Exeggcute":{"s":40,"t":["Grass","Psychic"],"w":2.5},"Exploud":{"s":68,"t":["Normal"],"w":84.0},"Falinks":{"s":75,"t":["Fighting"],"w":62.0},"Farfetchd":{"s":60,"t":["Normal","Flying"],"w":15.0},"Feebas":{"s":80,"t":["Water"],"w":7.4},"Ferroseed":{"s":10,"t":["Grass","Steel"],"w":18.8},"Flapple":{"s":70,"t":["Grass","Dragon"],"w":1.0},"Flareon":{"s":65,"t":["Fire"],"w":25.0},"Fletchling":{"s":62,"t":["Normal","Flying"],"w":1.7},"Fomantis":{"s":35,"t":["Grass"],"w":1.5},"Foongus":{"s":15,"t":["Grass","Poison"],"w":1.0},"Frillish":{"s":40,"t":["Water","Ghost"],"w":33.0},"Froslass":{"s":110,"t":["Ice","Ghost"],"w":26.6},"Garchomp":{"s":102,"t":["Dragon","Ground"],"w":95.0},"Gastly":{"s":80,"t":["Ghost","Poison"],"w":0.1},"Gengar":{"s":110,"t":["Ghost","Poison"],"w":40.5},"Gible":{"s":42,"t":["Dragon","Ground"],"w":20.5},"Gigalith":{"s":25,"t":["Rock"],"w":260.0},"Glaceon":{"s":65,"t":["Ice"],"w":25.9},"Goldeen":{"s":63,"t":["Water"],"w":15.0},"Golett":{"s":35,"t":["Ground","Ghost"],"w":92.0},"Golisopod":{"s":40,"t":["Bug","Water"],"w":108.0},"Golurk":{"s":55,"t":["Ground","Ghost"],"w":330.0},"Goomy":{"s":40,"t":["Dragon"],"w":2.8},"Gothita":{"s":45,"t":["Psychic"],"w":5.8},"Gothitelle":{"s":65,"t":["Psychic"],"w":44.0},"Gothorita":{"s":55,"t":["Psychic"],"w":18.0},"Gourgeist":{"s":84,"t":["Ghost","Grass"],"w":12.5},"Growlithe":{"s":60,"t":["Fire"],"w":19.0},"Grubbin":{"s":46,"t":["Bug"],"w":4.4},"Hatenna":{"s":39,"t":["Psychic"],"w":3.4},"Hatterene":{"s":29,"t":["Psychic","Fairy"],"w":5.1},"Hawlucha":{"s":118,"t":["Fighting","Flying"],"w":21.5},"Haxorus":{"s":97,"t":["Dragon"],"w":105.5},"Heatmor":{"s":65,"t":["Fire"],"w":58.0},"Helioptile":{"s":70,"t":["Electric","Normal"],"w":6.0},"Heracross":{"s":85,"t":["Bug","Fighting"],"w":54.0},"Hippopotas":{"s":32,"t":["Ground"],"w":49.5},"Hitmonlee":{"s":87,"t":["Fighting"],"w":49.8},"Hitmontop":{"s":70,"t":["Fighting"],"w":48.0},"Honedge":{"s":28,"t":["Steel","Ghost"],"w":2.0},"Hoothoot":{"s":50,"t":["Normal","Flying"],"w":21.2},"Horsea":{"s":60,"t":["Water"],"w":8.0},"Hydreigon":{"s":98,"t":["Dark","Dragon"],"w":160.0},"Igglybuff":{"s":15,"t":["Normal","Fairy"],"w":1.0},"Impidimp":{"s":50,"t":["Dark","Fairy"],"w":5.5},"Indeedee":{"s":95,"t":["Psychic","Normal"],"w":28.0},"Inkay":{"s":45,"t":["Dark","Psychic"],"w":3.5},"Jangmoo":{"s":45,"t":["Dragon"],"w":29.7},"Jellicent":{"s":60,"t":["Water","Ghost"],"w":135.0},"Jolteon":{"s":130,"t":["Electric"],"w":24.5},"Jynx":{"s":95,"t":["Ice","Psychic"],"w":40.6},"Kabuto":{"s":55,"t":["Rock","Water"],"w":11.5},"Kabutops":{"s":80,"t":["Rock","Water"],"w":40.5},"Kangaskhan":{"s":90,"t":["Normal"],"w":80.0},"Karrablast":{"s":60,"t":["Bug"],"w":5.9},"Kingdra":{"s":85,"t":["Water","Dragon"],"w":152.0},"Kirlia":{"s":50,"t":["Psychic","Fairy"],"w":20.2},"Klefki":{"s":75,"t":["Steel","Fairy"],"w":3.0},"Klink":{"s":30,"t":["Steel"],"w":21.0},"Klinklang":{"s":90,"t":["Steel"],"w":81.0},"Koffing":{"s":35,"t":["Poison"],"w":1.0},"Kommoo":{"s":85,"t":["Dragon","Fighting"],"w":78.2},"Krabby":{"s":50,"t":["Water"],"w":6.5},"Lapras":{"s":60,"t":["Water","Ice"],"w":220.0},"Larvesta":{"s":60,"t":["Bug","Fire"],"w":28.8},"Larvitar":{"s":41,"t":["Rock","Ground"],"w":72.0},"Leafeon":{"s":95,"t":["Grass"],"w":25.5},"Lickilicky":{"s":50,"t":["Normal"],"w":140.0},"Lickitung":{"s":30,"t":["Normal"],"w":65.5},"Liepard":{"s":106,"t":["Dark"],"w":37.5},"Lileep":{"s":23,"t":["Rock","Grass"],"w":23.8},"Lillipup":{"s":55,"t":["Normal"],"w":4.1},"Linoone":{"s":100,"t":["Normal"],"w":32.5},"Litwick":{"s":20,"t":["Ghost","Fire"],"w":3.1},"Lopunny":{"s":105,"t":["Normal"],"w":33.3},"Lotad":{"s":30,"t":["Water","Grass"],"w":2.6},"Lucario":{"s":90,"t":["Fighting","Steel"],"w":54.0},"Lunatone":{"s":70,"t":["Rock","Psychic"],"w":168.0},"Lurantis":{"s":45,"t":["Grass"],"w":18.5},"Luxio":{"s":60,"t":["Electric"],"w":30.5},"Lycanroc":{"s":112,"t":["Rock"],"w":25.0},"Machamp":{"s":55,"t":["Fighting"],"w":130.0},"Machop":{"s":35,"t":["Fighting"],"w":19.5},"Magby":{"s":83,"t":["Fire"],"w":21.4},"Magikarp":{"s":80,"t":["Water"],"w":10.0},"Magmortar":{"s":83,"t":["Fire"],"w":68.0},"Magnemite":{"s":45,"t":["Electric","Steel"],"w":6.0},"Magnezone":{"s":60,"t":["Electric","Steel"],"w":180.0},"Manectric":{"s":105,"t":["Electric"],"w":40.2},"Mantine":{"s":70,"t":["Water","Flying"],"w":220.0},"Mantyke":{"s":50,"t":["Water","Flying"],"w":65.0},"Maractus":{"s":60,"t":["Grass"],"w":28.0},"Mareanie":{"s":45,"t":["Poison","Water"],"w":8.0},"Marowak":{"s":45,"t":["Ground"],"w":45.0},"Mawile":{"s":50,"t":["Steel","Fairy"],"w":11.5},"Meowstic":{"s":104,"t":["Psychic"],"w":8.5},"Meowth":{"s":90,"t":["Normal"],"w":4.2},"Metagross":{"s":70,"t":["Steel","Psychic"],"w":550.0},"Mienfoo":{"s":65,"t":["Fighting"],"w":20.0},"Mienshao":{"s":105,"t":["Fighting"],"w":35.5},"Milcery":{"s":34,"t":["Fairy"],"w":0.3},"Milotic":{"s":81,"t":["Water"],"w":162.0},"Miltank":{"s":100,"t":["Normal"],"w":75.5},"MimeJr":{"s":60,"t":["Psychic","Fairy"],"w":13.0},"Mimikyu":{"s":96,"t":["Ghost","Fairy"],"w":0.7},"Minccino":{"s":75,"t":["Normal"],"w":5.8},"Morelull":{"s":15,"t":["Grass","Fairy"],"w":1.5},"Morpeko":{"s":97,"t":["Electric","Dark"],"w":3.0},"MrMime":{"s":90,"t":["Psychic","Fairy"],"w":54.5},"Mudbray":{"s":45,"t":["Ground"],"w":110.0},"Munchlax":{"s":5,"t":["Normal"],"w":105.0},"Munna":{"s":24,"t":["Psychic"],"w":23.3},"Natu":{"s":70,"t":["Psychic","Flying"],"w":2.0},"Nickit":{"s":50,"t":["Dark"],"w":8.9},"Nidoking":{"s":85,"t":["Poison","Ground"],"w":62.0},"Nidoqueen":{"s":76,"t":["Poison","Ground"],"w":60.0},"NidoranF":{"s":41,"t":["Poison"],"w":7.0},"NidoranM":{"s":50,"t":["Poison"],"w":9.0},"Nincada":{"s":40,"t":["Bug","Ground"],"w":5.5},"Ninetales":{"s":100,"t":["Fire"],"w":19.9},"Noibat":{"s":55,"t":["Flying","Dragon"],"w":8.0},"Obstagoon":{"s":95,"t":["Dark","Normal"],"w":46.0},"Octillery":{"s":45,"t":["Water"],"w":28.5},"Oddish":{"s":30,"t":["Grass","Poison"],"w":5.4},"Omanyte":{"s":35,"t":["Rock","Water"],"w":7.5},"Omastar":{"s":55,"t":["Rock","Water"],"w":35.0},"Onix":{"s":70,"t":["Rock","Ground"],"w":210.0},"Oranguru":{"s":60,"t":["Normal","Psychic"],"w":76.0},"Orbeetle":{"s":90,"t":["Bug","Psychic"],"w":40.8},"Palossand":{"s":35,"t":["Ghost","Ground"],"w":250.0},"Pancham":{"s":43,"t":["Fighting"],"w":8.0},"Pangoro":{"s":58,"t":["Fighting","Dark"],"w":136.0},"Passimian":{"s":80,"t":["Fighting"],"w":82.8},"Pawniard":{"s":60,"t":["Dark","Steel"],"w":10.2},"Perrserker":{"s":50,"t":["Steel"],"w":28.0},"Petilil":{"s":30,"t":["Grass"],"w":6.6},"Phantump":{"s":38,"t":["Ghost","Grass"],"w":7.0},"Pichu":{"s":60,"t":["Electric"],"w":2.0},"Pidove":{"s":43,"t":["Normal","Flying"],"w":2.1},"Pikachu":{"s":90,"t":["Electric"],"w":6.0},"Pincurchin":{"s":15,"t":["Electric"],"w":1.0},"Pinsir":{"s":85,"t":["Bug"],"w":55.0},"Politoed":{"s":70,"t":["Water"],"w":33.9},"Poliwrath":{"s":70,"t":["Water","Fighting"],"w":54.0},"Ponyta":{"s":90,"t":["Fire"],"w":30.0},"Psyduck":{"s":55,"t":["Water"],"w":19.6},"Pumpkaboo":{"s":51,"t":["Ghost","Grass"],"w":5.0},"Pyukumuku":{"s":5,"t":["Water"],"w":1.2},"Qwilfish":{"s":85,"t":["Water","Poison"],"w":3.9},"Ralts":{"s":40,"t":["Psychic","Fairy"],"w":6.6},"Relicanth":{"s":55,"t":["Water","Rock"],"w":23.4},"Remoraid":{"s":65,"t":["Water"],"w":12.0},"Reuniclus":{"s":30,"t":["Psychic"],"w":20.1},"Rhyhorn":{"s":25,"t":["Ground","Rock"],"w":115.0},"Rhyperior":{"s":40,"t":["Ground","Rock"],"w":282.8},"Riolu":{"s":60,"t":["Fighting"],"w":20.2},"Rockruff":{"s":60,"t":["Rock"],"w":9.2},"Roggenrola":{"s":15,"t":["Rock"],"w":18.0},"Rookidee":{"s":57,"t":["Flying"],"w":1.8},"Roselia":{"s":65,"t":["Grass","Poison"],"w":2.0},"Roserade":{"s":90,"t":["Grass","Poison"],"w":14.5},"Rotom":{"s":91,"t":["Electric","Ghost"],"w":0.3},"Rufflet":{"s":60,"t":["Normal","Flying"],"w":10.5},"Runerigus":{"s":30,"t":["Ground","Ghost"],"w":66.6},"Sableye":{"s":50,"t":["Dark","Ghost"],"w":11.0},"Salamence":{"s":100,"t":["Dragon","Flying"],"w":102.6},"Salazzle":{"s":117,"t":["Poison","Fire"],"w":22.2},"Sandaconda":{"s":71,"t":["Ground"],"w":65.5},"Sandile":{"s":65,"t":["Ground","Dark"],"w":15.2},"Sandshrew":{"s":40,"t":["Ground"],"w":12.0},"Sandygast":{"s":15,"t":["Ghost","Ground"],"w":70.0},"Sawk":{"s":85,"t":["Fighting"],"w":51.0},"Scizor":{"s":65,"t":["Bug","Steel"],"w":118.0},"Scrafty":{"s":58,"t":["Dark","Fighting"],"w":30.0},"Scraggy":{"s":48,"t":["Dark","Fighting"],"w":11.8},"Scyther":{"s":105,"t":["Bug","Flying"],"w":56.0},"Seaking":{"s":68,"t":["Water"],"w":39.0},"Seedot":{"s":30,"t":["Grass"],"w":4.0},"Seismitoad":{"s":74,"t":["Water","Ground"],"w":62.0},"Sharpedo":{"s":95,"t":["Water","Dark"],"w":88.8},"Shellder":{"s":40,"t":["Water"],"w":4.0},"Shellos":{"s":34,"t":["Water"],"w":6.3},"Shelmet":{"s":25,"t":["Bug"],"w":7.7},"Shiinotic":{"s":30,"t":["Grass","Fairy"],"w":11.5},"Shinx":{"s":45,"t":["Electric"],"w":9.5},"Shuckle":{"s":5,"t":["Bug","Rock"],"w":20.5},"Sigilyph":{"s":97,"t":["Psychic","Flying"],"w":14.0},"Silicobra":{"s":46,"t":["Ground"],"w":7.6},"Sinistea":{"s":50,"t":["Ghost"],"w":0.2},"Sirfetchd":{"s":65,"t":["Fighting"],"w":117.0},"Sizzlipede":{"s":45,"t":["Fire","Bug"],"w":1.0},"Skarmory":{"s":70,"t":["Steel","Flying"],"w":50.5},"Skorupi":{"s":65,"t":["Poison","Bug"],"w":12.0},"Skrelp":{"s":30,"t":["Poison","Water"],"w":7.3},"Skwovet":{"s":25,"t":["Normal"],"w":2.5},"Slowpoke":{"s":15,"t":["Water","Psychic"],"w":36.0},"Slurpuff":{"s":72,"t":["Fairy"],"w":5.0},"Smoochum":{"s":65,"t":["Ice","Psychic"],"w":6.0},"Sneasel":{"s":115,"t":["Dark","Ice"],"w":28.0},"Snom":{"s":20,"t":["Ice","Bug"],"w":3.8},"Snorlax":{"s":30,"t":["Normal"],"w":460.0},"Snorunt":{"s":50,"t":["Ice"],"w":16.8},"Snover":{"s":40,"t":["Grass","Ice"],"w":50.5},"Solosis":{"s":20,"t":["Psychic"],"w":1.0},"Solrock":{"s":70,"t":["Rock","Psychic"],"w":154.0},"Spheal":{"s":25,"t":["Ice","Water"],"w":39.5},"Spritzee":{"s":23,"t":["Fairy"],"w":0.5},"Starmie":{"s":115,"t":["Water","Psychic"],"w":80.0},"Staryu":{"s":85,"t":["Water"],"w":34.5},"Steelix":{"s":30,"t":["Steel","Ground"],"w":400.0},"Stonjourner":{"s":70,"t":["Rock"],"w":520.0},"Stoutland":{"s":80,"t":["Normal"],"w":61.0},"Stufful":{"s":50,"t":["Normal","Fighting"],"w":6.8},"Stunfisk":{"s":32,"t":["Ground","Electric"],"w":11.0},"Stunky":{"s":74,"t":["Poison","Dark"],"w":19.2},"Swablu":{"s":50,"t":["Normal","Flying"],"w":1.2},"Swinub":{"s":50,"t":["Ice","Ground"],"w":6.5},"Swirlix":{"s":49,"t":["Fairy"],"w":3.5},"Sylveon":{"s":60,"t":["Fairy"],"w":23.5},"Tangela":{"s":60,"t":["Grass"],"w":35.0},"Tangrowth":{"s":50,"t":["Grass"],"w":128.6},"Tauros":{"s":110,"t":["Normal"],"w":88.4},"Tentacool":{"s":70,"t":["Water","Poison"],"w":45.5},"Thievul":{"s":90,"t":["Dark"],"w":19.9},"Throh":{"s":45,"t":["Fighting"],"w":55.5},"Timburr":{"s":35,"t":["Fighting"],"w":12.5},"Togedemaru":{"s":96,"t":["Electric","Steel"],"w":3.3},"Togekiss":{"s":80,"t":["Fairy","Flying"],"w":38.0},"Togepi":{"s":20,"t":["Fairy"],"w":1.5},"Torkoal":{"s":20,"t":["Fire"],"w":80.4},"Toxel":{"s":40,"t":["Electric","Poison"],"w":11.0},"Tranquill":{"s":65,"t":["Normal","Flying"],"w":15.0},"Trapinch":{"s":10,"t":["Ground"],"w":15.0},"Trevenant":{"s":56,"t":["Ghost","Grass"],"w":71.0},"Trubbish":{"s":65,"t":["Poison"],"w":31.0},"Turtonator":{"s":36,"t":["Fire","Dragon"],"w":212.0},"Tympole":{"s":64,"t":["Water"],"w":4.5},"Tyrantrum":{"s":71,"t":["Rock","Dragon"],"w":270.0},"Tyrogue":{"s":35,"t":["Fighting"],"w":21.0},"Tyrunt":{"s":48,"t":["Rock","Dragon"],"w":26.0},"Umbreon":{"s":65,"t":["Dark"],"w":27.0},"Unfezant":{"s":93,"t":["Normal","Flying"],"w":29.0},"Vanillite":{"s":44,"t":["Ice"],"w":5.7},"Vanilluxe":{"s":79,"t":["Ice"],"w":57.5},"Vaporeon":{"s":65,"t":["Water"],"w":29.0},"Venipede":{"s":57,"t":["Bug","Poison"],"w":5.3},"Venusaur":{"s":80,"t":["Grass","Poison"],"w":100.0},"Vespiquen":{"s":40,"t":["Bug","Flying"],"w":38.5},"Vullaby":{"s":60,"t":["Dark","Flying"],"w":9.0},"Vulpix":{"s":65,"t":["Fire"],"w":9.9},"Wailmer":{"s":60,"t":["Water"],"w":130.0},"Wailord":{"s":60,"t":["Water"],"w":398.0},"Walrein":{"s":65,"t":["Ice","Water"],"w":150.6},"Weavile":{"s":125,"t":["Dark","Ice"],"w":34.0},"Weezing":{"s":60,"t":["Poison"],"w":9.5},"Whismur":{"s":28,"t":["Normal"],"w":16.3},"Wimpod":{"s":80,"t":["Bug","Water"],"w":12.0},"Wingull":{"s":85,"t":["Water","Flying"],"w":9.5},"Wishiwashi":{"s":40,"t":["Water"],"w":0.3},"Wobbuffet":{"s":33,"t":["Psychic"],"w":28.5},"Woobat":{"s":72,"t":["Psychic","Flying"],"w":2.1},"Wooloo":{"s":48,"t":["Normal"],"w":6.0},"Wooper":{"s":15,"t":["Water","Ground"],"w":8.5},"Wynaut":{"s":23,"t":["Psychic"],"w":14.0},"Xatu":{"s":95,"t":["Psychic","Flying"],"w":15.0},"Yamask":{"s":30,"t":["Ghost"],"w":1.5},"Yamper":{"s":26,"t":["Electric"],"w":13.5},"Zigzagoon":{"s":60,"t":["Normal"],"w":17.5},"Zorua":{"s":65,"t":["Dark"],"w":12.5},"Zubat":{"s":55,"t":["Poison","Flying"],"w":7.5}};
 window.SV_ROT = {"S4":{"game":"Violet","species":["Alcremie","Duraludon","Electivire","Excadrill","Exeggutor","Flygon","Golurk","Hitmonchan","Hitmonlee","Hitmontop","Kingdra","Kleavor","Lapras","Magmortar","Malamar","Metagross","Overqwil","Porygon-Z","Porygon2","Reuniclus"]}};
 window.S4_DATA = [{"name":"Alcremie","species":"Alcremie","stars":5,"shiny":true,"crystal":0,"tera":"Psychic","ability":"Sweet Veil","nature":"Brave","ivs":[31,31,31,2,31,4],"scale":"80","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Alcremie"},{"name":"Duraludon","species":"Duraludon","stars":5,"shiny":true,"crystal":0,"tera":"Fire","ability":"Heavy Metal","nature":"Bold","ivs":[31,31,31,30,11,31],"scale":"144","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Duraludon"},{"name":"Electivire","species":"Electivire","stars":5,"shiny":true,"crystal":0,"tera":"Bug","ability":"Vital Spirit","nature":"Careful","ivs":[18,31,7,31,31,31],"scale":"23","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Electivire"},{"name":"Excadrill","species":"Excadrill","stars":5,"shiny":true,"crystal":0,"tera":"Ice","ability":"Mold Breaker","nature":"Naughty","ivs":[31,12,31,31,31,27],"scale":"227","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Excadrill"},{"name":"Exeggutor","species":"Exeggutor","stars":5,"shiny":true,"crystal":0,"tera":"Flying","ability":"Chlorophyll","nature":"Naive","ivs":[31,31,31,14,31,28],"scale":"129","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Exeggutor"},{"name":"Flygon","species":"Flygon","stars":5,"shiny":true,"crystal":0,"tera":"Dark","ability":"Levitate","nature":"Brave","ivs":[31,31,31,27,31,31],"scale":"194","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Flygon"},{"name":"Golurk","species":"Golurk","stars":5,"shiny":true,"crystal":0,"tera":"Water","ability":"No Guard","nature":"Sassy","ivs":[31,1,31,29,31,31],"scale":"138","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Golurk"},{"name":"Hitmonchan","species":"Hitmonchan","stars":5,"shiny":true,"crystal":0,"tera":"Psychic","ability":"Inner Focus","nature":"Impish","ivs":[31,29,5,31,31,31],"scale":"29","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Hitmonchan"},{"name":"Hitmonlee","species":"Hitmonlee","stars":5,"shiny":true,"crystal":0,"tera":"Ghost","ability":"Limber","nature":"Relaxed","ivs":[31,8,31,31,27,31],"scale":"49","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Hitmonlee"},{"name":"Hitmontop","species":"Hitmontop","stars":5,"shiny":true,"crystal":0,"tera":"Psychic","ability":"Intimidate","nature":"Modest","ivs":[31,31,3,31,11,31],"scale":"226","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Hitmontop"},{"name":"Kingdra","species":"Kingdra","stars":6,"shiny":true,"crystal":1,"tera":"Dark","ability":"Damp","nature":"Docile","ivs":[31,31,21,31,31,31],"scale":"91","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Kingdra"},{"name":"Kleavor","species":"Kleavor","stars":6,"shiny":true,"crystal":1,"tera":"Ghost","ability":"Sharpness","nature":"Quirky","ivs":[31,31,31,31,31,25],"scale":"167","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Kleavor"},{"name":"Lapras","species":"Lapras","stars":6,"shiny":true,"crystal":1,"tera":"Water","ability":"Hydration","nature":"Naive","ivs":[31,31,31,31,8,31],"scale":"75","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Lapras"},{"name":"Magmortar","species":"Magmortar","stars":6,"shiny":true,"crystal":1,"tera":"Ghost","ability":"Vital Spirit","nature":"Gentle","ivs":[31,31,31,31,31,31],"scale":"111","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Magmortar"},{"name":"Malamar","species":"Malamar","stars":6,"shiny":true,"crystal":1,"tera":"Ground","ability":"Infiltrator","nature":"Lonely","ivs":[31,31,31,31,8,31],"scale":"126","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Malamar"},{"name":"Metagross","species":"Metagross","stars":6,"shiny":true,"crystal":1,"tera":"Ghost","ability":"Light Metal","nature":"Calm","ivs":[31,16,31,31,31,31],"scale":"212","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Metagross"},{"name":"Overqwil","species":"Overqwil","stars":6,"shiny":true,"crystal":1,"tera":"Psychic","ability":"Intimidate","nature":"Gentle","ivs":[31,31,31,2,31,31],"scale":"6","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Overqwil"},{"name":"Porygon-Z","species":"Porygon-Z","stars":6,"shiny":true,"crystal":1,"tera":"Steel","ability":"Analytic","nature":"Serious","ivs":[31,31,2,31,31,31],"scale":"120","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Porygon-Z"},{"name":"Porygon2","species":"Porygon2","stars":6,"shiny":true,"crystal":1,"tera":"Steel","ability":"Analytic","nature":"Quirky","ivs":[31,31,31,31,31,2],"scale":"172","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Porygon2"},{"name":"Reuniclus","species":"Reuniclus","stars":6,"shiny":true,"crystal":1,"tera":"Rock","ability":"Regenerator","nature":"Rash","ivs":[31,31,31,3,31,31],"scale":"159","gender":null,"moves":null,"extra":[],"rewards":[],"count":1,"sprite":"Reuniclus"}];
