@@ -1148,7 +1148,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -4715,8 +4715,24 @@ window.ROTATION = {
      "slot": 264,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Pressure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 265,
@@ -6411,7 +6427,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Cryogonal",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -9446,7 +9462,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Politoed",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
