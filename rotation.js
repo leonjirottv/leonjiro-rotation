@@ -3590,7 +3590,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Noibat",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7464,13 +7464,12 @@ window.ROTATION = {
      "slot": 72,
      "species": "Dratini",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Shed Skin",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7479,9 +7478,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
