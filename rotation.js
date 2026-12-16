@@ -4830,7 +4830,7 @@ window.ROTATION = {
      "slot": 269,
      "species": "Weavile",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6590,7 +6590,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
