@@ -4853,23 +4853,23 @@ window.ROTATION = {
      "slot": 270,
      "species": "Whismur",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Soundproof",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       30,
-       30,
-       31,
        27,
        31,
-       29
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Hardy",
-      "shiny": "square",
-      "stars": null
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -6590,7 +6590,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -6613,7 +6613,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Dracovish",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
