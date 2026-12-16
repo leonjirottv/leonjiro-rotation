@@ -1690,7 +1690,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Dunsparce",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -1704,7 +1704,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5796,7 +5796,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 275,
+   "known": 276,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -7285,7 +7285,26 @@ window.ROTATION = {
     },
     {
      "slot": 65,
-     "species": null
+     "species": "Dracovish",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Quiet",
+      "ability": "Sand Rush",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 66,
