@@ -4784,7 +4784,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Smoochum",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -5957,22 +5957,22 @@ window.ROTATION = {
      "slot": 279,
      "species": "Zorua",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Illusion",
       "abilityHidden": false,
       "ivs": [
        31,
-       27,
        31,
-       24,
+       31,
+       30,
        31,
        31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6898,7 +6898,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Cherrim",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -8094,7 +8094,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Exploud",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
