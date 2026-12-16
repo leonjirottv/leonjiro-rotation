@@ -2196,23 +2196,23 @@ window.ROTATION = {
      "slot": 96,
      "species": "Goldeen",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Swift Swim",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Jolly",
+      "ability": "Water Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
+       29,
        31,
        31,
        31,
-       27,
-       23
+       31
       ],
-      "nature": "Adamant",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -8333,7 +8333,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Glaceon",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
