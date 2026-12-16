@@ -4784,7 +4784,7 @@ window.ROTATION = {
      "slot": 267,
      "species": "Wailord",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -9478,7 +9478,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Politoed",
      "level": null,
-     "hosted": 9,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
