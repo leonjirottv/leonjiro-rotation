@@ -5189,22 +5189,22 @@ window.ROTATION = {
      "slot": 254,
      "species": "Turtonator",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
+      "nature": "Hasty",
       "ability": "Shell Armor",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       26,
+       31,
        31,
        31,
        31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6908,8 +6908,24 @@ window.ROTATION = {
      "slot": 53,
      "species": "Corsola",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       26,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 54,
@@ -10672,7 +10688,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
