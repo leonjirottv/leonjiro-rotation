@@ -4853,22 +4853,22 @@ window.ROTATION = {
      "slot": 231,
      "species": "Snom",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "Shield Dust",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       30,
-       28,
-       26
+       29,
+       24,
+       31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6829,7 +6829,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Chansey",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
