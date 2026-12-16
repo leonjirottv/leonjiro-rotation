@@ -2012,7 +2012,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Flareon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -2035,7 +2035,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Fletchling",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -8140,7 +8140,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Froslass",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -8163,7 +8163,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Garchomp",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
