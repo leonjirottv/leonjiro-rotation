@@ -2265,7 +2265,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Gothita",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -8579,22 +8579,21 @@ window.ROTATION = {
      "slot": 117,
      "species": "Hatterene",
      "level": null,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
-      "nature": "Careful",
-      "ability": "Magic Bounce",
-      "abilityHidden": true,
+      "nature": "Hardy",
+      "ability": "Healer",
+      "abilityHidden": false,
       "ivs": [
        31,
-       0,
        31,
        31,
        31,
-       0
+       31,
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
