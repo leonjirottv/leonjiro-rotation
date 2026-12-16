@@ -1230,7 +1230,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Cottonee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -6773,12 +6773,12 @@ window.ROTATION = {
      "slot": 46,
      "species": "Clobbopus",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Limber",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        30,
        30,
@@ -6787,9 +6787,9 @@ window.ROTATION = {
        31,
        29
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
