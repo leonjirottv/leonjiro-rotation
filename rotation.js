@@ -1437,23 +1437,23 @@ window.ROTATION = {
      "slot": 63,
      "species": "Darumaka",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Hustle",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       23,
-       27,
+       28,
        31,
        31,
-       15,
-       20
+       31,
+       31,
+       31
       ],
-      "nature": "Naughty",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -6989,23 +6989,23 @@ window.ROTATION = {
      "slot": 54,
      "species": "Cottonee",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Prankster",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       31,
-       20,
        30,
-       29,
+       31,
+       30,
+       31,
        31
       ],
-      "nature": "Quirky",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
