@@ -2898,7 +2898,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Klink",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Docile",
@@ -4853,7 +4853,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Snom",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -6829,7 +6829,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Chansey",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6852,7 +6852,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Charizard",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
