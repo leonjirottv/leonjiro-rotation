@@ -1138,21 +1138,21 @@ window.ROTATION = {
      "slot": 50,
      "species": "Cleffa",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Cute Charm",
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Magic Guard",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
+       21,
+       27,
+       31,
+       23,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2123,7 +2123,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Golisopod",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Emergency Exit",
       "abilityHidden": false,
@@ -8764,7 +8764,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Larvitar",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
