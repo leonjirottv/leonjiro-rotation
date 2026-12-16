@@ -8625,7 +8625,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Heatmor",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
