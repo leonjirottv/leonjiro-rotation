@@ -1322,7 +1322,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Cubchoo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -1345,8 +1345,24 @@ window.ROTATION = {
      "slot": 59,
      "species": "Cubone",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 60,
@@ -6865,21 +6881,21 @@ window.ROTATION = {
      "slot": 50,
      "species": "Conkeldurr",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
+      "nature": "Hardy",
       "ability": "Iron Fist",
       "abilityHidden": true,
       "ivs": [
        31,
+       30,
        31,
        31,
        31,
-       31,
-       0
+       30
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
