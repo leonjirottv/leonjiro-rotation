@@ -1345,7 +1345,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Cubone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -6904,12 +6904,12 @@ window.ROTATION = {
      "slot": 51,
      "species": "Corphish",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Hyper Cutter",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        27,
@@ -6918,9 +6918,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
