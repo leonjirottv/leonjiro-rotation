@@ -563,7 +563,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Bergmite",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
