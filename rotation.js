@@ -2634,7 +2634,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Kirlia",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -5325,22 +5325,22 @@ window.ROTATION = {
      "slot": 262,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Hardy",
-      "ability": "Unnerve",
-      "abilityHidden": true,
+      "nature": "Timid",
+      "ability": "Pressure",
+      "abilityHidden": false,
       "ivs": [
-       19,
+       31,
        31,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7719,7 +7719,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Gible",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -8632,7 +8632,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Lunatone",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
