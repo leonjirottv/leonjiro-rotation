@@ -1207,7 +1207,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Corphish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -1230,12 +1230,12 @@ window.ROTATION = {
      "slot": 54,
      "species": "Cottonee",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Infiltrator",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1244,9 +1244,9 @@ window.ROTATION = {
        31,
        27
       ],
-      "nature": "Modest",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -6750,7 +6750,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Cleffa",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
