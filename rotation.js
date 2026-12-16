@@ -4273,7 +4273,7 @@ window.ROTATION = {
      "slot": 242,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -9408,22 +9408,22 @@ window.ROTATION = {
      "slot": 210,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
-      "gender": "Female",
-      "nature": "Rash",
-      "ability": "Pickup",
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Frisk",
       "abilityHidden": false,
       "ivs": [
        31,
-       29,
        31,
        31,
-       22,
-       31
+       31,
+       31,
+       30
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "none",
       "gmax": false
      }
     },
@@ -9432,14 +9432,14 @@ window.ROTATION = {
      "species": "Pumpkaboo",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 3
     },
     {
      "slot": 212,
      "species": "Pumpkaboo",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 3
     },
     {
      "slot": 213,
