@@ -4991,12 +4991,12 @@ window.ROTATION = {
      "slot": 276,
      "species": "Wooper",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5005,9 +5005,9 @@ window.ROTATION = {
        26,
        27
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6744,7 +6744,7 @@ window.ROTATION = {
      "slot": 71,
      "species": "Drakloak",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -6767,8 +6767,24 @@ window.ROTATION = {
      "slot": 72,
      "species": "Drampa",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 73,
