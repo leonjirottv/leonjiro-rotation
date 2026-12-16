@@ -4968,22 +4968,22 @@ window.ROTATION = {
      "slot": 275,
      "species": "Wooloo",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Run Away",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       31,
+       30,
        31,
        31,
-       5
+       31,
+       31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -5726,29 +5726,6 @@ window.ROTATION = {
      "slot": 26,
      "species": "Beldum",
      "level": null,
-     "hosted": 0,
-     "stats": {
-      "ability": "Clear Body",
-      "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       19
-      ],
-      "nature": "Timid",
-      "shiny": "square",
-      "stars": null
-     }
-    },
-    {
-     "slot": 27,
-     "species": "Bergmite",
-     "level": null,
      "hosted": 10,
      "stats": {
       "gender": "Genderless",
@@ -5769,8 +5746,8 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 28,
-     "species": "Bewear",
+     "slot": 27,
+     "species": "Bergmite",
      "level": null,
      "hosted": 18,
      "stats": {
@@ -5792,8 +5769,8 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 29,
-     "species": "Binacle",
+     "slot": 28,
+     "species": "Bewear",
      "level": null,
      "hosted": 4,
      "stats": {
@@ -5815,8 +5792,8 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 30,
-     "species": "Bisharp",
+     "slot": 29,
+     "species": "Binacle",
      "level": null,
      "hosted": 4,
      "stats": {
@@ -5838,8 +5815,8 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 31,
-     "species": "Blastoise",
+     "slot": 30,
+     "species": "Bisharp",
      "level": null,
      "hosted": 8,
      "stats": {
@@ -5861,8 +5838,8 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 32,
-     "species": "Blipbug",
+     "slot": 31,
+     "species": "Blastoise",
      "level": null,
      "hosted": 4,
      "stats": {
@@ -5884,8 +5861,8 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 33,
-     "species": "Bouffalant",
+     "slot": 32,
+     "species": "Blipbug",
      "level": null,
      "hosted": 4,
      "stats": {
@@ -5907,8 +5884,8 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 34,
-     "species": "Bounsweet",
+     "slot": 33,
+     "species": "Bouffalant",
      "level": null,
      "hosted": 4,
      "stats": {
@@ -5930,8 +5907,8 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 35,
-     "species": "Budew",
+     "slot": 34,
+     "species": "Bounsweet",
      "level": null,
      "hosted": 8,
      "stats": {
@@ -5953,8 +5930,8 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 36,
-     "species": "Carbink",
+     "slot": 35,
+     "species": "Budew",
      "level": null,
      "hosted": 6,
      "stats": {
@@ -5976,8 +5953,8 @@ window.ROTATION = {
      }
     },
     {
-     "slot": 37,
-     "species": "Centiskorch",
+     "slot": 36,
+     "species": "Carbink",
      "level": null,
      "hosted": 6,
      "stats": {
@@ -5997,6 +5974,12 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 37,
+     "species": "Centiskorch",
+     "level": null,
+     "hosted": 0
     },
     {
      "slot": 38,
@@ -6738,7 +6721,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Dragonite",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -6761,8 +6744,24 @@ window.ROTATION = {
      "slot": 71,
      "species": "Drakloak",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     }
     },
     {
      "slot": 72,
@@ -9016,7 +9015,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Palossand",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Water Compaction",
       "abilityHidden": false,
