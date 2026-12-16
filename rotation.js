@@ -2472,7 +2472,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Grubbin",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -2486,7 +2486,7 @@ window.ROTATION = {
        24,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8765,11 +8765,26 @@ window.ROTATION = {
     },
     {
      "slot": 121,
-     "species": "Heracross",
+     "species": "Elekid",
      "level": null,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 122,
