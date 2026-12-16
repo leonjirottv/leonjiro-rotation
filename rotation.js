@@ -2397,7 +2397,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Haxorus",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -2616,7 +2616,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Jolteon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -5844,7 +5844,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 297,
+   "known": 298,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -8069,7 +8069,26 @@ window.ROTATION = {
     },
     {
      "slot": 97,
-     "species": null
+     "species": "Flareon",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 98,
