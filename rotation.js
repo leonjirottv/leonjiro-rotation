@@ -5014,8 +5014,24 @@ window.ROTATION = {
      "slot": 277,
      "species": "Wynaut",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       26,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 278,
@@ -6790,12 +6806,12 @@ window.ROTATION = {
      "slot": 73,
      "species": "Dratini",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Shed Skin",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6804,9 +6820,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9054,7 +9070,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Pancham",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Iron Fist",
       "abilityHidden": false,
