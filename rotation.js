@@ -5166,9 +5166,26 @@ window.ROTATION = {
     },
     {
      "slot": 283,
-     "species": "Zubat",
+     "species": "Sandshrew",
      "level": null,
-     "hosted": 0
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     }
    ]
   },
@@ -6960,7 +6977,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Duosion",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
