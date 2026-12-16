@@ -1782,7 +1782,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Electrike",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -5812,7 +5812,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 281,
+   "known": 282,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -7531,7 +7531,26 @@ window.ROTATION = {
     },
     {
      "slot": 75,
-     "species": null
+     "species": "Druddigon",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Sheer Force",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 76,
