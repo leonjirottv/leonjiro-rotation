@@ -2728,7 +2728,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Klink",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Docile",
@@ -2751,7 +2751,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Klinklang",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -8855,23 +8855,23 @@ window.ROTATION = {
      "slot": 160,
      "species": "Mantine",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
-       29,
+       31,
        31,
        31,
        31
       ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
