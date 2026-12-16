@@ -425,7 +425,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Bagon",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -5844,7 +5844,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 299,
+   "known": 300,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -8115,7 +8115,26 @@ window.ROTATION = {
     },
     {
      "slot": 99,
-     "species": null
+     "species": "Frillish",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       23,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 100,
