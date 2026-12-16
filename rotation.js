@@ -1161,7 +1161,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Cleffa",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7971,21 +7971,21 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gengar",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
+      "gender": "Male",
+      "nature": "Bold",
       "ability": "Cursed Body",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": true
      }
