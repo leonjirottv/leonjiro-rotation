@@ -1184,7 +1184,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Comfey",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -1207,12 +1207,12 @@ window.ROTATION = {
      "slot": 53,
      "species": "Corphish",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Serious",
       "ability": "Hyper Cutter",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        26,
        27,
@@ -1221,9 +1221,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6750,12 +6750,12 @@ window.ROTATION = {
      "slot": 45,
      "species": "Cleffa",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Cute Charm",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6764,9 +6764,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7971,7 +7971,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gengar",
      "level": null,
-     "hosted": 25,
+     "hosted": 26,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
