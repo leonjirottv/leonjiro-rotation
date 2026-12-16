@@ -1943,7 +1943,7 @@ window.ROTATION = {
      "slot": 85,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -7871,8 +7871,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Emolga",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7886,7 +7885,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
