@@ -2365,7 +2365,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Haxorus",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -7356,24 +7356,23 @@ window.ROTATION = {
      "slot": 68,
      "species": "Dragapult",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
-      "ability": "Cursed Body",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
       "ivs": [
-       28,
        31,
        31,
        31,
-       28,
+       31,
+       31,
        31
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
      }
     },
     {
