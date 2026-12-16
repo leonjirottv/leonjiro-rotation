@@ -5307,7 +5307,7 @@ window.ROTATION = {
      "slot": 257,
      "species": "Umbreon",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -5844,7 +5844,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 295,
+   "known": 296,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -8023,7 +8023,26 @@ window.ROTATION = {
     },
     {
      "slot": 95,
-     "species": null
+     "species": "Feebas",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Adaptability",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 96,
