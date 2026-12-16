@@ -678,7 +678,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Blastoise",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
