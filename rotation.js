@@ -4784,7 +4784,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Smoochum",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -6944,22 +6944,22 @@ window.ROTATION = {
      "slot": 43,
      "species": "Chinchou",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
-      "nature": "Hasty",
+      "nature": "Serious",
       "ability": "Volt Absorb",
       "abilityHidden": false,
       "ivs": [
-       14,
-       24,
-       20,
+       31,
+       29,
+       31,
        31,
        31,
        31
       ],
-      "stars": null,
-      "shiny": "square",
+      "stars": 3,
+      "shiny": "star",
       "gmax": false
      }
     },
