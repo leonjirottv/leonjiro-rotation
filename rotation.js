@@ -2951,7 +2951,7 @@ window.ROTATION = {
      "slot": 254,
      "species": "Magnezone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -4629,8 +4629,24 @@ window.ROTATION = {
      "slot": 54,
      "species": "Corsola",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 3
+     "hosted": 16,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 55,
