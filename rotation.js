@@ -2610,7 +2610,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -5957,7 +5957,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Zorua",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -8094,7 +8094,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Exploud",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
