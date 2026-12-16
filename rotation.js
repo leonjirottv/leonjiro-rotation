@@ -2541,7 +2541,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Haxorus",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -6777,22 +6777,22 @@ window.ROTATION = {
      "slot": 35,
      "species": "Budew",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Rash",
-      "ability": "Natural Cure",
+      "nature": "Brave",
+      "ability": "Poison Point",
       "abilityHidden": false,
       "ivs": [
-       13,
+       28,
        31,
-       29,
        31,
-       30,
+       31,
+       31,
        31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
