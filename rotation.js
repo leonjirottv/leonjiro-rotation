@@ -4676,8 +4676,24 @@ window.ROTATION = {
      "slot": 263,
      "species": "Venusaur",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 4
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 264,
@@ -9468,7 +9484,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
