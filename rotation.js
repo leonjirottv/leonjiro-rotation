@@ -2174,7 +2174,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Jellicent",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -6146,8 +6146,24 @@ window.ROTATION = {
      "slot": 55,
      "species": "Cottonee",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Prankster",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 56,
