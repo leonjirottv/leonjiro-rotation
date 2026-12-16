@@ -4121,8 +4121,24 @@ window.ROTATION = {
      "slot": 234,
      "species": "Snom",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       29,
+       24,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 235,
@@ -6898,7 +6914,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Dugtrio",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
