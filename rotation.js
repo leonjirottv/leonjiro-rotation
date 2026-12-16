@@ -2403,7 +2403,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
