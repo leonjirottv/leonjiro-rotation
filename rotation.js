@@ -1184,22 +1184,22 @@ window.ROTATION = {
      "slot": 52,
      "species": "Comfey",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naughty",
+      "nature": "Calm",
       "ability": "Triage",
       "abilityHidden": false,
       "ivs": [
-       30,
+       31,
        31,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7971,7 +7971,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gengar",
      "level": null,
-     "hosted": 24,
+     "hosted": 25,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
