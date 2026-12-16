@@ -2702,7 +2702,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
