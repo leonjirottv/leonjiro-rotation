@@ -4922,8 +4922,24 @@ window.ROTATION = {
      "slot": 273,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Schooling",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 274,
@@ -6676,7 +6692,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Dragalge",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
