@@ -1690,7 +1690,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Dunsparce",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -2365,7 +2365,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Haxorus",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -5796,7 +5796,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 314,
-   "known": 276,
+   "known": 277,
    "listChanged": "2026-12-15 16:13:05",
    "slots": [
     {
@@ -7308,7 +7308,26 @@ window.ROTATION = {
     },
     {
      "slot": 66,
-     "species": null
+     "species": "Dracozolt",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Quiet",
+      "ability": "Sand Rush",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 67,
