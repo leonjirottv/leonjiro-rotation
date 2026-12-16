@@ -2705,7 +2705,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Klefki",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -2728,7 +2728,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Klink",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Docile",
@@ -8207,23 +8207,23 @@ window.ROTATION = {
      "slot": 129,
      "species": "Jellicent",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       22,
        31,
        31,
-       25,
+       31,
+       31,
        31
       ],
-      "nature": "Quirky",
-      "shiny": "square",
-      "stars": 5
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
