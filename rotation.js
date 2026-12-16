@@ -4830,8 +4830,24 @@ window.ROTATION = {
      "slot": 269,
      "species": "Weavile",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Pressure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 270,
@@ -9494,7 +9510,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Politoed",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
