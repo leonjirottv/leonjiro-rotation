@@ -2587,23 +2587,23 @@ window.ROTATION = {
      "slot": 113,
      "species": "Helioptile",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Dry Skin",
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Sand Veil",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
+       30,
        31,
        31,
        31,
        31,
-       31,
-       22
+       31
       ],
-      "nature": "Serious",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -6875,7 +6875,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Charmander",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
