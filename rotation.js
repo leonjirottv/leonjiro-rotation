@@ -2357,7 +2357,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Gothorita",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -2371,7 +2371,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
