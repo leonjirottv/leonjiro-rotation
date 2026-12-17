@@ -1046,8 +1046,24 @@ window.ROTATION = {
      "slot": 46,
      "species": "Cherubi",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       29,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 47,
@@ -8130,7 +8146,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Honedge",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -8153,22 +8169,22 @@ window.ROTATION = {
      "slot": 128,
      "species": "Horsea",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Rash",
-      "ability": "Damp",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Sniper",
+      "abilityHidden": false,
       "ivs": [
        31,
-       27,
-       13,
        31,
-       29,
-       1
+       31,
+       31,
+       28,
+       30
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
