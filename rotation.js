@@ -2659,7 +2659,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Indeedee",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -9629,7 +9629,7 @@ window.ROTATION = {
      "slot": 189,
      "species": "Morpeko",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -9652,23 +9652,23 @@ window.ROTATION = {
      "slot": 190,
      "species": "MrMime",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Screen Cleaner",
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Vital Spirit",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       30
+       31
       ],
-      "nature": "Bashful",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
