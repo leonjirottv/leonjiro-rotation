@@ -931,7 +931,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Chandelure",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -8013,7 +8013,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Heracross",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -8036,23 +8036,23 @@ window.ROTATION = {
      "slot": 125,
      "species": "Hitmonchan",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Iron Fist",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Relaxed",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
       "ivs": [
-       28,
-       17,
+       31,
+       31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Lonely",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
