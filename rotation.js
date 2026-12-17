@@ -607,10 +607,26 @@ window.ROTATION = {
     },
     {
      "slot": 27,
-     "species": "Binacle",
+     "species": "Roggenrola",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       28,
+       8,
+       31,
+       21,
+       16
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 28,
@@ -7461,21 +7477,21 @@ window.ROTATION = {
      "slot": 107,
      "species": "Gible",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
+      "nature": "Sassy",
       "ability": "Sand Veil",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       31,
+       29,
        31,
        31,
-       5
+       30,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
