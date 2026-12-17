@@ -1069,8 +1069,24 @@ window.ROTATION = {
      "slot": 47,
      "species": "Chewtle",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       22,
+       23,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 48,
@@ -8169,7 +8185,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Horsea",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
