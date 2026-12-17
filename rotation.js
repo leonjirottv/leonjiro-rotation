@@ -2441,7 +2441,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Hitmonlee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -8645,22 +8645,22 @@ window.ROTATION = {
      "slot": 182,
      "species": "Mienshao",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Reckless",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
        31,
        31,
-       5
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
