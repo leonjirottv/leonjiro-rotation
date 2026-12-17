@@ -1805,7 +1805,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Electrike",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -1828,21 +1828,21 @@ window.ROTATION = {
      "slot": 80,
      "species": "Elekid",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
+      "nature": "Hasty",
       "ability": "Static",
       "abilityHidden": false,
       "ivs": [
-       24,
        31,
        31,
-       29,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7607,7 +7607,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
