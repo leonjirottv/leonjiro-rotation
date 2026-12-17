@@ -2418,7 +2418,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -2441,12 +2441,12 @@ window.ROTATION = {
      "slot": 129,
      "species": "Hitmonlee",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Reckless",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        17,
@@ -2455,9 +2455,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8622,7 +8622,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Mienfoo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
