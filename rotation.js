@@ -2170,7 +2170,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Haxorus",
      "level": null,
-     "hosted": 18,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -7670,21 +7670,21 @@ window.ROTATION = {
      "slot": 114,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
