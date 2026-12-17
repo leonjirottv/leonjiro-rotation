@@ -724,7 +724,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Bonsly",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -747,12 +747,12 @@ window.ROTATION = {
      "slot": 33,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
       "ability": "Soundproof",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -761,9 +761,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -7732,7 +7732,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
