@@ -2065,12 +2065,12 @@ window.ROTATION = {
      "slot": 91,
      "species": "Fletchling",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Big Pecks",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2079,9 +2079,9 @@ window.ROTATION = {
        16,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8029,7 +8029,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Luxio",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
