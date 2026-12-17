@@ -1391,7 +1391,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -7465,7 +7465,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Garchomp",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -7879,7 +7879,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Heatmor",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
