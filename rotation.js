@@ -1000,7 +1000,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Charizard",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -1023,12 +1023,12 @@ window.ROTATION = {
      "slot": 45,
      "species": "Charmander",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Blaze",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1037,9 +1037,9 @@ window.ROTATION = {
        11,
        30
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8107,7 +8107,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Hitmontop",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
