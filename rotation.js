@@ -816,8 +816,24 @@ window.ROTATION = {
      "slot": 36,
      "species": "Bronzor",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Mild",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 37,
@@ -7817,21 +7833,21 @@ window.ROTATION = {
      "slot": 119,
      "species": "Hatterene",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
-      "nature": "Careful",
-      "ability": "Magic Bounce",
-      "abilityHidden": true,
+      "nature": "Hardy",
+      "ability": "Healer",
+      "abilityHidden": false,
       "ivs": [
        31,
-       0,
        31,
        31,
        31,
-       0
+       31,
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8539,7 +8555,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Magby",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
