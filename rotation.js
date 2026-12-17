@@ -1230,7 +1230,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Corphish",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -1253,12 +1253,12 @@ window.ROTATION = {
      "slot": 55,
      "species": "Cottonee",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Infiltrator",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1267,9 +1267,9 @@ window.ROTATION = {
        31,
        27
       ],
-      "nature": "Modest",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -8293,7 +8293,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Jynx",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -8316,7 +8316,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Kabutops",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
