@@ -540,7 +540,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Beldum",
      "level": null,
-     "hosted": 35,
+     "hosted": 36,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -7392,7 +7392,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Gastly",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7415,21 +7415,21 @@ window.ROTATION = {
      "slot": 105,
      "species": "Gengar",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
+      "gender": "Male",
+      "nature": "Bold",
       "ability": "Cursed Body",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": true
      }
