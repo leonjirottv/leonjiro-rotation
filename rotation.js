@@ -908,7 +908,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Carvanha",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -931,7 +931,24 @@ window.ROTATION = {
      "slot": 41,
      "species": "Chandelure",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Infiltrator",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 42,
@@ -7996,8 +8013,24 @@ window.ROTATION = {
      "slot": 124,
      "species": "Heracross",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Moxie",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 125,
