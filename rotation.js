@@ -3471,23 +3471,23 @@ window.ROTATION = {
      "slot": 194,
      "species": "Omanyte",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Shell Armor",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Naive",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
       "ivs": [
        31,
+       30,
        31,
        31,
-       29,
-       20,
+       31,
        31
       ],
-      "nature": "Relaxed",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -8539,7 +8539,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Mareanie",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
