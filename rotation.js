@@ -379,22 +379,22 @@ window.ROTATION = {
      "slot": 17,
      "species": "Azurill",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
-      "nature": "Gentle",
-      "ability": "Huge Power",
+      "nature": "Impish",
+      "ability": "Thick Fat",
       "abilityHidden": false,
       "ivs": [
-       24,
-       25,
        31,
-       30,
-       7,
-       22
+       31,
+       31,
+       29,
+       31,
+       30
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7238,12 +7238,12 @@ window.ROTATION = {
      "slot": 98,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Iron Barbs",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7252,9 +7252,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
