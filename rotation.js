@@ -517,7 +517,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Basculin",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -540,7 +540,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Beldum",
      "level": null,
-     "hosted": 34,
+     "hosted": 35,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -7392,12 +7392,12 @@ window.ROTATION = {
      "slot": 104,
      "species": "Gastly",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Levitate",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7406,9 +7406,9 @@ window.ROTATION = {
        31,
        23
       ],
-      "nature": "Hasty",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
