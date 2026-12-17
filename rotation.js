@@ -1092,7 +1092,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Chinchou",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -1115,12 +1115,12 @@ window.ROTATION = {
      "slot": 49,
      "species": "Cinccino",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Skill Link",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Technician",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -1129,7 +1129,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8208,8 +8208,24 @@ window.ROTATION = {
      "slot": 129,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Cute Charm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 130,
