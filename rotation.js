@@ -609,7 +609,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -1311,7 +1311,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -1325,7 +1325,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7500,12 +7500,12 @@ window.ROTATION = {
      "slot": 108,
      "species": "Gigalith",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Sturdy",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7514,9 +7514,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
