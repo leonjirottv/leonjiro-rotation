@@ -2580,7 +2580,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Impidimp",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -8783,22 +8783,22 @@ window.ROTATION = {
      "slot": 188,
      "species": "Morelull",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Bashful",
-      "ability": "Effect Spore",
+      "nature": "Serious",
+      "ability": "Illuminate",
       "abilityHidden": false,
       "ivs": [
        31,
-       30,
-       16,
-       9,
+       29,
        31,
-       29
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": 3,
+      "shiny": "star",
       "gmax": false
      }
     },
