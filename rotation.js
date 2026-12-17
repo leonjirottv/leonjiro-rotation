@@ -2453,8 +2453,24 @@ window.ROTATION = {
      "slot": 117,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 118,
@@ -11918,23 +11934,23 @@ window.ROTATION = {
      "slot": 333,
      "species": "Wynaut",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Shadow Tag",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       31,
+       31,
+       31,
+       31,
+       29
       ],
-      "nature": "Naive",
-      "shiny": "square",
-      "stars": null
+      "stars": 1,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
