@@ -471,7 +471,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -494,23 +494,23 @@ window.ROTATION = {
      "slot": 22,
      "species": "Barboach",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Modest",
       "ability": "Anticipation",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       6,
-       16,
-       19,
        31,
-       30
+       31,
+       31,
+       31,
+       29
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -7346,12 +7346,12 @@ window.ROTATION = {
      "slot": 102,
      "species": "Froslass",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Snow Cloak",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7360,9 +7360,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
