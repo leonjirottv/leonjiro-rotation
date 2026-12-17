@@ -2090,12 +2090,12 @@ window.ROTATION = {
      "slot": 113,
      "species": "Haxorus",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Rivalry",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2104,9 +2104,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7200,7 +7200,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Elekid",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7223,7 +7223,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Elgyem",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
