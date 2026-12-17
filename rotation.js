@@ -885,8 +885,24 @@ window.ROTATION = {
      "slot": 39,
      "species": "Carbink",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Relaxed",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 40,
@@ -7465,7 +7481,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Garchomp",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -7925,8 +7941,24 @@ window.ROTATION = {
      "slot": 123,
      "species": "Heracross",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Moxie",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 124,
