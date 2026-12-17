@@ -1877,21 +1877,21 @@ window.ROTATION = {
      "slot": 101,
      "species": "Fomantis",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
+      "gender": "Female",
+      "nature": "Serious",
       "ability": "Leaf Guard",
       "abilityHidden": false,
       "ivs": [
-       29,
-       31,
-       20,
        27,
+       16,
        31,
-       31
+       31,
+       31,
+       28
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8311,7 +8311,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Lunatone",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
