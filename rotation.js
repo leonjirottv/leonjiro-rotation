@@ -1414,22 +1414,22 @@ window.ROTATION = {
      "slot": 62,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
+      "nature": "Bold",
       "ability": "Honey Gather",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
-       31
+       31,
+       31,
+       31,
+       31,
+       26
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6717,22 +6717,22 @@ window.ROTATION = {
      "slot": 60,
      "species": "Cryogonal",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Genderless",
-      "nature": "Modest",
+      "nature": "Careful",
       "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       23,
+       31,
        31,
        31
       ],
       "stars": 4,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -8470,7 +8470,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Klinklang",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
