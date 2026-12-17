@@ -1092,22 +1092,22 @@ window.ROTATION = {
      "slot": 48,
      "species": "Chinchou",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Female",
+      "gender": "Male",
       "nature": "Quiet",
-      "ability": "Illuminate",
+      "ability": "Volt Absorb",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       30,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": 3,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -8801,23 +8801,23 @@ window.ROTATION = {
      "slot": 159,
      "species": "Magnemite",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Gentle",
       "ability": "Magnet Pull",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
-       17,
        31,
-       22,
-       17,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "nature": "Bold",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
