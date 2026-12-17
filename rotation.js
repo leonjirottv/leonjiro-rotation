@@ -1851,8 +1851,24 @@ window.ROTATION = {
      "slot": 81,
      "species": "Elgyem",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       27,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 82,
@@ -8855,8 +8871,24 @@ window.ROTATION = {
      "slot": 153,
      "species": "Lurantis",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 154,
