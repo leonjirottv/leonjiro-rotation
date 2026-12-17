@@ -1322,7 +1322,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Crobat",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -1345,12 +1345,12 @@ window.ROTATION = {
      "slot": 59,
      "species": "Cubchoo",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Slush Rush",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        30,
        31,
@@ -1359,9 +1359,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Mild",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -8385,7 +8385,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Karrablast",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -8408,23 +8408,23 @@ window.ROTATION = {
      "slot": 137,
      "species": "Kingdra",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "ability": "Swift Swim",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Docile",
+      "ability": "Sniper",
+      "abilityHidden": false,
       "ivs": [
        31,
-       30,
+       31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Lonely",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
