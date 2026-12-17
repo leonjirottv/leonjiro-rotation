@@ -977,8 +977,24 @@ window.ROTATION = {
      "slot": 43,
      "species": "Charizard",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 8
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": true
+     }
     },
     {
      "slot": 44,
@@ -11469,23 +11485,23 @@ window.ROTATION = {
      "slot": 305,
      "species": "Weezing",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Misty Surge",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
-       30,
+       31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Quirky",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
