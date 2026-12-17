@@ -2522,7 +2522,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -8885,7 +8885,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Lunatone",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
