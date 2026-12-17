@@ -1785,23 +1785,23 @@ window.ROTATION = {
      "slot": 97,
      "species": "Flapple",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
-      "ability": "Ripen",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Brave",
+      "ability": "Gluttony",
+      "abilityHidden": false,
       "ivs": [
        31,
-       30,
+       31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Lonely",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
@@ -1809,23 +1809,7 @@ window.ROTATION = {
      "species": "Flapple",
      "level": null,
      "hosted": 0,
-     "stats": {
-      "ability": "Ripen",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       30,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Lonely",
-      "shiny": "square",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 99,
@@ -7183,8 +7167,24 @@ window.ROTATION = {
      "slot": 105,
      "species": "Exploud",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 106,
