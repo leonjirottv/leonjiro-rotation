@@ -379,7 +379,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Azurill",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -402,21 +402,21 @@ window.ROTATION = {
      "slot": 18,
      "species": "Bagon",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
+      "nature": "Hasty",
       "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
        31,
        31,
-       5
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7238,7 +7238,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
