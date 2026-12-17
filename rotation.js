@@ -149,23 +149,23 @@ window.ROTATION = {
      "slot": 7,
      "species": "Alcremie",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Aroma Veil",
-      "abilityHidden": true,
+      "nature": "Docile",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
-      "gmax": true
+      "gmax": false
      }
     },
     {
@@ -3219,7 +3219,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Ninetales",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -7331,7 +7331,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Espurr",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
