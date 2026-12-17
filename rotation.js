@@ -1644,12 +1644,12 @@ window.ROTATION = {
      "slot": 72,
      "species": "Druddigon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Rough Skin",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1658,9 +1658,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6726,7 +6726,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Crustle",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6816,8 +6816,24 @@ window.ROTATION = {
      "slot": 65,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2
+     "hosted": 15,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Modest",
+      "ability": "Steelworker",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 66,
