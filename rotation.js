@@ -1782,8 +1782,24 @@ window.ROTATION = {
      "slot": 78,
      "species": "Eevee",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Adaptability",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 79,
@@ -2522,7 +2538,7 @@ window.ROTATION = {
      "slot": 122,
      "species": "Indeedee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -8695,23 +8711,23 @@ window.ROTATION = {
      "slot": 146,
      "species": "Lileep",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Suction Cups",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       30
+       31
       ],
-      "nature": "Impish",
-      "shiny": "square",
-      "stars": null
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
