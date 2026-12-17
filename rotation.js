@@ -2905,7 +2905,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Lucario",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -11354,23 +11354,23 @@ window.ROTATION = {
      "slot": 300,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Unnerve",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Modest",
+      "ability": "Pressure",
+      "abilityHidden": false,
       "ivs": [
        31,
-       21,
+       31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Rash",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
