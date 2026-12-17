@@ -2705,7 +2705,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Inkay",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -4620,7 +4620,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Seedot",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -9681,7 +9681,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Munchlax",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
