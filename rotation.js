@@ -3578,23 +3578,23 @@ window.ROTATION = {
      "slot": 207,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Frisk",
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Pickup",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
-       31,
+       30,
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": 2,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8113,8 +8113,24 @@ window.ROTATION = {
      "slot": 170,
      "species": "Magby",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 171,
