@@ -264,7 +264,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Cradily",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -287,8 +287,24 @@ window.ROTATION = {
      "slot": 13,
      "species": "Aron",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 11,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 14,
@@ -9357,28 +9373,44 @@ window.ROTATION = {
      "species": "Pumpkaboo",
      "level": null,
      "hosted": 8,
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 210,
      "species": "Pumpkaboo",
      "level": null,
      "hosted": 8,
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 211,
      "species": "Pumpkaboo",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 212,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     }
     },
     {
      "slot": 213,
