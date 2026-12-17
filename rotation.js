@@ -5145,7 +5145,7 @@ window.ROTATION = {
      "slot": 294,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -11352,7 +11352,7 @@ window.ROTATION = {
      "slot": 327,
      "species": "Weezing",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
