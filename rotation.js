@@ -1552,7 +1552,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -8555,23 +8555,23 @@ window.ROTATION = {
      "slot": 142,
      "species": "Larvesta",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Careful",
       "ability": "Flame Body",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       13,
-       26
+       31,
+       31
       ],
-      "nature": "Quirky",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
