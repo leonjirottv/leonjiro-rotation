@@ -1493,7 +1493,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -8941,8 +8941,24 @@ window.ROTATION = {
      "slot": 160,
      "species": "Lileep",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Suction Cups",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 161,
