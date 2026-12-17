@@ -1785,7 +1785,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Flapple",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -8203,23 +8203,23 @@ window.ROTATION = {
      "slot": 162,
      "species": "Litwick",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
       "ability": "Flame Body",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       23,
+       26,
+       31,
+       31,
        27,
        31,
-       31,
-       15,
-       20
+       31
       ],
-      "nature": "Naughty",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
