@@ -262,14 +262,14 @@ window.ROTATION = {
     },
     {
      "slot": 12,
-     "species": "Armaldo",
+     "species": "Cradily",
      "level": null,
-     "hosted": 0,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Battle Armor",
-      "abilityHidden": false,
+      "nature": "Brave",
+      "ability": "Storm Drain",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -278,7 +278,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7176,7 +7176,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Gurdurr",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
