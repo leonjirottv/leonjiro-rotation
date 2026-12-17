@@ -2338,7 +2338,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Gothita",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2361,8 +2361,24 @@ window.ROTATION = {
      "slot": 113,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Shadow Tag",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 114,
@@ -8773,7 +8789,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Lunatone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
