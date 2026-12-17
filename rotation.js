@@ -1667,7 +1667,7 @@ window.ROTATION = {
      "slot": 73,
      "species": "Dubwool",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -6816,7 +6816,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -8610,23 +8610,23 @@ window.ROTATION = {
      "slot": 143,
      "species": "Larvitar",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Guts",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       18,
+       31,
        31
       ],
-      "nature": "Modest",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
