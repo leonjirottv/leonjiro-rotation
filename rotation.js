@@ -4655,7 +4655,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Umbreon",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -7108,7 +7108,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Eevee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -7131,7 +7131,7 @@ window.ROTATION = {
      "slot": 85,
      "species": "Eiscue",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
