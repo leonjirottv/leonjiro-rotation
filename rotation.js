@@ -2545,7 +2545,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Grubbin",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -9453,7 +9453,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Mamoswine",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
