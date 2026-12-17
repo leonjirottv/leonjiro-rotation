@@ -1782,7 +1782,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Eevee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -1805,7 +1805,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Electrike",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -7607,7 +7607,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
