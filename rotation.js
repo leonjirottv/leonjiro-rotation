@@ -584,12 +584,12 @@ window.ROTATION = {
      "slot": 28,
      "species": "Bisharp",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Defiant",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -598,9 +598,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7223,7 +7223,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Elgyem",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
