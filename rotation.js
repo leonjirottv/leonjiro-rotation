@@ -3045,7 +3045,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Mawile",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -8262,22 +8262,22 @@ window.ROTATION = {
      "slot": 166,
      "species": "Lunatone",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
-      "nature": "Lax",
+      "nature": "Lonely",
       "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
        31,
-       21,
+       31,
        31,
        31,
        31,
        31
       ],
       "stars": 5,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
