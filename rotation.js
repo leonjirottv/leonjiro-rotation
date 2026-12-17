@@ -2464,8 +2464,24 @@ window.ROTATION = {
      "slot": 130,
      "species": "Honedge",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "No Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 131,
@@ -8668,10 +8684,10 @@ window.ROTATION = {
      "slot": 183,
      "species": "Milotic",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Marvel Scale",
       "abilityHidden": false,
       "ivs": [
@@ -8682,7 +8698,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
