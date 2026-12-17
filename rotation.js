@@ -1898,24 +1898,24 @@ window.ROTATION = {
     },
     {
      "slot": 102,
-     "species": "Foongus",
+     "species": "Tangela",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Regenerator",
-      "abilityHidden": true,
+      "nature": "Calm",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
       "ivs": [
-       29,
+       24,
        31,
-       29,
-       20,
-       27,
+       31,
+       13,
+       7,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "none",
       "gmax": false
      }
     },
@@ -3015,7 +3015,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Mareanie",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -9470,8 +9470,24 @@ window.ROTATION = {
      "slot": 229,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 230,
