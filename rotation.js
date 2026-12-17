@@ -1946,8 +1946,24 @@ window.ROTATION = {
      "slot": 104,
      "species": "Frillish",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       13,
+       31,
+       22,
+       23,
+       28,
+       29
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 105,
@@ -10034,8 +10050,24 @@ window.ROTATION = {
      "slot": 264,
      "species": "Seismitoad",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Water Absorb",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 265,
