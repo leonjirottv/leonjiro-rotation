@@ -103,7 +103,7 @@ window.ROTATION = {
      "slot": 5,
      "species": "Aerodactyl",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -7085,7 +7085,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Eevee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -7108,7 +7108,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Eevee",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
