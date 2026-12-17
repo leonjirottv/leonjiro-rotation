@@ -310,7 +310,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -9379,8 +9379,24 @@ window.ROTATION = {
      "slot": 210,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 4
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Frisk",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     }
     },
     {
      "slot": 211,
