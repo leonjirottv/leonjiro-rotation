@@ -770,7 +770,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -793,7 +793,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Braviary",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -7794,22 +7794,22 @@ window.ROTATION = {
      "slot": 118,
      "species": "Grubbin",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
-      "gender": "Male",
-      "nature": "Quirky",
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Swarm",
       "abilityHidden": false,
       "ivs": [
        31,
-       28,
-       19,
        31,
-       24,
-       31
+       31,
+       31,
+       31,
+       25
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
