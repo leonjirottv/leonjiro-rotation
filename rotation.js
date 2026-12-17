@@ -218,7 +218,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Arctovish",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -232,7 +232,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7153,8 +7153,24 @@ window.ROTATION = {
      "slot": 95,
      "species": "Exploud",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 96,
