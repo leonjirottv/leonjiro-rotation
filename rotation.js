@@ -632,7 +632,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Bisharp",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -7523,7 +7523,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Glaceon",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -7546,8 +7546,24 @@ window.ROTATION = {
      "slot": 110,
      "species": "Goldeen",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 111,
