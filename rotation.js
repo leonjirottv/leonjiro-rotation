@@ -1713,7 +1713,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Dunsparce",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -1727,7 +1727,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7414,7 +7414,7 @@ window.ROTATION = {
      "slot": 91,
      "species": "Escavalier",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -8610,7 +8610,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Larvitar",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
