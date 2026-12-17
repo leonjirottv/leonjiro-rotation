@@ -2773,7 +2773,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Koffing",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -8052,10 +8052,10 @@ window.ROTATION = {
      "slot": 154,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Tough Claws",
       "abilityHidden": true,
       "ivs": [
@@ -8066,7 +8066,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
