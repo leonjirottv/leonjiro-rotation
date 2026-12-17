@@ -678,7 +678,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Blastoise",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -7647,7 +7647,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
