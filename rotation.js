@@ -2628,12 +2628,12 @@ window.ROTATION = {
      "slot": 128,
      "species": "Jynx",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Bold",
       "ability": "Dry Skin",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2642,9 +2642,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6541,7 +6541,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Dracovish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -8029,10 +8029,10 @@ window.ROTATION = {
      "slot": 153,
      "species": "Luxio",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Lax",
+      "gender": "Male",
+      "nature": "Docile",
       "ability": "Rivalry",
       "abilityHidden": false,
       "ivs": [
@@ -8040,11 +8040,11 @@ window.ROTATION = {
        31,
        31,
        31,
-       30,
+       31,
        31
       ],
-      "stars": 4,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
