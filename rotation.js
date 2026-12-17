@@ -1762,21 +1762,21 @@ window.ROTATION = {
      "slot": 96,
      "species": "Feebas",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Swift Swim",
-      "abilityHidden": false,
+      "nature": "Gentle",
+      "ability": "Adaptability",
+      "abilityHidden": true,
       "ivs": [
-       13,
-       22,
-       14,
-       24,
-       17,
+       31,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6589,7 +6589,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Cryogonal",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
