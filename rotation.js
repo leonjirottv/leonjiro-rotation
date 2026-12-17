@@ -2326,21 +2326,21 @@ window.ROTATION = {
      "slot": 124,
      "species": "Hawlucha",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Mold Breaker",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Unburden",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       15,
-       16,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8514,23 +8514,23 @@ window.ROTATION = {
      "slot": 177,
      "species": "Maractus",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Chlorophyll",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       21
+       31
       ],
-      "nature": "Hardy",
-      "shiny": "square",
-      "stars": null
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
