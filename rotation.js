@@ -1943,8 +1943,24 @@ window.ROTATION = {
      "slot": 85,
      "species": "Exeggcute",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 86,
@@ -5902,7 +5918,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Lotad",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
