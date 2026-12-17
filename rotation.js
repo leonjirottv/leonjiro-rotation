@@ -1896,12 +1896,12 @@ window.ROTATION = {
      "slot": 106,
      "species": "Gigalith",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Sand Force",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Sturdy",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -1910,7 +1910,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4337,7 +4337,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Solrock",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -8136,7 +8136,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "Magikarp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
