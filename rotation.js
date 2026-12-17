@@ -1946,7 +1946,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Frillish",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -4021,7 +4021,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Sandslash",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -7531,8 +7531,24 @@ window.ROTATION = {
      "slot": 123,
      "species": "Goomy",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 124,
