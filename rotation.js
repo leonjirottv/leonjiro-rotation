@@ -2682,12 +2682,12 @@ window.ROTATION = {
      "slot": 136,
      "species": "Indeedee",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Lonely",
-      "ability": "Synchronize",
-      "abilityHidden": false,
+      "nature": "Brave",
+      "ability": "Psychic Surge",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -2696,7 +2696,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
@@ -9652,7 +9652,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "MrMime",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
