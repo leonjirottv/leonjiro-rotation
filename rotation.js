@@ -2349,7 +2349,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Haxorus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -8537,7 +8537,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Mareanie",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
