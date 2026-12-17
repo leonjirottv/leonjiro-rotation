@@ -34,7 +34,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -7000,7 +7000,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Duraludon",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
