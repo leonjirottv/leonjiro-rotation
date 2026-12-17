@@ -1230,12 +1230,12 @@ window.ROTATION = {
      "slot": 54,
      "species": "Corphish",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Serious",
       "ability": "Hyper Cutter",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        26,
        27,
@@ -1244,9 +1244,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8293,12 +8293,12 @@ window.ROTATION = {
      "slot": 132,
      "species": "Jynx",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Bold",
       "ability": "Forewarn",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8307,9 +8307,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
