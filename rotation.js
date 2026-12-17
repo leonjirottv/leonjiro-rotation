@@ -1023,7 +1023,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Charmander",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -8130,22 +8130,22 @@ window.ROTATION = {
      "slot": 127,
      "species": "Honedge",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
+      "gender": "Female",
+      "nature": "Bold",
       "ability": "No Guard",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
-       31
+       31,
+       31,
+       31,
+       28,
+       30
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
