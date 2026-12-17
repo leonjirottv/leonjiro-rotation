@@ -4620,7 +4620,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Seedot",
      "level": null,
-     "hosted": 2,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -9681,8 +9681,24 @@ window.ROTATION = {
      "slot": 192,
      "species": "Munchlax",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 193,
