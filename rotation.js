@@ -2832,7 +2832,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Lucario",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -9336,7 +9336,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Roserade",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
