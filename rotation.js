@@ -3929,7 +3929,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -10075,7 +10075,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Rotom",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
