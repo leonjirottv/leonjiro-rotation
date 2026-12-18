@@ -3860,22 +3860,22 @@ window.ROTATION = {
      "slot": 206,
      "species": "Pikachu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Lightning Rod",
-      "abilityHidden": true,
+      "nature": "Mild",
+      "ability": "Static",
+      "abilityHidden": false,
       "ivs": [
-       5,
        31,
-       1,
-       18,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9958,23 +9958,23 @@ window.ROTATION = {
      "slot": 244,
      "species": "Rookidee",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Unnerve",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
+       31,
        29,
-       30,
-       27,
-       31
+       31,
+       29
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
