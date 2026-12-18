@@ -3396,7 +3396,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Oddish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -3419,8 +3419,24 @@ window.ROTATION = {
      "slot": 197,
      "species": "Omanyte",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 198,
@@ -10495,7 +10511,7 @@ window.ROTATION = {
      "slot": 261,
      "species": "Scizor",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
