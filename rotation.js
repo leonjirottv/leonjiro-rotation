@@ -2687,7 +2687,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Leafeon",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
