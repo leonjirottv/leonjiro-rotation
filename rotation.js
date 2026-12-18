@@ -3147,7 +3147,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Meowstic",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3161,7 +3161,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9156,22 +9156,22 @@ window.ROTATION = {
      "slot": 221,
      "species": "Poliwag",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Mild",
+      "nature": "Calm",
       "ability": "Water Absorb",
       "abilityHidden": false,
       "ivs": [
-       25,
+       31,
+       28,
+       31,
+       31,
        29,
-       31,
-       20,
-       31,
        31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
