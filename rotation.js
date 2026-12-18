@@ -2539,22 +2539,22 @@ window.ROTATION = {
      "slot": 143,
      "species": "Karrablast",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
+      "nature": "Hasty",
       "ability": "Shed Skin",
       "abilityHidden": false,
       "ivs": [
-       25,
-       18,
-       30,
-       30,
-       30,
+       31,
+       28,
+       29,
+       31,
+       31,
        31
       ],
       "stars": 2,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -8861,7 +8861,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Nidoking",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10849,7 +10849,7 @@ window.ROTATION = {
      "slot": 307,
      "species": "Trevenant",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
