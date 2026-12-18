@@ -2963,7 +2963,7 @@ window.ROTATION = {
      "slot": 167,
      "species": "Machop",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -9564,7 +9564,7 @@ window.ROTATION = {
      "slot": 222,
      "species": "Poliwrath",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
