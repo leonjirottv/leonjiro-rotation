@@ -3188,7 +3188,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "NidoranF",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -8051,7 +8051,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Larvesta",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
