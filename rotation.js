@@ -2986,7 +2986,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Magikarp",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -9610,7 +9610,7 @@ window.ROTATION = {
      "slot": 224,
      "species": "Psyduck",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
