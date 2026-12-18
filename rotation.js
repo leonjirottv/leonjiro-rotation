@@ -3492,7 +3492,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "NidoranF",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9606,7 +9606,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Reuniclus",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -9620,7 +9620,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
