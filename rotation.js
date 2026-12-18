@@ -2751,7 +2751,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Jellicent",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9743,23 +9743,23 @@ window.ROTATION = {
      "slot": 194,
      "species": "Natu",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Early Bird",
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Synchronize",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       26,
+       27,
        31,
        31,
        31,
        31,
-       29
+       31
       ],
-      "nature": "Rash",
-      "shiny": "square",
-      "stars": 2
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
