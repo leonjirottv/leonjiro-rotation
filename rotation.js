@@ -3048,8 +3048,24 @@ window.ROTATION = {
      "slot": 170,
      "species": "Manectric",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 171,
@@ -9633,23 +9649,23 @@ window.ROTATION = {
      "slot": 216,
      "species": "Pidove",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Super Luck",
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Big Pecks",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       23
+       29
       ],
-      "nature": "Relaxed",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
