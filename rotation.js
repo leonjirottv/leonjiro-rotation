@@ -2374,12 +2374,12 @@ window.ROTATION = {
      "slot": 140,
      "species": "Jellicent",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Cursed Body",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2388,9 +2388,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10089,7 +10089,7 @@ window.ROTATION = {
      "slot": 242,
      "species": "Rockruff",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
