@@ -2516,10 +2516,10 @@ window.ROTATION = {
      "slot": 142,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Impish",
       "ability": "Inner Focus",
       "abilityHidden": true,
       "ivs": [
@@ -2530,7 +2530,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6991,8 +6991,24 @@ window.ROTATION = {
      "slot": 95,
      "species": "Eiscue",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Ice Face",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 96,
