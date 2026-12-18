@@ -2871,7 +2871,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -9433,7 +9433,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Pikachu",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
