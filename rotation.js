@@ -2710,7 +2710,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Lickilicky",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -9295,12 +9295,12 @@ window.ROTATION = {
      "slot": 211,
      "species": "Palossand",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Water Compaction",
-      "abilityHidden": false,
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Sand Veil",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -9309,8 +9309,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
-      "shiny": "square",
+      "stars": 5,
+      "shiny": "star",
       "gmax": false
      }
     },
