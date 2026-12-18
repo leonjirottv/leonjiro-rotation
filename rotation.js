@@ -2795,7 +2795,7 @@ window.ROTATION = {
      "slot": 159,
      "species": "Lillipup",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -2818,22 +2818,22 @@ window.ROTATION = {
      "slot": 160,
      "species": "Linoone",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Gluttony",
+      "nature": "Sassy",
+      "ability": "Pickup",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       20,
-       27,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6616,7 +6616,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Lotad",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
