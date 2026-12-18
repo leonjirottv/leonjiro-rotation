@@ -2664,7 +2664,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Larvesta",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -9265,7 +9265,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
