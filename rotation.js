@@ -3331,22 +3331,22 @@ window.ROTATION = {
      "slot": 183,
      "species": "Morelull",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Illuminate",
+      "nature": "Sassy",
+      "ability": "Effect Spore",
       "abilityHidden": false,
       "ivs": [
-       15,
-       1,
        31,
        31,
-       8,
+       31,
+       30,
+       31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7693,7 +7693,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Hatterene",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -9326,12 +9326,12 @@ window.ROTATION = {
      "slot": 227,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
       "ability": "Innards Out",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9340,9 +9340,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
