@@ -1707,12 +1707,12 @@ window.ROTATION = {
      "slot": 95,
      "species": "Falinks",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Sassy",
       "ability": "Battle Armor",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1721,9 +1721,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -1896,7 +1896,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Garbodor",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -10213,7 +10213,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Roserade",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
