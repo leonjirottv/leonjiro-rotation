@@ -2516,7 +2516,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -8861,12 +8861,12 @@ window.ROTATION = {
      "slot": 196,
      "species": "Nidoking",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Sheer Force",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8875,9 +8875,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
