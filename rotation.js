@@ -1168,8 +1168,24 @@ window.ROTATION = {
      "slot": 66,
      "species": "Cubone",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 67,
@@ -9719,7 +9735,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
