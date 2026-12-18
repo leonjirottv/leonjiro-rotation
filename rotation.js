@@ -4044,8 +4044,24 @@ window.ROTATION = {
      "slot": 214,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       30,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 215,
@@ -10199,8 +10215,24 @@ window.ROTATION = {
      "slot": 251,
      "species": "Rotom",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 252,
