@@ -3576,7 +3576,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Pinsir",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -10155,7 +10155,7 @@ window.ROTATION = {
      "slot": 249,
      "species": "Rotom",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
