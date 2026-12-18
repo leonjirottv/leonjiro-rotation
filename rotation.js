@@ -3211,7 +3211,7 @@ window.ROTATION = {
      "slot": 191,
      "species": "NidoranM",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -7701,7 +7701,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Hitmontop",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
