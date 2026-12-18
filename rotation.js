@@ -3324,7 +3324,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Minccino",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9256,10 +9256,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Suction Cups",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -9269,7 +9269,7 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
