@@ -3630,8 +3630,24 @@ window.ROTATION = {
      "slot": 196,
      "species": "Omanyte",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 197,
@@ -9776,8 +9792,24 @@ window.ROTATION = {
      "slot": 241,
      "species": "Rockruff",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 4
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 242,
