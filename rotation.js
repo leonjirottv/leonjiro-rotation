@@ -1202,8 +1202,24 @@ window.ROTATION = {
      "slot": 66,
      "species": "Cubone",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 67,
@@ -1817,7 +1833,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Flapple",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10324,24 +10340,24 @@ window.ROTATION = {
      "slot": 255,
      "species": "Salandit",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "F",
      "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
       "ability": "Corrosion",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
+       30,
        31,
-       28,
        31,
        31,
        31
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": 3
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
