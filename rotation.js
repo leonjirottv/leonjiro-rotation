@@ -1168,7 +1168,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Cubone",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -9781,7 +9781,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Rapidash",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
