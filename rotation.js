@@ -4323,7 +4323,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Sandslash",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -7255,7 +7255,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Duosion",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
