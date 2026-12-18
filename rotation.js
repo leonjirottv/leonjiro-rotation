@@ -3416,7 +3416,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Mudbray",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -8796,7 +8796,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Mantine",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10167,7 +10167,7 @@ window.ROTATION = {
      "slot": 244,
      "species": "Rookidee",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
