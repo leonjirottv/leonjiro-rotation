@@ -2848,7 +2848,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Lucario",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -9326,7 +9326,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
