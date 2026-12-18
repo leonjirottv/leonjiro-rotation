@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 308,
-   "known": 230,
+   "known": 231,
    "listChanged": "2026-12-17 20:52:46",
    "slots": [
     {
@@ -2559,7 +2559,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Krabby",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2580,7 +2580,26 @@ window.ROTATION = {
     },
     {
      "slot": 153,
-     "species": null
+     "species": "Lapras",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 154,
@@ -7058,7 +7077,24 @@ window.ROTATION = {
      "slot": 115,
      "species": "Gardevoir",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Trace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 116,
@@ -7216,7 +7252,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Goomy",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
