@@ -3837,22 +3837,22 @@ window.ROTATION = {
      "slot": 205,
      "species": "Pidove",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Super Luck",
+      "nature": "Brave",
+      "ability": "Big Pecks",
       "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       27,
+       31,
+       28,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": 2,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -8333,7 +8333,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Larvitar",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
