@@ -3032,7 +3032,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Manectric",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -9696,7 +9696,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
