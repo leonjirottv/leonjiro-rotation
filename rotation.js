@@ -3515,23 +3515,23 @@ window.ROTATION = {
      "slot": 191,
      "species": "NidoranM",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
-       29,
-       27,
        31,
-       16
+       31,
+       31,
+       31
       ],
-      "nature": "Timid",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -9629,23 +9629,23 @@ window.ROTATION = {
      "slot": 236,
      "species": "Rhyhorn",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Rock Head",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Gentle",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       23,
+       31,
        31
       ],
-      "nature": "Hardy",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
