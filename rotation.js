@@ -5398,7 +5398,7 @@ window.ROTATION = {
      "slot": 298,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -10128,7 +10128,7 @@ window.ROTATION = {
      "slot": 243,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
