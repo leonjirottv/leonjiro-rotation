@@ -3768,21 +3768,21 @@ window.ROTATION = {
      "slot": 202,
      "species": "Passimian",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "nature": "Bashful",
+      "ability": "Receiver",
+      "abilityHidden": false,
       "ivs": [
-       4,
-       11,
        31,
        31,
        31,
-       5
+       31,
+       31,
+       31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8483,8 +8483,24 @@ window.ROTATION = {
      "slot": 168,
      "species": "Lurantis",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 169,
