@@ -3257,7 +3257,24 @@ window.ROTATION = {
      "slot": 193,
      "species": "Ninjask",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Speed Boost",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 194,
@@ -8074,7 +8091,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Larvitar",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
