@@ -3488,12 +3488,12 @@ window.ROTATION = {
      "slot": 200,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Swarm",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -3502,9 +3502,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      }
     },
     {
@@ -10619,12 +10619,12 @@ window.ROTATION = {
      "slot": 265,
      "species": "Sharpedo",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Rough Skin",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10633,9 +10633,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
