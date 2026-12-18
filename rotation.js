@@ -3025,12 +3025,12 @@ window.ROTATION = {
      "slot": 169,
      "species": "Magnezone",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Analytic",
-      "abilityHidden": true,
+      "nature": "Lonely",
+      "ability": "Sturdy",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -3039,7 +3039,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9587,7 +9587,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Perrserker",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -9610,23 +9610,23 @@ window.ROTATION = {
      "slot": 215,
      "species": "Phantump",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Natural Cure",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       29,
-       30,
        31,
-       30,
        31,
-       28
+       31,
+       23,
+       30,
+       31
       ],
-      "nature": "Hardy",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
