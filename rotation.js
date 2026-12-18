@@ -3262,23 +3262,23 @@ window.ROTATION = {
      "slot": 180,
      "species": "MimeJr",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Filter",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
+       28,
        31,
        31,
-       29,
        31,
        31,
-       27
+       31
       ],
-      "nature": "Modest",
-      "shiny": "square",
-      "stars": 2
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -9287,7 +9287,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
