@@ -2608,7 +2608,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Klefki",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -8907,23 +8907,23 @@ window.ROTATION = {
      "slot": 198,
      "species": "NidoranF",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       18,
+       31,
        31
       ],
-      "nature": "Modest",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
