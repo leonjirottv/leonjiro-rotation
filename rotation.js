@@ -2641,7 +2641,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Lapras",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -9219,7 +9219,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Onix",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
