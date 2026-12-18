@@ -2217,7 +2217,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Garbodor",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -4149,7 +4149,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "NidoranF",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -10503,12 +10503,12 @@ window.ROTATION = {
      "slot": 283,
      "species": "Snover",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Snow Warning",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10517,9 +10517,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
