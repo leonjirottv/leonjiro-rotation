@@ -3396,22 +3396,22 @@ window.ROTATION = {
      "slot": 196,
      "species": "Oddish",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
+      "nature": "Brave",
       "ability": "Chlorophyll",
       "abilityHidden": false,
       "ivs": [
-       20,
-       30,
-       26,
+       28,
        31,
-       26,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -10495,10 +10495,10 @@ window.ROTATION = {
      "slot": 261,
      "species": "Scizor",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Serious",
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Technician",
       "abilityHidden": false,
       "ivs": [
@@ -10509,7 +10509,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
