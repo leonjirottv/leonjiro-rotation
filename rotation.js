@@ -3607,22 +3607,22 @@ window.ROTATION = {
      "slot": 195,
      "species": "Oddish",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
+      "nature": "Timid",
       "ability": "Chlorophyll",
       "abilityHidden": false,
       "ivs": [
-       20,
-       30,
-       26,
        31,
-       26,
+       31,
+       31,
+       31,
+       29,
        31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9753,22 +9753,38 @@ window.ROTATION = {
      "slot": 240,
      "species": "Rockruff",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 241,
      "species": "Rockruff",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 242,
      "species": "Rockruff",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 243,
