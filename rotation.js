@@ -1817,7 +1817,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Flapple",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10301,7 +10301,7 @@ window.ROTATION = {
      "slot": 254,
      "species": "Sableye",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10315,7 +10315,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
