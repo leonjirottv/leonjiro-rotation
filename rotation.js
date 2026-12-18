@@ -3209,7 +3209,7 @@ window.ROTATION = {
      "slot": 177,
      "species": "Metagross",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -11567,10 +11567,10 @@ window.ROTATION = {
      "slot": 319,
      "species": "Venusaur",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Chlorophyll",
       "abilityHidden": true,
       "ivs": [
@@ -11581,7 +11581,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
