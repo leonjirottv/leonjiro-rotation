@@ -3814,23 +3814,23 @@ window.ROTATION = {
      "slot": 204,
      "species": "Pichu",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Static",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Brave",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
       "ivs": [
+       28,
        31,
-       22,
        31,
-       22,
-       30,
-       11
+       31,
+       31,
+       31
       ],
-      "nature": "Jolly",
-      "shiny": "square",
-      "stars": 1
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -8333,8 +8333,24 @@ window.ROTATION = {
      "slot": 158,
      "species": "Larvitar",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 159,
