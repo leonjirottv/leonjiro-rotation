@@ -4224,7 +4224,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Salazzle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -9242,7 +9242,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Oranguru",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
