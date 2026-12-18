@@ -3423,7 +3423,7 @@ window.ROTATION = {
      "slot": 187,
      "species": "Munchlax",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -9633,7 +9633,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
