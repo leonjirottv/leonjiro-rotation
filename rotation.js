@@ -3469,8 +3469,24 @@ window.ROTATION = {
      "slot": 189,
      "species": "Nickit",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 190,
@@ -9544,7 +9560,7 @@ window.ROTATION = {
      "slot": 233,
      "species": "Remoraid",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
