@@ -10215,7 +10215,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Rotom",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
