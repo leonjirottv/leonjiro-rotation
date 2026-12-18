@@ -1168,7 +1168,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Cubone",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -4655,7 +4655,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Slurpuff",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -9804,7 +9804,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Relicanth",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
