@@ -3975,23 +3975,23 @@ window.ROTATION = {
      "slot": 211,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Innards Out",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       25,
+       31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Timid",
-      "shiny": "square",
-      "stars": null
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
