@@ -3377,23 +3377,23 @@ window.ROTATION = {
      "slot": 185,
      "species": "MrMime",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Screen Cleaner",
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Vital Spirit",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       27,
-       24
+       31,
+       31
       ],
-      "nature": "Modest",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
