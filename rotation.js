@@ -3419,7 +3419,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Omanyte",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -10534,12 +10534,12 @@ window.ROTATION = {
      "slot": 262,
      "species": "Scyther",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Technician",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Steadfast",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -10548,9 +10548,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
