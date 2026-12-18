@@ -3163,7 +3163,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Meowstic",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -9919,7 +9919,7 @@ window.ROTATION = {
      "slot": 236,
      "species": "Rhyhorn",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
