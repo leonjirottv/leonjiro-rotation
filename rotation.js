@@ -3232,7 +3232,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Milcery",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -6924,22 +6924,22 @@ window.ROTATION = {
      "slot": 68,
      "species": "Cryogonal",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
-      "nature": "Modest",
+      "nature": "Careful",
       "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       23,
+       31,
        31,
        31
       ],
       "stars": 4,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9988,7 +9988,7 @@ window.ROTATION = {
      "slot": 239,
      "species": "Riolu",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
