@@ -4920,22 +4920,22 @@ window.ROTATION = {
      "slot": 266,
      "species": "Swirlix",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
+      "nature": "Docile",
       "ability": "Sweet Veil",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
+       31,
+       31,
+       29,
+       28,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9541,7 +9541,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Poliwag",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
