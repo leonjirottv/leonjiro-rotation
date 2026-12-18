@@ -3308,23 +3308,23 @@ window.ROTATION = {
      "slot": 182,
      "species": "Minccino",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Technician",
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Cute Charm",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       30,
+       31,
+       27,
        31,
        28,
        31,
-       31,
-       28
+       31
       ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": 2
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -7693,23 +7693,23 @@ window.ROTATION = {
      "slot": 133,
      "species": "Hatterene",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Careful",
+      "nature": "Sassy",
       "ability": "Magic Bounce",
       "abilityHidden": true,
       "ivs": [
        31,
-       0,
        31,
        31,
        31,
-       0
+       31,
+       31
       ],
       "stars": 5,
-      "shiny": "square",
-      "gmax": false
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
