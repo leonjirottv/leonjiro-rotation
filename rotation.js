@@ -2933,7 +2933,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Machamp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9502,7 +9502,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Palossand",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
