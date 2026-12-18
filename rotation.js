@@ -3469,7 +3469,7 @@ window.ROTATION = {
      "slot": 189,
      "species": "Nickit",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -3492,23 +3492,23 @@ window.ROTATION = {
      "slot": 190,
      "species": "NidoranF",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
-       29,
-       27,
        31,
-       16
+       31,
+       31,
+       31
       ],
-      "nature": "Timid",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -9583,8 +9583,24 @@ window.ROTATION = {
      "slot": 234,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 4
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       29,
+       31
+      ],
+      "stars": 2,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 235,
