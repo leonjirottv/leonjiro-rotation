@@ -1707,7 +1707,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Falinks",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Sassy",
@@ -10213,7 +10213,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Roserade",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
