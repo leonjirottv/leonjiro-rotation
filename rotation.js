@@ -3170,7 +3170,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Meowth",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -3193,12 +3193,12 @@ window.ROTATION = {
      "slot": 177,
      "species": "Metagross",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Bashful",
       "ability": "Light Metal",
       "abilityHidden": true,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3207,9 +3207,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9202,23 +9202,23 @@ window.ROTATION = {
      "slot": 223,
      "species": "Ponyta",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Run Away",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Brave",
+      "ability": "Pastel Veil",
+      "abilityHidden": false,
       "ivs": [
-       13,
+       28,
        31,
-       29,
        31,
-       30,
+       31,
+       31,
        31
       ],
-      "nature": "Rash",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
