@@ -3791,12 +3791,12 @@ window.ROTATION = {
      "slot": 203,
      "species": "Petilil",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Chlorophyll",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
        31,
@@ -3805,9 +3805,9 @@ window.ROTATION = {
        30,
        24
       ],
-      "nature": "Quirky",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
@@ -8483,7 +8483,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Lurantis",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
