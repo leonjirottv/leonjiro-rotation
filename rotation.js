@@ -2841,7 +2841,7 @@ window.ROTATION = {
      "slot": 161,
      "species": "Lopunny",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2855,7 +2855,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5811,7 +5811,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 340,
-   "known": 56,
+   "known": 57,
    "listChanged": "2026-12-17 20:52:55",
    "slots": [
     {
@@ -7295,7 +7295,26 @@ window.ROTATION = {
     },
     {
      "slot": 207,
-     "species": null
+     "species": "Onix",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 208,
