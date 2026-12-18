@@ -3699,7 +3699,24 @@ window.ROTATION = {
      "slot": 199,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 200,
@@ -9831,7 +9848,7 @@ window.ROTATION = {
      "slot": 242,
      "species": "Rockruff",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
