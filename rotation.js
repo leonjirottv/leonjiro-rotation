@@ -2572,7 +2572,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Koffing",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -5694,7 +5694,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alcremie",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -9673,7 +9673,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
