@@ -3025,7 +3025,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Magnezone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -9610,7 +9610,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Phantump",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
