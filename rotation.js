@@ -2654,23 +2654,23 @@ window.ROTATION = {
      "slot": 148,
      "species": "Klinklang",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Docile",
       "ability": "Plus",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       31,
+       28,
        31
       ],
-      "nature": "Lax",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -8946,23 +8946,23 @@ window.ROTATION = {
      "slot": 199,
      "species": "NidoranM",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       18,
+       31,
        31
       ],
-      "nature": "Modest",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
