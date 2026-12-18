@@ -2956,8 +2956,24 @@ window.ROTATION = {
      "slot": 166,
      "species": "Machamp",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 167,
@@ -9525,23 +9541,23 @@ window.ROTATION = {
      "slot": 212,
      "species": "Pancham",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Iron Fist",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       30,
-       29,
+       27,
        31,
        31,
-       23,
+       31,
+       31,
        31
       ],
-      "nature": "Bashful",
-      "shiny": "square",
-      "stars": null
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
