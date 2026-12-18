@@ -3423,12 +3423,12 @@ window.ROTATION = {
      "slot": 187,
      "species": "Munchlax",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Pickup",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3437,9 +3437,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9505,22 +9505,38 @@ window.ROTATION = {
      "slot": 232,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 233,
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 234,
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 235,
