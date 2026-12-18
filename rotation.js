@@ -2979,23 +2979,23 @@ window.ROTATION = {
      "slot": 167,
      "species": "Machop",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Guts",
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "No Guard",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
-       20,
+       25,
        31,
-       30
+       31
       ],
-      "nature": "Rash",
-      "shiny": "square",
-      "stars": 1
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -9564,8 +9564,24 @@ window.ROTATION = {
      "slot": 213,
      "species": "Pawniard",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Defiant",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 214,
