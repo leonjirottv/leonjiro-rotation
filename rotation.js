@@ -3117,7 +3117,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Marowak",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -9896,7 +9896,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Reuniclus",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
