@@ -3722,7 +3722,7 @@ window.ROTATION = {
      "slot": 200,
      "species": "Palossand",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -3745,7 +3745,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Pangoro",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -8036,8 +8036,24 @@ window.ROTATION = {
      "slot": 143,
      "species": "Jellicent",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 144,
