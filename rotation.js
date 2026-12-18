@@ -2887,7 +2887,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -9440,23 +9440,23 @@ window.ROTATION = {
      "slot": 209,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Swarm",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Careful",
+      "ability": "Frisk",
+      "abilityHidden": false,
       "ivs": [
        31,
-       26,
-       13,
+       31,
+       31,
        31,
        31,
        31
       ],
-      "nature": "Rash",
-      "shiny": "none",
-      "stars": null
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
@@ -9464,23 +9464,7 @@ window.ROTATION = {
      "species": "Orbeetle",
      "level": null,
      "hosted": 0,
-     "stats": {
-      "ability": "Swarm",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
-      "ivs": [
-       31,
-       26,
-       13,
-       31,
-       31,
-       31
-      ],
-      "nature": "Rash",
-      "shiny": "none",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 211,
