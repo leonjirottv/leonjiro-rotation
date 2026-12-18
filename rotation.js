@@ -3576,7 +3576,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Pinsir",
      "level": null,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -10664,22 +10664,22 @@ window.ROTATION = {
      "slot": 276,
      "species": "Skorupi",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
+      "nature": "Gentle",
       "ability": "Sniper",
       "abilityHidden": false,
       "ivs": [
        31,
-       12,
        31,
-       28,
-       15,
-       24
+       31,
+       31,
+       31,
+       25
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
