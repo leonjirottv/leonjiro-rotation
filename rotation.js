@@ -3278,7 +3278,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "MimeJr",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -8660,7 +8660,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Lurantis",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -8780,8 +8780,24 @@ window.ROTATION = {
      "slot": 176,
      "species": "Mantine",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 177,
