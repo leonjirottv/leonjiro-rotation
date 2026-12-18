@@ -3653,7 +3653,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Omastar",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -9493,7 +9493,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
