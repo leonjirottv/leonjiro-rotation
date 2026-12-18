@@ -3653,7 +3653,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Omastar",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -3667,7 +3667,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9792,7 +9792,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Rockruff",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
