@@ -2733,12 +2733,12 @@ window.ROTATION = {
      "slot": 157,
      "species": "Lickitung",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Oblivious",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2747,9 +2747,9 @@ window.ROTATION = {
        31,
        21
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9207,7 +9207,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Nincada",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
