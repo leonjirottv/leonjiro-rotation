@@ -1833,7 +1833,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Flapple",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10449,7 +10449,24 @@ window.ROTATION = {
      "slot": 259,
      "species": "Sandslash",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hasty",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 260,
