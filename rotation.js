@@ -686,18 +686,18 @@ window.ROTATION = {
      "slot": 38,
      "species": "Buneary",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
+      "nature": "Relaxed",
       "ability": "Klutz",
       "abilityHidden": false,
       "ivs": [
-       18,
-       30,
-       30,
+       31,
        21,
        31,
+       31,
+       21,
        31
       ],
       "stars": 3,
@@ -9696,7 +9696,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -9719,7 +9719,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
