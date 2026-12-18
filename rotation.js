@@ -2802,7 +2802,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Linoone",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -2825,7 +2825,7 @@ window.ROTATION = {
      "slot": 161,
      "species": "Lopunny",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -9387,7 +9387,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Phantump",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
