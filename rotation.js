@@ -2751,7 +2751,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Jellicent",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -2774,7 +2774,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Jolteon",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -9766,22 +9766,22 @@ window.ROTATION = {
      "slot": 195,
      "species": "Nickit",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Run Away",
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Unburden",
       "abilityHidden": false,
       "ivs": [
-       28,
-       0,
        31,
        31,
        31,
-       8
+       29,
+       30,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
