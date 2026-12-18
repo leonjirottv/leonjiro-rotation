@@ -3584,7 +3584,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -9730,8 +9730,24 @@ window.ROTATION = {
      "slot": 239,
      "species": "Riolu",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       30,
+       31,
+       31,
+       24,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 240,
