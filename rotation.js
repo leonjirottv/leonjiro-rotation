@@ -348,6 +348,7 @@ window.ROTATION = {
      "species": "Axew",
      "level": null,
      "hosted": 0,
+     "variant": "M",
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -981,6 +982,7 @@ window.ROTATION = {
      "species": "Cleffa",
      "level": null,
      "hosted": 0,
+     "variant": "M",
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -1899,6 +1901,7 @@ window.ROTATION = {
      "species": "Frillish",
      "level": null,
      "hosted": 0,
+     "variant": "F",
      "statsVariants": 2
     },
     {
@@ -1906,6 +1909,7 @@ window.ROTATION = {
      "species": "Frillish",
      "level": null,
      "hosted": 0,
+     "variant": "M",
      "statsVariants": 2
     },
     {
@@ -2049,6 +2053,7 @@ window.ROTATION = {
      "species": "Gothita",
      "level": null,
      "hosted": 4,
+     "variant": "M",
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -2988,6 +2993,7 @@ window.ROTATION = {
      "species": "Meowstic",
      "level": null,
      "hosted": 6,
+     "variant": "M",
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3296,8 +3302,24 @@ window.ROTATION = {
      "slot": 194,
      "species": "Noibat",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Frisk",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 195,
@@ -3636,6 +3658,7 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 4,
+     "variant": "F",
      "statsVariants": 3
     },
     {
@@ -3643,6 +3666,7 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
+     "variant": "M",
      "statsVariants": 3
     },
     {
@@ -4236,6 +4260,7 @@ window.ROTATION = {
      "species": "Sneasel",
      "level": null,
      "hosted": 2,
+     "variant": "F",
      "statsVariants": 2
     },
     {
@@ -4616,6 +4641,7 @@ window.ROTATION = {
      "species": "Togepi",
      "level": null,
      "hosted": 2,
+     "variant": "F",
      "statsVariants": 2
     },
     {
@@ -4921,6 +4947,7 @@ window.ROTATION = {
      "species": "Weavile",
      "level": null,
      "hosted": 0,
+     "variant": "M",
      "statsVariants": 2
     },
     {
@@ -6241,6 +6268,7 @@ window.ROTATION = {
      "species": "Combee",
      "level": null,
      "hosted": 0,
+     "variant": "F",
      "stats": {
       "ability": "Honey Gather",
       "abilityHidden": false,
@@ -6339,6 +6367,7 @@ window.ROTATION = {
      "species": "Corsola",
      "level": null,
      "hosted": 0,
+     "variant": "M",
      "statsVariants": 3
     },
     {
@@ -6905,6 +6934,7 @@ window.ROTATION = {
      "species": "Eevee",
      "level": null,
      "hosted": 2,
+     "variant": "F",
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -6928,6 +6958,7 @@ window.ROTATION = {
      "species": "Eevee",
      "level": null,
      "hosted": 0,
+     "variant": "M",
      "statsVariants": 2
     },
     {
@@ -9454,6 +9485,7 @@ window.ROTATION = {
      "species": "Politoed",
      "level": null,
      "hosted": 4,
+     "variant": "M",
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -9753,6 +9785,7 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 4,
+     "variant": "F",
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -9776,6 +9809,7 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 4,
+     "variant": "M",
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -9891,6 +9925,7 @@ window.ROTATION = {
      "species": "Riolu",
      "level": null,
      "hosted": 4,
+     "variant": "F",
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -10120,8 +10155,24 @@ window.ROTATION = {
      "slot": 249,
      "species": "Rotom",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 250,
@@ -10195,6 +10246,7 @@ window.ROTATION = {
      "species": "Salandit",
      "level": null,
      "hosted": 0,
+     "variant": "F",
      "stats": {
       "ability": "Corrosion",
       "abilityHidden": false,
@@ -10702,6 +10754,7 @@ window.ROTATION = {
      "species": "Snorunt",
      "level": null,
      "hosted": 4,
+     "variant": "F",
      "statsVariants": 2
     },
     {
@@ -11150,6 +11203,7 @@ window.ROTATION = {
      "species": "Togepi",
      "level": null,
      "hosted": 0,
+     "variant": "F",
      "statsVariants": 3
     },
     {

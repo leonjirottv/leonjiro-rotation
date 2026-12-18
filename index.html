@@ -882,7 +882,7 @@ a.tab{text-decoration:none;display:inline-block}
       if(x.species){
         if(x.level) c.appendChild(mk('span','lv','Lv. '+x.level));
         c.appendChild(sprite(x.species));
-        c.appendChild(mk('div','name',x.species));
+        c.appendChild(mk('div','name',x.species+(x.variant==='F'?' \u2640':x.variant==='M'?' \u2642':'')));
         addWatchUI(c, s, x);
         if(x.manual){ c.appendChild(mk('div','tag','Just added · not hosted yet')); }
         else if(x.approx){ c.appendChild(mk('div','tag','Slot # approximate · re-checking')); }
