@@ -1896,12 +1896,12 @@ window.ROTATION = {
      "slot": 106,
      "species": "Garbodor",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Aftermath",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -1910,9 +1910,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      }
     },
     {
@@ -9827,7 +9827,7 @@ window.ROTATION = {
      "slot": 232,
      "species": "Remoraid",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
