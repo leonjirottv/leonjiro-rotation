@@ -2677,7 +2677,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Koffing",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -6646,7 +6646,7 @@ window.ROTATION = {
      "slot": 73,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
