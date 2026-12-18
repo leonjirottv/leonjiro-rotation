@@ -5157,8 +5157,24 @@ window.ROTATION = {
      "slot": 298,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Schooling",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 299,
@@ -9466,7 +9482,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Relicanth",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
