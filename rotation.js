@@ -3968,7 +3968,7 @@ window.ROTATION = {
      "slot": 234,
      "species": "Sandshrew",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -10358,17 +10358,17 @@ window.ROTATION = {
      "slot": 284,
      "species": "Snorunt",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "variant": "F",
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Inner Focus",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       30,
+       31,
        31,
        31,
        31
