@@ -4113,7 +4113,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Runerigus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -11637,12 +11637,12 @@ window.ROTATION = {
      "slot": 296,
      "species": "Sylveon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Pixilate",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Cute Charm",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -11651,9 +11651,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
-      "shiny": "square",
-      "stars": 5
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
