@@ -5016,7 +5016,7 @@ window.ROTATION = {
      "slot": 290,
      "species": "Venusaur",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -10959,23 +10959,23 @@ window.ROTATION = {
      "slot": 277,
      "species": "Skrelp",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       26,
+       31,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Hardy",
-      "shiny": "square",
-      "stars": 3
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
