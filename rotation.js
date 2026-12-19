@@ -4021,8 +4021,24 @@ window.ROTATION = {
      "slot": 221,
      "species": "Roserade",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 222,
@@ -6809,7 +6825,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Crobat",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7741,7 +7757,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Gengar",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
