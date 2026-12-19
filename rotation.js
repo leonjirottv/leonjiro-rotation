@@ -2949,7 +2949,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Lucario",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -11295,7 +11295,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Spheal",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
