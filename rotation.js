@@ -3795,7 +3795,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Roserade",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -11068,7 +11068,7 @@ window.ROTATION = {
      "slot": 270,
      "species": "Shinx",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
