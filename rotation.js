@@ -782,7 +782,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Bronzor",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -805,23 +805,22 @@ window.ROTATION = {
      "slot": 38,
      "species": "Buneary",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Calm",
-      "ability": "Klutz",
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Run Away",
       "abilityHidden": false,
       "ivs": [
-       18,
-       30,
-       30,
-       21,
+       31,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -2283,15 +2282,15 @@ window.ROTATION = {
     },
     {
      "slot": 131,
-     "species": null
-    },
-    {
-     "slot": 132,
      "species": "Helioptile",
      "level": null,
      "hosted": 6,
      "approx": true,
      "statsVariants": 2
+    },
+    {
+     "slot": 132,
+     "species": null
     },
     {
      "slot": 133,
@@ -6276,23 +6275,23 @@ window.ROTATION = {
      "slot": 25,
      "species": "Barboach",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Anticipation",
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Oblivious",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       6,
-       16,
-       19,
        31,
-       30
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -6414,7 +6413,7 @@ window.ROTATION = {
      "slot": 31,
      "species": "Binacle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
