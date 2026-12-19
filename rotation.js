@@ -3672,7 +3672,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Pinsir",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -10842,23 +10842,23 @@ window.ROTATION = {
      "slot": 274,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Flash Fire",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       21,
        31,
-       17,
-       22,
-       17,
-       31
+       31,
+       31,
+       31,
+       31,
+       29
       ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
