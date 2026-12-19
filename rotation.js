@@ -156,7 +156,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Alcremie",
      "level": null,
-     "hosted": 26,
+     "hosted": 28,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
@@ -6409,12 +6409,12 @@ window.ROTATION = {
      "slot": 29,
      "species": "Bergmite",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Own Tempo",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6423,9 +6423,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
