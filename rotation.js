@@ -291,7 +291,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Aron",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -11655,7 +11655,7 @@ window.ROTATION = {
      "slot": 311,
      "species": "Trevenant",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
