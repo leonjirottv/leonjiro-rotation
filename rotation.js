@@ -3490,7 +3490,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Omastar",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -11257,7 +11257,7 @@ window.ROTATION = {
      "slot": 310,
      "species": "Trapinch",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
