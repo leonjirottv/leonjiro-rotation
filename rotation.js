@@ -1759,7 +1759,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Excadrill",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -11233,12 +11233,12 @@ window.ROTATION = {
      "slot": 284,
      "species": "Snover",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Snow Warning",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11247,9 +11247,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11724,12 +11724,12 @@ window.ROTATION = {
      "slot": 311,
      "species": "Trevenant",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Frisk",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11738,9 +11738,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
