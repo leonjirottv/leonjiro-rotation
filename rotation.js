@@ -2835,7 +2835,7 @@ window.ROTATION = {
      "slot": 164,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -9556,7 +9556,7 @@ window.ROTATION = {
      "slot": 263,
      "species": "Seaking",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
