@@ -3632,7 +3632,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Remoraid",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -8131,7 +8131,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Hatterene",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
