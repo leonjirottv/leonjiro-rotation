@@ -3568,7 +3568,7 @@ window.ROTATION = {
      "slot": 200,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -8876,7 +8876,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Magnemite",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
