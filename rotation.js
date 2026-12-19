@@ -59,10 +59,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 8,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Unburden",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -71,9 +71,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -81,18 +81,11 @@ window.ROTATION = {
      "species": "Aegislash",
      "level": null,
      "hosted": 10,
-     "statsVariants": 2
-    },
-    {
-     "slot": 5,
-     "species": "Aerodactyl",
-     "level": null,
-     "hosted": 4,
      "stats": {
-      "ability": "Unnerve",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Stance Change",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -101,9 +94,32 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
+     }
+    },
+    {
+     "slot": 5,
+     "species": "Aerodactyl",
+     "level": null,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Unnerve",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
      }
     },
     {
@@ -136,20 +152,20 @@ window.ROTATION = {
      "hosted": 6,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Aroma Veil",
-      "abilityHidden": true,
+      "nature": "Docile",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
-      "gmax": true
+      "gmax": false
      }
     },
     {
@@ -159,19 +175,19 @@ window.ROTATION = {
      "hosted": 34,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Aroma Veil",
-      "abilityHidden": true,
+      "nature": "Hasty",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": true
      }
     },
@@ -179,23 +195,23 @@ window.ROTATION = {
      "slot": 9,
      "species": "Anorith",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Battle Armor",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
-       28,
-       12,
        31,
-       29
+       31,
+       31,
+       31
       ],
-      "nature": "Bold",
-      "shiny": "square",
-      "stars": 2
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -1884,7 +1900,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Garbodor",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Aftermath",
       "abilityHidden": true,
@@ -11068,7 +11084,7 @@ window.ROTATION = {
      "slot": 270,
      "species": "Shinx",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
