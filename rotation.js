@@ -500,8 +500,24 @@ window.ROTATION = {
      "slot": 25,
      "species": "Beldum",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Lax",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 26,
@@ -3796,7 +3812,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -6309,12 +6325,12 @@ window.ROTATION = {
      "slot": 45,
      "species": "Charizard",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Solar Power",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Blaze",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -6323,9 +6339,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
