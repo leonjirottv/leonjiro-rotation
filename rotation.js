@@ -4129,7 +4129,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Seaking",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -10520,7 +10520,7 @@ window.ROTATION = {
      "slot": 291,
      "species": "Staryu",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Mild",
