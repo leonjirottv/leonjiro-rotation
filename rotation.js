@@ -3858,8 +3858,24 @@ window.ROTATION = {
      "slot": 214,
      "species": "Remoraid",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 215,
@@ -3867,7 +3883,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 4,
      "variant": "F",
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 216,
@@ -3875,7 +3891,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "variant": "M",
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 217,
@@ -6941,12 +6957,12 @@ window.ROTATION = {
      "slot": 78,
      "species": "Dragonite",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Bold",
       "ability": "Multiscale",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6955,9 +6971,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
