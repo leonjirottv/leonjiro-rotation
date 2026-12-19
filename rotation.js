@@ -3711,8 +3711,24 @@ window.ROTATION = {
      "slot": 209,
      "species": "Psyduck",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Swift Swim",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 210,
@@ -11005,23 +11021,23 @@ window.ROTATION = {
      "slot": 279,
      "species": "Smoochum",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Forewarn",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Calm",
+      "ability": "Oblivious",
+      "abilityHidden": false,
       "ivs": [
-       21,
-       12,
-       3,
        31,
-       28,
-       10
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Quiet",
-      "shiny": "square",
-      "stars": 1
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
