@@ -5600,7 +5600,7 @@ window.ROTATION = {
      "slot": 307,
      "species": "Yamper",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -11956,9 +11956,25 @@ window.ROTATION = {
      "slot": 305,
      "species": "Togepi",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "F",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       18,
+       29,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 306,
