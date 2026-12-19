@@ -5239,8 +5239,24 @@ window.ROTATION = {
      "slot": 283,
      "species": "Tympole",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 284,
@@ -12075,8 +12091,24 @@ window.ROTATION = {
      "slot": 308,
      "species": "Toxel",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 309,
