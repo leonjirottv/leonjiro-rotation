@@ -294,8 +294,24 @@ window.ROTATION = {
      "slot": 14,
      "species": "Aron",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2
+     "hosted": 14,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 15,
@@ -8844,7 +8860,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Magnemite",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
