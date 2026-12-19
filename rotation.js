@@ -4060,7 +4060,7 @@ window.ROTATION = {
      "slot": 238,
      "species": "Scrafty",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -10474,7 +10474,7 @@ window.ROTATION = {
      "slot": 289,
      "species": "Spritzee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
