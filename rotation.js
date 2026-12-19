@@ -500,7 +500,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Beldum",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -3858,7 +3858,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Remoraid",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -6341,7 +6341,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Charizard",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
