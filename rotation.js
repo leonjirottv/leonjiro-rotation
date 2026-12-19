@@ -3703,7 +3703,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Riolu",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -8896,7 +8896,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Magnemite",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
