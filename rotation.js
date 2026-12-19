@@ -4136,12 +4136,12 @@ window.ROTATION = {
      "slot": 226,
      "species": "Salamence",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Intimidate",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4150,9 +4150,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11660,23 +11660,23 @@ window.ROTATION = {
      "slot": 297,
      "species": "Tangela",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
       "ability": "Regenerator",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
-       30,
+       31,
        31,
        31
       ],
-      "nature": "Relaxed",
-      "shiny": "square",
-      "stars": 4
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
