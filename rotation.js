@@ -2095,7 +2095,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Golisopod",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -2949,7 +2949,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Lucario",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -11364,7 +11364,7 @@ window.ROTATION = {
      "slot": 289,
      "species": "Staryu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Mild",
