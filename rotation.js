@@ -156,7 +156,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Alcremie",
      "level": null,
-     "hosted": 22,
+     "hosted": 23,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
@@ -3467,7 +3467,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Omanyte",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -11257,7 +11257,7 @@ window.ROTATION = {
      "slot": 310,
      "species": "Trapinch",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
