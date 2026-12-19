@@ -3421,7 +3421,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -9851,7 +9851,7 @@ window.ROTATION = {
      "slot": 249,
      "species": "Rotom",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -9874,7 +9874,7 @@ window.ROTATION = {
      "slot": 250,
      "species": "Rotom",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
