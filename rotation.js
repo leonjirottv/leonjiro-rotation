@@ -3609,7 +3609,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Relicanth",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -8131,7 +8131,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Hatterene",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11013,7 +11013,7 @@ window.ROTATION = {
      "slot": 269,
      "species": "Shiinotic",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
