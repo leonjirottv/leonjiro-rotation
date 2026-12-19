@@ -4977,8 +4977,24 @@ window.ROTATION = {
      "slot": 289,
      "species": "Venusaur",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 4
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 290,
@@ -10881,7 +10897,7 @@ window.ROTATION = {
      "slot": 275,
      "species": "Skarmory",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
