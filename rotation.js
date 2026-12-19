@@ -3830,7 +3830,7 @@ window.ROTATION = {
      "slot": 228,
      "species": "Runerigus",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -10243,7 +10243,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Skrelp",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
