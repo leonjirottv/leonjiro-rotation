@@ -11280,12 +11280,12 @@ window.ROTATION = {
      "slot": 311,
      "species": "Trevenant",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Frisk",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11294,9 +11294,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
