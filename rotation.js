@@ -3482,8 +3482,24 @@ window.ROTATION = {
      "slot": 206,
      "species": "Pichu",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 207,
@@ -5658,7 +5674,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Basculin",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
