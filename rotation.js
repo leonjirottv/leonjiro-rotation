@@ -5007,7 +5007,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Swoobat",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -10053,7 +10053,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Salandit",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
