@@ -3540,7 +3540,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -10967,7 +10967,7 @@ window.ROTATION = {
      "slot": 267,
      "species": "Shellder",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
