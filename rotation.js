@@ -294,7 +294,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Aron",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -8906,8 +8906,24 @@ window.ROTATION = {
      "slot": 176,
      "species": "Mantine",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 177,
