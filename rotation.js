@@ -291,7 +291,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Aron",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -970,7 +970,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Charizard",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -6902,8 +6902,24 @@ window.ROTATION = {
      "slot": 44,
      "species": "Chansey",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 45,
