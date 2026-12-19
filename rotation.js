@@ -156,7 +156,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Alcremie",
      "level": null,
-     "hosted": 28,
+     "hosted": 30,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
@@ -7531,21 +7531,21 @@ window.ROTATION = {
      "slot": 98,
      "species": "Elekid",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Sassy",
+      "nature": "Hasty",
       "ability": "Static",
       "abilityHidden": false,
       "ivs": [
-       25,
        31,
        31,
        31,
        31,
-       29
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
