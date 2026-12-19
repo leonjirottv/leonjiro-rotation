@@ -5016,7 +5016,7 @@ window.ROTATION = {
      "slot": 290,
      "species": "Venusaur",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -10982,8 +10982,24 @@ window.ROTATION = {
      "slot": 278,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Regenerator",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 279,
