@@ -2949,7 +2949,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Lucario",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -11341,7 +11341,7 @@ window.ROTATION = {
      "slot": 288,
      "species": "Starmie",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -11364,23 +11364,23 @@ window.ROTATION = {
      "slot": 289,
      "species": "Staryu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Natural Cure",
-      "abilityHidden": false,
       "gender": "Genderless",
-      "gmax": false,
+      "nature": "Mild",
+      "ability": "Illuminate",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       22,
+       31,
        31
       ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
