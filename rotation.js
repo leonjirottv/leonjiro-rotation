@@ -3254,12 +3254,12 @@ window.ROTATION = {
      "slot": 194,
      "species": "Ninjask",
      "level": null,
-     "hosted": 11,
+     "hosted": 13,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Speed Boost",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3268,9 +3268,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9689,7 +9689,7 @@ window.ROTATION = {
      "slot": 266,
      "species": "Shellder",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
