@@ -765,7 +765,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Butterfree",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -11307,7 +11307,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
