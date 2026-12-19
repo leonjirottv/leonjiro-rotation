@@ -3391,7 +3391,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Ninjask",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -8860,7 +8860,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Magnemite",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -10093,7 +10093,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Salazzle",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
