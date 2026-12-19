@@ -3929,8 +3929,24 @@ window.ROTATION = {
      "slot": 217,
      "species": "Riolu",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       25,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 218,
@@ -11442,12 +11458,12 @@ window.ROTATION = {
      "slot": 291,
      "species": "Stoutland",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Scrappy",
-      "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Intimidate",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -11456,9 +11472,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
-      "shiny": "square",
-      "stars": 5
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
