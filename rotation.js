@@ -4067,12 +4067,12 @@ window.ROTATION = {
      "slot": 223,
      "species": "Rotom",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Mild",
       "ability": "Levitate",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4081,9 +4081,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
