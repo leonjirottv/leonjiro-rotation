@@ -5600,22 +5600,22 @@ window.ROTATION = {
      "slot": 307,
      "species": "Yamper",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
-      "nature": "Mild",
+      "nature": "Careful",
       "ability": "Ball Fetch",
       "abilityHidden": false,
       "ivs": [
-       21,
        31,
-       17,
-       22,
-       17,
+       31,
+       31,
+       25,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -11933,12 +11933,12 @@ window.ROTATION = {
      "slot": 304,
      "species": "Togekiss",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Modest",
-      "ability": "Super Luck",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Hustle",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -11947,8 +11947,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
