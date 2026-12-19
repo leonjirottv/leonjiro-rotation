@@ -3905,9 +3905,25 @@ window.ROTATION = {
      "slot": 216,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "M",
-     "statsVariants": 4
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       30,
+       27,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 217,
@@ -11403,7 +11419,7 @@ window.ROTATION = {
      "slot": 290,
      "species": "Steelix",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
