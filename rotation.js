@@ -4067,7 +4067,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Rotom",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Mild",
@@ -11575,23 +11575,23 @@ window.ROTATION = {
      "slot": 294,
      "species": "Swinub",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Oblivious",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       26,
-       24,
        31,
        31,
        31,
-       22
+       31,
+       31,
+       29
       ],
-      "nature": "Jolly",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
