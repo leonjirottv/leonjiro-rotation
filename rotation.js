@@ -3563,7 +3563,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -3586,7 +3586,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -9619,23 +9619,23 @@ window.ROTATION = {
     },
     {
      "slot": 208,
-     "species": "Obstagoon",
+     "species": "Oddish",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
-      "nature": "Careful",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "nature": "Brave",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
       "ivs": [
        31,
-       31,
-       31,
-       31,
-       31,
-       31
+       28,
+       6,
+       16,
+       19,
+       30
       ],
-      "stars": null,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -10758,14 +10758,14 @@ window.ROTATION = {
     },
     {
      "slot": 258,
-     "species": "Blastoise",
+     "species": "Sandaconda",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
-      "gender": "Male",
-      "nature": "Gentle",
-      "ability": "Rain Dish",
-      "abilityHidden": true,
+      "ability": "Sand Spit",
+      "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10774,9 +10774,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Gentle",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -10990,7 +10990,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Shellos",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
