@@ -2949,7 +2949,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Lucario",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -11256,22 +11256,22 @@ window.ROTATION = {
      "slot": 285,
      "species": "Solosis",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Impish",
+      "nature": "Gentle",
       "ability": "Magic Guard",
       "abilityHidden": false,
       "ivs": [
-       9,
-       11,
        31,
-       9,
-       8,
-       31
+       31,
+       31,
+       31,
+       31,
+       25
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
