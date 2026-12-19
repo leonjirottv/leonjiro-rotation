@@ -1006,22 +1006,22 @@ window.ROTATION = {
      "slot": 54,
      "species": "Cleffa",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
+      "nature": "Timid",
       "ability": "Cute Charm",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7969,8 +7969,24 @@ window.ROTATION = {
      "slot": 122,
      "species": "Goldeen",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 123,
