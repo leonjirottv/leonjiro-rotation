@@ -3586,7 +3586,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -11013,7 +11013,7 @@ window.ROTATION = {
      "slot": 269,
      "species": "Shiinotic",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
