@@ -4014,7 +4014,7 @@ window.ROTATION = {
      "slot": 236,
      "species": "Sandygast",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -10405,7 +10405,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Snover",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
