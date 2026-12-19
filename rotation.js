@@ -3591,7 +3591,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Palossand",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -6280,22 +6280,22 @@ window.ROTATION = {
      "slot": 22,
      "species": "Azurill",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Thick Fat",
       "abilityHidden": false,
       "ivs": [
-       21,
-       19,
        31,
        31,
-       6,
-       15
+       29,
+       31,
+       29,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -8876,7 +8876,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Magnemite",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
