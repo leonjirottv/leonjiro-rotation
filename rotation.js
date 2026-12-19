@@ -5683,9 +5683,26 @@ window.ROTATION = {
     },
     {
      "slot": 310,
-     "species": "Zubat",
+     "species": "Sandshrew",
      "level": null,
-     "hosted": 0
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       21,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     }
    ]
   },
@@ -11996,8 +12013,24 @@ window.ROTATION = {
      "slot": 306,
      "species": "Togepi",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 307,
