@@ -2668,12 +2668,12 @@ window.ROTATION = {
      "slot": 147,
      "species": "Klefki",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Magician",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2682,9 +2682,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7805,7 +7805,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Gengar",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
