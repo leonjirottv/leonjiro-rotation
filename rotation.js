@@ -3998,7 +3998,7 @@ window.ROTATION = {
      "slot": 220,
      "species": "Roselia",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -6809,12 +6809,12 @@ window.ROTATION = {
      "slot": 66,
      "species": "Crobat",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Inner Focus",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6823,9 +6823,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
