@@ -5112,7 +5112,7 @@ window.ROTATION = {
      "slot": 290,
      "species": "Venusaur",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -10203,22 +10203,22 @@ window.ROTATION = {
      "slot": 240,
      "species": "Riolu",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
-      "nature": "Quirky",
+      "nature": "Mild",
       "ability": "Steadfast",
       "abilityHidden": false,
       "ivs": [
-       30,
+       31,
        30,
        31,
        31,
-       24,
-       31
+       31,
+       26
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
