@@ -2949,7 +2949,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Lucario",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -11318,23 +11318,23 @@ window.ROTATION = {
      "slot": 287,
      "species": "Spritzee",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Docile",
       "ability": "Healer",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       16,
+       31,
+       31,
        31,
        29,
-       31,
-       19,
+       28,
        31
       ],
-      "nature": "Lax",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
