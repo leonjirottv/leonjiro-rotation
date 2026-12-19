@@ -4412,12 +4412,12 @@ window.ROTATION = {
      "slot": 238,
      "species": "Seaking",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Lightning Rod",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4426,9 +4426,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11871,23 +11871,23 @@ window.ROTATION = {
      "slot": 302,
      "species": "Timburr",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Guts",
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Sheer Force",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       30,
-       26,
        31,
-       30,
+       31,
+       31,
+       25,
        31,
        31
       ],
-      "nature": "Calm",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
