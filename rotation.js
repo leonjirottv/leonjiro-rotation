@@ -156,7 +156,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Alcremie",
      "level": null,
-     "hosted": 33,
+     "hosted": 34,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
@@ -9681,7 +9681,7 @@ window.ROTATION = {
      "slot": 232,
      "species": "Relicanth",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
