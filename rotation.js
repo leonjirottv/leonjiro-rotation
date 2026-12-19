@@ -4274,8 +4274,24 @@ window.ROTATION = {
      "slot": 232,
      "species": "Sandslash",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 12,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 233,
@@ -11745,23 +11761,23 @@ window.ROTATION = {
      "slot": 300,
      "species": "Tentacool",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Liquid Ooze",
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Clear Body",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       26,
        31,
        31,
        31,
        31,
-       29
+       31,
+       31
       ],
-      "nature": "Rash",
-      "shiny": "square",
-      "stars": 3
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
