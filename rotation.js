@@ -4970,10 +4970,10 @@ window.ROTATION = {
      "slot": 265,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Hardy",
+      "nature": "Gentle",
       "ability": "Mimicry",
       "abilityHidden": false,
       "ivs": [
@@ -4982,9 +4982,9 @@ window.ROTATION = {
        31,
        31,
        31,
-       21
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8355,8 +8355,24 @@ window.ROTATION = {
      "slot": 143,
      "species": "Jellicent",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 144,
