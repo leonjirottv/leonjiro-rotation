@@ -4251,8 +4251,24 @@ window.ROTATION = {
      "slot": 231,
      "species": "Sandshrew",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 232,
@@ -8159,7 +8175,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Hitmonchan",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
