@@ -4159,21 +4159,21 @@ window.ROTATION = {
      "slot": 227,
      "species": "Salazzle",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Brave",
+      "nature": "Hardy",
       "ability": "Corrosion",
       "abilityHidden": false,
       "ivs": [
-       2,
-       13,
-       2,
-       23,
+       31,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11660,7 +11660,7 @@ window.ROTATION = {
      "slot": 297,
      "species": "Tangela",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
