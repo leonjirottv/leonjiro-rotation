@@ -472,7 +472,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Baltoy",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -765,7 +765,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Butterfree",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -11423,16 +11423,16 @@ window.ROTATION = {
      "slot": 284,
      "species": "Snorunt",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Inner Focus",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       31,
+       30,
        31,
        31,
        31
