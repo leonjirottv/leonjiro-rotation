@@ -4343,8 +4343,24 @@ window.ROTATION = {
      "slot": 235,
      "species": "Scrafty",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Intimidate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 236,
@@ -12109,22 +12125,22 @@ window.ROTATION = {
      "slot": 318,
      "species": "Vanillite",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Ice Body",
+      "nature": "Sassy",
+      "ability": "Snow Cloak",
       "abilityHidden": false,
       "ivs": [
-       3,
+       26,
        31,
-       13,
-       2,
+       31,
+       27,
        31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
