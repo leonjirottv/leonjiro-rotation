@@ -3128,7 +3128,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Meowth",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -3391,7 +3391,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Ninjask",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -10093,7 +10093,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Salazzle",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
