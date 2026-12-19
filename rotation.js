@@ -3557,7 +3557,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Passimian",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -10711,23 +10711,23 @@ window.ROTATION = {
      "slot": 269,
      "species": "Shinx",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Intimidate",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       23,
-       27,
        31,
        31,
-       24,
-       25
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Adamant",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
