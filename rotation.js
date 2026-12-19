@@ -9966,7 +9966,7 @@ window.ROTATION = {
      "slot": 254,
      "species": "Sableye",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
