@@ -4270,7 +4270,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Skarmory",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10812,7 +10812,7 @@ window.ROTATION = {
      "slot": 303,
      "species": "Throh",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
