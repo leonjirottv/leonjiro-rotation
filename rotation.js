@@ -1361,7 +1361,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Dracovish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -2247,21 +2247,21 @@ window.ROTATION = {
      "slot": 128,
      "species": "Hawlucha",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Mold Breaker",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Unburden",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       15,
-       16,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11793,7 +11793,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Togepi",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
