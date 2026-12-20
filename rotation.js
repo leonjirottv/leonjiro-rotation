@@ -942,22 +942,22 @@ window.ROTATION = {
      "slot": 54,
      "species": "Clauncher",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
+      "nature": "Quirky",
       "ability": "Mega Launcher",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
+       30,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7875,7 +7875,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Kabuto",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
