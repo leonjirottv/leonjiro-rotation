@@ -4848,23 +4848,23 @@ window.ROTATION = {
      "slot": 275,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Sturdy",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       28
+       31
       ],
-      "nature": "Naughty",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -12163,12 +12163,12 @@ window.ROTATION = {
      "slot": 322,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Brave",
       "ability": "Hydration",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12177,9 +12177,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
-      "shiny": "square",
-      "stars": 5
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
