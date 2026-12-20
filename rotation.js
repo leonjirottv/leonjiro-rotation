@@ -3630,8 +3630,24 @@ window.ROTATION = {
      "slot": 218,
      "species": "Remoraid",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 4
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       27,
+       31,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 219,
@@ -6238,7 +6254,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Chinchou",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
