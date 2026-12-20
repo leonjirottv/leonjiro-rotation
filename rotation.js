@@ -4890,8 +4890,24 @@ window.ROTATION = {
      "slot": 306,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 12,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Schooling",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 307,
