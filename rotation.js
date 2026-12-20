@@ -537,7 +537,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Binacle",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -4880,7 +4880,7 @@ window.ROTATION = {
      "slot": 300,
      "species": "Weavile",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Female",
@@ -5674,7 +5674,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Barboach",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
