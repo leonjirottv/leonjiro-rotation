@@ -4524,7 +4524,7 @@ window.ROTATION = {
      "slot": 263,
      "species": "Spheal",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -11054,7 +11054,7 @@ window.ROTATION = {
      "slot": 310,
      "species": "Toxel",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
