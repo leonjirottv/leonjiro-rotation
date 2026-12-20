@@ -1859,7 +1859,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Foongus",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -5760,7 +5760,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Blipbug",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
