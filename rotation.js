@@ -5285,7 +5285,7 @@ window.ROTATION = {
      "slot": 287,
      "species": "Tyrantrum",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -12811,22 +12811,22 @@ window.ROTATION = {
      "slot": 332,
      "species": "Whismur",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
+      "nature": "Relaxed",
       "ability": "Soundproof",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       28,
-       27,
-       30
+       26,
+       31,
+       28
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
