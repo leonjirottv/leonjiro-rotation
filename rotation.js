@@ -696,7 +696,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Bronzor",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -6238,7 +6238,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Chinchou",
      "level": null,
-     "hosted": 5,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
