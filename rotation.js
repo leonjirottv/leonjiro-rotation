@@ -5108,7 +5108,7 @@ window.ROTATION = {
      "slot": 280,
      "species": "Toxapex",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -12562,7 +12562,7 @@ window.ROTATION = {
      "slot": 324,
      "species": "Venusaur",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
