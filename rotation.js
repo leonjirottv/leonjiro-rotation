@@ -3664,7 +3664,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Relicanth",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -7551,8 +7551,24 @@ window.ROTATION = {
      "slot": 100,
      "species": "Elgyem",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hasty",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 101,
