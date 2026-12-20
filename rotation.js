@@ -4975,12 +4975,12 @@ window.ROTATION = {
      "slot": 309,
      "species": "Wooper",
      "level": null,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4989,9 +4989,9 @@ window.ROTATION = {
        26,
        27
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -5618,22 +5618,22 @@ window.ROTATION = {
      "slot": 22,
      "species": "Azurill",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Thick Fat",
       "abilityHidden": false,
       "ivs": [
-       21,
-       19,
        31,
        31,
-       6,
-       15
+       29,
+       31,
+       29,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6123,14 +6123,14 @@ window.ROTATION = {
      "slot": 51,
      "species": "Cherubi",
      "level": null,
-     "hosted": 12,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
      "slot": 52,
      "species": "Chinchou",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
