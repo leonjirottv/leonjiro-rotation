@@ -4756,7 +4756,7 @@ window.ROTATION = {
      "slot": 303,
      "species": "Whismur",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -5259,7 +5259,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Arctovish",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -5273,7 +5273,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
