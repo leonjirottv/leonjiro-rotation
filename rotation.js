@@ -5331,21 +5331,21 @@ window.ROTATION = {
      "slot": 289,
      "species": "Umbreon",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
-      "gender": "Male",
-      "nature": "Careful",
+      "gender": "Female",
+      "nature": "Impish",
       "ability": "Synchronize",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       2,
        31,
        31,
-       30
+       31,
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -12857,23 +12857,23 @@ window.ROTATION = {
      "slot": 334,
      "species": "Wingull",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Hydration",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
+       31,
        29,
-       30,
-       27,
-       31
+       31,
+       29
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
