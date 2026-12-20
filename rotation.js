@@ -1338,7 +1338,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Ditto",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -5058,23 +5058,23 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Synchronize",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       14,
+       28,
        31,
        31,
        31,
        31,
-       28
+       21
       ],
-      "nature": "Lonely",
-      "shiny": "square",
-      "stars": 2
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -7725,7 +7725,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Heracross",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
