@@ -4408,7 +4408,7 @@ window.ROTATION = {
      "slot": 258,
      "species": "Sneasel",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -6908,23 +6908,23 @@ window.ROTATION = {
      "slot": 84,
      "species": "Dreepy",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Cursed Body",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       26
+       31
       ],
-      "nature": "Bashful",
-      "shiny": "square",
-      "stars": null
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
