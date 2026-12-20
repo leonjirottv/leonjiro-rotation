@@ -2903,8 +2903,24 @@ window.ROTATION = {
      "slot": 176,
      "species": "Mareanie",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Merciless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 177,
@@ -6937,13 +6953,6 @@ window.ROTATION = {
      "slot": 107,
      "species": "Exploud",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
-    },
-    {
-     "slot": 108,
-     "species": "Farfetchd",
-     "level": null,
      "hosted": 2,
      "stats": {
       "gender": "Male",
@@ -6962,6 +6971,12 @@ window.ROTATION = {
       "shiny": "star",
       "gmax": false
      }
+    },
+    {
+     "slot": 108,
+     "species": "Farfetchd",
+     "level": null,
+     "hosted": 0
     },
     {
      "slot": 109,
@@ -9060,23 +9075,23 @@ window.ROTATION = {
     },
     {
      "slot": 210,
-     "species": "Obstagoon",
+     "species": "Oddish",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
-      "nature": "Careful",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "nature": "Brave",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
       "ivs": [
        31,
-       31,
-       31,
-       31,
-       31,
-       31
+       28,
+       6,
+       16,
+       19,
+       30
       ],
-      "stars": null,
+      "stars": 1,
       "shiny": "square",
       "gmax": false
      }
@@ -10199,14 +10214,14 @@ window.ROTATION = {
     },
     {
      "slot": 260,
-     "species": "Blastoise",
+     "species": "Sandaconda",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
-      "gender": "Male",
-      "nature": "Gentle",
-      "ability": "Rain Dish",
-      "abilityHidden": true,
+      "ability": "Sand Spit",
+      "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10215,9 +10230,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": null,
+      "nature": "Gentle",
       "shiny": "square",
-      "gmax": false
+      "stars": null
      }
     },
     {
@@ -10707,7 +10722,7 @@ window.ROTATION = {
      "slot": 282,
      "species": "Smoochum",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -12089,23 +12104,23 @@ window.ROTATION = {
      "slot": 342,
      "species": "Yamask",
      "level": null,
-     "hosted": 3,
+     "hosted": 0,
      "stats": {
-      "gender": "Female",
-      "nature": "Bold",
-      "ability": "Synchronize",
+      "ability": "Wandering Spirit",
       "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
       "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
+       22,
+       30,
+       22,
+       20,
+       30,
        31
       ],
-      "stars": null,
-      "shiny": "star",
-      "gmax": false
+      "nature": "Brave",
+      "shiny": "square",
+      "stars": null
      }
     },
     {
