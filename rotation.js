@@ -179,7 +179,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Anorith",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -5492,21 +5492,21 @@ window.ROTATION = {
      "slot": 296,
      "species": "Wailmer",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Pressure",
-      "abilityHidden": true,
+      "nature": "Naive",
+      "ability": "Oblivious",
+      "abilityHidden": false,
       "ivs": [
        31,
-       5,
-       8,
-       24,
-       23,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -13105,23 +13105,23 @@ window.ROTATION = {
      "slot": 342,
      "species": "Yamper",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Ball Fetch",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       21,
        31,
-       17,
-       22,
-       17,
+       30,
+       31,
+       30,
+       31,
        31
       ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
