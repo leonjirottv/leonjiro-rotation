@@ -5193,22 +5193,22 @@ window.ROTATION = {
      "slot": 283,
      "species": "Tranquill",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Super Luck",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       31,
+       30,
        31,
        31,
-       5
+       31,
+       31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -12687,23 +12687,23 @@ window.ROTATION = {
      "slot": 328,
      "species": "Wailmer",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Water Veil",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Naive",
+      "ability": "Oblivious",
+      "abilityHidden": false,
       "ivs": [
        31,
-       8,
-       15,
+       31,
+       31,
        31,
        31,
        31
       ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": null
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
