@@ -4570,22 +4570,22 @@ window.ROTATION = {
      "slot": 265,
      "species": "Staryu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
-      "nature": "Careful",
-      "ability": "Analytic",
-      "abilityHidden": true,
+      "nature": "Quiet",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -11077,7 +11077,7 @@ window.ROTATION = {
      "slot": 311,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
