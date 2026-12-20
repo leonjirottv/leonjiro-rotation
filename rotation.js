@@ -2003,9 +2003,25 @@ window.ROTATION = {
      "slot": 105,
      "species": "Frillish",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       27,
+       31,
+       31,
+       23
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 106,
@@ -2537,7 +2553,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Jellicent",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -7516,8 +7532,24 @@ window.ROTATION = {
      "slot": 93,
      "species": "Dwebble",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 94,
@@ -12709,7 +12741,7 @@ window.ROTATION = {
      "slot": 336,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
