@@ -856,8 +856,24 @@ window.ROTATION = {
      "slot": 51,
      "species": "Cherubi",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 52,
@@ -5885,7 +5901,24 @@ window.ROTATION = {
      "slot": 42,
      "species": "Caterpie",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       30,
+       31,
+       31
+      ],
+      "stars": 1,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 43,
