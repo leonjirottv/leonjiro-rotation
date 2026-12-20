@@ -477,7 +477,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Basculin",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -13059,23 +13059,23 @@ window.ROTATION = {
      "slot": 340,
      "species": "Xatu",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Early Bird",
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Synchronize",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       29,
+       31,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Hasty",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
