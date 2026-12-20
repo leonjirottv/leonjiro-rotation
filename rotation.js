@@ -1356,7 +1356,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Deino",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -13082,23 +13082,23 @@ window.ROTATION = {
      "slot": 341,
      "species": "Yamask",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Wandering Spirit",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Bold",
+      "ability": "Synchronize",
+      "abilityHidden": false,
       "ivs": [
-       22,
-       30,
-       22,
-       20,
-       30,
+       31,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
