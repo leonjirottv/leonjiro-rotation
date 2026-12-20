@@ -4671,10 +4671,10 @@ window.ROTATION = {
      "slot": 268,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
-      "nature": "Hardy",
+      "nature": "Gentle",
       "ability": "Mimicry",
       "abilityHidden": false,
       "ivs": [
@@ -4683,9 +4683,9 @@ window.ROTATION = {
        31,
        31,
        31,
-       21
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11484,7 +11484,7 @@ window.ROTATION = {
      "slot": 312,
      "species": "Trapinch",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
