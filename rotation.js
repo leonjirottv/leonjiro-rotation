@@ -4316,22 +4316,22 @@ window.ROTATION = {
      "slot": 254,
      "species": "Skwovet",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
+      "gender": "Female",
       "nature": "Naive",
       "ability": "Cheek Pouch",
       "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       31,
+       31,
+       27,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
