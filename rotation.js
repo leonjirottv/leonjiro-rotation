@@ -944,22 +944,22 @@ window.ROTATION = {
      "slot": 52,
      "species": "Chinchou",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Illuminate",
       "abilityHidden": false,
       "ivs": [
+       30,
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -10362,7 +10362,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Politoed",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
