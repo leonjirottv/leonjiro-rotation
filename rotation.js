@@ -1704,7 +1704,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Escavalier",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -4887,12 +4887,12 @@ window.ROTATION = {
      "slot": 276,
      "species": "Togekiss",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
-      "ability": "Super Luck",
-      "abilityHidden": true,
+      "nature": "Jolly",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4901,7 +4901,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6033,7 +6033,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Barboach",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
