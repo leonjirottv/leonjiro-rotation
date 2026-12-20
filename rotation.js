@@ -1216,7 +1216,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Cufant",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -1686,12 +1686,12 @@ window.ROTATION = {
      "slot": 94,
      "species": "Espeon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Magic Bounce",
-      "abilityHidden": true,
+      "nature": "Careful",
+      "ability": "Synchronize",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -1700,7 +1700,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6755,7 +6755,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Eevee",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
