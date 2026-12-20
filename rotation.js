@@ -1216,7 +1216,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Cufant",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -6755,7 +6755,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Eevee",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "F",
      "stats": {
       "gender": "Female",
