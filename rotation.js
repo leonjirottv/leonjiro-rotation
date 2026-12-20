@@ -1841,24 +1841,24 @@ window.ROTATION = {
     },
     {
      "slot": 105,
-     "species": "Tangela",
+     "species": "Foongus",
      "level": null,
-     "hosted": 2,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Calm",
-      "ability": "Chlorophyll",
+      "nature": "Quirky",
+      "ability": "Effect Spore",
       "abilityHidden": false,
       "ivs": [
-       24,
        31,
        31,
-       13,
-       7,
+       31,
+       31,
+       31,
        31
       ],
       "stars": null,
-      "shiny": "none",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -8536,7 +8536,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Mienfoo",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
