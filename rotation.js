@@ -3067,8 +3067,24 @@ window.ROTATION = {
      "slot": 181,
      "species": "Milcery",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2
+     "hosted": 14,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 182,
@@ -10714,7 +10730,7 @@ window.ROTATION = {
      "slot": 280,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
