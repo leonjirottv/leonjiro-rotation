@@ -5101,7 +5101,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Torkoal",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -13151,7 +13151,7 @@ window.ROTATION = {
      "slot": 344,
      "species": "Zorua",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
