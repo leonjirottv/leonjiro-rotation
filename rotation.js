@@ -3510,22 +3510,22 @@ window.ROTATION = {
      "slot": 210,
      "species": "Pidove",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Super Luck",
+      "nature": "Brave",
+      "ability": "Big Pecks",
       "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       27,
+       31,
+       28,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": 2,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -5136,12 +5136,12 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Unburden",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5150,9 +5150,9 @@ window.ROTATION = {
        31,
        0
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
