@@ -1741,12 +1741,12 @@ window.ROTATION = {
      "slot": 95,
      "species": "Excadrill",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Mold Breaker",
-      "abilityHidden": true,
+      "nature": "Mild",
+      "ability": "Sand Rush",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -1755,8 +1755,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6199,7 +6199,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Cherubi",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
