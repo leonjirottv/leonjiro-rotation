@@ -4670,7 +4670,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Turtonator",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -9372,7 +9372,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Nincada",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
