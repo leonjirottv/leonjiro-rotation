@@ -5423,7 +5423,7 @@ window.ROTATION = {
      "slot": 293,
      "species": "Venusaur",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -12981,7 +12981,24 @@ window.ROTATION = {
      "slot": 338,
      "species": "Wooper",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 339,
