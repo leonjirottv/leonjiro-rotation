@@ -1216,8 +1216,24 @@ window.ROTATION = {
      "slot": 68,
      "species": "Cufant",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Sheer Force",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 69,
@@ -5744,23 +5760,23 @@ window.ROTATION = {
      "slot": 35,
      "species": "Blipbug",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Swarm",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Quiet",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
       "ivs": [
+       27,
        31,
        31,
        31,
-       17,
-       29,
+       31,
        31
       ],
-      "nature": "Naughty",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -9939,7 +9955,7 @@ window.ROTATION = {
      "slot": 248,
      "species": "Rookidee",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
