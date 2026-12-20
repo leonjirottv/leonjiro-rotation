@@ -990,7 +990,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Clauncher",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -6792,24 +6792,24 @@ window.ROTATION = {
      "slot": 56,
      "species": "Combee",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "F",
      "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
       "ability": "Honey Gather",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       31,
        29,
        31,
-       17,
        31,
-       30
+       27,
+       31,
+       31
       ],
-      "nature": "Docile",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
