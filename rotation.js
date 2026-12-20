@@ -1384,7 +1384,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -7068,7 +7068,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Dreepy",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -8136,7 +8136,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Horsea",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
