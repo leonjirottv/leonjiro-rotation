@@ -4802,8 +4802,24 @@ window.ROTATION = {
      "slot": 305,
      "species": "Wingull",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Hydration",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 306,
@@ -5234,7 +5250,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -5257,10 +5273,10 @@ window.ROTATION = {
      "slot": 14,
      "species": "Armaldo",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Swift Swim",
       "abilityHidden": true,
       "ivs": [
@@ -5271,8 +5287,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
