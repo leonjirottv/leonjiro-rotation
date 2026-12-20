@@ -1985,7 +1985,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Gigalith",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -4848,7 +4848,7 @@ window.ROTATION = {
      "slot": 275,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -8528,7 +8528,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Larvitar",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
