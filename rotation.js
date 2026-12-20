@@ -12857,7 +12857,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Wingull",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
