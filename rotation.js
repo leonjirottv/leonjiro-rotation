@@ -2417,7 +2417,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Honedge",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -4474,7 +4474,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Smoochum",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -6606,7 +6606,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Cherubi",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
