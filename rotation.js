@@ -1384,7 +1384,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -1398,7 +1398,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4733,7 +4733,7 @@ window.ROTATION = {
      "slot": 270,
      "species": "Swirlix",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -8136,7 +8136,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Horsea",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
