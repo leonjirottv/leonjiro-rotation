@@ -5239,8 +5239,24 @@ window.ROTATION = {
      "slot": 285,
      "species": "Turtonator",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 286,
@@ -12733,10 +12749,10 @@ window.ROTATION = {
      "slot": 330,
      "species": "Weavile",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Quirky",
       "ability": "Pickpocket",
       "abilityHidden": true,
       "ivs": [
@@ -12747,7 +12763,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
