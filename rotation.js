@@ -5108,7 +5108,24 @@ window.ROTATION = {
      "slot": 280,
      "species": "Toxapex",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Merciless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 281,
@@ -12545,7 +12562,7 @@ window.ROTATION = {
      "slot": 324,
      "species": "Venusaur",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
