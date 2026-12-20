@@ -569,7 +569,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -6638,7 +6638,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Cherubi",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -8628,10 +8628,10 @@ window.ROTATION = {
      "slot": 156,
      "species": "Koffing",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Sassy",
+      "nature": "Brave",
       "ability": "Neutralizing Gas",
       "abilityHidden": false,
       "ivs": [
@@ -8639,11 +8639,11 @@ window.ROTATION = {
        31,
        31,
        31,
-       28,
+       31,
        31
       ],
-      "stars": 4,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
