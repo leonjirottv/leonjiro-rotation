@@ -4244,22 +4244,22 @@ window.ROTATION = {
      "slot": 246,
      "species": "Shinx",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Female",
-      "nature": "Naive",
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Intimidate",
       "abilityHidden": false,
       "ivs": [
        31,
-       20,
+       31,
        31,
        31,
        31,
        31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9652,7 +9652,7 @@ window.ROTATION = {
      "slot": 234,
      "species": "Relicanth",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
