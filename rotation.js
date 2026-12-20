@@ -4524,23 +4524,23 @@ window.ROTATION = {
      "slot": 263,
      "species": "Spheal",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Thick Fat",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       22
+       31
       ],
-      "nature": "Serious",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -11054,7 +11054,7 @@ window.ROTATION = {
      "slot": 310,
      "species": "Toxel",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
