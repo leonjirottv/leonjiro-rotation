@@ -5400,8 +5400,24 @@ window.ROTATION = {
      "slot": 292,
      "species": "Venusaur",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 4
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 293,
@@ -12926,23 +12942,23 @@ window.ROTATION = {
      "slot": 337,
      "species": "Woobat",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Unaware",
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Klutz",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       30,
-       31,
-       22,
        31,
        31,
-       30
+       31,
+       31,
+       31,
+       25
       ],
-      "nature": "Sassy",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
