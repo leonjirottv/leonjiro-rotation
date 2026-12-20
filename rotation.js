@@ -4293,23 +4293,23 @@ window.ROTATION = {
      "slot": 253,
      "species": "Skorupi",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
-      "ability": "Battle Armor",
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Sniper",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
-       28,
        31,
        31,
-       16,
-       31
+       31,
+       31,
+       28
       ],
-      "nature": "Impish",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -10835,7 +10835,7 @@ window.ROTATION = {
      "slot": 304,
      "species": "Timburr",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
