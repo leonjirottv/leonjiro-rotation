@@ -2692,22 +2692,22 @@ window.ROTATION = {
      "slot": 155,
      "species": "Krabby",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
-      "gender": "Female",
-      "nature": "Mild",
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Shell Armor",
       "abilityHidden": false,
       "ivs": [
-       14,
        31,
-       21,
        31,
-       24,
+       31,
+       27,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -5690,7 +5690,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Barboach",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
