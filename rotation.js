@@ -5492,7 +5492,7 @@ window.ROTATION = {
      "slot": 296,
      "species": "Wailmer",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -13128,21 +13128,21 @@ window.ROTATION = {
      "slot": 343,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
+      "nature": "Brave",
       "ability": "Gluttony",
       "abilityHidden": false,
       "ivs": [
-       29,
+       31,
        31,
        29,
-       20,
+       30,
        27,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
