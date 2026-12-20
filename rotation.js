@@ -4802,7 +4802,7 @@ window.ROTATION = {
      "slot": 305,
      "species": "Wingull",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -5273,7 +5273,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Armaldo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
