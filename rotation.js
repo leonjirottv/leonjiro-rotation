@@ -4949,9 +4949,25 @@ window.ROTATION = {
      "slot": 278,
      "species": "Togepi",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       31,
+       30,
+       31,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 279,
@@ -11566,7 +11582,7 @@ window.ROTATION = {
      "slot": 294,
      "species": "Stufful",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
