@@ -856,7 +856,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Cherubi",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -5399,22 +5399,22 @@ window.ROTATION = {
      "slot": 16,
      "species": "Aron",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
+      "nature": "Brave",
       "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       8,
        31,
-       28
+       30,
+       31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
