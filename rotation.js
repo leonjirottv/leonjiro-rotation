@@ -3289,8 +3289,24 @@ window.ROTATION = {
      "slot": 183,
      "species": "MimeJr",
      "level": null,
-     "hosted": 5,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Filter",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 184,
@@ -6157,7 +6173,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Azurill",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
