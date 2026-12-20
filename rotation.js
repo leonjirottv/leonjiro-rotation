@@ -4847,7 +4847,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -12069,7 +12069,7 @@ window.ROTATION = {
      "slot": 297,
      "species": "Swoobat",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
