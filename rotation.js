@@ -4247,23 +4247,23 @@ window.ROTATION = {
      "slot": 251,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Flash Fire",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
-       29,
+       28,
        31,
        31,
-       22,
+       31,
        31
       ],
-      "nature": "Rash",
-      "shiny": "square",
-      "stars": 1
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -10789,7 +10789,7 @@ window.ROTATION = {
      "slot": 302,
      "species": "Tentacool",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
