@@ -1524,23 +1524,23 @@ window.ROTATION = {
      "slot": 80,
      "species": "Drifloon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Aftermath",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Naive",
+      "ability": "Unburden",
+      "abilityHidden": false,
       "ivs": [
        31,
-       26,
+       30,
        31,
        31,
        31,
-       27
+       31
       ],
-      "nature": "Hasty",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -8641,8 +8641,24 @@ window.ROTATION = {
      "slot": 137,
      "species": "Helioptile",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Dry Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 138,
