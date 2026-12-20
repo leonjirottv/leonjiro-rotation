@@ -2027,7 +2027,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Frillish",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -12506,23 +12506,23 @@ window.ROTATION = {
      "slot": 323,
      "species": "Venipede",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Swarm",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
+       31,
        29,
-       30,
-       27,
-       31
+       31,
+       29
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
