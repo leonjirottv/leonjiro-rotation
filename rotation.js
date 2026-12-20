@@ -652,7 +652,7 @@ window.ROTATION = {
      "slot": 33,
      "species": "Bonsly",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -8375,7 +8375,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Golett",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Bold",
