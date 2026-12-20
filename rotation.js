@@ -3099,7 +3099,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Milcery",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -11592,23 +11592,23 @@ window.ROTATION = {
      "slot": 316,
      "species": "Tyrogue",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Guts",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Bold",
+      "ability": "Vital Spirit",
+      "abilityHidden": true,
       "ivs": [
-       28,
-       0,
        31,
        31,
        31,
-       8
+       31,
+       31,
+       31
       ],
-      "nature": "Quiet",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
