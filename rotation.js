@@ -1356,22 +1356,22 @@ window.ROTATION = {
      "slot": 72,
      "species": "Deino",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Rash",
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Hustle",
       "abilityHidden": false,
       "ivs": [
        31,
-       27,
        31,
-       26,
-       21,
-       24
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -2003,7 +2003,7 @@ window.ROTATION = {
      "slot": 105,
      "species": "Frillish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -5947,7 +5947,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Aromatisse",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7532,7 +7532,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Dwebble",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
