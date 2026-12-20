@@ -1598,7 +1598,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Elgyem",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -5117,8 +5117,24 @@ window.ROTATION = {
      "slot": 10,
      "species": "Appletun",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Gluttony",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 11,
@@ -8759,7 +8775,7 @@ window.ROTATION = {
      "slot": 236,
      "species": "Ralts",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
