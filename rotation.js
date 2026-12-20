@@ -2322,23 +2322,23 @@ window.ROTATION = {
      "slot": 125,
      "species": "Hatenna",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
-      "ability": "Healer",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Mild",
+      "ability": "Anticipation",
+      "abilityHidden": false,
       "ivs": [
        31,
-       19,
        31,
-       30,
+       31,
+       31,
        31,
        31
       ],
-      "nature": "Naive",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -5101,7 +5101,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Torkoal",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -7926,7 +7926,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Espeon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
