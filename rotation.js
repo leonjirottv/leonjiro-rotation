@@ -1308,22 +1308,22 @@ window.ROTATION = {
      "slot": 72,
      "species": "Deino",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
-      "gender": "Male",
-      "nature": "Rash",
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Hustle",
       "abilityHidden": false,
       "ivs": [
        31,
-       27,
        31,
-       26,
-       21,
-       24
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6300,12 +6300,12 @@ window.ROTATION = {
      "slot": 53,
      "species": "Cleffa",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Cute Charm",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6314,9 +6314,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
