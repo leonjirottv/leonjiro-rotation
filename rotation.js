@@ -3013,7 +3013,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Mawile",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -5205,7 +5205,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alcremie",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
