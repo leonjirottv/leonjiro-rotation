@@ -567,10 +567,26 @@ window.ROTATION = {
     },
     {
      "slot": 28,
-     "species": "Binacle",
+     "species": "Roggenrola",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       28,
+       8,
+       31,
+       21,
+       16
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 29,
@@ -8359,7 +8375,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Jellicent",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
