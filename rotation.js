@@ -3459,7 +3459,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Lickitung",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -10473,7 +10473,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Ponyta",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
