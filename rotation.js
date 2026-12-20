@@ -4408,9 +4408,25 @@ window.ROTATION = {
      "slot": 258,
      "species": "Sneasel",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       9,
+       11,
+       31,
+       9,
+       8,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 259,
@@ -10952,7 +10968,7 @@ window.ROTATION = {
      "slot": 307,
      "species": "Togepi",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
