@@ -4198,7 +4198,7 @@ window.ROTATION = {
      "slot": 244,
      "species": "Shellos",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -10612,7 +10612,7 @@ window.ROTATION = {
      "slot": 295,
      "species": "Swablu",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
