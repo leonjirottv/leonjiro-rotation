@@ -4936,22 +4936,22 @@ window.ROTATION = {
      "slot": 308,
      "species": "Wooloo",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Run Away",
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Fluffy",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
        31,
        31,
-       5
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -5556,7 +5556,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Axew",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
