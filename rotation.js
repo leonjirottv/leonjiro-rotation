@@ -5170,7 +5170,7 @@ window.ROTATION = {
      "slot": 282,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -12664,23 +12664,23 @@ window.ROTATION = {
      "slot": 327,
      "species": "Vullaby",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Big Pecks",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       18,
+       31,
        31
       ],
-      "nature": "Modest",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
