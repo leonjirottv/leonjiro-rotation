@@ -2703,7 +2703,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Koffing",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -6364,8 +6364,24 @@ window.ROTATION = {
      "slot": 38,
      "species": "Budew",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 39,
