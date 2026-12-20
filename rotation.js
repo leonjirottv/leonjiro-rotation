@@ -3152,12 +3152,12 @@ window.ROTATION = {
      "slot": 184,
      "species": "Mimikyu",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Disguise",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3166,9 +3166,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7548,7 +7548,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
