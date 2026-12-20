@@ -3099,7 +3099,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Milcery",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -11569,23 +11569,23 @@ window.ROTATION = {
      "slot": 315,
      "species": "Tympole",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Swift Swim",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Water Absorb",
+      "abilityHidden": true,
       "ivs": [
+       31,
+       31,
+       31,
        25,
-       20,
-       31,
-       31,
        31,
        31
       ],
-      "nature": "Quirky",
-      "shiny": "square",
-      "stars": 2
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
