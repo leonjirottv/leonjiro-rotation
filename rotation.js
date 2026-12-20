@@ -5354,7 +5354,7 @@ window.ROTATION = {
      "slot": 290,
      "species": "Unfezant",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -5368,7 +5368,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -12880,22 +12880,22 @@ window.ROTATION = {
      "slot": 335,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Schooling",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       9,
-       10,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 4,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
