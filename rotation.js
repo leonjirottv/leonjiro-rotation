@@ -4129,7 +4129,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Seaking",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -10543,7 +10543,7 @@ window.ROTATION = {
      "slot": 292,
      "species": "Steelix",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
