@@ -4732,7 +4732,7 @@ window.ROTATION = {
      "slot": 302,
      "species": "Weavile",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -4756,7 +4756,7 @@ window.ROTATION = {
      "slot": 303,
      "species": "Whismur",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -5236,12 +5236,12 @@ window.ROTATION = {
      "slot": 11,
      "species": "Applin",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Ripen",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5250,9 +5250,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
