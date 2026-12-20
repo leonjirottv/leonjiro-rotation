@@ -3489,12 +3489,12 @@ window.ROTATION = {
      "slot": 207,
      "species": "Petilil",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Chlorophyll",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
        31,
@@ -3503,9 +3503,9 @@ window.ROTATION = {
        30,
        24
       ],
-      "nature": "Quirky",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
@@ -12039,12 +12039,12 @@ window.ROTATION = {
      "slot": 318,
      "species": "Umbreon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Inner Focus",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12053,9 +12053,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
