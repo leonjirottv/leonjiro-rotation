@@ -4455,7 +4455,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Snorlax",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -4478,10 +4478,10 @@ window.ROTATION = {
      "slot": 261,
      "species": "Snorlax",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
+      "nature": "Mild",
       "ability": "Gluttony",
       "abilityHidden": true,
       "ivs": [
@@ -4492,9 +4492,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
@@ -11008,7 +11008,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Togepi",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
