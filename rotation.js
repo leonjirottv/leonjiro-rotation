@@ -1264,23 +1264,23 @@ window.ROTATION = {
      "slot": 68,
      "species": "Cufant",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Sheer Force",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
-       28,
        31,
-       30,
+       31,
+       31,
        31
       ],
-      "nature": "Quirky",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -10412,7 +10412,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Remoraid",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
