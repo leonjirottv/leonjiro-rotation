@@ -401,7 +401,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bagon",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -6988,7 +6988,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Feebas",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -7011,12 +7011,12 @@ window.ROTATION = {
      "slot": 115,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Iron Barbs",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7025,9 +7025,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7426,14 +7426,14 @@ window.ROTATION = {
      "slot": 138,
      "species": "Growlithe",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 139,
      "species": "Grubbin",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -8162,14 +8162,14 @@ window.ROTATION = {
      "slot": 186,
      "species": "Mamoswine",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 187,
      "species": "Mantine",
      "level": null,
-     "hosted": 0,
+     "hosted": 10,
      "statsVariants": 2
     },
     {
@@ -8910,14 +8910,14 @@ window.ROTATION = {
      "slot": 236,
      "species": "Ponyta",
      "level": null,
-     "hosted": 0,
+     "hosted": 12,
      "statsVariants": 2
     },
     {
      "slot": 237,
      "species": "Psyduck",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -10214,7 +10214,7 @@ window.ROTATION = {
      "slot": 335,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
