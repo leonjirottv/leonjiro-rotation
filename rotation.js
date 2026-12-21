@@ -2479,8 +2479,24 @@ window.ROTATION = {
      "slot": 143,
      "species": "Inkay",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 3
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Infiltrator",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 144,
@@ -8293,7 +8309,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Helioptile",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10123,7 +10139,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Ponyta",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
