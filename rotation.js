@@ -735,22 +735,22 @@ window.ROTATION = {
      "slot": 38,
      "species": "Buneary",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Calm",
-      "ability": "Klutz",
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Run Away",
       "abilityHidden": false,
       "ivs": [
-       18,
-       30,
-       30,
-       21,
+       31,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -5431,7 +5431,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
