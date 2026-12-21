@@ -725,12 +725,12 @@ window.ROTATION = {
      "slot": 32,
      "species": "Boltund",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Strong Jaw",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -739,9 +739,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7318,10 +7318,10 @@ window.ROTATION = {
      "slot": 77,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
-      "nature": "Gentle",
+      "nature": "Quiet",
       "ability": "Sand Rush",
       "abilityHidden": true,
       "ivs": [
@@ -7332,7 +7332,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
