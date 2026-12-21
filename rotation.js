@@ -3052,23 +3052,23 @@ window.ROTATION = {
      "slot": 154,
      "species": "Klinklang",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Plus",
-      "abilityHidden": false,
       "gender": "Genderless",
-      "gmax": false,
+      "nature": "Rash",
+      "ability": "Minus",
+      "abilityHidden": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Lax",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
@@ -9569,7 +9569,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Oranguru",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
