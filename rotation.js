@@ -1139,22 +1139,22 @@ window.ROTATION = {
      "slot": 59,
      "species": "Comfey",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
-      "nature": "Naughty",
+      "nature": "Calm",
       "ability": "Triage",
       "abilityHidden": false,
       "ivs": [
-       30,
+       31,
        31,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -11505,7 +11505,7 @@ window.ROTATION = {
      "slot": 285,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
