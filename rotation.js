@@ -2446,7 +2446,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Honedge",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -7680,7 +7680,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Froslass",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
