@@ -1854,7 +1854,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Elgyem",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -7442,7 +7442,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Drakloak",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
