@@ -679,10 +679,10 @@ window.ROTATION = {
      "slot": 30,
      "species": "Blastoise",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Bashful",
+      "nature": "Lax",
       "ability": "Rain Dish",
       "abilityHidden": true,
       "ivs": [
@@ -694,8 +694,8 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "square",
-      "gmax": false
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
@@ -6231,7 +6231,7 @@ window.ROTATION = {
      "slot": 33,
      "species": "Blastoise",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
