@@ -725,7 +725,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Boltund",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -748,8 +748,24 @@ window.ROTATION = {
      "slot": 33,
      "species": "Bonsly",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       16,
+       31,
+       29,
+       31,
+       19,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 34,
@@ -7318,7 +7334,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
