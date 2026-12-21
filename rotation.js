@@ -4826,7 +4826,7 @@ window.ROTATION = {
      "slot": 297,
      "species": "Venusaur",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -8547,7 +8547,7 @@ window.ROTATION = {
      "slot": 183,
      "species": "Mantyke",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
