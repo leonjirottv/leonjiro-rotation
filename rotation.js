@@ -2620,7 +2620,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Koffing",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -5037,10 +5037,10 @@ window.ROTATION = {
      "slot": 311,
      "species": "Xatu",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
-      "gender": "Female",
-      "nature": "Timid",
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Early Bird",
       "abilityHidden": false,
       "ivs": [
@@ -5051,7 +5051,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -5742,7 +5742,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Basculin",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -6224,7 +6224,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Cleffa",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "ability": "Cute Charm",
       "abilityHidden": false,
