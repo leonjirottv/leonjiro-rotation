@@ -195,8 +195,24 @@ window.ROTATION = {
      "slot": 9,
      "species": "Anorith",
      "level": null,
-     "hosted": 20,
-     "statsVariants": 2
+     "hosted": 21,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 10,
@@ -6299,8 +6315,24 @@ window.ROTATION = {
      "slot": 46,
      "species": "Chansey",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 47,
