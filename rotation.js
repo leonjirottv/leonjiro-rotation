@@ -2555,7 +2555,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -6632,9 +6632,25 @@ window.ROTATION = {
      "slot": 57,
      "species": "Combee",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Honey Gather",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       31,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 58,
