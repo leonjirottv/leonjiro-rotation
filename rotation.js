@@ -248,7 +248,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -6067,8 +6067,24 @@ window.ROTATION = {
      "slot": 38,
      "species": "Budew",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 39,
