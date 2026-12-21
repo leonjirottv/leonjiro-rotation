@@ -5078,7 +5078,7 @@ window.ROTATION = {
      "slot": 310,
      "species": "Wynaut",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -6143,7 +6143,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Caterpie",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
