@@ -1116,10 +1116,10 @@ window.ROTATION = {
      "slot": 58,
      "species": "Coalossal",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Flash Fire",
       "abilityHidden": true,
       "ivs": [
@@ -1130,9 +1130,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
@@ -11298,7 +11298,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Shinx",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
