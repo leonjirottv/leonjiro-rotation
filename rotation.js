@@ -1865,22 +1865,22 @@ window.ROTATION = {
      "slot": 106,
      "species": "Foongus",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Regenerator",
-      "abilityHidden": true,
+      "nature": "Quirky",
+      "ability": "Effect Spore",
+      "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9077,7 +9077,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Politoed",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9091,7 +9091,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10648,7 +10648,7 @@ window.ROTATION = {
      "slot": 340,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
