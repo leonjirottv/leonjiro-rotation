@@ -1185,8 +1185,24 @@ window.ROTATION = {
      "slot": 52,
      "species": "Chewtle",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       22,
+       23,
+       25
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 53,
@@ -8050,21 +8066,21 @@ window.ROTATION = {
      "slot": 101,
      "species": "Elekid",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Sassy",
+      "nature": "Hasty",
       "ability": "Static",
       "abilityHidden": false,
       "ivs": [
-       25,
        31,
        31,
        31,
        31,
-       29
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
