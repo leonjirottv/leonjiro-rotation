@@ -172,7 +172,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Alcremie",
      "level": null,
-     "hosted": 35,
+     "hosted": 36,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
@@ -7170,8 +7170,24 @@ window.ROTATION = {
      "slot": 104,
      "species": "Escavalier",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Overcoat",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 105,
