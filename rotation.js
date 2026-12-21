@@ -862,9 +862,26 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": "Centiskorch",
+     "species": "Aron",
      "level": null,
-     "hosted": 0
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       0,
+       28,
+       30,
+       10,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 46,
@@ -1711,7 +1728,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Elgyem",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -8197,7 +8214,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Golbat",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
