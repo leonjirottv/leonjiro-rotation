@@ -5145,7 +5145,7 @@ window.ROTATION = {
      "slot": 315,
      "species": "Zorua",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -5168,7 +5168,24 @@ window.ROTATION = {
      "slot": 316,
      "species": "Zubat",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       23,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     }
    ]
   },
@@ -5896,7 +5913,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Bisharp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -5919,12 +5936,12 @@ window.ROTATION = {
      "slot": 33,
      "species": "Blastoise",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Hasty",
       "ability": "Rain Dish",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5933,9 +5950,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
@@ -5943,23 +5960,7 @@ window.ROTATION = {
      "species": "Blastoise",
      "level": null,
      "hosted": 0,
-     "stats": {
-      "ability": "Rain Dish",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Gentle",
-      "shiny": "square",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 35,
