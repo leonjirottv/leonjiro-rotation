@@ -3790,12 +3790,12 @@ window.ROTATION = {
      "slot": 209,
      "species": "Petilil",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Chlorophyll",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        29,
        31,
@@ -3804,9 +3804,9 @@ window.ROTATION = {
        30,
        24
       ],
-      "nature": "Quirky",
+      "stars": 3,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      }
     },
     {
@@ -7626,23 +7626,23 @@ window.ROTATION = {
     },
     {
      "slot": 87,
-     "species": "Drilbur",
+     "species": "Metagross",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Mold Breaker",
+      "gender": "Genderless",
+      "nature": "Gentle",
+      "ability": "Light Metal",
       "abilityHidden": true,
       "ivs": [
-       12,
+       24,
        31,
-       17,
-       22,
-       16,
-       28
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
      }
