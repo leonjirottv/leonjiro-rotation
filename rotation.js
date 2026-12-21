@@ -2664,7 +2664,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Inkay",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -2878,7 +2878,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Klink",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -7605,7 +7605,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Drifloon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
