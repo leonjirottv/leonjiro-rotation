@@ -1160,12 +1160,12 @@ window.ROTATION = {
      "slot": 67,
      "species": "Cottonee",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Infiltrator",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1174,9 +1174,9 @@ window.ROTATION = {
        31,
        27
       ],
-      "nature": "Modest",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -1378,7 +1378,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Ditto",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -1838,7 +1838,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Flapple",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -3364,7 +3364,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Omanyte",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
@@ -6919,12 +6919,12 @@ window.ROTATION = {
      "slot": 111,
      "species": "Excadrill",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Mold Breaker",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6933,9 +6933,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8122,7 +8122,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Magnemite",
      "level": null,
-     "hosted": 0,
+     "hosted": 14,
      "statsVariants": 2
     },
     {
@@ -8854,7 +8854,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Poliwrath",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Swift Swim",
       "abilityHidden": true,
