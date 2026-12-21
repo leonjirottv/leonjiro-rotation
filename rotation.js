@@ -560,7 +560,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Bisharp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -5078,7 +5078,7 @@ window.ROTATION = {
      "slot": 310,
      "species": "Wynaut",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -6143,7 +6143,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Caterpie",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -7250,7 +7250,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
