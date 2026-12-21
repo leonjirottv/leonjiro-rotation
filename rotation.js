@@ -1298,8 +1298,24 @@ window.ROTATION = {
      "slot": 73,
      "species": "Cufant",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Sheer Force",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 74,
@@ -5859,8 +5875,24 @@ window.ROTATION = {
      "slot": 40,
      "species": "Butterfree",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 41,
@@ -7073,7 +7105,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Foongus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
