@@ -241,7 +241,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Arctovish",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -264,7 +264,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -6407,12 +6407,12 @@ window.ROTATION = {
      "slot": 50,
      "species": "Cherrim",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Flower Gift",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6421,9 +6421,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
