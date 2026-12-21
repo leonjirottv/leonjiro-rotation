@@ -3395,8 +3395,24 @@ window.ROTATION = {
      "slot": 196,
      "species": "NidoranM",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 197,
@@ -6923,7 +6939,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Corviknight",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
