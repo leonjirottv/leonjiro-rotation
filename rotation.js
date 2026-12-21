@@ -403,22 +403,22 @@ window.ROTATION = {
      "slot": 18,
      "species": "Azurill",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Gentle",
-      "ability": "Huge Power",
+      "nature": "Impish",
+      "ability": "Thick Fat",
       "abilityHidden": false,
       "ivs": [
-       24,
-       25,
        31,
-       30,
-       7,
-       22
+       31,
+       31,
+       29,
+       31,
+       30
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -1443,7 +1443,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Dreepy",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -10767,8 +10767,24 @@ window.ROTATION = {
      "slot": 327,
      "species": "Venipede",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       29,
+       31,
+       29
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 328,
