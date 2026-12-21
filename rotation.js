@@ -863,7 +863,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Buneary",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -7550,7 +7550,7 @@ window.ROTATION = {
      "slot": 85,
      "species": "Dreepy",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
