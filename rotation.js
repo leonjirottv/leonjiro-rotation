@@ -818,8 +818,24 @@ window.ROTATION = {
      "slot": 43,
      "species": "Carvanha",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 44,
@@ -1441,7 +1457,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Drilbur",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -8035,8 +8051,24 @@ window.ROTATION = {
      "slot": 143,
      "species": "Hitmonchan",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 144,
