@@ -909,23 +909,23 @@ window.ROTATION = {
      "slot": 40,
      "species": "Butterfree",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Compound Eyes",
-      "abilityHidden": false,
+      "nature": "Lonely",
+      "ability": "Tinted Lens",
+      "abilityHidden": true,
       "ivs": [
-       17,
-       15,
-       14,
        31,
        31,
-       9
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
@@ -10199,11 +10199,11 @@ window.ROTATION = {
      "slot": 244,
      "species": "Rhyperior",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Solid Rock",
+      "nature": "Serious",
+      "ability": "Lightning Rod",
       "abilityHidden": false,
       "ivs": [
        31,
@@ -10213,7 +10213,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
