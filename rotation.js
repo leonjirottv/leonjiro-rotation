@@ -978,7 +978,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Carvanha",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -7736,7 +7736,7 @@ window.ROTATION = {
      "slot": 91,
      "species": "Duosion",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
