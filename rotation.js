@@ -11,12 +11,12 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Synchronize",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        13,
        31,
@@ -25,9 +25,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -5168,7 +5168,7 @@ window.ROTATION = {
      "slot": 316,
      "species": "Zubat",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -5936,7 +5936,7 @@ window.ROTATION = {
      "slot": 33,
      "species": "Blastoise",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
