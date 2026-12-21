@@ -80,8 +80,24 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aegislash",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Stance Change",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 5,
@@ -6005,23 +6021,23 @@ window.ROTATION = {
      "slot": 36,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Soundproof",
-      "abilityHidden": true,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Lonely",
+      "ability": "Reckless",
+      "abilityHidden": false,
       "ivs": [
-       28,
        31,
        31,
        31,
-       28,
+       31,
+       31,
        31
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
