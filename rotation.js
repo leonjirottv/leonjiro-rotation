@@ -2969,7 +2969,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Klefki",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -8112,7 +8112,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Emolga",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -8126,7 +8126,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
