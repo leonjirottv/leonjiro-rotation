@@ -5122,22 +5122,22 @@ window.ROTATION = {
      "slot": 314,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Gluttony",
+      "nature": "Impish",
+      "ability": "Pickup",
       "abilityHidden": false,
       "ivs": [
-       29,
+       30,
        31,
-       29,
-       20,
-       27,
+       30,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -5873,22 +5873,22 @@ window.ROTATION = {
      "slot": 31,
      "species": "Binacle",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
-      "gender": "Male",
-      "nature": "Calm",
-      "ability": "Sniper",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Pickpocket",
+      "abilityHidden": true,
       "ivs": [
-       30,
-       28,
-       8,
        31,
-       21,
-       16
+       31,
+       31,
+       31,
+       31,
+       30
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
