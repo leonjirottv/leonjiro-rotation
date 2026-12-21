@@ -2878,7 +2878,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Klink",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -7605,8 +7605,24 @@ window.ROTATION = {
      "slot": 86,
      "species": "Drifloon",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 87,
