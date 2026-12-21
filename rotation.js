@@ -1279,7 +1279,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Cubone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -6558,7 +6558,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Cherubi",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
