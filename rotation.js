@@ -1865,7 +1865,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Foongus",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -4514,8 +4514,24 @@ window.ROTATION = {
      "slot": 280,
      "species": "Togepi",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       31,
+       30,
+       31,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 281,
@@ -9077,7 +9093,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Politoed",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
