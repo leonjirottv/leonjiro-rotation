@@ -4188,7 +4188,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Runerigus",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -8181,22 +8181,22 @@ window.ROTATION = {
      "slot": 106,
      "species": "Espurr",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
+      "nature": "Gentle",
       "ability": "Infiltrator",
       "abilityHidden": false,
       "ivs": [
        31,
-       22,
        31,
-       22,
-       30,
-       11
+       31,
+       31,
+       31,
+       25
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
