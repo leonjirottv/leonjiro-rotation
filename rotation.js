@@ -2302,7 +2302,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Honedge",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -5014,8 +5014,24 @@ window.ROTATION = {
      "slot": 310,
      "species": "Wynaut",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 3
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       26,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 311,
@@ -5657,7 +5673,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Baltoy",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Hardy",
@@ -5680,12 +5696,12 @@ window.ROTATION = {
      "slot": 24,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Sniper",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5694,9 +5710,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
-      "shiny": "square",
-      "stars": 5
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
