@@ -310,7 +310,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Aron",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -333,22 +333,22 @@ window.ROTATION = {
      "slot": 15,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
-      "nature": "Bashful",
+      "nature": "Brave",
       "ability": "Swift Swim",
       "abilityHidden": false,
       "ivs": [
-       23,
        31,
-       5,
-       22,
-       7,
-       23
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6469,7 +6469,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Chinchou",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
