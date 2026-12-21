@@ -2620,10 +2620,10 @@ window.ROTATION = {
      "slot": 154,
      "species": "Koffing",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Neutralizing Gas",
       "abilityHidden": false,
       "ivs": [
@@ -2631,11 +2631,11 @@ window.ROTATION = {
        31,
        31,
        31,
-       28,
+       31,
        31
       ],
       "stars": 4,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -5719,8 +5719,24 @@ window.ROTATION = {
      "slot": 25,
      "species": "Barboach",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2
+     "hosted": 14,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 26,
