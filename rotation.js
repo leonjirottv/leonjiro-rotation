@@ -564,7 +564,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Beldum",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -587,12 +587,12 @@ window.ROTATION = {
      "slot": 26,
      "species": "Bergmite",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Own Tempo",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -601,9 +601,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
