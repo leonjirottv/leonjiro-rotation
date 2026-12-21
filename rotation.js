@@ -3863,8 +3863,24 @@ window.ROTATION = {
      "slot": 242,
      "species": "Scraggy",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Moxie",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 243,
@@ -6067,7 +6083,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Budew",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -6090,12 +6106,12 @@ window.ROTATION = {
      "slot": 39,
      "species": "Butterfree",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Compound Eyes",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Tinted Lens",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -6104,9 +6120,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": 5,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      }
     },
     {
@@ -6114,23 +6130,7 @@ window.ROTATION = {
      "species": "Butterfree",
      "level": null,
      "hosted": 2,
-     "stats": {
-      "ability": "Compound Eyes",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Hardy",
-      "shiny": "star",
-      "stars": null
-     }
+     "statsVariants": 2
     },
     {
      "slot": 41,
