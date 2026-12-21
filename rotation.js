@@ -1330,7 +1330,7 @@ window.ROTATION = {
      "slot": 73,
      "species": "Deino",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -6036,7 +6036,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Bergmite",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
