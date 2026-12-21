@@ -2446,7 +2446,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Honedge",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2672,7 +2672,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Kirlia",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -6782,7 +6782,24 @@ window.ROTATION = {
      "slot": 60,
      "species": "Copperajah",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Heavy Metal",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 61,
