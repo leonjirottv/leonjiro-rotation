@@ -1711,7 +1711,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Elgyem",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -3121,7 +3121,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Meowth",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -12514,7 +12514,7 @@ window.ROTATION = {
      "slot": 333,
      "species": "Wailmer",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
