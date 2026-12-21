@@ -864,7 +864,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Aron",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -6944,7 +6944,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
