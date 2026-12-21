@@ -1185,12 +1185,12 @@ window.ROTATION = {
      "slot": 61,
      "species": "Corphish",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Serious",
       "ability": "Hyper Cutter",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        26,
        27,
@@ -1199,9 +1199,9 @@ window.ROTATION = {
        31,
        28
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -11661,7 +11661,7 @@ window.ROTATION = {
      "slot": 291,
      "species": "Snover",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
