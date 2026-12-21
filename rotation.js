@@ -57,12 +57,12 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Unburden",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -71,9 +71,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -5982,7 +5982,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Blipbug",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
