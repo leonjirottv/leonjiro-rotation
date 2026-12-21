@@ -5037,7 +5037,7 @@ window.ROTATION = {
      "slot": 311,
      "species": "Xatu",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -8967,7 +8967,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Mimikyu",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
