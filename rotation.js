@@ -1357,8 +1357,24 @@ window.ROTATION = {
      "slot": 72,
      "species": "Darumaka",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 73,
@@ -6114,7 +6130,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Butterfree",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
