@@ -2764,7 +2764,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Koffing",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -6805,7 +6805,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Corphish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -6828,9 +6828,25 @@ window.ROTATION = {
      "slot": 62,
      "species": "Corsola",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "M",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       26,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 63,
