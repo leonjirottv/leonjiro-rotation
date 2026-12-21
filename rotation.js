@@ -3372,8 +3372,24 @@ window.ROTATION = {
      "slot": 195,
      "species": "NidoranF",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 196,
@@ -6884,7 +6900,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Corsola",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -6907,10 +6923,10 @@ window.ROTATION = {
      "slot": 64,
      "species": "Corviknight",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Serious",
       "ability": "Mirror Armor",
       "abilityHidden": true,
       "ivs": [
@@ -6922,8 +6938,8 @@ window.ROTATION = {
        31
       ],
       "stars": 5,
-      "shiny": "square",
-      "gmax": false
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
