@@ -1139,7 +1139,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Charmander",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -1331,7 +1331,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Comfey",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -8004,12 +8004,12 @@ window.ROTATION = {
      "slot": 99,
      "species": "Eldegoss",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Cotton Down",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8018,9 +8018,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
