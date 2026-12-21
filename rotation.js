@@ -4229,8 +4229,24 @@ window.ROTATION = {
      "slot": 260,
      "species": "Smoochum",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 3
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 261,
@@ -10316,7 +10332,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Ralts",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
