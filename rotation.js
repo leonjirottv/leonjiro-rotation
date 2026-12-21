@@ -2893,8 +2893,24 @@ window.ROTATION = {
      "slot": 161,
      "species": "Lickitung",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 162,
@@ -6828,7 +6844,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Corsola",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
