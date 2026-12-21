@@ -818,7 +818,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Carvanha",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -8415,8 +8415,24 @@ window.ROTATION = {
      "slot": 163,
      "species": "Larvitar",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2
+     "hosted": 13,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 164,
