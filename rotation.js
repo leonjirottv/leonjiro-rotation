@@ -2672,7 +2672,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Kirlia",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -6805,23 +6805,23 @@ window.ROTATION = {
      "slot": 61,
      "species": "Corphish",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Hyper Cutter",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       27,
-       25,
        31,
+       28,
+       29,
        31,
        31
       ],
-      "nature": "Timid",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
