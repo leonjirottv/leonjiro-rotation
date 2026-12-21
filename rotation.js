@@ -541,7 +541,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Basculin",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -4627,10 +4627,10 @@ window.ROTATION = {
      "slot": 271,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
-      "nature": "Hardy",
+      "nature": "Gentle",
       "ability": "Mimicry",
       "abilityHidden": false,
       "ivs": [
@@ -4639,9 +4639,9 @@ window.ROTATION = {
        31,
        31,
        31,
-       21
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7063,7 +7063,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Crobat",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
