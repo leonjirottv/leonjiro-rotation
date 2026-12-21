@@ -1001,7 +1001,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Caterpie",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -1022,9 +1022,26 @@ window.ROTATION = {
     },
     {
      "slot": 45,
-     "species": "Centiskorch",
+     "species": "Aron",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       0,
+       28,
+       30,
+       10,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 46,
@@ -7776,7 +7793,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Duraludon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
