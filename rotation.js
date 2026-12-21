@@ -1139,7 +1139,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Comfey",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -1162,7 +1162,24 @@ window.ROTATION = {
      "slot": 60,
      "species": "Copperajah",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Heavy Metal",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 61,
@@ -12243,7 +12260,7 @@ window.ROTATION = {
      "slot": 317,
      "species": "Trapinch",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
