@@ -4835,8 +4835,24 @@ window.ROTATION = {
      "slot": 296,
      "species": "Venusaur",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 4
+     "hosted": 15,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 297,
@@ -6198,13 +6214,47 @@ window.ROTATION = {
      "slot": 43,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Flame Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 44,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 0
+     "hosted": 0,
+     "stats": {
+      "ability": "Flame Body",
+      "abilityHidden": true,
+      "gender": "Female",
+      "gmax": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "nature": "Careful",
+      "shiny": "star",
+      "stars": null
+     }
     },
     {
      "slot": 45,
