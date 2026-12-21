@@ -3364,8 +3364,24 @@ window.ROTATION = {
      "slot": 196,
      "species": "NidoranF",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 197,
@@ -10381,7 +10397,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Ralts",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
