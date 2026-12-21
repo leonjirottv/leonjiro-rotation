@@ -590,8 +590,24 @@ window.ROTATION = {
      "slot": 31,
      "species": "Blastoise",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Rain Dish",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 32,
@@ -9336,7 +9352,7 @@ window.ROTATION = {
      "slot": 188,
      "species": "Mienfoo",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -10397,7 +10413,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Ralts",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
