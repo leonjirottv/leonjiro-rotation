@@ -585,8 +585,24 @@ window.ROTATION = {
      "slot": 28,
      "species": "Binacle",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Pickpocket",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 29,
@@ -897,7 +913,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Charmander",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -6656,22 +6672,22 @@ window.ROTATION = {
      "slot": 58,
      "species": "Comfey",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Flower Veil",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Hasty",
+      "ability": "Natural Cure",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       30,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
