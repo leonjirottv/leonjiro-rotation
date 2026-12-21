@@ -172,7 +172,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Alcremie",
      "level": null,
-     "hosted": 37,
+     "hosted": 38,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -7842,7 +7842,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
