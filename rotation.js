@@ -909,7 +909,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Butterfree",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -932,22 +932,22 @@ window.ROTATION = {
      "slot": 41,
      "species": "Butterfree",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
-      "gender": "Male",
-      "nature": "Quiet",
+      "gender": "Female",
+      "nature": "Careful",
       "ability": "Compound Eyes",
       "abilityHidden": false,
       "ivs": [
-       17,
-       15,
-       14,
        31,
        31,
-       9
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": 5,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -10199,7 +10199,7 @@ window.ROTATION = {
      "slot": 244,
      "species": "Rhyperior",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
