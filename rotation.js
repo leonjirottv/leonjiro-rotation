@@ -1024,7 +1024,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Aron",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -7816,23 +7816,23 @@ window.ROTATION = {
      "slot": 93,
      "species": "Duraludon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
       "ability": "Stalwart",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
        31,
-       30,
+       31,
        31,
        31
       ],
-      "nature": "Calm",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
