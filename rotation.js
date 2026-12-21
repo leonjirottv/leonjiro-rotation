@@ -149,10 +149,10 @@ window.ROTATION = {
      "slot": 7,
      "species": "Alcremie",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
-      "nature": "Docile",
+      "nature": "Hasty",
       "ability": "Sweet Veil",
       "abilityHidden": false,
       "ivs": [
@@ -164,8 +164,8 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "square",
-      "gmax": false
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
@@ -8062,7 +8062,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Heatmor",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
