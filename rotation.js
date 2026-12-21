@@ -840,7 +840,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Bronzor",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -863,7 +863,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Buneary",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -7527,12 +7527,12 @@ window.ROTATION = {
      "slot": 84,
      "species": "Drednaw",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Brave",
       "ability": "Swift Swim",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -7541,9 +7541,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      }
     },
     {
