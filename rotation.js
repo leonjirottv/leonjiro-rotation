@@ -172,10 +172,10 @@ window.ROTATION = {
      "slot": 8,
      "species": "Alcremie",
      "level": null,
-     "hosted": 36,
+     "hosted": 37,
      "stats": {
       "gender": "Female",
-      "nature": "Hasty",
+      "nature": "Docile",
       "ability": "Sweet Veil",
       "abilityHidden": false,
       "ivs": [
@@ -187,8 +187,8 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "star",
-      "gmax": true
+      "shiny": "square",
+      "gmax": false
      }
     },
     {
@@ -1053,7 +1053,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Chansey",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -8455,7 +8455,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Larvesta",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
