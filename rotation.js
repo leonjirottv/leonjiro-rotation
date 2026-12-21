@@ -1116,7 +1116,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Coalossal",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -11505,7 +11505,7 @@ window.ROTATION = {
      "slot": 285,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
