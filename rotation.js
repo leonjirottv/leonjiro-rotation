@@ -1275,8 +1275,24 @@ window.ROTATION = {
      "slot": 72,
      "species": "Cubone",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 73,
@@ -1952,7 +1968,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Frillish",
      "level": null,
-     "hosted": 0,
+     "hosted": 8,
      "variant": "M",
      "statsVariants": 2
     },
@@ -2844,7 +2860,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Lillipup",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -7057,8 +7073,24 @@ window.ROTATION = {
      "slot": 117,
      "species": "Foongus",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Effect Spore",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       29,
+       31,
+       29
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 118,
