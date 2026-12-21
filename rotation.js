@@ -1231,7 +1231,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Cottonee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -1252,13 +1252,13 @@ window.ROTATION = {
     },
     {
      "slot": 64,
-     "species": "Cradily",
+     "species": "Armaldo",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
-      "ability": "Storm Drain",
+      "ability": "Swift Swim",
       "abilityHidden": true,
       "ivs": [
        31,
@@ -1268,7 +1268,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7802,7 +7802,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Exploud",
      "level": null,
-     "hosted": 2,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -11499,7 +11499,7 @@ window.ROTATION = {
      "slot": 284,
      "species": "Skrelp",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
