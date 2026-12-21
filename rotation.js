@@ -1441,8 +1441,24 @@ window.ROTATION = {
      "slot": 82,
      "species": "Drilbur",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sand Rush",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 83,
@@ -8026,12 +8042,12 @@ window.ROTATION = {
      "slot": 144,
      "species": "Hitmontop",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Male",
+      "nature": "Modest",
       "ability": "Steadfast",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8040,9 +8056,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
