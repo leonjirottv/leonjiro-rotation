@@ -1630,7 +1630,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Elgyem",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -4835,7 +4835,7 @@ window.ROTATION = {
      "slot": 296,
      "species": "Venusaur",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -5310,12 +5310,12 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Unburden",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5324,9 +5324,9 @@ window.ROTATION = {
        31,
        0
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
