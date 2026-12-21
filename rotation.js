@@ -403,7 +403,7 @@ window.ROTATION = {
      "slot": 18,
      "species": "Azurill",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -6609,7 +6609,7 @@ window.ROTATION = {
      "slot": 56,
      "species": "Cloyster",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -6623,7 +6623,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10767,7 +10767,7 @@ window.ROTATION = {
      "slot": 327,
      "species": "Venipede",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
