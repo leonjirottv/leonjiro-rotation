@@ -1208,7 +1208,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Corviknight",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -11545,7 +11545,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Smoochum",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
