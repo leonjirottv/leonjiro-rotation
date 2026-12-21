@@ -610,12 +610,12 @@ window.ROTATION = {
      "slot": 27,
      "species": "Bewear",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Fluffy",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -624,9 +624,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7171,8 +7171,24 @@ window.ROTATION = {
      "slot": 72,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 73,
