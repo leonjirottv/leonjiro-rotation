@@ -1231,12 +1231,12 @@ window.ROTATION = {
      "slot": 63,
      "species": "Cottonee",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Infiltrator",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1245,9 +1245,9 @@ window.ROTATION = {
        31,
        27
       ],
-      "nature": "Modest",
+      "stars": 2,
       "shiny": "square",
-      "stars": 2
+      "gmax": false
      }
     },
     {
@@ -11499,7 +11499,7 @@ window.ROTATION = {
      "slot": 284,
      "species": "Skrelp",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
