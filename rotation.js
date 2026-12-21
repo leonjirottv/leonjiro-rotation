@@ -4372,7 +4372,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Sirfetchd",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -7465,8 +7465,24 @@ window.ROTATION = {
      "slot": 82,
      "species": "Drampa",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 83,
