@@ -1116,8 +1116,24 @@ window.ROTATION = {
      "slot": 49,
      "species": "Charizard",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 8
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 50,
@@ -7941,7 +7957,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Eevee",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "variant": "M",
      "stats": {
       "gender": "Male",
