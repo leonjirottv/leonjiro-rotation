@@ -449,21 +449,21 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bagon",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Bashful",
       "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       31,
+       29,
+       30,
        31,
        31,
-       5
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6034,7 +6034,7 @@ window.ROTATION = {
      "slot": 31,
      "species": "Binacle",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
