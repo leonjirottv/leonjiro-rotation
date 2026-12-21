@@ -1426,8 +1426,24 @@ window.ROTATION = {
      "slot": 75,
      "species": "Ditto",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Lonely",
+      "ability": "Limber",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 76,
@@ -6130,7 +6146,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Butterfree",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
