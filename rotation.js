@@ -1093,8 +1093,24 @@ window.ROTATION = {
      "slot": 48,
      "species": "Charizard",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 8
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 49,
@@ -1593,7 +1609,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Dracovish",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -7901,9 +7917,25 @@ window.ROTATION = {
      "slot": 96,
      "species": "Eevee",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Anticipation",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 97,
