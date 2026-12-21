@@ -4593,12 +4593,12 @@ window.ROTATION = {
      "slot": 282,
      "species": "Torkoal",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Drought",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4607,9 +4607,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6338,7 +6338,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Charizard",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
