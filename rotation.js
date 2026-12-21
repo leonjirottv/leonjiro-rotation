@@ -1114,7 +1114,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Corphish",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -6857,7 +6857,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Espeon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -6880,22 +6880,22 @@ window.ROTATION = {
      "slot": 110,
      "species": "Espurr",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
+      "nature": "Gentle",
       "ability": "Infiltrator",
       "abilityHidden": false,
       "ivs": [
        31,
-       22,
        31,
-       22,
-       30,
-       11
+       31,
+       31,
+       31,
+       25
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -8083,7 +8083,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Magmortar",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
       "ability": "Flame Body",
       "abilityHidden": false,
