@@ -1139,7 +1139,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Charmander",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -1162,7 +1162,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Cherubi",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -8004,7 +8004,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Eldegoss",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
