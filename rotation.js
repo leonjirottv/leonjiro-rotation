@@ -2627,7 +2627,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Impidimp",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -6805,7 +6805,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Chinchou",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
