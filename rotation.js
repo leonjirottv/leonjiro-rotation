@@ -543,7 +543,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Bewear",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -2427,7 +2427,24 @@ window.ROTATION = {
      "slot": 122,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Regenerator",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 123,
@@ -9966,7 +9983,7 @@ window.ROTATION = {
      "slot": 267,
      "species": "Runerigus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
