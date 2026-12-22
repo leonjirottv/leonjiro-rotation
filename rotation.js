@@ -484,7 +484,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Basculin",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
