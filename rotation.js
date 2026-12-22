@@ -2218,7 +2218,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Frillish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -8335,7 +8335,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Heracross",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
