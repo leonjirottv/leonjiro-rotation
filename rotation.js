@@ -2450,7 +2450,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Gothita",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -8485,7 +8485,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Kabutops",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -8499,7 +8499,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
