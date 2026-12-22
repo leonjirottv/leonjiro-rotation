@@ -2166,7 +2166,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Elekid",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -8249,23 +8249,22 @@ window.ROTATION = {
      "slot": 110,
      "species": "Espurr",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
+      "nature": "Gentle",
       "ability": "Infiltrator",
       "abilityHidden": false,
       "ivs": [
        31,
-       22,
        31,
-       22,
-       30,
-       11
+       31,
+       31,
+       31,
+       25
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9003,10 +9002,6 @@ window.ROTATION = {
     },
     {
      "slot": 151,
-     "species": null
-    },
-    {
-     "slot": 152,
      "species": "Horsea",
      "level": null,
      "hosted": 8,
@@ -9028,6 +9023,10 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
+    },
+    {
+     "slot": 152,
+     "species": null
     },
     {
      "slot": 153,
