@@ -1482,7 +1482,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Dracovish",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -1496,7 +1496,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2110,7 +2110,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Glaceon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Snow Cloak",
       "abilityHidden": false,
@@ -2133,7 +2133,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Goldeen",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
@@ -2163,7 +2163,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Golurk",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -2176,7 +2176,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Gothita",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -2504,7 +2504,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -2527,28 +2527,28 @@ window.ROTATION = {
      "slot": 148,
      "species": "Impidimp",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 149,
      "species": "Indeedee",
      "level": null,
-     "hosted": 6,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
      "slot": 150,
      "species": "Indeedee",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
      "slot": 151,
      "species": "Inkay",
      "level": null,
-     "hosted": 10,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
@@ -2994,7 +2994,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Lucario",
      "level": null,
-     "hosted": 20,
+     "hosted": 0,
      "stats": {
       "ability": "Steadfast",
       "abilityHidden": false,
@@ -3017,14 +3017,14 @@ window.ROTATION = {
      "slot": 177,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 6,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 178,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -3357,21 +3357,21 @@ window.ROTATION = {
      "slot": 205,
      "species": "Nickit",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 206,
      "species": "NidoranF",
      "level": null,
-     "hosted": 10,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 207,
      "species": "NidoranM",
      "level": null,
-     "hosted": 10,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -3770,14 +3770,14 @@ window.ROTATION = {
      "slot": 232,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 4
     },
     {
      "slot": 233,
      "species": "Remoraid",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "variant": "F",
      "statsVariants": 4
     },
@@ -7331,7 +7331,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Gengar",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
