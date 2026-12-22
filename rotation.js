@@ -1344,8 +1344,24 @@ window.ROTATION = {
      "slot": 75,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Gorilla Tactics",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 76,
@@ -1506,14 +1522,14 @@ window.ROTATION = {
      "slot": 87,
      "species": "Drifloon",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 88,
      "species": "Drilbur",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
@@ -2022,7 +2038,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Gigalith",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2425,14 +2441,14 @@ window.ROTATION = {
      "slot": 145,
      "species": "Honedge",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
      "slot": 146,
      "species": "Hoothoot",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -2883,7 +2899,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Linoone",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2906,7 +2922,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Lopunny",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3256,7 +3272,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Munchlax",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Pickup",
       "abilityHidden": false,
@@ -3279,7 +3295,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Munna",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -3705,7 +3721,7 @@ window.ROTATION = {
      "slot": 232,
      "species": "Remoraid",
      "level": null,
-     "hosted": 10,
+     "hosted": 0,
      "statsVariants": 4
     },
     {
@@ -7128,8 +7144,24 @@ window.ROTATION = {
      "slot": 118,
      "species": "Frillish",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       23,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 119,
