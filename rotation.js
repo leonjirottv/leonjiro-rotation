@@ -2149,7 +2149,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Fletchling",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -2543,7 +2543,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Gothorita",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -8563,22 +8563,22 @@ window.ROTATION = {
      "slot": 160,
      "species": "Karrablast",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
-      "gender": "Male",
-      "nature": "Sassy",
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Swarm",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       29,
-       30,
-       22,
-       26
+       27,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
