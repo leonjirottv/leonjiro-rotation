@@ -5549,7 +5549,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Anorith",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
