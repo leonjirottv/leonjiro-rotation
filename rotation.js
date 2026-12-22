@@ -2103,8 +2103,24 @@ window.ROTATION = {
      "slot": 108,
      "species": "Flapple",
      "level": null,
-     "hosted": 16,
-     "statsVariants": 2
+     "hosted": 18,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Gluttony",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 109,
@@ -2709,7 +2725,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Inkay",
      "level": null,
-     "hosted": 0,
+     "hosted": 10,
      "statsVariants": 3
     },
     {
@@ -2723,7 +2739,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Jellicent",
      "level": null,
-     "hosted": 4,
+     "hosted": 12,
      "stats": {
       "ability": "Cursed Body",
       "abilityHidden": false,
@@ -7541,7 +7557,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Gengar",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
