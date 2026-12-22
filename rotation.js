@@ -2335,12 +2335,12 @@ window.ROTATION = {
      "slot": 118,
      "species": "Glaceon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Snow Cloak",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2349,9 +2349,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
@@ -2359,7 +2359,23 @@ window.ROTATION = {
      "species": "Goldeen",
      "level": null,
      "hosted": 4,
-     "statsVariants": 3
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Water Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 120,
@@ -2388,8 +2404,24 @@ window.ROTATION = {
      "slot": 121,
      "species": "Golurk",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 122,
@@ -2427,19 +2459,19 @@ window.ROTATION = {
      "hosted": 4,
      "variant": "M",
      "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Competitive",
       "abilityHidden": false,
       "ivs": [
+       29,
+       25,
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       24,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2449,20 +2481,52 @@ window.ROTATION = {
      "species": "Gothitelle",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Shadow Tag",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 126,
      "species": "Gothitelle",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Shadow Tag",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 127,
      "species": "Gothorita",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -2476,7 +2540,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2669,7 +2733,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "ability": "Sand Stream",
       "abilityHidden": false,
@@ -2715,7 +2779,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Honedge",
      "level": null,
-     "hosted": 4,
+     "hosted": 8,
      "statsVariants": 3
     },
     {
@@ -8753,8 +8817,24 @@ window.ROTATION = {
      "slot": 153,
      "species": "Jellicent",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 12,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 154,
