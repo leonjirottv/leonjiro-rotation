@@ -1459,7 +1459,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Ditto",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -1965,12 +1965,12 @@ window.ROTATION = {
      "slot": 102,
      "species": "Excadrill",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Mold Breaker",
-      "abilityHidden": true,
+      "nature": "Mild",
+      "ability": "Sand Rush",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -1979,8 +1979,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -2663,14 +2663,14 @@ window.ROTATION = {
      "slot": 149,
      "species": "Indeedee",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 3
     },
     {
      "slot": 150,
      "species": "Indeedee",
      "level": null,
-     "hosted": 6,
+     "hosted": 4,
      "statsVariants": 3
     },
     {
@@ -7837,7 +7837,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Grubbin",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
