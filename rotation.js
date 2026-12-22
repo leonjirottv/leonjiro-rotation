@@ -1436,7 +1436,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Diggersby",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -7292,12 +7292,12 @@ window.ROTATION = {
      "slot": 123,
      "species": "Gastly",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Levitate",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7306,9 +7306,9 @@ window.ROTATION = {
        31,
        23
       ],
-      "nature": "Hasty",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
