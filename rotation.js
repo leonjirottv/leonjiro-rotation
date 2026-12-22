@@ -2149,7 +2149,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Fletchling",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -9118,7 +9118,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Milotic",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
