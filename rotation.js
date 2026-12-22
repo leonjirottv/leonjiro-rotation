@@ -2312,12 +2312,12 @@ window.ROTATION = {
      "slot": 117,
      "species": "Gigalith",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Sand Force",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Sturdy",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -2326,7 +2326,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -2587,7 +2587,7 @@ window.ROTATION = {
      "slot": 138,
      "species": "Hawlucha",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -2610,7 +2610,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Haxorus",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "ability": "Rivalry",
       "abilityHidden": false,
@@ -2633,7 +2633,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Heatmor",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "ability": "Flash Fire",
       "abilityHidden": false,
@@ -8460,22 +8460,22 @@ window.ROTATION = {
      "slot": 150,
      "species": "Honedge",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
+      "gender": "Female",
+      "nature": "Bold",
       "ability": "No Guard",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
-       31
+       31,
+       31,
+       31,
+       28,
+       30
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
