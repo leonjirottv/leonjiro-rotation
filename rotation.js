@@ -1896,8 +1896,24 @@ window.ROTATION = {
      "slot": 99,
      "species": "Elgyem",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 100,
@@ -7697,21 +7713,21 @@ window.ROTATION = {
      "slot": 135,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
