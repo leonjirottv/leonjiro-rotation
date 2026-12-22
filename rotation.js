@@ -1919,7 +1919,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Escavalier",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -1942,12 +1942,12 @@ window.ROTATION = {
      "slot": 101,
      "species": "Espeon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Magic Bounce",
-      "abilityHidden": true,
+      "nature": "Careful",
+      "ability": "Synchronize",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -1956,7 +1956,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6043,7 +6043,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Blastoise",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
