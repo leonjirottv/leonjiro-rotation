@@ -2255,7 +2255,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -12236,7 +12236,7 @@ window.ROTATION = {
      "slot": 350,
      "species": "Whismur",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
