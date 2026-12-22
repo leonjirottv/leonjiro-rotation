@@ -2409,7 +2409,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Haxorus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -8404,7 +8404,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Lunatone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
