@@ -2547,8 +2547,24 @@ window.ROTATION = {
      "slot": 148,
      "species": "Honedge",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 3
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "No Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 149,
@@ -8575,12 +8591,12 @@ window.ROTATION = {
      "slot": 187,
      "species": "Magmortar",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Flame Body",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8589,9 +8605,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
