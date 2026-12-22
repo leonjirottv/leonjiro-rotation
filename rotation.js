@@ -2589,7 +2589,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -2612,8 +2612,24 @@ window.ROTATION = {
      "slot": 130,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 131,
@@ -8664,12 +8680,12 @@ window.ROTATION = {
      "slot": 163,
      "species": "Klefki",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Prankster",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8678,9 +8694,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
