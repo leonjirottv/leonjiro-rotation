@@ -1459,7 +1459,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Ditto",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -7814,8 +7814,24 @@ window.ROTATION = {
      "slot": 138,
      "species": "Growlithe",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 139,
@@ -8107,7 +8123,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Kabuto",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -8160,7 +8176,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Karrablast",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -8821,14 +8837,14 @@ window.ROTATION = {
      "slot": 202,
      "species": "Morpeko",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 203,
      "species": "MrMime",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -8841,7 +8857,7 @@ window.ROTATION = {
      "slot": 205,
      "species": "Munchlax",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -9421,14 +9437,14 @@ window.ROTATION = {
      "slot": 247,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 4
     },
     {
      "slot": 248,
      "species": "Remoraid",
      "level": null,
-     "hosted": 6,
+     "hosted": 2,
      "variant": "F",
      "statsVariants": 4
     },
@@ -9436,7 +9452,7 @@ window.ROTATION = {
      "slot": 249,
      "species": "Remoraid",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "variant": "M",
      "statsVariants": 4
     },
@@ -10012,7 +10028,7 @@ window.ROTATION = {
      "slot": 292,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 0,
+     "hosted": 14,
      "statsVariants": 2
     },
     {
@@ -10648,7 +10664,7 @@ window.ROTATION = {
      "slot": 337,
      "species": "Venusaur",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -10671,7 +10687,7 @@ window.ROTATION = {
      "slot": 338,
      "species": "Venusaur",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
