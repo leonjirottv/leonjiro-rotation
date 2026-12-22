@@ -156,7 +156,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Alcremie",
      "level": null,
-     "hosted": 0,
+     "hosted": 38,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -179,14 +179,14 @@ window.ROTATION = {
      "slot": 9,
      "species": "Anorith",
      "level": null,
-     "hosted": 0,
+     "hosted": 22,
      "statsVariants": 2
     },
     {
      "slot": 10,
      "species": "Applin",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Ripen",
       "abilityHidden": false,
@@ -232,7 +232,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Arctovish",
      "level": null,
-     "hosted": 7,
+     "hosted": 0,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -255,7 +255,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -477,28 +477,28 @@ window.ROTATION = {
      "slot": 24,
      "species": "Barboach",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
      "slot": 25,
      "species": "Basculin",
      "level": null,
-     "hosted": 0,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
-      "nature": "Bold",
-      "ability": "Adaptability",
-      "abilityHidden": false,
+      "nature": "Sassy",
+      "ability": "Mold Breaker",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       29,
-       12,
-       21,
-       0
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -513,14 +513,14 @@ window.ROTATION = {
      "slot": 27,
      "species": "Beldum",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 28,
      "species": "Bergmite",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "ability": "Own Tempo",
       "abilityHidden": false,
@@ -543,7 +543,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Bewear",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "ability": "Fluffy",
       "abilityHidden": false,
@@ -566,14 +566,14 @@ window.ROTATION = {
      "slot": 30,
      "species": "Binacle",
      "level": null,
-     "hosted": 10,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 31,
      "species": "Bisharp",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "ability": "Defiant",
       "abilityHidden": false,
@@ -596,7 +596,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Blastoise",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
@@ -730,7 +730,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Bunnelby",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -753,7 +753,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Butterfree",
      "level": null,
-     "hosted": 2,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -799,7 +799,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Carbink",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -946,7 +946,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Cinccino",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -5041,7 +5041,7 @@ window.ROTATION = {
      "slot": 285,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -7838,7 +7838,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Gastly",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
