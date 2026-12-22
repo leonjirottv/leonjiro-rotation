@@ -4538,7 +4538,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Staryu",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -7946,7 +7946,7 @@ window.ROTATION = {
      "slot": 159,
      "species": "Kabuto",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
