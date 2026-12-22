@@ -2524,12 +2524,12 @@ window.ROTATION = {
      "slot": 147,
      "species": "Hitmonlee",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Reckless",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        17,
@@ -2538,9 +2538,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8552,8 +8552,24 @@ window.ROTATION = {
      "slot": 186,
      "species": "Magikarp",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       19,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 187,
