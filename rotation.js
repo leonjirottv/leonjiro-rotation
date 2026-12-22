@@ -4573,8 +4573,24 @@ window.ROTATION = {
      "slot": 291,
      "species": "Sudowoodo",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 292,
@@ -10875,7 +10891,7 @@ window.ROTATION = {
      "slot": 316,
      "species": "Tangela",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
