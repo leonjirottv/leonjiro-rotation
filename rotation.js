@@ -1988,8 +1988,24 @@ window.ROTATION = {
      "slot": 103,
      "species": "Exeggcute",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
@@ -7883,7 +7899,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Hatterene",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
