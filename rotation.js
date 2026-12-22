@@ -1988,7 +1988,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Exeggcute",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -7922,23 +7922,23 @@ window.ROTATION = {
      "slot": 142,
      "species": "Hatterene",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
-      "nature": "Careful",
+      "nature": "Sassy",
       "ability": "Magic Bounce",
       "abilityHidden": true,
       "ivs": [
        31,
-       0,
        31,
        31,
        31,
-       0
+       31,
+       31
       ],
       "stars": 5,
-      "shiny": "square",
-      "gmax": false
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
@@ -8245,7 +8245,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Klefki",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "ability": "Prankster",
       "abilityHidden": false,
@@ -8880,14 +8880,14 @@ window.ROTATION = {
      "slot": 206,
      "species": "Munna",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 207,
      "species": "Natu",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -10058,7 +10058,7 @@ window.ROTATION = {
      "slot": 294,
      "species": "Snom",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
