@@ -2266,12 +2266,12 @@ window.ROTATION = {
      "slot": 115,
      "species": "Garbodor",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Aftermath",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -2280,9 +2280,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      }
     },
     {
@@ -8398,8 +8398,24 @@ window.ROTATION = {
      "slot": 148,
      "species": "Hitmonchan",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 11,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 149,
