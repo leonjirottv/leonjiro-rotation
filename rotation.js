@@ -2386,7 +2386,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Hawlucha",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -2409,12 +2409,12 @@ window.ROTATION = {
      "slot": 142,
      "species": "Haxorus",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Rivalry",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2423,9 +2423,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8404,22 +8404,22 @@ window.ROTATION = {
      "slot": 181,
      "species": "Lunatone",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
-      "nature": "Lax",
+      "nature": "Lonely",
       "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
        31,
-       21,
+       31,
        31,
        31,
        31,
        31
       ],
       "stars": 5,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
