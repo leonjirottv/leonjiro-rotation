@@ -1344,7 +1344,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -1367,8 +1367,24 @@ window.ROTATION = {
      "slot": 76,
      "species": "Darumaka",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 77,
@@ -7167,12 +7183,12 @@ window.ROTATION = {
      "slot": 119,
      "species": "Froslass",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Snow Cloak",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7181,9 +7197,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7615,7 +7631,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Hatterene",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -8289,21 +8305,21 @@ window.ROTATION = {
      "slot": 188,
      "species": "Mantyke",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
      "slot": 189,
      "species": "Maractus",
      "level": null,
-     "hosted": 0,
+     "hosted": 9,
      "statsVariants": 2
     },
     {
      "slot": 190,
      "species": "Mareanie",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
@@ -9037,7 +9053,7 @@ window.ROTATION = {
      "slot": 238,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 4
     },
     {
@@ -9599,7 +9615,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Silicobra",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -9622,7 +9638,7 @@ window.ROTATION = {
      "slot": 287,
      "species": "Sinistea",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
       "ability": "Weak Armor",
       "abilityHidden": false,
