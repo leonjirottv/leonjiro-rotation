@@ -2894,22 +2894,22 @@ window.ROTATION = {
      "slot": 175,
      "species": "Liepard",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Unburden",
-      "abilityHidden": false,
+      "nature": "Naive",
+      "ability": "Prankster",
+      "abilityHidden": true,
       "ivs": [
-       29,
        31,
-       20,
-       27,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9843,7 +9843,7 @@ window.ROTATION = {
      "slot": 295,
      "species": "Skrelp",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
