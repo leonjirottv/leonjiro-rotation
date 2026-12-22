@@ -2358,8 +2358,24 @@ window.ROTATION = {
      "slot": 119,
      "species": "Goldeen",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 120,
@@ -8319,7 +8335,24 @@ window.ROTATION = {
      "slot": 155,
      "species": "Joltik",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Unnerve",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 156,
