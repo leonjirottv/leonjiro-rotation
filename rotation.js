@@ -2319,7 +2319,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -8249,14 +8249,14 @@ window.ROTATION = {
      "slot": 89,
      "species": "Dreepy",
      "level": null,
-     "hosted": 20,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 90,
      "species": "Drifloon",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -9634,8 +9634,24 @@ window.ROTATION = {
      "slot": 177,
      "species": "Lotad",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Rain Dish",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 178,
@@ -10837,7 +10853,7 @@ window.ROTATION = {
      "slot": 271,
      "species": "Sableye",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10860,7 +10876,7 @@ window.ROTATION = {
      "slot": 272,
      "species": "Salandit",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "variant": "F",
      "statsVariants": 2
     },
