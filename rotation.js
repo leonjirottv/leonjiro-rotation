@@ -1781,23 +1781,23 @@ window.ROTATION = {
      "slot": 94,
      "species": "Duraludon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "ability": "Light Metal",
-      "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Stalwart",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
-       30,
+       31,
        31,
        31
       ],
-      "nature": "Bold",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      }
     },
     {
@@ -7635,21 +7635,21 @@ window.ROTATION = {
      "slot": 133,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8718,7 +8718,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Morelull",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -9341,7 +9341,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Remoraid",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "variant": "F",
      "statsVariants": 4
     },
