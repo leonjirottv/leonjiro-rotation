@@ -5663,22 +5663,22 @@ window.ROTATION = {
      "slot": 330,
      "species": "Zorua",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
+      "nature": "Impish",
       "ability": "Illusion",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7199,7 +7199,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Dreepy",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
