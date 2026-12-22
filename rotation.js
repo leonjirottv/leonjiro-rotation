@@ -4531,7 +4531,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Sandygast",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -4591,7 +4591,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Scraggy",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -10085,7 +10085,7 @@ window.ROTATION = {
      "slot": 236,
      "species": "Ponyta",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
