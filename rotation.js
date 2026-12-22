@@ -2998,8 +2998,24 @@ window.ROTATION = {
      "slot": 183,
      "species": "Machamp",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 184,
@@ -3325,7 +3341,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "NidoranF",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -11499,7 +11515,7 @@ window.ROTATION = {
      "slot": 312,
      "species": "Swablu",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
