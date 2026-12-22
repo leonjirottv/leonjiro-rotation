@@ -3381,7 +3381,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Morpeko",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7566,7 +7566,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Golett",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Bold",
@@ -7589,8 +7589,24 @@ window.ROTATION = {
      "slot": 131,
      "species": "Goomy",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 132,
@@ -7968,7 +7984,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Jellicent",
      "level": null,
-     "hosted": 10,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -8656,7 +8672,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Mimikyu",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -8679,7 +8695,7 @@ window.ROTATION = {
      "slot": 200,
      "species": "Minccino",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
