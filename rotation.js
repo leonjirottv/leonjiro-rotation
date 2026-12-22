@@ -4467,8 +4467,24 @@ window.ROTATION = {
      "slot": 251,
      "species": "Sandygast",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sand Veil",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 252,
@@ -8965,7 +8981,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Litwick",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
