@@ -2520,8 +2520,24 @@ window.ROTATION = {
      "slot": 126,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Shadow Tag",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 127,
@@ -9102,10 +9118,10 @@ window.ROTATION = {
      "slot": 196,
      "species": "Milotic",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Marvel Scale",
       "abilityHidden": false,
       "ivs": [
@@ -9116,7 +9132,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
