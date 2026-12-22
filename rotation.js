@@ -1459,8 +1459,24 @@ window.ROTATION = {
      "slot": 80,
      "species": "Ditto",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 10,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Lonely",
+      "ability": "Limber",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 81,
@@ -7315,10 +7331,10 @@ window.ROTATION = {
      "slot": 124,
      "species": "Gengar",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Modest",
       "ability": "Cursed Body",
       "abilityHidden": true,
       "ivs": [
@@ -7329,8 +7345,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": true
      }
     },
