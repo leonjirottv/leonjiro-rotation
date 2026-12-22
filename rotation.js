@@ -1712,7 +1712,7 @@ window.ROTATION = {
      "slot": 91,
      "species": "Dugtrio",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -9433,8 +9433,24 @@ window.ROTATION = {
      "slot": 262,
      "species": "Rotom",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 10,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 263,
