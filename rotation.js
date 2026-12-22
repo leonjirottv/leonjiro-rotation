@@ -2126,7 +2126,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Flareon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -8400,8 +8400,24 @@ window.ROTATION = {
      "slot": 169,
      "species": "Larvitar",
      "level": null,
-     "hosted": 16,
-     "statsVariants": 2
+     "hosted": 18,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 170,
