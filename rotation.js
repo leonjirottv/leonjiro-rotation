@@ -3470,8 +3470,24 @@ window.ROTATION = {
      "slot": 216,
      "species": "Omanyte",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 217,
@@ -8680,8 +8696,24 @@ window.ROTATION = {
      "slot": 214,
      "species": "NidoranF",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 215,
