@@ -4040,22 +4040,22 @@ window.ROTATION = {
      "slot": 256,
      "species": "Scolipede",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Docile",
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Speed Boost",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       13,
-       28,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -10331,7 +10331,7 @@ window.ROTATION = {
      "slot": 335,
      "species": "Tyrogue",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
