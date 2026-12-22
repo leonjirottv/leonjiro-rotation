@@ -2289,7 +2289,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Gardevoir",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -8437,7 +8437,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Hitmontop",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
