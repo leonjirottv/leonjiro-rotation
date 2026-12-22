@@ -5037,22 +5037,22 @@ window.ROTATION = {
      "slot": 282,
      "species": "Staryu",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
-      "nature": "Careful",
-      "ability": "Analytic",
-      "abilityHidden": true,
+      "nature": "Quiet",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7891,7 +7891,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Froslass",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
