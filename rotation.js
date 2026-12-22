@@ -4204,8 +4204,24 @@ window.ROTATION = {
      "slot": 232,
      "species": "Remoraid",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 4
+     "hosted": 11,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 233,
@@ -7655,7 +7671,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
