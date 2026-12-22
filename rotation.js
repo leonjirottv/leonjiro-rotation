@@ -3230,22 +3230,22 @@ window.ROTATION = {
      "slot": 166,
      "species": "Krabby",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
-      "gender": "Female",
-      "nature": "Mild",
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Shell Armor",
       "abilityHidden": false,
       "ivs": [
-       14,
        31,
-       21,
        31,
-       24,
+       31,
+       27,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7845,7 +7845,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Foongus",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
