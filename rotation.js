@@ -799,8 +799,24 @@ window.ROTATION = {
      "slot": 45,
      "species": "Carbink",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Relaxed",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 46,
@@ -6941,15 +6957,31 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "variant": "F",
-     "statsVariants": 2
+     "statsVariants": 3
     },
     {
      "slot": 60,
      "species": "Combee",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "M",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Honey Gather",
+      "abilityHidden": false,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 61,
