@@ -1275,7 +1275,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Cubone",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -7891,7 +7891,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Froslass",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -11694,7 +11694,7 @@ window.ROTATION = {
      "slot": 351,
      "species": "Woobat",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
