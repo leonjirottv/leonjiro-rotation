@@ -1459,7 +1459,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Ditto",
      "level": null,
-     "hosted": 11,
+     "hosted": 13,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -6518,7 +6518,6 @@ window.ROTATION = {
      "species": "Corsola",
      "level": null,
      "hosted": 2,
-     "variant": "M",
      "statsVariants": 3
     },
     {
@@ -6526,6 +6525,7 @@ window.ROTATION = {
      "species": "Corsola",
      "level": null,
      "hosted": 2,
+     "variant": "M",
      "statsVariants": 3
     },
     {
@@ -7791,7 +7791,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -7951,7 +7951,6 @@ window.ROTATION = {
      "species": "Heracross",
      "level": null,
      "hosted": 2,
-     "variant": "M",
      "statsVariants": 2
     },
     {
@@ -7959,6 +7958,7 @@ window.ROTATION = {
      "species": "Heracross",
      "level": null,
      "hosted": 0,
+     "variant": "M",
      "statsVariants": 2
     },
     {
@@ -8105,6 +8105,13 @@ window.ROTATION = {
     },
     {
      "slot": 157,
+     "species": "Kabuto",
+     "level": null,
+     "hosted": 0,
+     "statsVariants": 2
+    },
+    {
+     "slot": 158,
      "species": "Kabutops",
      "level": null,
      "hosted": 0,
@@ -8125,13 +8132,6 @@ window.ROTATION = {
       "shiny": "square",
       "gmax": false
      }
-    },
-    {
-     "slot": 158,
-     "species": "Kabuto",
-     "level": null,
-     "hosted": 6,
-     "statsVariants": 2
     },
     {
      "slot": 159,
@@ -9222,7 +9222,6 @@ window.ROTATION = {
      "species": "Politoed",
      "level": null,
      "hosted": 4,
-     "variant": "M",
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9246,6 +9245,7 @@ window.ROTATION = {
      "species": "Politoed",
      "level": null,
      "hosted": 10,
+     "variant": "M",
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9422,7 +9422,6 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
-     "variant": "F",
      "statsVariants": 4
     },
     {
@@ -9430,7 +9429,7 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 6,
-     "variant": "M",
+     "variant": "F",
      "statsVariants": 4
     },
     {
@@ -9438,6 +9437,7 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 2,
+     "variant": "M",
      "statsVariants": 4
     },
     {
@@ -9498,7 +9498,6 @@ window.ROTATION = {
      "species": "Riolu",
      "level": null,
      "hosted": 6,
-     "variant": "F",
      "statsVariants": 3
     },
     {
@@ -9506,6 +9505,7 @@ window.ROTATION = {
      "species": "Riolu",
      "level": null,
      "hosted": 0,
+     "variant": "F",
      "statsVariants": 3
     },
     {
@@ -10057,7 +10057,6 @@ window.ROTATION = {
      "species": "Snorunt",
      "level": null,
      "hosted": 0,
-     "variant": "F",
      "statsVariants": 2
     },
     {
@@ -10065,6 +10064,7 @@ window.ROTATION = {
      "species": "Snorunt",
      "level": null,
      "hosted": 8,
+     "variant": "F",
      "statsVariants": 2
     },
     {
@@ -10379,7 +10379,6 @@ window.ROTATION = {
      "species": "Togepi",
      "level": null,
      "hosted": 0,
-     "variant": "F",
      "statsVariants": 3
     },
     {
@@ -10387,6 +10386,7 @@ window.ROTATION = {
      "species": "Togepi",
      "level": null,
      "hosted": 4,
+     "variant": "F",
      "statsVariants": 3
     },
     {
@@ -10829,7 +10829,6 @@ window.ROTATION = {
      "species": "Wobbuffet",
      "level": null,
      "hosted": 0,
-     "variant": "F",
      "stats": {
       "ability": "Shadow Tag",
       "abilityHidden": false,
@@ -10853,6 +10852,7 @@ window.ROTATION = {
      "species": "Wobbuffet",
      "level": null,
      "hosted": 8,
+     "variant": "F",
      "stats": {
       "ability": "Shadow Tag",
       "abilityHidden": false,
