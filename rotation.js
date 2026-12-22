@@ -4577,7 +4577,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Scolipede",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9208,8 +9208,24 @@ window.ROTATION = {
      "slot": 172,
      "species": "Lileep",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Suction Cups",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 173,
@@ -9976,7 +9992,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Pancham",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
