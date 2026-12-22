@@ -1505,7 +1505,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -1519,7 +1519,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7331,7 +7331,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Gengar",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
