@@ -2149,12 +2149,12 @@ window.ROTATION = {
      "slot": 110,
      "species": "Fletchling",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Big Pecks",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2163,9 +2163,9 @@ window.ROTATION = {
        16,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7557,7 +7557,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Gengar",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
