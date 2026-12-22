@@ -1471,7 +1471,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Drapion",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -5929,12 +5929,12 @@ window.ROTATION = {
      "slot": 29,
      "species": "Beldum",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Timid",
       "ability": "Clear Body",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5943,9 +5943,9 @@ window.ROTATION = {
        31,
        19
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
