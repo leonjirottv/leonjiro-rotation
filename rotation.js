@@ -484,7 +484,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Basculin",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -8506,7 +8506,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
