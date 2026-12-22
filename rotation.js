@@ -2658,12 +2658,12 @@ window.ROTATION = {
      "slot": 132,
      "species": "Grapploct",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Brave",
-      "ability": "Technician",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Limber",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -2673,7 +2673,7 @@ window.ROTATION = {
        31
       ],
       "stars": 5,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -8742,10 +8742,10 @@ window.ROTATION = {
      "slot": 165,
      "species": "Koffing",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
-      "nature": "Sassy",
+      "nature": "Brave",
       "ability": "Neutralizing Gas",
       "abilityHidden": false,
       "ivs": [
@@ -8753,11 +8753,11 @@ window.ROTATION = {
        31,
        31,
        31,
-       28,
+       31,
        31
       ],
-      "stars": 4,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
