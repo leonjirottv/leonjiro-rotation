@@ -2455,7 +2455,24 @@ window.ROTATION = {
      "slot": 144,
      "species": "Heliolisk",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 145,
@@ -8450,10 +8467,10 @@ window.ROTATION = {
      "slot": 183,
      "species": "Luxio",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Lax",
+      "gender": "Male",
+      "nature": "Docile",
       "ability": "Rivalry",
       "abilityHidden": false,
       "ivs": [
@@ -8461,11 +8478,11 @@ window.ROTATION = {
        31,
        31,
        31,
-       30,
+       31,
        31
       ],
-      "stars": 4,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
