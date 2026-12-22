@@ -1468,7 +1468,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Diggersby",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -8135,7 +8135,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Gengar",
      "level": null,
-     "hosted": 18,
+     "hosted": 20,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
