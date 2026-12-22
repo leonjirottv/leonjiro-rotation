@@ -4492,7 +4492,7 @@ window.ROTATION = {
      "slot": 284,
      "species": "Spheal",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -10361,7 +10361,24 @@ window.ROTATION = {
      "slot": 330,
      "species": "Tranquill",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Big Pecks",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 331,
