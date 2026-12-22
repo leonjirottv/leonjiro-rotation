@@ -4577,22 +4577,22 @@ window.ROTATION = {
      "slot": 253,
      "species": "Scolipede",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Docile",
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Speed Boost",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       13,
-       28,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9976,8 +9976,24 @@ window.ROTATION = {
      "slot": 225,
      "species": "Pancham",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 226,
