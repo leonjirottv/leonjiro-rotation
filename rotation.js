@@ -4932,7 +4932,7 @@ window.ROTATION = {
      "slot": 274,
      "species": "Sneasel",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -9130,8 +9130,24 @@ window.ROTATION = {
      "slot": 170,
      "species": "Leafeon",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 171,
