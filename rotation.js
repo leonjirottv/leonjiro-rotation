@@ -1955,7 +1955,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Druddigon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -8167,12 +8167,12 @@ window.ROTATION = {
      "slot": 123,
      "species": "Gastly",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Levitate",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8181,9 +8181,9 @@ window.ROTATION = {
        31,
        23
       ],
-      "nature": "Hasty",
+      "stars": 1,
       "shiny": "square",
-      "stars": 1
+      "gmax": false
      }
     },
     {
