@@ -1459,7 +1459,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Ditto",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
