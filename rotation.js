@@ -2750,8 +2750,24 @@ window.ROTATION = {
      "slot": 136,
      "species": "Hatterene",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Magic Bounce",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 137,
@@ -9757,22 +9773,22 @@ window.ROTATION = {
      "slot": 219,
      "species": "Oddish",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Chlorophyll",
       "abilityHidden": false,
       "ivs": [
        31,
-       28,
-       6,
-       16,
-       19,
-       30
+       30,
+       31,
+       30,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
