@@ -4155,7 +4155,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Psyduck",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -9185,12 +9185,12 @@ window.ROTATION = {
      "slot": 171,
      "species": "Lickilicky",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Own Tempo",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9199,9 +9199,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
