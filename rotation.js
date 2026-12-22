@@ -2363,8 +2363,24 @@ window.ROTATION = {
      "slot": 140,
      "species": "Hatterene",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Magic Bounce",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 141,
@@ -8342,7 +8358,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Lucario",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
