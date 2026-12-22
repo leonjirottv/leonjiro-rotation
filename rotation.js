@@ -2266,7 +2266,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Garbodor",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -2289,8 +2289,24 @@ window.ROTATION = {
      "slot": 116,
      "species": "Gardevoir",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Trace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 117,
@@ -8398,7 +8414,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Hitmonchan",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
