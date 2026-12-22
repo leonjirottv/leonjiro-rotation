@@ -3840,8 +3840,24 @@ window.ROTATION = {
      "slot": 173,
      "species": "Lillipup",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Vital Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       31,
+       27
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 174,
@@ -4924,7 +4940,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Sawk",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
@@ -6336,6 +6352,7 @@ window.ROTATION = {
      "species": "Amaura",
      "level": null,
      "hosted": 2,
+     "variant": "M",
      "stats": {
       "ability": "Refrigerate",
       "abilityHidden": false,
@@ -7587,8 +7604,24 @@ window.ROTATION = {
      "slot": 86,
      "species": "Drampa",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 87,
@@ -7791,6 +7824,7 @@ window.ROTATION = {
      "species": "Dwebble",
      "level": null,
      "hosted": 4,
+     "variant": "M",
      "statsVariants": 2
     },
     {
@@ -9940,6 +9974,7 @@ window.ROTATION = {
      "species": "Ponyta",
      "level": null,
      "hosted": 0,
+     "variant": "M",
      "statsVariants": 2
     },
     {
