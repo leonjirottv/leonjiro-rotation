@@ -1459,7 +1459,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Ditto",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -7883,22 +7883,22 @@ window.ROTATION = {
      "slot": 141,
      "species": "Hatterene",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Careful",
+      "nature": "Timid",
       "ability": "Magic Bounce",
       "abilityHidden": true,
       "ivs": [
        31,
-       0,
+       31,
        31,
        31,
        31,
        0
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
