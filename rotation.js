@@ -1544,7 +1544,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Drapion",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -9208,7 +9208,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Lileep",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
