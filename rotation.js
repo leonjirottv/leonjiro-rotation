@@ -401,16 +401,16 @@ window.ROTATION = {
      "slot": 20,
      "species": "Bagon",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
+      "gender": "Female",
+      "nature": "Bashful",
       "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
        31,
-       31,
-       31,
+       29,
+       30,
        31,
        31,
        31
@@ -6744,7 +6744,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Doublade",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
