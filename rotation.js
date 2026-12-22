@@ -4531,7 +4531,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Sandygast",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -10085,8 +10085,24 @@ window.ROTATION = {
      "slot": 236,
      "species": "Ponyta",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Pastel Veil",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 237,
