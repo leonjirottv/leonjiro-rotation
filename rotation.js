@@ -2658,7 +2658,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Grapploct",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -2681,8 +2681,24 @@ window.ROTATION = {
      "slot": 133,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Prankster",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 134,
@@ -8765,22 +8781,22 @@ window.ROTATION = {
      "slot": 166,
      "species": "Krabby",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Mild",
+      "gender": "Female",
+      "nature": "Sassy",
       "ability": "Hyper Cutter",
       "abilityHidden": false,
       "ivs": [
-       21,
        31,
-       17,
-       22,
-       17,
-       31
+       31,
+       31,
+       31,
+       31,
+       30
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
