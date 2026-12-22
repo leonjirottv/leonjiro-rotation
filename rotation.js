@@ -1643,8 +1643,24 @@ window.ROTATION = {
      "slot": 88,
      "species": "Drilbur",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sand Rush",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 89,
@@ -1901,7 +1917,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Excadrill",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -3305,7 +3321,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "MimeJr",
      "level": null,
-     "hosted": 7,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -4133,7 +4149,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Scyther",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "ability": "Technician",
       "abilityHidden": false,
@@ -7488,7 +7504,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Glaceon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
