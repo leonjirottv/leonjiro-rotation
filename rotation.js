@@ -126,7 +126,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alakazam",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -2818,7 +2818,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -10262,7 +10262,7 @@ window.ROTATION = {
      "slot": 261,
      "species": "Riolu",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
