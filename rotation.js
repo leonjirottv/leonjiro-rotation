@@ -2869,12 +2869,12 @@ window.ROTATION = {
      "slot": 162,
      "species": "Kingler",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Sheer Force",
-      "abilityHidden": true,
+      "nature": "Careful",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -2883,8 +2883,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": true
      }
     },
@@ -8980,7 +8980,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Milotic",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
