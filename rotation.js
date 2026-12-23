@@ -3421,8 +3421,24 @@ window.ROTATION = {
      "slot": 186,
      "species": "Magikarp",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       28,
+       29,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 187,
@@ -8277,7 +8293,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Hitmontop",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
