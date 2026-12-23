@@ -3843,7 +3843,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Musharna",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -10401,7 +10401,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
