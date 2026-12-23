@@ -3962,8 +3962,24 @@ window.ROTATION = {
      "slot": 208,
      "species": "Nickit",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 209,
@@ -5992,7 +6008,7 @@ window.ROTATION = {
      "slot": 335,
      "species": "Zubat",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -12109,7 +12125,7 @@ window.ROTATION = {
      "slot": 343,
      "species": "Venusaur",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
