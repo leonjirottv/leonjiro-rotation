@@ -2396,7 +2396,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Hatenna",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -8547,7 +8547,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Larvesta",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
