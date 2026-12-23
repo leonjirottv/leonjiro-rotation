@@ -3723,8 +3723,24 @@ window.ROTATION = {
      "slot": 215,
      "species": "Noibat",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Frisk",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 216,
@@ -10161,8 +10177,24 @@ window.ROTATION = {
      "slot": 269,
      "species": "Roserade",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Technician",
+      "abilityHidden": true,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 270,
