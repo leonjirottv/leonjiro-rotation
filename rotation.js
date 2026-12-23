@@ -4842,7 +4842,7 @@ window.ROTATION = {
      "slot": 274,
      "species": "Skuntank",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -10129,7 +10129,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Politoed",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -10143,7 +10143,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
