@@ -2938,8 +2938,24 @@ window.ROTATION = {
      "slot": 165,
      "species": "Klink",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Rash",
+      "ability": "Minus",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 166,
@@ -9065,10 +9081,10 @@ window.ROTATION = {
      "slot": 202,
      "species": "Mimikyu",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
-      "gender": "Female",
-      "nature": "Relaxed",
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Disguise",
       "abilityHidden": true,
       "ivs": [
@@ -9077,9 +9093,9 @@ window.ROTATION = {
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
