@@ -2626,7 +2626,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
