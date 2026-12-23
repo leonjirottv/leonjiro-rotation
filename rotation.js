@@ -424,21 +424,21 @@ window.ROTATION = {
      "slot": 21,
      "species": "Bagon",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Bashful",
       "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       31,
+       29,
+       30,
        31,
        31,
-       5
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9381,7 +9381,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Nidoqueen",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -9404,7 +9404,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "NidoranF",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
