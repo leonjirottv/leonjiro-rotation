@@ -3444,12 +3444,12 @@ window.ROTATION = {
      "slot": 187,
      "species": "Magnezone",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Analytic",
-      "abilityHidden": true,
+      "nature": "Lonely",
+      "ability": "Sturdy",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -3458,7 +3458,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8293,7 +8293,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Hitmontop",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -9617,12 +9617,12 @@ window.ROTATION = {
      "slot": 217,
      "species": "Ninetales",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "ability": "Flash Fire",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Drought",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -9631,9 +9631,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
