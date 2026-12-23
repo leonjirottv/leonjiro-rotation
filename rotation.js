@@ -232,21 +232,21 @@ window.ROTATION = {
      "slot": 12,
      "species": "Araquanid",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Rash",
+      "gender": "Female",
+      "nature": "Calm",
       "ability": "Water Bubble",
       "abilityHidden": false,
       "ivs": [
        31,
-       27,
        31,
-       21,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "star",
       "gmax": false
      }
@@ -3859,7 +3859,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Musharna",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -10486,7 +10486,7 @@ window.ROTATION = {
      "slot": 249,
      "species": "Rapidash",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
