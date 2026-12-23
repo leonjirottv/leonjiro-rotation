@@ -179,8 +179,25 @@ window.ROTATION = {
      "slot": 9,
      "species": "Amaura",
      "level": null,
-     "hosted": 0,
-     "variant": "F"
+     "hosted": 1,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Snow Warning",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 10,
@@ -2545,7 +2562,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Honedge",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -10336,8 +10353,24 @@ window.ROTATION = {
      "slot": 301,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2
+     "hosted": 15,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Regenerator",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 302,
