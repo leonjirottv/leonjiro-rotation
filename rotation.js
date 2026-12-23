@@ -3762,8 +3762,24 @@ window.ROTATION = {
      "slot": 200,
      "species": "Minccino",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Cute Charm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       27,
+       31,
+       28,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 201,
@@ -10424,7 +10440,24 @@ window.ROTATION = {
      "slot": 247,
      "species": "Raichu",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 248,
