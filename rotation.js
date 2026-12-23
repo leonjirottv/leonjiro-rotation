@@ -1471,7 +1471,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Drapion",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -9957,7 +9957,7 @@ window.ROTATION = {
      "slot": 229,
      "species": "Pawniard",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -9980,12 +9980,12 @@ window.ROTATION = {
      "slot": 230,
      "species": "Perrserker",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Steely Spirit",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9994,9 +9994,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
