@@ -4808,7 +4808,7 @@ window.ROTATION = {
      "slot": 274,
      "species": "Skuntank",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
