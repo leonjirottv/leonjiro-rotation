@@ -2961,7 +2961,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Klinklang",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -9143,22 +9143,22 @@ window.ROTATION = {
      "slot": 204,
      "species": "Morelull",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
-      "nature": "Bashful",
-      "ability": "Effect Spore",
+      "nature": "Serious",
+      "ability": "Illuminate",
       "abilityHidden": false,
       "ivs": [
        31,
-       30,
-       16,
-       9,
+       29,
        31,
-       29
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": 3,
+      "shiny": "star",
       "gmax": false
      }
     },
