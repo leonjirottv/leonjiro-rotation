@@ -10100,7 +10100,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Mudsdale",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
