@@ -3513,7 +3513,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Mareanie",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -3537,12 +3537,12 @@ window.ROTATION = {
      "slot": 191,
      "species": "Marowak",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Timid",
-      "ability": "Battle Armor",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Rock Head",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -3551,7 +3551,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7900,7 +7900,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Gible",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
