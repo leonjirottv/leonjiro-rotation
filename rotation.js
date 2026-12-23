@@ -4836,12 +4836,12 @@ window.ROTATION = {
      "slot": 287,
      "species": "Stonjourner",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
+      "nature": "Lax",
       "ability": "Power Spot",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4850,7 +4850,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9319,22 +9319,22 @@ window.ROTATION = {
      "slot": 211,
      "species": "Nickit",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Run Away",
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Unburden",
       "abilityHidden": false,
       "ivs": [
-       28,
-       0,
        31,
        31,
        31,
-       8
+       29,
+       30,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
