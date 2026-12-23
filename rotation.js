@@ -6669,12 +6669,12 @@ window.ROTATION = {
      "slot": 16,
      "species": "Aromatisse",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Healer",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6683,9 +6683,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9732,7 +9732,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Mudsdale",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
