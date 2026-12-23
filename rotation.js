@@ -232,7 +232,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Araquanid",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -9999,7 +9999,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Octillery",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
