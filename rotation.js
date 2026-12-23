@@ -3967,22 +3967,22 @@ window.ROTATION = {
      "slot": 217,
      "species": "Oddish",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
+      "nature": "Brave",
       "ability": "Chlorophyll",
       "abilityHidden": false,
       "ivs": [
-       20,
-       30,
-       26,
+       28,
        31,
-       26,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -10386,8 +10386,24 @@ window.ROTATION = {
      "slot": 252,
      "species": "Ralts",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 3,
+     "hosted": 16,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Trace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
