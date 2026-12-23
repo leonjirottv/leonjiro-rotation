@@ -2281,7 +2281,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Grapploct",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10355,7 +10355,24 @@ window.ROTATION = {
      "slot": 244,
      "species": "Purrloin",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       25,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 245,
