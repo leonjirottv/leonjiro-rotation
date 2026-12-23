@@ -3260,12 +3260,12 @@ window.ROTATION = {
      "slot": 179,
      "species": "Lucario",
      "level": null,
-     "hosted": 20,
+     "hosted": 22,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Steadfast",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3274,9 +3274,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8561,7 +8561,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "Larvitar",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
