@@ -3375,8 +3375,24 @@ window.ROTATION = {
      "slot": 184,
      "species": "Machamp",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Steadfast",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 185,
@@ -7804,7 +7820,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Gible",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -8609,7 +8625,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "Larvitar",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
