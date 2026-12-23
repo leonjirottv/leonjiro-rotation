@@ -2777,7 +2777,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Joltik",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -8934,7 +8934,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Mienfoo",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
