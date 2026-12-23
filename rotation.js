@@ -3513,9 +3513,25 @@ window.ROTATION = {
      "slot": 190,
      "species": "Mareanie",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "M",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Merciless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 191,
@@ -7884,7 +7900,7 @@ window.ROTATION = {
      "slot": 127,
      "species": "Gible",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
