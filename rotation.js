@@ -2886,7 +2886,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Koffing",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -3534,7 +3534,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "NidoranF",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9812,7 +9812,7 @@ window.ROTATION = {
      "slot": 265,
      "species": "Rockruff",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
