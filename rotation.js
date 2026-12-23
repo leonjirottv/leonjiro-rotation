@@ -279,7 +279,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -4078,7 +4078,7 @@ window.ROTATION = {
      "slot": 236,
      "species": "Relicanth",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -10138,7 +10138,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Roselia",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
