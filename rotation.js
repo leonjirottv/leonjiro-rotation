@@ -3636,12 +3636,12 @@ window.ROTATION = {
      "slot": 214,
      "species": "Ninjask",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Speed Boost",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3650,9 +3650,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7135,7 +7135,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Dreepy",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
