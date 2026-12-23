@@ -1590,8 +1590,24 @@ window.ROTATION = {
      "slot": 87,
      "species": "Dreepy",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 88,
@@ -10177,7 +10193,7 @@ window.ROTATION = {
      "slot": 269,
      "species": "Roserade",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
