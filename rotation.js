@@ -2984,10 +2984,10 @@ window.ROTATION = {
      "slot": 167,
      "species": "Koffing",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Neutralizing Gas",
       "abilityHidden": false,
       "ivs": [
@@ -2995,11 +2995,11 @@ window.ROTATION = {
        31,
        31,
        31,
-       28,
+       31,
        31
       ],
       "stars": 4,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9166,8 +9166,24 @@ window.ROTATION = {
      "slot": 205,
      "species": "Morpeko",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Hunger Switch",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 206,
