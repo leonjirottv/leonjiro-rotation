@@ -5691,8 +5691,24 @@ window.ROTATION = {
      "slot": 315,
      "species": "Venusaur",
      "level": null,
-     "hosted": 18,
-     "statsVariants": 4
+     "hosted": 19,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     }
     },
     {
      "slot": 316,
@@ -12424,12 +12440,12 @@ window.ROTATION = {
      "slot": 365,
      "species": "Zubat",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Infiltrator",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12438,9 +12454,9 @@ window.ROTATION = {
        28,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     }
    ]
