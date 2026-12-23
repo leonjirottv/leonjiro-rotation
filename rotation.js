@@ -649,7 +649,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Blissey",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -10752,8 +10752,24 @@ window.ROTATION = {
      "slot": 257,
      "species": "Riolu",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       26
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 258,
