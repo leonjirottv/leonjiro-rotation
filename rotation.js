@@ -332,22 +332,22 @@ window.ROTATION = {
      "slot": 17,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Bashful",
+      "nature": "Brave",
       "ability": "Swift Swim",
       "abilityHidden": false,
       "ivs": [
-       23,
        31,
-       5,
-       22,
-       7,
-       23
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6842,22 +6842,22 @@ window.ROTATION = {
      "slot": 70,
      "species": "Croagunk",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Impish",
-      "ability": "Dry Skin",
+      "nature": "Mild",
+      "ability": "Anticipation",
       "abilityHidden": false,
       "ivs": [
-       9,
-       11,
        31,
-       9,
-       8,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
