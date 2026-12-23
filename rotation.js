@@ -2823,10 +2823,10 @@ window.ROTATION = {
      "slot": 160,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Impish",
       "ability": "Inner Focus",
       "abilityHidden": true,
       "ivs": [
@@ -2837,7 +2837,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8980,10 +8980,10 @@ window.ROTATION = {
      "slot": 199,
      "species": "Milotic",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Marvel Scale",
       "abilityHidden": false,
       "ivs": [
@@ -8994,7 +8994,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
