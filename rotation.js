@@ -3630,12 +3630,12 @@ window.ROTATION = {
      "slot": 195,
      "species": "Metagross",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Bashful",
       "ability": "Light Metal",
       "abilityHidden": true,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3644,9 +3644,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9773,7 +9773,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Octillery",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
