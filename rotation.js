@@ -4538,7 +4538,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Scolipede",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9881,7 +9881,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
