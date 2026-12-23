@@ -3785,22 +3785,22 @@ window.ROTATION = {
      "slot": 201,
      "species": "Morelull",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Illuminate",
+      "nature": "Brave",
+      "ability": "Effect Spore",
       "abilityHidden": false,
       "ivs": [
-       15,
-       1,
        31,
        31,
-       8,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -10532,8 +10532,24 @@ window.ROTATION = {
      "slot": 251,
      "species": "Remoraid",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 4
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 252,
