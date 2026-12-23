@@ -4015,7 +4015,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Omastar",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -4029,7 +4029,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -10808,8 +10808,24 @@ window.ROTATION = {
      "slot": 271,
      "species": "Rotom",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 272,
