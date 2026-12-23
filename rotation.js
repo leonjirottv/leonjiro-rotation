@@ -2915,12 +2915,12 @@ window.ROTATION = {
      "slot": 164,
      "species": "Klefki",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Magician",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2929,9 +2929,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7911,8 +7911,24 @@ window.ROTATION = {
      "slot": 140,
      "species": "Growlithe",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 141,
