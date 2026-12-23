@@ -3446,7 +3446,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Machamp",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -6115,9 +6115,24 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       18,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 2,
@@ -6773,15 +6788,15 @@ window.ROTATION = {
     },
     {
      "slot": 39,
-     "species": null
-    },
-    {
-     "slot": 40,
      "species": "Bounsweet",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 40,
+     "species": null
     },
     {
      "slot": 41,
@@ -9185,15 +9200,15 @@ window.ROTATION = {
     },
     {
      "slot": 193,
-     "species": null
-    },
-    {
-     "slot": 194,
      "species": "Mantyke",
      "level": null,
      "hosted": 2,
      "approx": true,
      "statsVariants": 3
+    },
+    {
+     "slot": 194,
+     "species": null
     },
     {
      "slot": 195,
@@ -10818,7 +10833,7 @@ window.ROTATION = {
      "slot": 309,
      "species": "Spheal",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
