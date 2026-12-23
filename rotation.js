@@ -28,7 +28,8 @@ window.ROTATION = {
       "nature": "Timid",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 2,
@@ -51,7 +52,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 3,
@@ -74,14 +76,16 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 4,
      "species": "Aegislash",
      "level": null,
      "hosted": 14,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 5,
@@ -104,7 +108,8 @@ window.ROTATION = {
       "nature": "Docile",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 6,
@@ -127,7 +132,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 7,
@@ -150,7 +156,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": true
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 8,
@@ -173,7 +180,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": true
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 9,
@@ -204,7 +212,8 @@ window.ROTATION = {
      "species": "Anorith",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 11,
@@ -227,7 +236,8 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 12,
@@ -250,7 +260,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 13,
@@ -319,14 +330,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 16,
      "species": "Aron",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "F"
     },
     {
      "slot": 17,
@@ -349,7 +362,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 18,
@@ -372,7 +386,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 19,
@@ -419,7 +434,8 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 21,
@@ -442,7 +458,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 22,
@@ -465,7 +482,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 23,
@@ -495,14 +513,16 @@ window.ROTATION = {
      "species": "Barbaracle",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 25,
      "species": "Barboach",
      "level": null,
      "hosted": 2,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 26,
@@ -525,7 +545,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 27,
@@ -561,7 +582,8 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 30,
@@ -584,7 +606,8 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 31,
@@ -607,7 +630,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 32,
@@ -630,14 +654,32 @@ window.ROTATION = {
       "nature": "Lonely",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 33,
      "species": "Blastoise",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Rain Dish",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 34,
@@ -651,7 +693,8 @@ window.ROTATION = {
      "species": "Blissey",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 36,
@@ -674,14 +717,16 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 37,
      "species": "Bonsly",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 38,
@@ -704,14 +749,16 @@ window.ROTATION = {
       "nature": "Jolly",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 39,
      "species": "Bounsweet",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 40,
@@ -734,7 +781,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 41,
@@ -764,7 +812,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 43,
@@ -787,7 +836,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 44,
@@ -810,7 +860,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 45,
@@ -833,7 +884,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 46,
@@ -863,7 +915,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 48,
@@ -886,7 +939,8 @@ window.ROTATION = {
       "nature": "Docile",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 49,
@@ -915,14 +969,16 @@ window.ROTATION = {
       "nature": "Relaxed",
       "shiny": "star",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 51,
      "species": "Chansey",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 52,
@@ -945,7 +1001,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 53,
@@ -975,21 +1032,24 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 55,
      "species": "Cherubi",
      "level": null,
      "hosted": 10,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 56,
      "species": "Chewtle",
      "level": null,
      "hosted": 6,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "F"
     },
     {
      "slot": 57,
@@ -1012,7 +1072,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 58,
@@ -1035,7 +1096,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 59,
@@ -1058,7 +1120,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 60,
@@ -1104,7 +1167,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 62,
@@ -1151,7 +1215,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 64,
@@ -1174,7 +1239,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 65,
@@ -1197,7 +1263,8 @@ window.ROTATION = {
       "nature": "Quiet",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 66,
@@ -1220,14 +1287,16 @@ window.ROTATION = {
       "nature": "Serious",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 67,
      "species": "Corviknight",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 68,
@@ -1250,7 +1319,8 @@ window.ROTATION = {
       "nature": "Modest",
       "shiny": "square",
       "stars": 2
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 69,
@@ -1273,7 +1343,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 70,
@@ -1296,7 +1367,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 71,
@@ -1319,7 +1391,8 @@ window.ROTATION = {
       "nature": "Gentle",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 72,
@@ -1342,7 +1415,8 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "square",
       "stars": 2
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 73,
@@ -1365,14 +1439,16 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 74,
      "species": "Cufant",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 75,
@@ -1395,21 +1471,24 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 76,
      "species": "Darmanitan",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 77,
      "species": "Darumaka",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 78,
@@ -1432,7 +1511,8 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 79,
@@ -1455,7 +1535,8 @@ window.ROTATION = {
       "nature": "Timid",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 80,
@@ -1478,7 +1559,8 @@ window.ROTATION = {
       "nature": "Gentle",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 81,
@@ -1554,7 +1636,8 @@ window.ROTATION = {
       "nature": "Gentle",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 85,
@@ -1577,14 +1660,16 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 86,
      "species": "Drednaw",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 87,
@@ -1607,7 +1692,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 88,
@@ -1622,7 +1708,8 @@ window.ROTATION = {
      "species": "Drilbur",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 90,
@@ -1645,7 +1732,8 @@ window.ROTATION = {
       "nature": "Hardy",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 91,
@@ -1668,7 +1756,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 92,
@@ -1691,7 +1780,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 93,
@@ -1714,7 +1804,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 94,
@@ -1751,7 +1842,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 97,
@@ -1782,7 +1874,8 @@ window.ROTATION = {
      "species": "Eevee",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 99,
@@ -1805,7 +1898,8 @@ window.ROTATION = {
       "nature": "Impish",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 100,
@@ -1828,14 +1922,16 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 101,
      "species": "Elgyem",
      "level": null,
      "hosted": 2,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 102,
@@ -1858,7 +1954,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 103,
@@ -1881,7 +1978,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 104,
@@ -1904,14 +2002,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 105,
      "species": "Exeggcute",
      "level": null,
      "hosted": 2,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "F"
     },
     {
      "slot": 106,
@@ -1957,7 +2057,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 108,
@@ -1980,7 +2081,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 109,
@@ -2017,7 +2119,8 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 112,
@@ -2040,7 +2143,8 @@ window.ROTATION = {
       "nature": "Timid",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 113,
@@ -2063,7 +2167,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 114,
@@ -2086,7 +2191,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 115,
@@ -2125,7 +2231,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 118,
@@ -2148,14 +2255,16 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 119,
      "species": "Gardevoir",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 120,
@@ -2184,7 +2293,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 122,
@@ -2207,7 +2317,8 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 123,
@@ -2236,7 +2347,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 125,
@@ -2259,7 +2371,8 @@ window.ROTATION = {
       "nature": "Sassy",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 126,
@@ -2289,7 +2402,8 @@ window.ROTATION = {
       "nature": "Brave",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 128,
@@ -2312,7 +2426,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 129,
@@ -2373,7 +2488,8 @@ window.ROTATION = {
       "stars": 4,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 133,
@@ -2424,14 +2540,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 138,
      "species": "Grimmsnarl",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 139,
@@ -2454,7 +2572,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 140,
@@ -2477,7 +2596,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 141,
@@ -2514,7 +2634,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 144,
@@ -2537,7 +2658,8 @@ window.ROTATION = {
       "nature": "Adamant",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 145,
@@ -2560,7 +2682,8 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 146,
@@ -2583,14 +2706,16 @@ window.ROTATION = {
       "nature": "Modest",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 147,
      "species": "Helioptile",
      "level": null,
      "hosted": 2,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 148,
@@ -2613,7 +2738,8 @@ window.ROTATION = {
       "nature": "Quirky",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 149,
@@ -2636,7 +2762,8 @@ window.ROTATION = {
       "nature": "Lonely",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 150,
@@ -2659,14 +2786,16 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 151,
      "species": "Hoothoot",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 152,
@@ -2689,14 +2818,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 153,
      "species": "Impidimp",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 154,
@@ -2717,7 +2848,8 @@ window.ROTATION = {
      "species": "Inkay",
      "level": null,
      "hosted": 4,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 157,
@@ -2740,7 +2872,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 158,
@@ -2763,7 +2896,8 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 159,
@@ -2786,7 +2920,8 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 160,
@@ -2809,7 +2944,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 161,
@@ -2832,7 +2968,8 @@ window.ROTATION = {
       "nature": "Bold",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 162,
@@ -2855,7 +2992,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 163,
@@ -2878,7 +3016,8 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 164,
@@ -2901,7 +3040,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": true
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 165,
@@ -2924,7 +3064,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 166,
@@ -2947,7 +3088,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 167,
@@ -3000,7 +3142,8 @@ window.ROTATION = {
       "stars": 4,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 170,
@@ -3023,7 +3166,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 171,
@@ -3046,21 +3190,24 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 172,
      "species": "Lapras",
      "level": null,
      "hosted": 8,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 173,
      "species": "Larvesta",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 174,
@@ -3083,7 +3230,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 175,
@@ -3106,7 +3254,8 @@ window.ROTATION = {
       "nature": "Jolly",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 176,
@@ -3129,7 +3278,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 177,
@@ -3152,14 +3302,16 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 178,
      "species": "Lillipup",
      "level": null,
      "hosted": 10,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 179,
@@ -3182,7 +3334,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 180,
@@ -3205,7 +3358,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 181,
@@ -3228,7 +3382,8 @@ window.ROTATION = {
       "nature": "Adamant",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 182,
@@ -3272,7 +3427,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 186,
@@ -3286,14 +3442,16 @@ window.ROTATION = {
      "species": "Machop",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 188,
      "species": "Magikarp",
      "level": null,
      "hosted": 2,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 189,
@@ -3323,14 +3481,16 @@ window.ROTATION = {
      "species": "Manectric",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 191,
      "species": "Mantyke",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 192,
@@ -3361,14 +3521,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 194,
      "species": "Mawile",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 195,
@@ -3415,7 +3577,8 @@ window.ROTATION = {
       "nature": "Gentle",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 197,
@@ -3445,7 +3608,8 @@ window.ROTATION = {
      "species": "Milcery",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 199,
@@ -3468,14 +3632,16 @@ window.ROTATION = {
       "nature": "Jolly",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 200,
      "species": "MimeJr",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 201,
@@ -3498,14 +3664,16 @@ window.ROTATION = {
       "nature": "Adamant",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 202,
      "species": "Minccino",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 203,
@@ -3528,14 +3696,16 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 204,
      "species": "Morpeko",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 205,
@@ -3558,14 +3728,16 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 206,
      "species": "Mudbray",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 207,
@@ -3588,14 +3760,16 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 208,
      "species": "Munna",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 209,
@@ -3618,7 +3792,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 210,
@@ -3641,7 +3816,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 211,
@@ -3664,7 +3840,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 212,
@@ -3687,7 +3864,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 213,
@@ -3710,7 +3888,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 214,
@@ -3733,7 +3912,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 215,
@@ -3756,7 +3936,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 216,
@@ -3779,7 +3960,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 217,
@@ -3802,14 +3984,16 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 218,
      "species": "Omanyte",
      "level": null,
      "hosted": 8,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 219,
@@ -3832,14 +4016,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 220,
      "species": "Onix",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 221,
@@ -3862,7 +4048,8 @@ window.ROTATION = {
       "nature": "Lonely",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 222,
@@ -3885,7 +4072,8 @@ window.ROTATION = {
       "nature": "Adamant",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 223,
@@ -3908,7 +4096,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 224,
@@ -3931,7 +4120,8 @@ window.ROTATION = {
       "stars": 4,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 225,
@@ -3954,14 +4144,16 @@ window.ROTATION = {
       "nature": "Quirky",
       "shiny": "square",
       "stars": 3
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 226,
      "species": "Pichu",
      "level": null,
      "hosted": 10,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 227,
@@ -3984,7 +4176,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 228,
@@ -4007,14 +4200,16 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 229,
      "species": "Pinsir",
      "level": null,
      "hosted": 13,
-     "statsVariants": 4
+     "statsVariants": 4,
+     "variant": "M"
     },
     {
      "slot": 230,
@@ -4037,7 +4232,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 231,
@@ -4074,14 +4270,16 @@ window.ROTATION = {
       "nature": "Impish",
       "shiny": "star",
       "stars": 2
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 234,
      "species": "Pyukumuku",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 235,
@@ -4104,7 +4302,8 @@ window.ROTATION = {
       "stars": 4,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 236,
@@ -4127,7 +4326,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 237,
@@ -4173,14 +4373,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 241,
      "species": "Riolu",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 242,
@@ -4203,14 +4405,16 @@ window.ROTATION = {
       "nature": "Rash",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 243,
      "species": "Roggenrola",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 244,
@@ -4233,7 +4437,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 245,
@@ -4277,7 +4482,8 @@ window.ROTATION = {
      "species": "Rufflet",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 249,
@@ -4300,7 +4506,8 @@ window.ROTATION = {
       "nature": "Hardy",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 250,
@@ -4323,7 +4530,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 251,
@@ -4346,7 +4554,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 252,
@@ -4369,7 +4578,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 253,
@@ -4392,42 +4602,48 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 254,
      "species": "Sandile",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 255,
      "species": "Sandshrew",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 256,
      "species": "Sandslash",
      "level": null,
      "hosted": 14,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 257,
      "species": "Sandygast",
      "level": null,
      "hosted": 8,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 258,
      "species": "Sawk",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 259,
@@ -4450,21 +4666,24 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 260,
      "species": "Scrafty",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "F"
     },
     {
      "slot": 261,
      "species": "Scraggy",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 262,
@@ -4487,7 +4706,8 @@ window.ROTATION = {
       "nature": "Calm",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 263,
@@ -4510,7 +4730,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 264,
@@ -4533,7 +4754,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 265,
@@ -4556,7 +4778,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 266,
@@ -4586,14 +4809,16 @@ window.ROTATION = {
      "species": "Shellos",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 268,
      "species": "Shelmet",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 269,
@@ -4616,7 +4841,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 270,
@@ -4639,14 +4865,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 271,
      "species": "Silicobra",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 272,
@@ -4676,14 +4904,16 @@ window.ROTATION = {
      "species": "Sirfetchd",
      "level": null,
      "hosted": 16,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 274,
      "species": "Sizzlipede",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 275,
@@ -4706,14 +4936,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 276,
      "species": "Skorupi",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 277,
@@ -4736,7 +4968,8 @@ window.ROTATION = {
       "nature": "Adamant",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 278,
@@ -4759,7 +4992,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 279,
@@ -4782,14 +5016,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 280,
      "species": "Smoochum",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "F"
     },
     {
      "slot": 281,
@@ -4812,7 +5048,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 282,
@@ -4827,7 +5064,8 @@ window.ROTATION = {
      "species": "Snom",
      "level": null,
      "hosted": 10,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 284,
@@ -4850,7 +5088,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 285,
@@ -4873,7 +5112,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 286,
@@ -4919,7 +5159,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 288,
@@ -4988,7 +5229,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 291,
@@ -5011,7 +5253,8 @@ window.ROTATION = {
       "nature": "Rash",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 292,
@@ -5034,21 +5277,24 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 293,
      "species": "Stunky",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 294,
      "species": "Sudowoodo",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 295,
@@ -5071,7 +5317,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 296,
@@ -5094,7 +5341,8 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 297,
@@ -5117,14 +5365,16 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 298,
      "species": "Tangela",
      "level": null,
      "hosted": 2,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 299,
@@ -5138,14 +5388,16 @@ window.ROTATION = {
      "species": "Thievul",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 301,
      "species": "Togedemaru",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 302,
@@ -5168,7 +5420,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 303,
@@ -5206,7 +5459,8 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 306,
@@ -5229,14 +5483,16 @@ window.ROTATION = {
       "nature": "Lonely",
       "shiny": "star",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 307,
      "species": "Toxel",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 308,
@@ -5259,7 +5515,8 @@ window.ROTATION = {
       "nature": "Hardy",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 309,
@@ -5282,7 +5539,8 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 310,
@@ -5305,21 +5563,24 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 311,
      "species": "Turtonator",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 312,
      "species": "Tympole",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 313,
@@ -5342,7 +5603,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 314,
@@ -5365,7 +5627,8 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 315,
@@ -5388,7 +5651,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 316,
@@ -5411,7 +5675,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 317,
@@ -5434,7 +5699,8 @@ window.ROTATION = {
       "nature": "Sassy",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 318,
@@ -5455,14 +5721,16 @@ window.ROTATION = {
      "species": "Vespiquen",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 321,
      "species": "Vulpix",
      "level": null,
      "hosted": 2,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 322,
@@ -5485,7 +5753,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 323,
@@ -5508,7 +5777,8 @@ window.ROTATION = {
       "nature": "Quiet",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 324,
@@ -5530,35 +5800,40 @@ window.ROTATION = {
      "species": "Whismur",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 327,
      "species": "Wimpod",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 328,
      "species": "Wingull",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 329,
      "species": "Wishiwashi",
      "level": null,
      "hosted": 12,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 330,
      "species": "Woobat",
      "level": null,
      "hosted": 6,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 331,
@@ -5581,7 +5856,8 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 332,
@@ -5604,14 +5880,16 @@ window.ROTATION = {
       "nature": "Relaxed",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 333,
      "species": "Wynaut",
      "level": null,
      "hosted": 12,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 334,
@@ -5634,7 +5912,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 335,
@@ -5657,7 +5936,8 @@ window.ROTATION = {
       "nature": "Sassy",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 336,
@@ -5680,7 +5960,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 337,
@@ -5703,7 +5984,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 338,
@@ -5726,7 +6008,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 339,
@@ -5749,7 +6032,8 @@ window.ROTATION = {
       "nature": "Docile",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     }
    ]
   },
@@ -5781,14 +6065,16 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 2,
      "species": "Absol",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 3,
@@ -5811,7 +6097,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 4,
@@ -5834,7 +6121,8 @@ window.ROTATION = {
       "nature": "Lonely",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 5,
@@ -5857,7 +6145,8 @@ window.ROTATION = {
       "nature": "Adamant",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 6,
@@ -5880,7 +6169,8 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 7,
@@ -5903,7 +6193,8 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 8,
@@ -5934,7 +6225,8 @@ window.ROTATION = {
      "species": "Anorith",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 10,
@@ -5971,7 +6263,8 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 13,
@@ -6040,7 +6333,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 16,
@@ -6063,7 +6357,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 17,
@@ -6086,7 +6381,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 18,
@@ -6109,7 +6405,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 19,
@@ -6132,7 +6429,8 @@ window.ROTATION = {
       "nature": "Hardy",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 20,
@@ -6155,7 +6453,8 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 21,
@@ -6178,7 +6477,8 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "square",
       "stars": 1
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 22,
@@ -6201,7 +6501,8 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 23,
@@ -6224,7 +6525,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 24,
@@ -6238,7 +6540,8 @@ window.ROTATION = {
      "species": "Barbaracle",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 26,
@@ -6261,7 +6564,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 27,
@@ -6284,7 +6588,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 28,
@@ -6307,7 +6612,8 @@ window.ROTATION = {
       "nature": "Adamant",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 29,
@@ -6353,7 +6659,8 @@ window.ROTATION = {
       "nature": "Timid",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 31,
@@ -6376,7 +6683,8 @@ window.ROTATION = {
       "nature": "Rash",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 32,
@@ -6399,7 +6707,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 33,
@@ -6422,7 +6731,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 34,
@@ -6445,7 +6755,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": true
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 35,
@@ -6459,28 +6770,32 @@ window.ROTATION = {
      "species": "Blipbug",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 37,
      "species": "Bouffalant",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 38,
      "species": "Bounsweet",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "F"
     },
     {
      "slot": 39,
      "species": "Budew",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 40,
@@ -6524,7 +6839,8 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "star",
       "stars": 1
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 44,
@@ -6547,7 +6863,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 45,
@@ -6570,7 +6887,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 46,
@@ -6593,14 +6911,16 @@ window.ROTATION = {
       "nature": "Docile",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 47,
      "species": "Chansey",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 48,
@@ -6623,7 +6943,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 49,
@@ -6646,14 +6967,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 50,
      "species": "Charmander",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 51,
@@ -6676,21 +6999,24 @@ window.ROTATION = {
       "nature": "Sassy",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 52,
      "species": "Cherubi",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "F"
     },
     {
      "slot": 53,
      "species": "Chinchou",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "F"
     },
     {
      "slot": 54,
@@ -6713,7 +7039,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 55,
@@ -6742,7 +7069,8 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 57,
@@ -6765,7 +7093,8 @@ window.ROTATION = {
       "nature": "Hardy",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 58,
@@ -6788,7 +7117,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 59,
@@ -6827,7 +7157,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 62,
@@ -6850,7 +7181,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 63,
@@ -6873,14 +7205,16 @@ window.ROTATION = {
       "nature": "Docile",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 64,
      "species": "Corphish",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 65,
@@ -6918,14 +7252,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 68,
      "species": "Cottonee",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 69,
@@ -6948,7 +7284,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 70,
@@ -6971,21 +7308,24 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 71,
      "species": "Crobat",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 72,
      "species": "Crustle",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 73,
@@ -7031,28 +7371,32 @@ window.ROTATION = {
       "nature": "Calm",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 75,
      "species": "Cutiefly",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 76,
      "species": "Dedenne",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 77,
      "species": "Dewpider",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 78,
@@ -7082,7 +7426,8 @@ window.ROTATION = {
       "nature": "Quiet",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 80,
@@ -7151,14 +7496,16 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 83,
      "species": "Dragapult",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 84,
@@ -7181,21 +7528,24 @@ window.ROTATION = {
       "nature": "Bold",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 85,
      "species": "Drakloak",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 86,
      "species": "Drampa",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 87,
@@ -7218,7 +7568,8 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 88,
@@ -7241,7 +7592,8 @@ window.ROTATION = {
       "nature": "Brave",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 89,
@@ -7264,14 +7616,16 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 90,
      "species": "Drifloon",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 91,
@@ -7294,7 +7648,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 92,
@@ -7317,14 +7672,16 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 93,
      "species": "Dugtrio",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 94,
@@ -7347,7 +7704,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 95,
@@ -7370,7 +7728,8 @@ window.ROTATION = {
       "stars": 4,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 96,
@@ -7407,7 +7766,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 99,
@@ -7438,7 +7798,8 @@ window.ROTATION = {
      "species": "Eiscue",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 103,
@@ -7461,7 +7822,8 @@ window.ROTATION = {
       "nature": "Sassy",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 104,
@@ -7484,7 +7846,8 @@ window.ROTATION = {
       "nature": "Adamant",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 105,
@@ -7507,14 +7870,16 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 106,
      "species": "Elgyem",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 107,
@@ -7537,14 +7902,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 108,
      "species": "Escavalier",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 109,
@@ -7567,7 +7934,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 110,
@@ -7590,7 +7958,8 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 111,
@@ -7613,14 +7982,16 @@ window.ROTATION = {
       "nature": "Gentle",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 112,
      "species": "Exploud",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 113,
@@ -7649,7 +8020,8 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 115,
@@ -7672,7 +8044,8 @@ window.ROTATION = {
       "nature": "Naive",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 116,
@@ -7695,21 +8068,24 @@ window.ROTATION = {
       "nature": "Quiet",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 117,
      "species": "Foongus",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 118,
      "species": "Frillish",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 119,
@@ -7732,7 +8108,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 120,
@@ -7761,7 +8138,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 122,
@@ -7784,7 +8162,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 123,
@@ -7807,7 +8186,8 @@ window.ROTATION = {
       "nature": "Calm",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 124,
@@ -7830,7 +8210,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "star",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 125,
@@ -7853,7 +8234,8 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": 1
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 126,
@@ -7876,7 +8258,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": true
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 127,
@@ -7899,7 +8282,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": true
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 128,
@@ -7922,7 +8306,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 129,
@@ -7945,7 +8330,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 130,
@@ -7968,14 +8354,16 @@ window.ROTATION = {
       "nature": "Gentle",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 131,
      "species": "Glaceon",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 132,
@@ -7998,14 +8386,16 @@ window.ROTATION = {
       "nature": "Jolly",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 133,
      "species": "Goldeen",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 134,
@@ -8051,7 +8441,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 136,
@@ -8074,7 +8465,8 @@ window.ROTATION = {
       "nature": "Adamant",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 137,
@@ -8097,7 +8489,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 138,
@@ -8120,7 +8513,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 139,
@@ -8143,7 +8537,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 140,
@@ -8166,7 +8561,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 141,
@@ -8189,14 +8585,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "star",
       "gmax": true
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 142,
      "species": "Growlithe",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 143,
@@ -8219,7 +8617,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 144,
@@ -8242,7 +8641,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 145,
@@ -8265,7 +8665,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 146,
@@ -8288,7 +8689,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 147,
@@ -8311,7 +8713,8 @@ window.ROTATION = {
       "nature": "Naughty",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 148,
@@ -8334,7 +8737,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 149,
@@ -8363,7 +8767,8 @@ window.ROTATION = {
      "species": "Hitmonchan",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 153,
@@ -8386,7 +8791,8 @@ window.ROTATION = {
       "nature": "Modest",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 154,
@@ -8409,7 +8815,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 155,
@@ -8432,14 +8839,16 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 156,
      "species": "Igglybuff",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 157,
@@ -8453,14 +8862,16 @@ window.ROTATION = {
      "species": "Jellicent",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 159,
      "species": "Jolteon",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 160,
@@ -8483,7 +8894,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 161,
@@ -8506,14 +8918,16 @@ window.ROTATION = {
       "nature": "Bold",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 162,
      "species": "Kabuto",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 163,
@@ -8536,7 +8950,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 164,
@@ -8559,7 +8974,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 165,
@@ -8582,14 +8998,16 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 166,
      "species": "Kingdra",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 167,
@@ -8612,7 +9030,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": true
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 168,
@@ -8635,7 +9054,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 169,
@@ -8687,7 +9107,8 @@ window.ROTATION = {
       "stars": 4,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 172,
@@ -8710,14 +9131,16 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 173,
      "species": "Lapras",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 174,
@@ -8740,7 +9163,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 175,
@@ -8763,21 +9187,24 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 176,
      "species": "Leafeon",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 177,
      "species": "Lickilicky",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 178,
@@ -8806,35 +9233,40 @@ window.ROTATION = {
       "stars": 4,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 180,
      "species": "Lillipup",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 181,
      "species": "Litwick",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 182,
      "species": "Lotad",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 183,
      "species": "Lucario",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 184,
@@ -8857,7 +9289,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "star",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 185,
@@ -8887,7 +9320,8 @@ window.ROTATION = {
      "species": "Lurantis",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 187,
@@ -8910,7 +9344,8 @@ window.ROTATION = {
       "stars": 4,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 188,
@@ -8933,7 +9368,8 @@ window.ROTATION = {
       "stars": 4,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 189,
@@ -8956,14 +9392,16 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 190,
      "species": "Magikarp",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 191,
@@ -8986,7 +9424,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 192,
@@ -9016,42 +9455,48 @@ window.ROTATION = {
      "species": "Mamoswine",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 194,
      "species": "Mantine",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 195,
      "species": "Mantyke",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "F"
     },
     {
      "slot": 196,
      "species": "Maractus",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 197,
      "species": "Mareanie",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 198,
      "species": "Marowak",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 199,
@@ -9074,7 +9519,8 @@ window.ROTATION = {
       "nature": "Quiet",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 200,
@@ -9097,7 +9543,8 @@ window.ROTATION = {
       "nature": "Hardy",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 201,
@@ -9120,7 +9567,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 202,
@@ -9143,7 +9591,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 203,
@@ -9166,7 +9615,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 204,
@@ -9189,14 +9639,16 @@ window.ROTATION = {
       "nature": "Modest",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 205,
      "species": "MimeJr",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 206,
@@ -9219,7 +9671,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 207,
@@ -9242,7 +9695,8 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 208,
@@ -9265,21 +9719,24 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 209,
      "species": "Morpeko",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 210,
      "species": "MrMime",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 211,
@@ -9302,28 +9759,32 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 212,
      "species": "Munchlax",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 213,
      "species": "Munna",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 214,
      "species": "Natu",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 215,
@@ -9346,7 +9807,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 216,
@@ -9369,7 +9831,8 @@ window.ROTATION = {
       "nature": "Brave",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 217,
@@ -9392,35 +9855,40 @@ window.ROTATION = {
       "nature": "Brave",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 218,
      "species": "NidoranF",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 219,
      "species": "NidoranM",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 220,
      "species": "Nincada",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 221,
      "species": "Ninetales",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 222,
@@ -9443,7 +9911,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "star",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 223,
@@ -9466,7 +9935,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 224,
@@ -9489,14 +9959,16 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 225,
      "species": "Octillery",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 226,
@@ -9519,7 +9991,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 227,
@@ -9542,7 +10015,8 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 228,
@@ -9565,7 +10039,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 229,
@@ -9586,21 +10061,24 @@ window.ROTATION = {
      "species": "Palossand",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 232,
      "species": "Pancham",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 233,
      "species": "Pawniard",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 234,
@@ -9623,21 +10101,24 @@ window.ROTATION = {
       "nature": "Lonely",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 235,
      "species": "Phantump",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 236,
      "species": "Pidove",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 237,
@@ -9660,7 +10141,8 @@ window.ROTATION = {
       "stars": 3,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 238,
@@ -9683,7 +10165,8 @@ window.ROTATION = {
       "nature": "Timid",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 239,
@@ -9706,7 +10189,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 240,
@@ -9753,7 +10237,8 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 242,
@@ -9776,7 +10261,8 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 243,
@@ -9799,7 +10285,8 @@ window.ROTATION = {
      "species": "Psyduck",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 246,
@@ -9836,7 +10323,8 @@ window.ROTATION = {
       "nature": "Sassy",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 249,
@@ -9859,14 +10347,16 @@ window.ROTATION = {
       "nature": "Sassy",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 250,
      "species": "Qwilfish",
      "level": null,
      "hosted": 10,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 251,
@@ -9889,14 +10379,16 @@ window.ROTATION = {
       "nature": "Modest",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 252,
      "species": "Ralts",
      "level": null,
      "hosted": 14,
-     "statsVariants": 3
+     "statsVariants": 3,
+     "variant": "M"
     },
     {
      "slot": 253,
@@ -9919,13 +10411,14 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 254,
      "species": "Relicanth",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -9942,7 +10435,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 255,
@@ -9988,7 +10482,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 259,
@@ -10011,7 +10506,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 260,
@@ -10034,7 +10530,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 261,
@@ -10057,7 +10554,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 262,
@@ -10104,7 +10602,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 264,
@@ -10127,7 +10626,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 265,
@@ -10150,7 +10650,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 266,
@@ -10173,7 +10674,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 267,
@@ -10196,7 +10698,8 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 268,
@@ -10219,7 +10722,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 269,
@@ -10242,7 +10746,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 270,
@@ -10284,7 +10789,8 @@ window.ROTATION = {
      "species": "Runerigus",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 276,
@@ -10307,7 +10813,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 277,
@@ -10338,7 +10845,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 279,
@@ -10361,7 +10869,8 @@ window.ROTATION = {
       "nature": "Gentle",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 280,
@@ -10384,7 +10893,8 @@ window.ROTATION = {
       "nature": "Gentle",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 281,
@@ -10407,14 +10917,16 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "star",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 282,
      "species": "Sandygast",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 283,
@@ -10437,14 +10949,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 284,
      "species": "Scyther",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 285,
@@ -10467,14 +10981,16 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 286,
      "species": "Seismitoad",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 287,
@@ -10497,21 +11013,24 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 288,
      "species": "Shellder",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 289,
      "species": "Shellos",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 290,
@@ -10534,14 +11053,16 @@ window.ROTATION = {
       "nature": "Sassy",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 291,
      "species": "Shinx",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 292,
@@ -10564,14 +11085,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 293,
      "species": "Sigilyph",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 294,
@@ -10594,7 +11117,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 295,
@@ -10624,7 +11148,8 @@ window.ROTATION = {
      "species": "Sizzlipede",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 297,
@@ -10647,7 +11172,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 298,
@@ -10670,14 +11196,16 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 299,
      "species": "Skrelp",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 300,
@@ -10706,21 +11234,24 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 302,
      "species": "Smoochum",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 303,
      "species": "Snom",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 304,
@@ -10743,7 +11274,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 305,
@@ -10798,7 +11330,8 @@ window.ROTATION = {
       "nature": "Lonely",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 308,
@@ -10821,7 +11354,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 309,
@@ -10844,14 +11378,16 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 310,
      "species": "Spritzee",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 311,
@@ -10904,35 +11440,40 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 314,
      "species": "Stoutland",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 315,
      "species": "Stufful",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 316,
      "species": "Swablu",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 317,
      "species": "Swinub",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 318,
@@ -10955,21 +11496,24 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "star",
       "stars": 5
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 319,
      "species": "Sylveon",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 320,
      "species": "Tangela",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 321,
@@ -10992,7 +11536,8 @@ window.ROTATION = {
       "nature": "Careful",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 322,
@@ -11015,14 +11560,16 @@ window.ROTATION = {
       "nature": "Jolly",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 323,
      "species": "Tentacool",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 324,
@@ -11045,14 +11592,16 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 325,
      "species": "Timburr",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 326,
@@ -11075,7 +11624,8 @@ window.ROTATION = {
       "nature": "Lax",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 327,
@@ -11098,7 +11648,8 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 328,
@@ -11142,14 +11693,16 @@ window.ROTATION = {
       "nature": "Gentle",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 332,
      "species": "Toxel",
      "level": null,
      "hosted": 6,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 333,
@@ -11172,7 +11725,8 @@ window.ROTATION = {
       "nature": "Lonely",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 334,
@@ -11195,14 +11749,16 @@ window.ROTATION = {
       "nature": "Calm",
       "shiny": "star",
       "stars": 3
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 335,
      "species": "Trapinch",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 336,
@@ -11225,7 +11781,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 337,
@@ -11248,21 +11805,24 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 338,
      "species": "Tympole",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 339,
      "species": "Tyrogue",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 340,
@@ -11285,7 +11845,8 @@ window.ROTATION = {
       "nature": "Hasty",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 341,
@@ -11308,7 +11869,8 @@ window.ROTATION = {
       "nature": "Jolly",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 342,
@@ -11331,7 +11893,8 @@ window.ROTATION = {
       "nature": "Relaxed",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 343,
@@ -11354,7 +11917,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 344,
@@ -11377,21 +11941,24 @@ window.ROTATION = {
       "nature": "Naughty",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 345,
      "species": "Vaporeon",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 346,
      "species": "Venipede",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 347,
@@ -11414,7 +11981,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 348,
@@ -11437,28 +12005,32 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 349,
      "species": "Vespiquen",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 350,
      "species": "Vullaby",
      "level": null,
      "hosted": 8,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 351,
      "species": "Wailmer",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 352,
@@ -11481,7 +12053,8 @@ window.ROTATION = {
       "nature": "Adamant",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 353,
@@ -11504,14 +12077,16 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 354,
      "species": "Weezing",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "M"
     },
     {
      "slot": 355,
@@ -11534,21 +12109,24 @@ window.ROTATION = {
       "stars": 2,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 356,
      "species": "Wimpod",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 357,
      "species": "Wingull",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 358,
@@ -11571,7 +12149,8 @@ window.ROTATION = {
       "stars": 4,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 359,
@@ -11594,7 +12173,8 @@ window.ROTATION = {
       "nature": "Sassy",
       "shiny": "square",
       "stars": 5
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 360,
@@ -11625,7 +12205,8 @@ window.ROTATION = {
      "species": "Woobat",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 362,
@@ -11648,21 +12229,24 @@ window.ROTATION = {
       "nature": "Lonely",
       "shiny": "star",
       "stars": null
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 363,
      "species": "Wynaut",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 364,
      "species": "Xatu",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 365,
@@ -11685,14 +12269,16 @@ window.ROTATION = {
       "nature": "Brave",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 366,
      "species": "Yamper",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2
+     "statsVariants": 2,
+     "variant": "F"
     },
     {
      "slot": 367,
@@ -11715,7 +12301,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "M"
     },
     {
      "slot": 368,
@@ -11738,7 +12325,8 @@ window.ROTATION = {
       "stars": 1,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 369,
@@ -11761,7 +12349,8 @@ window.ROTATION = {
       "nature": "Mild",
       "shiny": "square",
       "stars": null
-     }
+     },
+     "variant": "F"
     }
    ]
   }
