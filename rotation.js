@@ -248,7 +248,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Araquanid",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -9305,7 +9305,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Mudsdale",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
