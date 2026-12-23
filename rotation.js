@@ -1031,7 +1031,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Claydol",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -2281,12 +2281,12 @@ window.ROTATION = {
      "slot": 135,
      "species": "Grapploct",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Female",
-      "nature": "Brave",
-      "ability": "Technician",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Limber",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -2296,7 +2296,7 @@ window.ROTATION = {
        31
       ],
       "stars": 5,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -10433,7 +10433,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
