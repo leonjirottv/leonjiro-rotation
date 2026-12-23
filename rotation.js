@@ -3939,7 +3939,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Musharna",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -10854,8 +10854,24 @@ window.ROTATION = {
      "slot": 260,
      "species": "Rockruff",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 4
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 261,
