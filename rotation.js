@@ -4701,7 +4701,7 @@ window.ROTATION = {
      "slot": 263,
      "species": "Shedinja",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Timid",
@@ -10332,8 +10332,24 @@ window.ROTATION = {
      "slot": 243,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 4
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       31,
+       31,
+       22,
+       31
+      ],
+      "stars": 1,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 244,
