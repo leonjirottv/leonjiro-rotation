@@ -1031,7 +1031,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Claydol",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -2281,7 +2281,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Grapploct",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10378,12 +10378,12 @@ window.ROTATION = {
      "slot": 245,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
       "ability": "Innards Out",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10392,9 +10392,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      }
     },
     {
