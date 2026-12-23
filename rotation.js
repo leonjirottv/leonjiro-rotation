@@ -2777,7 +2777,24 @@ window.ROTATION = {
      "slot": 158,
      "species": "Joltik",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 159,
@@ -8917,22 +8934,22 @@ window.ROTATION = {
      "slot": 197,
      "species": "Mienfoo",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
-      "gender": "Male",
-      "nature": "Bashful",
-      "ability": "Reckless",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
       "ivs": [
-       17,
-       3,
-       17,
-       21,
+       31,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
