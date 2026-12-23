@@ -3854,7 +3854,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Mudbray",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -10651,7 +10651,7 @@ window.ROTATION = {
      "slot": 254,
      "species": "Reuniclus",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -10665,7 +10665,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
