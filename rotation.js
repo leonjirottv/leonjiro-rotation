@@ -3007,12 +3007,12 @@ window.ROTATION = {
      "slot": 168,
      "species": "Kommoo",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
-      "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Bulletproof",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Overcoat",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -3021,7 +3021,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9166,7 +9166,7 @@ window.ROTATION = {
      "slot": 205,
      "species": "Morpeko",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
