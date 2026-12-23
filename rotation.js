@@ -3900,8 +3900,24 @@ window.ROTATION = {
      "slot": 206,
      "species": "Munna",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 207,
@@ -10674,7 +10690,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Rhyhorn",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
