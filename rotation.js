@@ -3808,7 +3808,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Morpeko",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10571,9 +10571,25 @@ window.ROTATION = {
      "slot": 252,
      "species": "Remoraid",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "variant": "F",
-     "statsVariants": 4
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 253,
