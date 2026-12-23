@@ -3541,8 +3541,24 @@ window.ROTATION = {
      "slot": 212,
      "species": "NidoranM",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 213,
@@ -7915,12 +7931,12 @@ window.ROTATION = {
      "slot": 141,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Modest",
       "ability": "Prankster",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -7929,9 +7945,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": 5,
       "shiny": "star",
-      "stars": 5
+      "gmax": true
      }
     },
     {
