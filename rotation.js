@@ -2708,7 +2708,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -8848,12 +8848,12 @@ window.ROTATION = {
      "slot": 194,
      "species": "Marowak",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
       "ability": "Rock Head",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8862,9 +8862,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      }
     },
     {
