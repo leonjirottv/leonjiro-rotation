@@ -3962,7 +3962,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Nickit",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -12472,7 +12472,7 @@ window.ROTATION = {
      "slot": 365,
      "species": "Zubat",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
