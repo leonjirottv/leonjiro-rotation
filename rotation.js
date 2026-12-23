@@ -279,7 +279,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -2444,7 +2444,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Hatenna",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -7236,12 +7236,12 @@ window.ROTATION = {
      "slot": 92,
      "species": "Druddigon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Sheer Force",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7250,9 +7250,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
