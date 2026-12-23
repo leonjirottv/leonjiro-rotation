@@ -3030,7 +3030,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Krabby",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
