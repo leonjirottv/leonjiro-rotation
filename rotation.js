@@ -2823,7 +2823,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -8980,7 +8980,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Milotic",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
