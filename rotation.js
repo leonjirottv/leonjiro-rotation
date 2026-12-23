@@ -2886,10 +2886,10 @@ window.ROTATION = {
      "slot": 169,
      "species": "Koffing",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
-      "gender": "Female",
-      "nature": "Sassy",
+      "gender": "Male",
+      "nature": "Naughty",
       "ability": "Neutralizing Gas",
       "abilityHidden": false,
       "ivs": [
@@ -2897,11 +2897,11 @@ window.ROTATION = {
        31,
        31,
        31,
-       28,
+       31,
        31
       ],
       "stars": 4,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9812,7 +9812,7 @@ window.ROTATION = {
      "slot": 265,
      "species": "Rockruff",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
