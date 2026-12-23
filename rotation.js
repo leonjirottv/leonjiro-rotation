@@ -1031,7 +1031,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Claydol",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -10238,9 +10238,25 @@ window.ROTATION = {
      "slot": 239,
      "species": "Ponyta",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Pastel Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 240,
@@ -10248,7 +10264,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 2,
      "variant": "M",
-     "statsVariants": 2
+     "statsVariants": 3
     },
     {
      "slot": 241,
