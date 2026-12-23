@@ -1636,7 +1636,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Diggersby",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "ability": "Pickup",
       "abilityHidden": false,
@@ -2557,14 +2557,14 @@ window.ROTATION = {
      "slot": 138,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 0,
+     "hosted": 8,
      "statsVariants": 2
     },
     {
      "slot": 139,
      "species": "Grubbin",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -2587,28 +2587,28 @@ window.ROTATION = {
      "slot": 140,
      "species": "Hatenna",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 141,
      "species": "Hatterene",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "statsVariants": 2
     },
     {
      "slot": 142,
      "species": "Hatterene",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2
     },
     {
      "slot": 143,
      "species": "Hawlucha",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -2631,7 +2631,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Haxorus",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Rivalry",
       "abilityHidden": false,
@@ -2654,7 +2654,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Heatmor",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Flash Fire",
       "abilityHidden": false,
@@ -2677,7 +2677,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Heliolisk",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Solar Power",
       "abilityHidden": true,
@@ -2700,14 +2700,14 @@ window.ROTATION = {
      "slot": 147,
      "species": "Helioptile",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
      "slot": 148,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Sand Stream",
       "abilityHidden": false,
@@ -2986,12 +2986,12 @@ window.ROTATION = {
      "slot": 165,
      "species": "Kirlia",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Telepathy",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3000,9 +3000,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -3588,21 +3588,21 @@ window.ROTATION = {
      "slot": 205,
      "species": "MrMime",
      "level": null,
-     "hosted": 12,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 206,
      "species": "Mudbray",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 207,
      "species": "Munchlax",
      "level": null,
-     "hosted": 10,
+     "hosted": 0,
      "stats": {
       "ability": "Pickup",
       "abilityHidden": false,
@@ -3625,14 +3625,14 @@ window.ROTATION = {
      "slot": 208,
      "species": "Munna",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 209,
      "species": "Musharna",
      "level": null,
-     "hosted": 12,
+     "hosted": 0,
      "stats": {
       "ability": "Synchronize",
       "abilityHidden": false,
@@ -3655,14 +3655,14 @@ window.ROTATION = {
      "slot": 210,
      "species": "Nickit",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 211,
      "species": "NidoranF",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -9305,7 +9305,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Mudsdale",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
