@@ -3653,8 +3653,24 @@ window.ROTATION = {
      "slot": 196,
      "species": "Milcery",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 197,
@@ -9796,22 +9812,22 @@ window.ROTATION = {
      "slot": 222,
      "species": "Oddish",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
-      "gender": "Male",
-      "nature": "Brave",
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Chlorophyll",
       "abilityHidden": false,
       "ivs": [
        31,
-       28,
-       6,
-       16,
-       19,
-       30
+       30,
+       31,
+       30,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
