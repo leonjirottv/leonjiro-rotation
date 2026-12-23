@@ -2021,22 +2021,22 @@ window.ROTATION = {
      "slot": 114,
      "species": "Foongus",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Regenerator",
-      "abilityHidden": true,
+      "nature": "Quirky",
+      "ability": "Effect Spore",
+      "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -6148,8 +6148,24 @@ window.ROTATION = {
      "slot": 26,
      "species": "Barboach",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2
+     "hosted": 16,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 27,
