@@ -2695,7 +2695,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Joltik",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3557,7 +3557,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "NidoranM",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -7818,8 +7818,24 @@ window.ROTATION = {
      "slot": 134,
      "species": "Golett",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Bold",
+      "ability": "Klutz",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 135,
