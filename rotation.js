@@ -1995,7 +1995,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Gallade",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -9017,7 +9017,24 @@ window.ROTATION = {
      "slot": 207,
      "species": "Mudsdale",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 208,
