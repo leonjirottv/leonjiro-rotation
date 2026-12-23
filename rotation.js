@@ -232,7 +232,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Araquanid",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -10815,8 +10815,24 @@ window.ROTATION = {
      "slot": 259,
      "species": "Rockruff",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 4
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 260,
