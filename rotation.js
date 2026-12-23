@@ -4458,8 +4458,24 @@ window.ROTATION = {
      "slot": 281,
      "species": "Sneasel",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 282,
@@ -7435,7 +7451,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Gengar",
      "level": null,
-     "hosted": 25,
+     "hosted": 26,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
