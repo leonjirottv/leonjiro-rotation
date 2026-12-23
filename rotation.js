@@ -2281,7 +2281,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Grapploct",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10463,7 +10463,7 @@ window.ROTATION = {
      "slot": 248,
      "species": "Ralts",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
