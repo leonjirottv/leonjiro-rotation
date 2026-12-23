@@ -1031,7 +1031,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Claydol",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -10440,7 +10440,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Raichu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
