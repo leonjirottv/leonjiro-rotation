@@ -3843,7 +3843,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Musharna",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -10401,8 +10401,24 @@ window.ROTATION = {
      "slot": 246,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 247,
