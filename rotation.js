@@ -4200,7 +4200,7 @@ window.ROTATION = {
      "slot": 272,
      "species": "Shuckle",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10233,8 +10233,24 @@ window.ROTATION = {
      "slot": 325,
      "species": "Tangela",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2,
+     "hosted": 14,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Regenerator",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
