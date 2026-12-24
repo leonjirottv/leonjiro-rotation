@@ -4349,7 +4349,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Ribombee",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -11935,8 +11935,24 @@ window.ROTATION = {
      "slot": 310,
      "species": "Spritzee",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Healer",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 1,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
