@@ -4248,12 +4248,12 @@ window.ROTATION = {
      "slot": 274,
      "species": "Sinistea",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Adamant",
       "ability": "Weak Armor",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4262,9 +4262,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -9958,7 +9958,7 @@ window.ROTATION = {
      "slot": 323,
      "species": "Swoobat",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
