@@ -4391,7 +4391,7 @@ window.ROTATION = {
      "slot": 280,
      "species": "Skorupi",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -10386,8 +10386,24 @@ window.ROTATION = {
      "slot": 330,
      "species": "Timburr",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Sheer Force",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       25,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
