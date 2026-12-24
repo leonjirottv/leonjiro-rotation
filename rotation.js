@@ -3566,7 +3566,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Morelull",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -11654,7 +11654,7 @@ window.ROTATION = {
      "slot": 301,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
