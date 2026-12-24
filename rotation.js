@@ -5041,7 +5041,7 @@ window.ROTATION = {
      "slot": 303,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -10973,7 +10973,7 @@ window.ROTATION = {
      "slot": 359,
      "species": "Walrein",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
