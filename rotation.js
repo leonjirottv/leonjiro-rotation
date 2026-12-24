@@ -5411,8 +5411,25 @@ window.ROTATION = {
      "slot": 231,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 232,
@@ -6242,7 +6259,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Snorlax",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -10008,7 +10025,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Indeedee",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "variant": "F",
      "stats": {
       "gender": "Female",
