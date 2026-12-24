@@ -4612,7 +4612,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Sandshrew",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -11646,7 +11646,7 @@ window.ROTATION = {
      "slot": 306,
      "species": "Snorunt",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "variant": "M",
      "stats": {
       "gender": "Male",
