@@ -4176,22 +4176,22 @@ window.ROTATION = {
      "slot": 271,
      "species": "Shinx",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Guts",
-      "abilityHidden": true,
+      "nature": "Brave",
+      "ability": "Intimidate",
+      "abilityHidden": false,
       "ivs": [
-       21,
        31,
-       5,
-       1,
-       18,
-       27
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -9918,8 +9918,24 @@ window.ROTATION = {
      "slot": 322,
      "species": "Swinub",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
