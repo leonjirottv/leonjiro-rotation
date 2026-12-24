@@ -2633,12 +2633,12 @@ window.ROTATION = {
      "slot": 149,
      "species": "Hitmonlee",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Reckless",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        28,
        17,
@@ -2647,9 +2647,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -12255,7 +12255,7 @@ window.ROTATION = {
      "slot": 316,
      "species": "Swablu",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
