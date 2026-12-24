@@ -5036,12 +5036,12 @@ window.ROTATION = {
      "slot": 267,
      "species": "Shedinja",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
-      "nature": "Serious",
+      "nature": "Timid",
       "ability": "Wonder Guard",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -5050,8 +5050,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -12255,7 +12255,7 @@ window.ROTATION = {
      "slot": 316,
      "species": "Swablu",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
