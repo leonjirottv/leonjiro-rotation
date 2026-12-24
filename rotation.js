@@ -1881,7 +1881,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Electrike",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10932,7 +10932,7 @@ window.ROTATION = {
      "slot": 275,
      "species": "Runerigus",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
