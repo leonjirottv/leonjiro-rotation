@@ -5363,8 +5363,24 @@ window.ROTATION = {
      "slot": 229,
      "species": "Pinsir",
      "level": null,
-     "hosted": 13,
-     "statsVariants": 4,
+     "hosted": 15,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Mold Breaker",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -6186,7 +6202,7 @@ window.ROTATION = {
      "slot": 285,
      "species": "Snorlax",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -6210,7 +6226,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Snorlax",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -12119,7 +12135,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Sandaconda",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
