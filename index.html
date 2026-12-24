@@ -351,9 +351,9 @@ a.tab{text-decoration:none;display:inline-block}
       var s = mk('span', v===31?'iv max':'iv', IVN[i]+' '+v);
       iv.appendChild(s);
     });
-    b.appendChild(iv);
+    if(st.ivs.length) b.appendChild(iv);
     var f = st.ivs.filter(function(v){return v===31;}).length;
-    b.appendChild(mk('div','star', (st.stars ? st.stars+'★ · ' : '')+f+'×31'));
+    b.appendChild(mk('div','star', st.ivs.length ? (st.stars ? st.stars+'★ · ' : '')+f+'×31' : (st.stars ? st.stars+'★' : '')));
     return b;
   }
 
@@ -425,7 +425,7 @@ a.tab{text-decoration:none;display:inline-block}
       if(sv) addWatchUI(c, sv, x);
       c.appendChild(mk('div','tera',(x.shiny?'Shiny · ':'')+x.stars+'★ · '+x.tera+' Tera'+(CRYS[x.crystal]?' · '+CRYS[x.crystal]:'')));
       c.appendChild(statBlock({nature:x.nature, gender:x.gender||'', ability:x.ability, ivs:x.ivs, stars:x.stars}));
-      c.appendChild(mk('div','stats','Size: '+x.scale));
+      if(x.scale) c.appendChild(mk('div','stats','Size: '+x.scale));
       if(x.moves){
         var mv = mk('div','mv'); var bb = mk('b',null,'Moves: '); mv.appendChild(bb); mv.appendChild(document.createTextNode(x.moves.join(', ')));
         c.appendChild(mv);
