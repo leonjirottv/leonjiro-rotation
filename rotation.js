@@ -4381,8 +4381,25 @@ window.ROTATION = {
      "slot": 247,
      "species": "Roserade",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 248,
@@ -10307,7 +10324,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Ralts",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
