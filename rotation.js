@@ -2467,8 +2467,24 @@ window.ROTATION = {
      "slot": 140,
      "species": "Hatenna",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2,
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Anticipation",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9366,7 +9382,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Larvitar",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
