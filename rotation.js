@@ -1987,7 +1987,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Gastrodon",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -5170,7 +5170,7 @@ window.ROTATION = {
      "slot": 320,
      "species": "Unfezant",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -10781,7 +10781,7 @@ window.ROTATION = {
      "slot": 347,
      "species": "Unfezant",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
