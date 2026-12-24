@@ -2641,8 +2641,24 @@ window.ROTATION = {
      "slot": 150,
      "species": "Honedge",
      "level": null,
-     "hosted": 16,
-     "statsVariants": 3,
+     "hosted": 18,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "No Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8522,7 +8538,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Goomy",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
