@@ -4200,12 +4200,12 @@ window.ROTATION = {
      "slot": 272,
      "species": "Shuckle",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
+      "nature": "Lax",
+      "ability": "Gluttony",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4214,7 +4214,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -5025,7 +5025,7 @@ window.ROTATION = {
      "slot": 327,
      "species": "Wailmer",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -9918,7 +9918,7 @@ window.ROTATION = {
      "slot": 322,
      "species": "Swinub",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
