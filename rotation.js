@@ -4660,8 +4660,24 @@ window.ROTATION = {
      "slot": 258,
      "species": "Sandygast",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 3,
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sand Veil",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11686,7 +11702,7 @@ window.ROTATION = {
      "slot": 307,
      "species": "Snover",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
