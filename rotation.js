@@ -4953,7 +4953,7 @@ window.ROTATION = {
      "slot": 300,
      "species": "Tangela",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -13471,7 +13471,7 @@ window.ROTATION = {
      "slot": 357,
      "species": "Vullaby",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
