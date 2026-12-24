@@ -5172,7 +5172,7 @@ window.ROTATION = {
      "slot": 316,
      "species": "Tyrantrum",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Strong Jaw",
       "abilityHidden": false,
@@ -5196,7 +5196,7 @@ window.ROTATION = {
      "slot": 317,
      "species": "Tyrunt",
      "level": null,
-     "hosted": 0,
+     "hosted": 14,
      "stats": {
       "ability": "Strong Jaw",
       "abilityHidden": false,
@@ -5251,8 +5251,25 @@ window.ROTATION = {
      "slot": 320,
      "species": "Unfezant",
      "level": null,
-     "hosted": 6,
-     "variant": "M"
+     "hosted": 7,
+     "variant": "M",
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Super Luck",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 321,
@@ -5423,7 +5440,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 0,
+     "hosted": 12,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -5431,7 +5448,7 @@ window.ROTATION = {
      "slot": 335,
      "species": "Woobat",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 3,
      "variant": "M"
     },
@@ -5439,7 +5456,7 @@ window.ROTATION = {
      "slot": 336,
      "species": "Wooloo",
      "level": null,
-     "hosted": 0,
+     "hosted": 12,
      "variant": "F"
     },
     {
@@ -10890,7 +10907,7 @@ window.ROTATION = {
      "slot": 336,
      "species": "Toxapex",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
