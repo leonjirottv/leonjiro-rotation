@@ -4487,7 +4487,7 @@ window.ROTATION = {
      "slot": 284,
      "species": "Sneasel",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
