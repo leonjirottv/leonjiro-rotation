@@ -4317,7 +4317,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "Roselia",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -11228,7 +11228,7 @@ window.ROTATION = {
      "slot": 294,
      "species": "Silicobra",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
