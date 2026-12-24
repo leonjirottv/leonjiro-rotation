@@ -4740,7 +4740,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Scraggy",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -11884,7 +11884,7 @@ window.ROTATION = {
      "slot": 316,
      "species": "Swablu",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
