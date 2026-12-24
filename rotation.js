@@ -4708,22 +4708,22 @@ window.ROTATION = {
      "slot": 260,
      "species": "Scolipede",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
-      "gender": "Female",
-      "nature": "Docile",
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Speed Boost",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       13,
-       28,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -11295,7 +11295,7 @@ window.ROTATION = {
      "slot": 288,
      "species": "Shellder",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
