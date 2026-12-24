@@ -5507,7 +5507,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Ninetales",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -5531,23 +5531,23 @@ window.ROTATION = {
      "slot": 236,
      "species": "Ralts",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "F",
      "stats": {
-      "gender": "Male",
-      "nature": "Relaxed",
+      "gender": "Female",
+      "nature": "Bashful",
       "ability": "Synchronize",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -12393,12 +12393,12 @@ window.ROTATION = {
      "slot": 287,
      "species": "Sharpedo",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Rough Skin",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12407,9 +12407,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
