@@ -4660,7 +4660,7 @@ window.ROTATION = {
      "slot": 258,
      "species": "Sandygast",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -11726,22 +11726,22 @@ window.ROTATION = {
      "slot": 308,
      "species": "Solosis",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Impish",
+      "nature": "Gentle",
       "ability": "Magic Guard",
       "abilityHidden": false,
       "ivs": [
-       9,
-       11,
        31,
-       9,
-       8,
-       31
+       31,
+       31,
+       31,
+       31,
+       25
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
