@@ -4588,7 +4588,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Sandile",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -4612,8 +4612,24 @@ window.ROTATION = {
      "slot": 256,
      "species": "Sandshrew",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2,
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11606,7 +11622,7 @@ window.ROTATION = {
      "slot": 305,
      "species": "Snorunt",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "variant": "F",
      "stats": {
       "gender": "Female",
