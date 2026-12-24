@@ -4905,12 +4905,12 @@ window.ROTATION = {
      "slot": 298,
      "species": "Swoobat",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Klutz",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4919,9 +4919,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11553,7 +11553,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Rotom",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
