@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 341,
-   "known": 329,
+   "known": 328,
    "listChanged": "2026-12-23 20:20:33",
    "slots": [
     {
@@ -6523,37 +6523,31 @@ window.ROTATION = {
     },
     {
      "slot": 308,
-     "species": "Toxel",
-     "level": null,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 2,
-     "variant": "M"
+     "species": null
     },
     {
      "slot": 309,
-     "species": "Toxtricity",
+     "species": "Toxel",
      "level": null,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Technician",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": true,
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Rattled",
+      "abilityHidden": false,
       "ivs": [
-       31,
+       23,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 310,
@@ -11996,7 +11990,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Sableye",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -12010,7 +12004,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
