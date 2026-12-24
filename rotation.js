@@ -4152,7 +4152,7 @@ window.ROTATION = {
      "slot": 270,
      "species": "Shelmet",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -9894,8 +9894,24 @@ window.ROTATION = {
      "slot": 321,
      "species": "Swablu",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2,
+     "hosted": 16,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
