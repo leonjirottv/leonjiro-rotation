@@ -5459,7 +5459,7 @@ window.ROTATION = {
      "slot": 233,
      "species": "Purrloin",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -12281,10 +12281,10 @@ window.ROTATION = {
      "slot": 283,
      "species": "Scizor",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
-      "gender": "Female",
-      "nature": "Serious",
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Technician",
       "abilityHidden": false,
       "ivs": [
@@ -12295,7 +12295,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
