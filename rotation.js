@@ -2887,12 +2887,12 @@ window.ROTATION = {
      "slot": 165,
      "species": "Kirlia",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Telepathy",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2901,9 +2901,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -11446,8 +11446,24 @@ window.ROTATION = {
      "slot": 299,
      "species": "Skrelp",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
