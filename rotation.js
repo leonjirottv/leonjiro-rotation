@@ -4063,12 +4063,12 @@ window.ROTATION = {
      "slot": 221,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Swarm",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -4077,9 +4077,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "M"
     },
@@ -10870,8 +10870,24 @@ window.ROTATION = {
      "slot": 273,
      "species": "Rotom",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 10,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 274,
