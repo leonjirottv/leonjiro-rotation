@@ -757,7 +757,7 @@ window.ROTATION = {
      "slot": 33,
      "species": "Blastoise",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -12329,12 +12329,12 @@ window.ROTATION = {
      "slot": 285,
      "species": "Seaking",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Lightning Rod",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12343,9 +12343,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
