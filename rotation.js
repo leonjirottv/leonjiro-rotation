@@ -2609,12 +2609,12 @@ window.ROTATION = {
      "slot": 148,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Sand Stream",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        18,
        31,
@@ -2623,9 +2623,9 @@ window.ROTATION = {
        28,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -10352,22 +10352,22 @@ window.ROTATION = {
      "slot": 237,
      "species": "Pikachu",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Lightning Rod",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Static",
+      "abilityHidden": false,
       "ivs": [
-       5,
        31,
-       1,
-       18,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
