@@ -5012,7 +5012,7 @@ window.ROTATION = {
      "slot": 266,
      "species": "Sharpedo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -5983,6 +5983,7 @@ window.ROTATION = {
      "species": "Unfezant",
      "level": null,
      "hosted": 6,
+     "variant": "F",
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -5999,8 +6000,7 @@ window.ROTATION = {
       "stars": 5,
       "shiny": "square",
       "gmax": false
-     },
-     "variant": "F"
+     }
     },
     {
      "slot": 319,
@@ -7948,8 +7948,8 @@ window.ROTATION = {
      "species": "Drifloon",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
-     "variant": "F"
+     "variant": "F",
+     "statsVariants": 2
     },
     {
      "slot": 91,
@@ -9861,8 +9861,8 @@ window.ROTATION = {
      "species": "Mareanie",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
-     "variant": "F"
+     "variant": "F",
+     "statsVariants": 2
     },
     {
      "slot": 198,
@@ -10777,6 +10777,7 @@ window.ROTATION = {
      "species": "Ralts",
      "level": null,
      "hosted": 26,
+     "variant": "M",
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -10793,8 +10794,7 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     },
-     "variant": "M"
+     }
     },
     {
      "slot": 253,
@@ -12231,8 +12231,24 @@ window.ROTATION = {
      "slot": 315,
      "species": "Stufful",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
