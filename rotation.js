@@ -3431,7 +3431,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Mawile",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -9763,12 +9763,12 @@ window.ROTATION = {
      "slot": 199,
      "species": "Meowth",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9777,9 +9777,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
