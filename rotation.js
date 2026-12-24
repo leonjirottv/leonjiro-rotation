@@ -4577,10 +4577,10 @@ window.ROTATION = {
      "slot": 287,
      "species": "Snorlax",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
+      "nature": "Mild",
       "ability": "Gluttony",
       "abilityHidden": true,
       "ivs": [
@@ -4591,9 +4591,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      },
      "variant": "M"
     },
@@ -10930,12 +10930,12 @@ window.ROTATION = {
      "slot": 341,
      "species": "Trevenant",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Frisk",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10944,9 +10944,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11215,7 +11215,7 @@ window.ROTATION = {
      "slot": 359,
      "species": "Weavile",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
