@@ -2324,7 +2324,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Heliolisk",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -10829,7 +10829,7 @@ window.ROTATION = {
      "slot": 349,
      "species": "Vanilluxe",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
