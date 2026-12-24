@@ -4295,8 +4295,24 @@ window.ROTATION = {
      "slot": 276,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -5081,7 +5097,7 @@ window.ROTATION = {
      "slot": 328,
      "species": "Wailord",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "ability": "Oblivious",
       "abilityHidden": false,
@@ -7358,7 +7374,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Gengar",
      "level": null,
-     "hosted": 27,
+     "hosted": 28,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
