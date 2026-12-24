@@ -4955,7 +4955,7 @@ window.ROTATION = {
      "slot": 269,
      "species": "Shelmet",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -12044,7 +12044,7 @@ window.ROTATION = {
      "slot": 320,
      "species": "Tangela",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
