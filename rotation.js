@@ -1286,22 +1286,22 @@ window.ROTATION = {
      "slot": 75,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
+      "nature": "Bold",
       "ability": "Honey Gather",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
-       31
+       31,
+       31,
+       31,
+       31,
+       26
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -4793,7 +4793,7 @@ window.ROTATION = {
      "slot": 294,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -6795,7 +6795,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -9017,8 +9017,8 @@ window.ROTATION = {
      "species": "Octillery",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
-     "variant": "F"
+     "variant": "F",
+     "statsVariants": 2
     },
     {
      "slot": 230,
