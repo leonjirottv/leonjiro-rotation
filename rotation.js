@@ -4511,8 +4511,24 @@ window.ROTATION = {
      "slot": 285,
      "species": "Snom",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       26
+      ],
+      "stars": 1,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -10572,12 +10588,12 @@ window.ROTATION = {
      "slot": 335,
      "species": "Togetic",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Hustle",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10586,9 +10602,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -10929,7 +10945,7 @@ window.ROTATION = {
      "slot": 356,
      "species": "Vullaby",
      "level": null,
-     "hosted": 10,
+     "hosted": 0,
      "statsVariants": 2,
      "variant": "F"
     },
