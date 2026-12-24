@@ -4445,7 +4445,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Shedinja",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Timid",
@@ -10783,8 +10783,24 @@ window.ROTATION = {
      "slot": 319,
      "species": "Stoutland",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11254,7 +11270,7 @@ window.ROTATION = {
      "slot": 348,
      "species": "Vanillite",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
