@@ -4487,9 +4487,25 @@ window.ROTATION = {
      "slot": 284,
      "species": "Sneasel",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 285,
@@ -10532,9 +10548,25 @@ window.ROTATION = {
      "slot": 334,
      "species": "Togepi",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "variant": "F",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       26,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 335,
@@ -10883,7 +10915,7 @@ window.ROTATION = {
      "slot": 354,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "F"
     },
