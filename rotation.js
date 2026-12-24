@@ -4087,12 +4087,12 @@ window.ROTATION = {
      "slot": 222,
      "species": "Palossand",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Water Compaction",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4101,9 +4101,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -10418,7 +10418,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Ralts",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
