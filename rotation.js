@@ -4636,8 +4636,24 @@ window.ROTATION = {
      "slot": 257,
      "species": "Sandslash",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2,
+     "hosted": 16,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11670,12 +11686,12 @@ window.ROTATION = {
      "slot": 307,
      "species": "Snover",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Snow Warning",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11684,9 +11700,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
