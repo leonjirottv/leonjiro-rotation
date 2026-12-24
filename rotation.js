@@ -4269,7 +4269,7 @@ window.ROTATION = {
      "slot": 243,
      "species": "Rockruff",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -10266,7 +10266,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Rapidash",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
