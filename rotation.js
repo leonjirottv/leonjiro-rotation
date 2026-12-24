@@ -1188,7 +1188,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Charizard",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -5275,7 +5275,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Pichu",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -12029,9 +12029,25 @@ window.ROTATION = {
      "slot": 277,
      "species": "Salandit",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Corrosion",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 278,
