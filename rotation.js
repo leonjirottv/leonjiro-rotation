@@ -4793,10 +4793,10 @@ window.ROTATION = {
      "slot": 294,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Hardy",
+      "nature": "Gentle",
       "ability": "Mimicry",
       "abilityHidden": false,
       "ivs": [
@@ -4805,9 +4805,9 @@ window.ROTATION = {
        31,
        31,
        31,
-       21
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -6795,8 +6795,24 @@ window.ROTATION = {
      "slot": 79,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Modest",
+      "ability": "Steelworker",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 80,
@@ -7181,7 +7197,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Eldegoss",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
