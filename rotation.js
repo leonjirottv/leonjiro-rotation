@@ -4021,7 +4021,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Pichu",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
