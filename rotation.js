@@ -5275,9 +5275,24 @@ window.ROTATION = {
      "slot": 226,
      "species": "Pichu",
      "level": null,
-     "hosted": 10,
-     "approx": true,
-     "statsVariants": 2,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Lightning Rod",
+      "abilityHidden": true,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9919,7 +9934,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Indeedee",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
