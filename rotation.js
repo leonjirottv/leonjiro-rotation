@@ -5065,12 +5065,12 @@ window.ROTATION = {
      "slot": 304,
      "species": "Togekiss",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
-      "ability": "Super Luck",
-      "abilityHidden": true,
+      "nature": "Jolly",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -5079,7 +5079,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -10997,10 +10997,10 @@ window.ROTATION = {
      "slot": 360,
      "species": "Weavile",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Quirky",
       "ability": "Pickpocket",
       "abilityHidden": true,
       "ivs": [
@@ -11011,7 +11011,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
