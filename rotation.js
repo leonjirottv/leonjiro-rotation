@@ -2324,12 +2324,12 @@ window.ROTATION = {
      "slot": 146,
      "species": "Heliolisk",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Modest",
       "ability": "Solar Power",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2338,9 +2338,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -10829,12 +10829,12 @@ window.ROTATION = {
      "slot": 349,
      "species": "Vanilluxe",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Ice Body",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10843,9 +10843,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naughty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
