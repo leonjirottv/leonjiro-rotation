@@ -4343,8 +4343,24 @@ window.ROTATION = {
      "slot": 278,
      "species": "Skorupi",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       26,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -10281,12 +10297,12 @@ window.ROTATION = {
      "slot": 327,
      "species": "Tauros",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Anger Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10295,9 +10311,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -10678,7 +10694,7 @@ window.ROTATION = {
      "slot": 351,
      "species": "Venipede",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2,
      "variant": "F"
     },
