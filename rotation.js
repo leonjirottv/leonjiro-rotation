@@ -6529,7 +6529,7 @@ window.ROTATION = {
      "slot": 309,
      "species": "Toxel",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -9919,7 +9919,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Indeedee",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "F",
      "stats": {
       "gender": "Female",
