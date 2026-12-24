@@ -4924,12 +4924,12 @@ window.ROTATION = {
      "slot": 263,
      "species": "Scyther",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Technician",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4938,9 +4938,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -12231,8 +12231,24 @@ window.ROTATION = {
      "slot": 317,
      "species": "Swinub",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
