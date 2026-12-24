@@ -4492,7 +4492,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Salamence",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7688,7 +7688,7 @@ window.ROTATION = {
      "slot": 96,
      "species": "Duraludon",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
