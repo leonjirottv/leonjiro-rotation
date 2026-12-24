@@ -4349,7 +4349,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Ribombee",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -7016,23 +7016,23 @@ window.ROTATION = {
      "slot": 43,
      "species": "Caterpie",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
       "ability": "Shield Dust",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
+       27,
        31,
        31,
-       29,
-       30,
+       31,
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "star",
-      "stars": 1
+      "gmax": false
      },
      "variant": "F"
     },
