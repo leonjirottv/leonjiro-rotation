@@ -5387,8 +5387,24 @@ window.ROTATION = {
      "slot": 230,
      "species": "Psyduck",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2,
+     "hosted": 14,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Swift Swim",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -9992,7 +10008,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Indeedee",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "variant": "F",
      "stats": {
       "gender": "Female",
