@@ -4381,7 +4381,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Roserade",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -11349,12 +11349,12 @@ window.ROTATION = {
      "slot": 297,
      "species": "Skarmory",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Hasty",
-      "ability": "Sturdy",
-      "abilityHidden": false,
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -11363,8 +11363,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
