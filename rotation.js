@@ -4367,23 +4367,23 @@ window.ROTATION = {
      "slot": 279,
      "species": "Skuntank",
      "level": null,
-     "hosted": 10,
+     "hosted": 2,
      "stats": {
-      "ability": "Stench",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Quiet",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       31,
+       26,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -10321,7 +10321,7 @@ window.ROTATION = {
      "slot": 328,
      "species": "Tentacool",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
