@@ -5170,7 +5170,7 @@ window.ROTATION = {
      "slot": 320,
      "species": "Unfezant",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "variant": "M",
      "stats": {
       "gender": "Male",
