@@ -1881,23 +1881,23 @@ window.ROTATION = {
      "slot": 99,
      "species": "Electrike",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Static",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Gentle",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
       "ivs": [
-       29,
-       28,
        31,
        31,
-       16,
-       31
+       31,
+       31,
+       31,
+       25
       ],
-      "nature": "Impish",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "F"
     },
@@ -4127,7 +4127,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Pangoro",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -10932,8 +10932,24 @@ window.ROTATION = {
      "slot": 275,
      "species": "Runerigus",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Wandering Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
