@@ -5439,8 +5439,24 @@ window.ROTATION = {
      "slot": 294,
      "species": "Stunky",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Aftermath",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11959,12 +11975,12 @@ window.ROTATION = {
      "slot": 311,
      "species": "Starmie",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
       "ability": "Illuminate",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11973,9 +11989,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Impish",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
