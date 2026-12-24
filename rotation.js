@@ -5113,9 +5113,25 @@ window.ROTATION = {
      "slot": 306,
      "species": "Togepi",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 307,
@@ -11062,22 +11078,22 @@ window.ROTATION = {
      "slot": 362,
      "species": "Whismur",
      "level": null,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
+      "nature": "Calm",
       "ability": "Soundproof",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       28,
-       27,
-       30
+       31,
+       31,
+       25
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
