@@ -1987,7 +1987,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Gastrodon",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -10805,22 +10805,22 @@ window.ROTATION = {
      "slot": 348,
      "species": "Vanillite",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Ice Body",
+      "nature": "Quiet",
+      "ability": "Snow Cloak",
       "abilityHidden": false,
       "ivs": [
-       3,
        31,
-       13,
-       2,
+       31,
+       31,
+       22,
        31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
