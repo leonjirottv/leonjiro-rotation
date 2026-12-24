@@ -5251,7 +5251,7 @@ window.ROTATION = {
      "slot": 320,
      "species": "Unfezant",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -10955,7 +10955,7 @@ window.ROTATION = {
      "slot": 338,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
