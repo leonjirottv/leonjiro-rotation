@@ -5459,12 +5459,12 @@ window.ROTATION = {
      "slot": 233,
      "species": "Purrloin",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Impish",
       "ability": "Unburden",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        28,
@@ -5473,9 +5473,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Impish",
+      "stars": 2,
       "shiny": "star",
-      "stars": 2
+      "gmax": false
      },
      "variant": "M"
     },
@@ -6300,7 +6300,7 @@ window.ROTATION = {
      "slot": 287,
      "species": "Solrock",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -12257,7 +12257,7 @@ window.ROTATION = {
      "slot": 282,
      "species": "Sandygast",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
