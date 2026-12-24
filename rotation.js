@@ -4200,7 +4200,7 @@ window.ROTATION = {
      "slot": 272,
      "species": "Shuckle",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10257,12 +10257,12 @@ window.ROTATION = {
      "slot": 326,
      "species": "Tangrowth",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Regenerator",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10271,9 +10271,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -10646,7 +10646,7 @@ window.ROTATION = {
      "slot": 349,
      "species": "Vanilluxe",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Ice Body",
       "abilityHidden": false,
@@ -10670,7 +10670,7 @@ window.ROTATION = {
      "slot": 350,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "F"
     },
