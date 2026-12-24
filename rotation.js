@@ -4876,7 +4876,7 @@ window.ROTATION = {
      "slot": 301,
      "species": "Tentacruel",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -8684,7 +8684,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Larvitar",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
