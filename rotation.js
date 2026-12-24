@@ -5627,23 +5627,23 @@ window.ROTATION = {
      "slot": 240,
      "species": "Remoraid",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "M",
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
+      "nature": "Impish",
       "ability": "Sniper",
       "abilityHidden": false,
       "ivs": [
        31,
+       28,
        31,
-       29,
-       30,
-       27,
+       31,
+       31,
        31
       ],
-      "stars": null,
-      "shiny": "square",
+      "stars": 2,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -13249,8 +13249,24 @@ window.ROTATION = {
      "slot": 291,
      "species": "Shinx",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
