@@ -5603,22 +5603,22 @@ window.ROTATION = {
      "slot": 239,
      "species": "Remoraid",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "variant": "F",
      "stats": {
-      "gender": "Male",
-      "nature": "Impish",
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Sniper",
       "abilityHidden": false,
       "ivs": [
-       31,
-       28,
-       31,
+       30,
        31,
        31,
-       31
+       31,
+       31,
+       29
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "star",
       "gmax": false
      }
@@ -13225,12 +13225,12 @@ window.ROTATION = {
      "slot": 290,
      "species": "Shiinotic",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Illuminate",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -13239,9 +13239,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
