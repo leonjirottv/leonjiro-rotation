@@ -1987,7 +1987,7 @@ window.ROTATION = {
      "slot": 120,
      "species": "Gastrodon",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -5251,7 +5251,7 @@ window.ROTATION = {
      "slot": 320,
      "species": "Unfezant",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -10931,8 +10931,24 @@ window.ROTATION = {
      "slot": 337,
      "species": "Toxel",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11248,7 +11264,7 @@ window.ROTATION = {
      "slot": 357,
      "species": "Wailmer",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "statsVariants": 2,
      "variant": "M"
     },
