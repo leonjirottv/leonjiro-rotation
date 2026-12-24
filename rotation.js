@@ -4833,7 +4833,7 @@ window.ROTATION = {
      "slot": 295,
      "species": "Stunky",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -5626,7 +5626,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 376,
-   "known": 348,
+   "known": 347,
    "listChanged": "2026-12-24 15:54:07",
    "slots": [
     {
@@ -10905,17 +10905,29 @@ window.ROTATION = {
      "slot": 352,
      "species": "Venipede",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       29,
+       31,
+       29
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 353,
-     "species": "Venipede",
-     "level": null,
-     "hosted": 4,
-     "approx": true,
-     "statsVariants": 2
+     "species": null
     },
     {
      "slot": 354,
