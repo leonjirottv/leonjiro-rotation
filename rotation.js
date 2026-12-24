@@ -4245,7 +4245,7 @@ window.ROTATION = {
      "slot": 242,
      "species": "Riolu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -4269,7 +4269,7 @@ window.ROTATION = {
      "slot": 243,
      "species": "Rockruff",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -11172,7 +11172,7 @@ window.ROTATION = {
      "slot": 293,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
