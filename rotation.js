@@ -5089,8 +5089,25 @@ window.ROTATION = {
      "slot": 305,
      "species": "Togepi",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       29,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 306,
@@ -11021,8 +11038,24 @@ window.ROTATION = {
      "slot": 361,
      "species": "Weezing",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Misty Surge",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
