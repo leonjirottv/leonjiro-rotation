@@ -5579,8 +5579,25 @@ window.ROTATION = {
      "slot": 238,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 4
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 239,
@@ -13184,8 +13201,24 @@ window.ROTATION = {
      "slot": 289,
      "species": "Shellos",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Storm Drain",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       21,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
