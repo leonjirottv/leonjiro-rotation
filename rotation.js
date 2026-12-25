@@ -3535,12 +3535,12 @@ window.ROTATION = {
      "slot": 198,
      "species": "Metagross",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Bashful",
       "ability": "Light Metal",
       "abilityHidden": true,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3549,9 +3549,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -7540,7 +7540,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Caterpie",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -8401,7 +8401,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Doublade",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
