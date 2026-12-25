@@ -5473,7 +5473,7 @@ window.ROTATION = {
      "slot": 321,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -5877,12 +5877,12 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Unburden",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5891,9 +5891,9 @@ window.ROTATION = {
        31,
        0
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
