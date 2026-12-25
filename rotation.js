@@ -5929,23 +5929,23 @@ window.ROTATION = {
      "slot": 340,
      "species": "Yamask",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Wandering Spirit",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
-       27,
        31,
        31,
        31,
-       27
+       31,
+       31
       ],
-      "nature": "Sassy",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "M"
     },
@@ -6655,8 +6655,24 @@ window.ROTATION = {
      "slot": 26,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11237,6 +11253,7 @@ window.ROTATION = {
      "species": "Unfezant",
      "level": null,
      "hosted": 0,
+     "variant": "M",
      "stats": {
       "ability": "Big Pecks",
       "abilityHidden": false,
@@ -11253,8 +11270,7 @@ window.ROTATION = {
       "nature": "Relaxed",
       "shiny": "star",
       "stars": null
-     },
-     "variant": "M"
+     }
     },
     {
      "slot": 349,
