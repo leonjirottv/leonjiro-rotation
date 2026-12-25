@@ -1151,7 +1151,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Comfey",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -9849,8 +9849,24 @@ window.ROTATION = {
      "slot": 178,
      "species": "Larvitar",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2,
+     "hosted": 13,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
