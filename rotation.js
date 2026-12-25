@@ -537,22 +537,22 @@ window.ROTATION = {
      "slot": 23,
      "species": "Baltoy",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
-      "nature": "Bashful",
+      "nature": "Brave",
       "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
-       25,
-       25,
-       26,
-       7,
+       28,
        31,
-       20
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9277,7 +9277,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
