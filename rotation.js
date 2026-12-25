@@ -871,7 +871,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Bonsly",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -8795,7 +8795,7 @@ window.ROTATION = {
      "slot": 91,
      "species": "Drifloon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -8819,9 +8819,25 @@ window.ROTATION = {
      "slot": 92,
      "species": "Drifloon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "M",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Aftermath",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 93,
