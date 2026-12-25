@@ -1151,7 +1151,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Comfey",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -8129,8 +8129,24 @@ window.ROTATION = {
      "slot": 72,
      "species": "Crobat",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
