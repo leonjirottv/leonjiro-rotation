@@ -5737,7 +5737,7 @@ window.ROTATION = {
      "slot": 332,
      "species": "Wimpod",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -6318,7 +6318,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Armaldo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
