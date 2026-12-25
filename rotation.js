@@ -155,23 +155,23 @@ window.ROTATION = {
      "slot": 7,
      "species": "Alcremie",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Aroma Veil",
-      "abilityHidden": true,
+      "nature": "Docile",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
-      "gmax": true
+      "gmax": false
      },
      "variant": "F"
     },
@@ -7383,7 +7383,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Corviknight",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -8354,7 +8354,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Gengar",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
