@@ -2423,7 +2423,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Heliolisk",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -4734,7 +4734,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Snorlax",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -7136,8 +7136,25 @@ window.ROTATION = {
      "slot": 42,
      "species": "Butterfree",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Tinted Lens",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "F"
     },
     {
      "slot": 43,
