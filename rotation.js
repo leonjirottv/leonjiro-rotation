@@ -2743,7 +2743,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -6374,7 +6374,7 @@ window.ROTATION = {
      "slot": 343,
      "species": "Zorua",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -10845,9 +10845,25 @@ window.ROTATION = {
      "slot": 257,
      "species": "Ralts",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "F",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 258,
@@ -10855,7 +10871,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "variant": "M",
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 259,
