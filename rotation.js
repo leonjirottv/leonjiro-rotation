@@ -5857,23 +5857,23 @@ window.ROTATION = {
      "slot": 337,
      "species": "Wooper",
      "level": null,
-     "hosted": 9,
+     "hosted": 11,
      "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
+       25,
        31,
-       26,
-       27
+       31
       ],
-      "nature": "Relaxed",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "F"
     },
@@ -6527,23 +6527,23 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Mold Breaker",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       21,
        31,
-       5,
-       1,
-       18,
-       27
+       30,
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Naive",
-      "shiny": "square",
-      "stars": 1
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "F"
     },
