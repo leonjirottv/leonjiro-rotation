@@ -4396,7 +4396,7 @@ window.ROTATION = {
      "slot": 257,
      "species": "Sandshrew",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -8117,7 +8117,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
