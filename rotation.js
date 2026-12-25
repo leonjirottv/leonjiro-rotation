@@ -7680,7 +7680,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Clobbopus",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -7878,7 +7878,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Cottonee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
