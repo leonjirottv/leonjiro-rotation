@@ -5377,7 +5377,7 @@ window.ROTATION = {
      "slot": 317,
      "species": "Tyrunt",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -11432,22 +11432,22 @@ window.ROTATION = {
      "slot": 374,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
+      "nature": "Impish",
       "ability": "Gluttony",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
+       28,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
