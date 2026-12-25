@@ -656,8 +656,24 @@ window.ROTATION = {
      "slot": 28,
      "species": "Beldum",
      "level": null,
-     "hosted": 16,
-     "statsVariants": 2
+     "hosted": 19,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Lax",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 29,
@@ -8505,12 +8521,12 @@ window.ROTATION = {
      "slot": 83,
      "species": "Dragalge",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Poison Touch",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8519,9 +8535,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
