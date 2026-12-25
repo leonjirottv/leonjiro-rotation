@@ -3416,7 +3416,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Mareanie",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -6505,7 +6505,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -10992,7 +10992,7 @@ window.ROTATION = {
      "slot": 257,
      "species": "Ralts",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
