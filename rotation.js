@@ -2444,7 +2444,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Hatenna",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -7680,7 +7680,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Combee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -7814,8 +7814,24 @@ window.ROTATION = {
      "slot": 69,
      "species": "Cottonee",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
