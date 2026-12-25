@@ -2743,7 +2743,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -8057,7 +8057,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Cottonee",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -8081,7 +8081,24 @@ window.ROTATION = {
      "slot": 70,
      "species": "Cradily",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Suction Cups",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
