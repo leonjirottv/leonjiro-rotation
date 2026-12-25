@@ -5953,7 +5953,7 @@ window.ROTATION = {
      "slot": 341,
      "species": "Yamper",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6679,7 +6679,7 @@ window.ROTATION = {
      "slot": 27,
      "species": "Barboach",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -6703,7 +6703,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Basculin",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
