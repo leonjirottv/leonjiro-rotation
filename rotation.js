@@ -6001,22 +6001,22 @@ window.ROTATION = {
      "slot": 343,
      "species": "Zorua",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
+      "nature": "Impish",
       "ability": "Illusion",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -6727,12 +6727,12 @@ window.ROTATION = {
      "slot": 29,
      "species": "Beartic",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Snow Cloak",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6741,9 +6741,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
