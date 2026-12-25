@@ -203,7 +203,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Amaura",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -3251,7 +3251,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Lucario",
      "level": null,
-     "hosted": 23,
+     "hosted": 24,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -11458,7 +11458,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
