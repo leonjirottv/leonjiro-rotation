@@ -5593,8 +5593,24 @@ window.ROTATION = {
      "slot": 326,
      "species": "Vulpix",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -6047,7 +6063,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Amaura",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -6071,9 +6087,25 @@ window.ROTATION = {
      "slot": 9,
      "species": "Amaura",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "M",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Quirky",
+      "ability": "Refrigerate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       30,
+       31
+      ],
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 10,
