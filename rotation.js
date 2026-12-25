@@ -4734,7 +4734,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Snorlax",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -7112,7 +7112,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Butterfree",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
