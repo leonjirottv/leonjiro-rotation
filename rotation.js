@@ -5110,7 +5110,7 @@ window.ROTATION = {
      "slot": 291,
      "species": "Staryu",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -9861,7 +9861,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Lucario",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
