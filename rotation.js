@@ -2710,7 +2710,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -12231,7 +12231,7 @@ window.ROTATION = {
      "slot": 365,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
