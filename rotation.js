@@ -5233,12 +5233,12 @@ window.ROTATION = {
      "slot": 311,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Technician",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -5247,9 +5247,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "M"
     },
@@ -11191,7 +11191,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
