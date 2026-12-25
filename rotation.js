@@ -3640,7 +3640,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Minccino",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9249,7 +9249,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Gengar",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
