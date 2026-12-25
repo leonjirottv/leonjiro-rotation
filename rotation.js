@@ -5281,7 +5281,7 @@ window.ROTATION = {
      "slot": 313,
      "species": "Trubbish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -11280,12 +11280,12 @@ window.ROTATION = {
      "slot": 369,
      "species": "Wooper",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Water Absorb",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11294,9 +11294,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
