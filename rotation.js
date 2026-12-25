@@ -5497,8 +5497,25 @@ window.ROTATION = {
      "slot": 322,
      "species": "Venusaur",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 4
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 323,
@@ -5901,12 +5918,12 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aerodactyl",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5915,9 +5932,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
