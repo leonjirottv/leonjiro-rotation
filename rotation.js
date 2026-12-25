@@ -299,7 +299,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Arctovish",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -313,7 +313,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7473,7 +7473,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Cherrim",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
