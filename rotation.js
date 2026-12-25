@@ -1374,7 +1374,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Deino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -7216,7 +7216,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Caterpie",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -7240,12 +7240,12 @@ window.ROTATION = {
      "slot": 45,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Careful",
       "ability": "Flame Body",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -7254,9 +7254,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "F"
     },
