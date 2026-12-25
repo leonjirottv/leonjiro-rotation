@@ -6045,7 +6045,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -7752,7 +7752,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Combee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -7878,7 +7878,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Cottonee",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
