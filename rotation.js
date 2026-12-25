@@ -5133,7 +5133,7 @@ window.ROTATION = {
      "slot": 292,
      "species": "Stonjourner",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7992,7 +7992,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Corsola",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -9533,13 +9533,13 @@ window.ROTATION = {
      "slot": 160,
      "species": "Indeedee",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "variant": "F",
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Psychic Surge",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9548,9 +9548,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
