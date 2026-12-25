@@ -203,7 +203,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Amaura",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -5091,7 +5091,7 @@ window.ROTATION = {
      "slot": 301,
      "species": "Tentacruel",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -7040,7 +7040,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
