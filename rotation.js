@@ -369,7 +369,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Aron",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -1903,7 +1903,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -7561,7 +7561,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Cinccino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
