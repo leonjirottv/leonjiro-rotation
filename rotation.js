@@ -441,7 +441,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Axew",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -12473,7 +12473,7 @@ window.ROTATION = {
      "slot": 365,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
