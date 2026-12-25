@@ -5425,7 +5425,7 @@ window.ROTATION = {
      "slot": 319,
      "species": "Unfezant",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -5440,7 +5440,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11473,7 +11473,7 @@ window.ROTATION = {
      "slot": 375,
      "species": "Zorua",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
