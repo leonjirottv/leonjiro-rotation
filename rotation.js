@@ -5547,7 +5547,7 @@ window.ROTATION = {
      "slot": 320,
      "species": "Unfezant",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -11444,7 +11444,24 @@ window.ROTATION = {
      "slot": 343,
      "species": "Trubbish",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Aftermath",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       29,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
