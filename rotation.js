@@ -5233,7 +5233,7 @@ window.ROTATION = {
      "slot": 311,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -11215,8 +11215,25 @@ window.ROTATION = {
      "slot": 367,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 0,
-     "variant": "F"
+     "hosted": 1,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Telepathy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 368,
