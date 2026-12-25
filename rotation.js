@@ -1870,22 +1870,22 @@ window.ROTATION = {
      "slot": 107,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Steadfast",
-      "abilityHidden": false,
+      "nature": "Careful",
+      "ability": "Scrappy",
+      "abilityHidden": true,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -7304,12 +7304,12 @@ window.ROTATION = {
      "slot": 47,
      "species": "Chandelure",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Infiltrator",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7318,9 +7318,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
