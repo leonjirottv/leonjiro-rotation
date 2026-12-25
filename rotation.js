@@ -5401,7 +5401,24 @@ window.ROTATION = {
      "slot": 318,
      "species": "Umbreon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11456,7 +11473,24 @@ window.ROTATION = {
      "slot": 375,
      "species": "Zorua",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Illusion",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       26,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
