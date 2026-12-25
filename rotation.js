@@ -895,12 +895,12 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
       "ability": "Soundproof",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -909,9 +909,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
@@ -8819,7 +8819,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Drifloon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
