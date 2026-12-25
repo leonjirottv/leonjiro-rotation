@@ -1151,7 +1151,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Comfey",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -10148,9 +10148,25 @@ window.ROTATION = {
      "slot": 200,
      "species": "Mareanie",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Merciless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 201,
