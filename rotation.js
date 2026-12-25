@@ -5977,22 +5977,22 @@ window.ROTATION = {
      "slot": 342,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
+      "nature": "Lax",
       "ability": "Gluttony",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       29,
-       20,
+       31,
+       31,
        27,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -6703,7 +6703,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Basculin",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
