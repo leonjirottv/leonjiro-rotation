@@ -320,14 +320,14 @@ window.ROTATION = {
     },
     {
      "slot": 14,
-     "species": "Hawlucha",
+     "species": "Arctozolt",
      "level": null,
-     "hosted": 3,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Lax",
-      "ability": "Unburden",
-      "abilityHidden": false,
+      "gender": "Genderless",
+      "nature": "Calm",
+      "ability": "Slush Rush",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -339,8 +339,7 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     },
-     "variant": "F"
+     }
     },
     {
      "slot": 15,
@@ -6392,7 +6391,7 @@ window.ROTATION = {
      "slot": 343,
      "species": "Zorua",
      "level": null,
-     "hosted": 25,
+     "hosted": 26,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -7333,7 +7332,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
