@@ -5689,7 +5689,7 @@ window.ROTATION = {
      "slot": 330,
      "species": "Weavile",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -6240,7 +6240,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctovish",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -6254,7 +6254,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
