@@ -320,14 +320,14 @@ window.ROTATION = {
     },
     {
      "slot": 14,
-     "species": "Arctozolt",
+     "species": "Hawlucha",
      "level": null,
-     "hosted": 16,
+     "hosted": 1,
      "stats": {
-      "gender": "Genderless",
-      "nature": "Calm",
-      "ability": "Slush Rush",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Unburden",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -339,7 +339,8 @@ window.ROTATION = {
       "stars": null,
       "shiny": "square",
       "gmax": false
-     }
+     },
+     "variant": "F"
     },
     {
      "slot": 15,
@@ -2516,7 +2517,24 @@ window.ROTATION = {
      "species": "Hawlucha",
      "level": null,
      "hosted": 0,
-     "variant": "F"
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Mold Breaker",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       15,
+       16,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 144,
@@ -9865,7 +9883,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Larvitar",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
