@@ -5881,7 +5881,7 @@ window.ROTATION = {
      "slot": 338,
      "species": "Wynaut",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -6567,7 +6567,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Azumarill",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
