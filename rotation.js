@@ -2624,7 +2624,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Honedge",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -9619,8 +9619,24 @@ window.ROTATION = {
      "slot": 186,
      "species": "Lucario",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hasty",
+      "ability": "Justified",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
