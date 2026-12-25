@@ -4609,7 +4609,7 @@ window.ROTATION = {
      "slot": 270,
      "species": "Shelmet",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -5133,7 +5133,7 @@ window.ROTATION = {
      "slot": 292,
      "species": "Stonjourner",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -9533,7 +9533,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Indeedee",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "variant": "F",
      "stats": {
       "gender": "Female",
