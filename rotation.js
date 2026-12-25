@@ -4428,8 +4428,24 @@ window.ROTATION = {
      "slot": 259,
      "species": "Sandygast",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 3,
+     "hosted": 16,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sand Veil",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -7864,10 +7880,10 @@ window.ROTATION = {
      "slot": 63,
      "species": "Conkeldurr",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
+      "nature": "Gentle",
       "ability": "Iron Fist",
       "abilityHidden": true,
       "ivs": [
@@ -7876,10 +7892,10 @@ window.ROTATION = {
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
