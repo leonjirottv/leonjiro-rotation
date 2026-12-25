@@ -560,8 +560,24 @@ window.ROTATION = {
      "slot": 24,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -2777,7 +2793,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 23,
+     "hosted": 24,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -8298,8 +8314,24 @@ window.ROTATION = {
      "slot": 77,
      "species": "Dedenne",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Plus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
