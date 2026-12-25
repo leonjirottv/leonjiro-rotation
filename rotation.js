@@ -275,7 +275,7 @@ window.ROTATION = {
      "slot": 12,
      "species": "Araquanid",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -7449,7 +7449,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Charmander",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -7473,12 +7473,12 @@ window.ROTATION = {
      "slot": 52,
      "species": "Cherrim",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Flower Gift",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7487,9 +7487,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
