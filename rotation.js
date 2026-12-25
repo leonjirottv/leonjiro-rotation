@@ -322,7 +322,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -7793,7 +7793,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Clobbopus",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
