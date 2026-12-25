@@ -919,8 +919,24 @@ window.ROTATION = {
      "slot": 39,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -8841,27 +8857,26 @@ window.ROTATION = {
     },
     {
      "slot": 93,
-     "species": "Drilbur",
+     "species": "Metagross",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Mold Breaker",
+      "gender": "Genderless",
+      "nature": "Gentle",
+      "ability": "Light Metal",
       "abilityHidden": true,
       "ivs": [
-       12,
+       24,
        31,
-       17,
-       22,
-       16,
-       28
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
-     },
-     "variant": "M"
+     }
     },
     {
      "slot": 94,
