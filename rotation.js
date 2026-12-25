@@ -6001,7 +6001,7 @@ window.ROTATION = {
      "slot": 343,
      "species": "Zorua",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -6751,12 +6751,12 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Timid",
       "ability": "Clear Body",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6765,9 +6765,9 @@ window.ROTATION = {
        31,
        19
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
