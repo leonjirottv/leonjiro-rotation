@@ -203,7 +203,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Amaura",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -2355,7 +2355,7 @@ window.ROTATION = {
      "slot": 130,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -11509,7 +11509,7 @@ window.ROTATION = {
      "slot": 297,
      "species": "Shinx",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
