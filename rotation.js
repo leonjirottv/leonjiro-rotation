@@ -3651,8 +3651,24 @@ window.ROTATION = {
      "slot": 213,
      "species": "NidoranM",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -7680,7 +7696,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Clobbopus",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
