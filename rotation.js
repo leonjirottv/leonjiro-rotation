@@ -3547,7 +3547,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "MrMime",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -7752,9 +7752,25 @@ window.ROTATION = {
      "slot": 61,
      "species": "Combee",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "M",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Honey Gather",
+      "abilityHidden": false,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 62,
