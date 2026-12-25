@@ -703,7 +703,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Bewear",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -6587,7 +6587,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
