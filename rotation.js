@@ -6374,7 +6374,7 @@ window.ROTATION = {
      "slot": 343,
      "species": "Zorua",
      "level": null,
-     "hosted": 21,
+     "hosted": 22,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -11442,8 +11442,24 @@ window.ROTATION = {
      "slot": 299,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Wonder Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
