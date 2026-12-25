@@ -322,7 +322,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -10093,7 +10093,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Magnemite",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
