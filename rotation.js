@@ -5905,7 +5905,24 @@ window.ROTATION = {
      "slot": 339,
      "species": "Xatu",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Early Bird",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -6591,7 +6608,24 @@ window.ROTATION = {
      "slot": 24,
      "species": "Azurill",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Huge Power",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
