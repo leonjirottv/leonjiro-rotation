@@ -5785,7 +5785,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -6422,7 +6422,24 @@ window.ROTATION = {
      "slot": 19,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
