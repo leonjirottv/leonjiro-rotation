@@ -489,7 +489,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Bagon",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -1151,22 +1151,22 @@ window.ROTATION = {
      "slot": 64,
      "species": "Comfey",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
-      "nature": "Naughty",
+      "nature": "Calm",
       "ability": "Triage",
       "abilityHidden": false,
       "ivs": [
-       30,
+       31,
        31,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -9733,12 +9733,12 @@ window.ROTATION = {
      "slot": 171,
      "species": "Klefki",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Prankster",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9747,9 +9747,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
