@@ -5569,7 +5569,7 @@ window.ROTATION = {
      "slot": 325,
      "species": "Vikavolt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -6047,8 +6047,25 @@ window.ROTATION = {
      "slot": 8,
      "species": "Amaura",
      "level": null,
-     "hosted": 2,
-     "variant": "F"
+     "hosted": 3,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Snow Warning",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 9,
@@ -6056,23 +6073,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "variant": "M",
-     "stats": {
-      "ability": "Refrigerate",
-      "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       30,
-       31
-      ],
-      "nature": "Quirky",
-      "shiny": "star",
-      "stars": 3
-     }
+     "statsVariants": 2
     },
     {
      "slot": 10,
