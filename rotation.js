@@ -360,22 +360,22 @@ window.ROTATION = {
      "slot": 17,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
-      "nature": "Bashful",
+      "nature": "Brave",
       "ability": "Swift Swim",
       "abilityHidden": false,
       "ivs": [
-       23,
        31,
-       5,
-       22,
-       7,
-       23
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -7016,7 +7016,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Blipbug",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
