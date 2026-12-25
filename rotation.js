@@ -2548,7 +2548,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Hawlucha",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -10354,7 +10354,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Mimikyu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
