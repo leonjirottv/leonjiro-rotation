@@ -2423,7 +2423,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Heliolisk",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
