@@ -2421,7 +2421,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Grapploct",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
