@@ -275,7 +275,24 @@ window.ROTATION = {
      "slot": 12,
      "species": "Araquanid",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Water Bubble",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -2411,7 +2428,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Hatenna",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -7432,8 +7449,24 @@ window.ROTATION = {
      "slot": 51,
      "species": "Charmander",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       26,
+       31,
+       31,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
