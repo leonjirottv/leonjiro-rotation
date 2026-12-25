@@ -322,7 +322,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -9277,23 +9277,23 @@ window.ROTATION = {
      "slot": 139,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Cotton Down",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Naive",
+      "ability": "Regenerator",
+      "abilityHidden": false,
       "ivs": [
        31,
-       30,
        31,
-       30,
+       31,
+       24,
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
