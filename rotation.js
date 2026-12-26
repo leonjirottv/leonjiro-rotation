@@ -1929,7 +1929,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dracovish",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -10344,7 +10344,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
