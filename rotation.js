@@ -2319,7 +2319,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Elekid",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -12159,7 +12159,7 @@ window.ROTATION = {
      "slot": 385,
      "species": "Zoroark",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
