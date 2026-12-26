@@ -2055,7 +2055,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Dreepy",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -12255,7 +12255,7 @@ window.ROTATION = {
      "slot": 385,
      "species": "Zoroark",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "variant": "F",
      "stats": {
       "gender": "Female",
