@@ -2023,8 +2023,24 @@ window.ROTATION = {
      "slot": 86,
      "species": "Drednaw",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Swift Swim",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     },
      "variant": "M"
     },
     {
@@ -9713,7 +9729,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Feebas",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
