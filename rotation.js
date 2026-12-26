@@ -35,7 +35,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -8509,13 +8509,13 @@ window.ROTATION = {
      "slot": 163,
      "species": "Indeedee",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "variant": "F",
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Psychic Surge",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8524,9 +8524,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
