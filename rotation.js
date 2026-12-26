@@ -2271,8 +2271,24 @@ window.ROTATION = {
      "slot": 99,
      "species": "Eevee",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Adaptability",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -2863,7 +2879,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Gothorita",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -2887,7 +2903,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -10122,7 +10138,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "Palpitoad",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
