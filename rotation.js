@@ -3462,7 +3462,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Krokorok",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
