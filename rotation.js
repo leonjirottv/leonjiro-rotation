@@ -3220,7 +3220,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 26,
+     "hosted": 28,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -9713,7 +9713,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Feebas",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
