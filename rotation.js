@@ -1038,7 +1038,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Butterfree",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -9011,8 +9011,25 @@ window.ROTATION = {
      "slot": 98,
      "species": "Duraludon",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Stalwart",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 99,
