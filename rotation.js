@@ -1874,8 +1874,24 @@ window.ROTATION = {
      "slot": 81,
      "species": "Ditto",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Lonely",
+      "ability": "Limber",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 82,
@@ -9905,12 +9921,12 @@ window.ROTATION = {
      "slot": 127,
      "species": "Gardevoir",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Careful",
       "ability": "Trace",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9919,9 +9935,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": 5,
       "shiny": "star",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
