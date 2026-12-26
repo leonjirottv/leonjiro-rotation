@@ -1163,7 +1163,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Chandelure",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -9123,7 +9123,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Dwebble",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
