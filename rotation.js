@@ -2367,8 +2367,24 @@ window.ROTATION = {
      "slot": 103,
      "species": "Escavalier",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -3483,7 +3499,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "Klinklang",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -12175,7 +12191,7 @@ window.ROTATION = {
      "slot": 385,
      "species": "Zoroark",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "F",
      "stats": {
       "gender": "Female",
