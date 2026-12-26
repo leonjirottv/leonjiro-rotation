@@ -6811,7 +6811,7 @@ window.ROTATION = {
      "slot": 340,
      "species": "Yamask",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -7490,7 +7490,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Azurill",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
