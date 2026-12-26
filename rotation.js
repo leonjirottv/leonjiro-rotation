@@ -1570,8 +1570,24 @@ window.ROTATION = {
      "slot": 67,
      "species": "Corviknight",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Mirror Armor",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
      "variant": "M"
     },
     {
@@ -9497,7 +9513,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Espeon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
