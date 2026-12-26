@@ -1283,8 +1283,24 @@ window.ROTATION = {
      "slot": 55,
      "species": "Cherubi",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 3,
+     "hosted": 12,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -10154,7 +10170,7 @@ window.ROTATION = {
      "slot": 160,
      "species": "Indeedee",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "variant": "F",
      "stats": {
       "gender": "Female",
