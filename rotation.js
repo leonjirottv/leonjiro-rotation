@@ -3462,7 +3462,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Krokorok",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -11958,22 +11958,22 @@ window.ROTATION = {
      "slot": 384,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
+      "nature": "Impish",
       "ability": "Gluttony",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
+       28,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
