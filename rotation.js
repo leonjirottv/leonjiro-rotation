@@ -1331,7 +1331,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Chinchou",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -9230,7 +9230,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Eevee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
