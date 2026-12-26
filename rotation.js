@@ -3403,7 +3403,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Metagross",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -8052,8 +8052,25 @@ window.ROTATION = {
      "slot": 155,
      "species": "Heracross",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Moxie",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 156,
@@ -8216,7 +8233,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Kabuto",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -8224,7 +8241,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Kabutops",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -8248,7 +8265,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -8539,7 +8556,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Magby",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -8547,7 +8564,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Magikarp",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -8579,7 +8596,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Magnemite",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -9609,14 +9626,14 @@ window.ROTATION = {
      "slot": 285,
      "species": "Rotom",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 286,
      "species": "Rotom",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
