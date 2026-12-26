@@ -2156,7 +2156,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Fomantis",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -2180,7 +2180,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Foongus",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -2671,7 +2671,7 @@ window.ROTATION = {
      "slot": 148,
      "species": "Heliolisk",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Solar Power",
       "abilityHidden": true,
@@ -2734,7 +2734,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Hitmonlee",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "ability": "Reckless",
       "abilityHidden": false,
@@ -2758,7 +2758,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Honedge",
      "level": null,
-     "hosted": 0,
+     "hosted": 26,
      "statsVariants": 3,
      "variant": "M"
     },
@@ -2766,7 +2766,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Hoothoot",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -2774,7 +2774,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -2798,7 +2798,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Impidimp",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -2806,14 +2806,14 @@ window.ROTATION = {
      "slot": 157,
      "species": "Indeedee",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 3
     },
     {
      "slot": 158,
      "species": "Indeedee",
      "level": null,
-     "hosted": 2,
+     "hosted": 8,
      "statsVariants": 3
     },
     {
@@ -3174,8 +3174,24 @@ window.ROTATION = {
      "slot": 180,
      "species": "Lickitung",
      "level": null,
-     "hosted": 22,
-     "statsVariants": 2,
+     "hosted": 24,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -3238,7 +3254,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Lopunny",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -3262,7 +3278,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Lucario",
      "level": null,
-     "hosted": 0,
+     "hosted": 24,
      "stats": {
       "ability": "Steadfast",
       "abilityHidden": false,
@@ -3286,35 +3302,35 @@ window.ROTATION = {
      "slot": 186,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 0,
+     "hosted": 8,
      "statsVariants": 2
     },
     {
      "slot": 187,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 8,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
      "slot": 188,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 6,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
      "slot": 189,
      "species": "Machamp",
      "level": null,
-     "hosted": 0,
+     "hosted": 14,
      "statsVariants": 2
     },
     {
      "slot": 190,
      "species": "Machamp",
      "level": null,
-     "hosted": 14,
+     "hosted": 2,
      "statsVariants": 2
     },
     {
@@ -7638,7 +7654,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Espeon",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -9053,7 +9069,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Lunatone",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
