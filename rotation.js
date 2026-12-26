@@ -11,7 +11,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -9755,7 +9755,7 @@ window.ROTATION = {
      "slot": 263,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
