@@ -1929,7 +1929,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dracovish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -1952,7 +1952,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -10169,8 +10169,24 @@ window.ROTATION = {
      "slot": 136,
      "species": "Goldeen",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
