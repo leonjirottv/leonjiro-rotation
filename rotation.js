@@ -656,7 +656,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Beldum",
      "level": null,
-     "hosted": 23,
+     "hosted": 24,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -9761,8 +9761,24 @@ window.ROTATION = {
      "slot": 121,
      "species": "Frillish",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       23,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
