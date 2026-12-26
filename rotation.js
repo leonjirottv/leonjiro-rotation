@@ -4222,7 +4222,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "NidoranM",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -7686,7 +7686,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -10122,7 +10122,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "Palpitoad",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
