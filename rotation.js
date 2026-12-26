@@ -4145,18 +4145,12 @@ window.ROTATION = {
      "species": "Ralts",
      "level": null,
      "hosted": 2,
-     "variant": "F"
-    },
-    {
-     "slot": 244,
-     "species": "Relicanth",
-     "level": null,
-     "hosted": 4,
+     "variant": "F",
      "stats": {
-      "ability": "Sturdy",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Bashful",
+      "ability": "Synchronize",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4165,9 +4159,32 @@ window.ROTATION = {
        31,
        31
       ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 244,
+     "species": "Relicanth",
+     "level": null,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
       "nature": "Docile",
+      "ability": "Sturdy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -4175,8 +4192,25 @@ window.ROTATION = {
      "slot": 245,
      "species": "Remoraid",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 5
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 246,
@@ -4363,7 +4397,7 @@ window.ROTATION = {
      "slot": 259,
      "species": "Salamence",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "ability": "Intimidate",
       "abilityHidden": false,
@@ -4387,7 +4421,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Salazzle",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -4435,7 +4469,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Sandaconda",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -4820,7 +4854,7 @@ window.ROTATION = {
      "slot": 293,
      "species": "Snorlax",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -4844,7 +4878,7 @@ window.ROTATION = {
      "slot": 294,
      "species": "Snorlax",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -11076,7 +11110,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
