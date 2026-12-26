@@ -6244,7 +6244,7 @@ window.ROTATION = {
      "slot": 313,
      "species": "Trubbish",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -7881,7 +7881,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Blipbug",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
