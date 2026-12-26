@@ -2082,7 +2082,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Eevee",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -9247,7 +9247,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Eevee",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "variant": "F",
      "stats": {
       "gender": "Female",
