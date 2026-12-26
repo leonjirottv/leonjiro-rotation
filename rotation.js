@@ -919,7 +919,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -4027,7 +4027,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Metagross",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -11633,7 +11633,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Munna",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
