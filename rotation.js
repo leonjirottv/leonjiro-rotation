@@ -6796,7 +6796,7 @@ window.ROTATION = {
      "slot": 336,
      "species": "Wooloo",
      "level": null,
-     "hosted": 18,
+     "hosted": 20,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10489,7 +10489,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Grubbin",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
