@@ -2295,7 +2295,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Electrike",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -2319,21 +2319,21 @@ window.ROTATION = {
      "slot": 101,
      "species": "Elekid",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
+      "nature": "Hasty",
       "ability": "Static",
       "abilityHidden": false,
       "ivs": [
-       24,
        31,
        31,
-       29,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -2919,14 +2919,14 @@ window.ROTATION = {
      "slot": 135,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
      "slot": 136,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -10852,7 +10852,7 @@ window.ROTATION = {
      "slot": 298,
      "species": "Scizor",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
