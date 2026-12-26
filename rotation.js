@@ -6892,7 +6892,7 @@ window.ROTATION = {
      "slot": 340,
      "species": "Yamask",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -8551,7 +8551,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Corphish",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
