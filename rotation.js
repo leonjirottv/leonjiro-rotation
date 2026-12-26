@@ -990,7 +990,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Buneary",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9410,7 +9410,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Dwebble",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -10058,7 +10058,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Gastly",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
