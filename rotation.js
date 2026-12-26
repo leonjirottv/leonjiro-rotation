@@ -1834,7 +1834,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Deino",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -10321,7 +10321,7 @@ window.ROTATION = {
      "slot": 139,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
