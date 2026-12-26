@@ -2143,7 +2143,7 @@ window.ROTATION = {
      "slot": 91,
      "species": "Dubwool",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -2167,7 +2167,24 @@ window.ROTATION = {
      "slot": 92,
      "species": "Dugtrio",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Sand Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -10424,7 +10441,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
