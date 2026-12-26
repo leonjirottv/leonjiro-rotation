@@ -1594,23 +1594,23 @@ window.ROTATION = {
      "slot": 68,
      "species": "Cottonee",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Infiltrator",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Bold",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       29,
+       30,
        31,
        31,
-       27
+       31
       ],
-      "nature": "Modest",
-      "shiny": "square",
-      "stars": 2
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "F"
     },
@@ -9537,22 +9537,22 @@ window.ROTATION = {
      "slot": 113,
      "species": "Espurr",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
+      "nature": "Gentle",
       "ability": "Infiltrator",
       "abilityHidden": false,
       "ivs": [
        31,
-       22,
        31,
-       22,
-       30,
-       11
+       31,
+       31,
+       31,
+       25
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
