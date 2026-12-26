@@ -1814,7 +1814,7 @@ window.ROTATION = {
      "slot": 95,
      "species": "Duraludon",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -8028,7 +8028,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Helioptile",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
