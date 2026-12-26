@@ -1426,22 +1426,22 @@ window.ROTATION = {
      "slot": 61,
      "species": "Cleffa",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
+      "nature": "Timid",
       "ability": "Cute Charm",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -9343,12 +9343,12 @@ window.ROTATION = {
      "slot": 107,
      "species": "Electivire",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Vital Spirit",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9357,9 +9357,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
