@@ -1474,7 +1474,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Coalossal",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -1762,7 +1762,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -9857,7 +9857,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Garbodor",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
