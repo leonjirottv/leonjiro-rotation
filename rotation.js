@@ -1474,7 +1474,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Coalossal",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -1498,7 +1498,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Comfey",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -9425,7 +9425,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Elgyem",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
@@ -9449,7 +9449,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Emolga",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -9463,7 +9463,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
