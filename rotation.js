@@ -1586,7 +1586,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dottler",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -6493,10 +6493,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Snow Cloak",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6505,9 +6505,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -6517,10 +6517,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 16,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Timid",
       "ability": "Clear Body",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6529,9 +6529,9 @@ window.ROTATION = {
        31,
        19
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6540,10 +6540,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 8,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Own Tempo",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6552,9 +6552,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -6564,10 +6564,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6576,9 +6576,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
@@ -6587,6 +6587,23 @@ window.ROTATION = {
      "species": "Binacle",
      "level": null,
      "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Pickpocket",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -6595,10 +6612,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Inner Focus",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6607,9 +6624,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -6618,86 +6635,11 @@ window.ROTATION = {
      "species": "Blastoise",
      "level": null,
      "hosted": 16,
-     "statsVariants": 2
-    },
-    {
-     "slot": 36,
-     "species": "Blastoise",
-     "level": null,
-     "hosted": 2,
-     "statsVariants": 2
-    },
-    {
-     "slot": 37,
-     "species": "Blipbug",
-     "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
-     "variant": "F"
-    },
-    {
-     "slot": 38,
-     "species": "Bouffalant",
-     "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
-     "variant": "M"
-    },
-    {
-     "slot": 39,
-     "species": "Bounsweet",
-     "level": null,
-     "hosted": 4,
-     "statsVariants": 3,
-     "variant": "F"
-    },
-    {
-     "slot": 40,
-     "species": "Budew",
-     "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
-     "variant": "M"
-    },
-    {
-     "slot": 41,
-     "species": "Butterfree",
-     "level": null,
-     "hosted": 2,
-     "statsVariants": 2
-    },
-    {
-     "slot": 42,
-     "species": "Butterfree",
-     "level": null,
-     "hosted": 8,
-     "statsVariants": 2
-    },
-    {
-     "slot": 43,
-     "species": "Carbink",
-     "level": null,
-     "hosted": 2,
-     "statsVariants": 2
-    },
-    {
-     "slot": 44,
-     "species": "Caterpie",
-     "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
-     "variant": "F"
-    },
-    {
-     "slot": 45,
-     "species": "Centiskorch",
-     "level": null,
-     "hosted": 2,
      "stats": {
-      "ability": "Flame Body",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": true,
+      "nature": "Hasty",
+      "ability": "Rain Dish",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -6706,9 +6648,248 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
+     },
+     "variant": "F"
+    },
+    {
+     "slot": 36,
+     "species": "Blastoise",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Rain Dish",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
+    },
+    {
+     "slot": 37,
+     "species": "Blipbug",
+     "level": null,
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
+    },
+    {
+     "slot": 38,
+     "species": "Bouffalant",
+     "level": null,
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Reckless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
+    },
+    {
+     "slot": 39,
+     "species": "Bounsweet",
+     "level": null,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
+    },
+    {
+     "slot": 40,
+     "species": "Budew",
+     "level": null,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
+    },
+    {
+     "slot": 41,
+     "species": "Butterfree",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
+    },
+    {
+     "slot": 42,
+     "species": "Butterfree",
+     "level": null,
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Tinted Lens",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "F"
+    },
+    {
+     "slot": 43,
+     "species": "Carbink",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
+    },
+    {
+     "slot": 44,
+     "species": "Caterpie",
+     "level": null,
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
+    },
+    {
+     "slot": 45,
+     "species": "Centiskorch",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Flame Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      },
      "variant": "F"
     },
@@ -6742,10 +6923,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Infiltrator",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6754,9 +6935,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -6764,8 +6945,24 @@ window.ROTATION = {
      "slot": 48,
      "species": "Chansey",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -7104,7 +7301,7 @@ window.ROTATION = {
      "slot": 71,
      "species": "Croagunk",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -7128,7 +7325,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Crobat",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -7136,7 +7333,7 @@ window.ROTATION = {
      "slot": 73,
      "species": "Crustle",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -7144,7 +7341,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Cryogonal",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -7167,7 +7364,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Cursola",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Weak Armor",
       "abilityHidden": false,
@@ -7191,7 +7388,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -7199,7 +7396,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Dedenne",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -7207,7 +7404,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Dewpider",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -7215,7 +7412,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 0,
+     "hosted": 10,
      "statsVariants": 2
     },
     {
@@ -7228,7 +7425,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Doublade",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "ability": "No Guard",
       "abilityHidden": false,
@@ -7877,7 +8074,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Fletchinder",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
