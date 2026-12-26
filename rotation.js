@@ -3174,7 +3174,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Lickitung",
      "level": null,
-     "hosted": 24,
+     "hosted": 26,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -10634,7 +10634,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pancham",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
