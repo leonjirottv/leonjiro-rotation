@@ -2333,7 +2333,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Elgyem",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -10702,8 +10702,24 @@ window.ROTATION = {
      "slot": 159,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Cute Charm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       29,
+       31,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
