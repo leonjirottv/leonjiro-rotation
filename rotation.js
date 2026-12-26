@@ -1450,7 +1450,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Cleffa",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -1474,7 +1474,24 @@ window.ROTATION = {
      "slot": 63,
      "species": "Coalossal",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Flash Fire",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
      "variant": "F"
     },
     {
@@ -9408,8 +9425,24 @@ window.ROTATION = {
      "slot": 109,
      "species": "Elgyem",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hasty",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
