@@ -2534,22 +2534,22 @@ window.ROTATION = {
      "slot": 108,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Steadfast",
-      "abilityHidden": false,
+      "nature": "Careful",
+      "ability": "Scrappy",
+      "abilityHidden": true,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -3022,28 +3022,28 @@ window.ROTATION = {
      "slot": 136,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
      "slot": 137,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "statsVariants": 2
     },
     {
      "slot": 138,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
      "slot": 139,
      "species": "Grapploct",
      "level": null,
-     "hosted": 16,
+     "hosted": 0,
      "variant": "M"
     },
     {
@@ -9344,7 +9344,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -10897,8 +10897,24 @@ window.ROTATION = {
      "slot": 287,
      "species": "Rotom",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 11,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 288,
