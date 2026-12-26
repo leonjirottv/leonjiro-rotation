@@ -3483,12 +3483,12 @@ window.ROTATION = {
      "slot": 171,
      "species": "Klinklang",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Lax",
       "ability": "Plus",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3497,9 +3497,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -3551,7 +3551,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Lapras",
      "level": null,
-     "hosted": 10,
+     "hosted": 0,
      "statsVariants": 3,
      "variant": "M"
     },
@@ -10868,7 +10868,7 @@ window.ROTATION = {
      "slot": 298,
      "species": "Scizor",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
