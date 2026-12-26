@@ -2582,8 +2582,25 @@ window.ROTATION = {
      "slot": 110,
      "species": "Flapple",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Ripen",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 111,
@@ -9368,7 +9385,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Indeedee",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "variant": "F",
      "stats": {
       "gender": "Female",
