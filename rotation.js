@@ -2119,12 +2119,12 @@ window.ROTATION = {
      "slot": 90,
      "species": "Druddigon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Rough Skin",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2133,9 +2133,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -13698,7 +13698,7 @@ window.ROTATION = {
      "slot": 361,
      "species": "Weezing",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
