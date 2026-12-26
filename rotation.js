@@ -6163,7 +6163,7 @@ window.ROTATION = {
      "slot": 313,
      "species": "Trubbish",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -8494,7 +8494,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Corsola",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -9257,7 +9257,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Duraludon",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
