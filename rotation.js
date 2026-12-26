@@ -1786,7 +1786,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Darmanitan",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -8150,9 +8150,25 @@ window.ROTATION = {
      "slot": 104,
      "species": "Eevee",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Anticipation",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 105,
