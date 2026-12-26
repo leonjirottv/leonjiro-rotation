@@ -1133,7 +1133,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Caterpie",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -9099,9 +9099,25 @@ window.ROTATION = {
      "slot": 101,
      "species": "Dwebble",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 102,
@@ -9109,7 +9125,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "variant": "M",
-     "statsVariants": 2
+     "statsVariants": 3
     },
     {
      "slot": 103,
