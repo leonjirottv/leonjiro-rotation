@@ -1738,7 +1738,7 @@ window.ROTATION = {
      "slot": 74,
      "species": "Cufant",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -10296,7 +10296,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
