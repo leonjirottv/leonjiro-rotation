@@ -2444,7 +2444,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6940,7 +6940,7 @@ window.ROTATION = {
      "slot": 342,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10986,7 +10986,24 @@ window.ROTATION = {
      "slot": 175,
      "species": "Krabby",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Hyper Cutter",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
