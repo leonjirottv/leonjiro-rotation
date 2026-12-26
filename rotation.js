@@ -489,7 +489,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Bagon",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -9195,7 +9195,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Drifloon",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "M",
      "stats": {
       "gender": "Male",
