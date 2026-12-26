@@ -3395,7 +3395,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Klink",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Rash",
@@ -3462,7 +3462,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Krokorok",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -10595,7 +10595,7 @@ window.ROTATION = {
      "slot": 298,
      "species": "Scizor",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
