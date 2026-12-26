@@ -2206,15 +2206,31 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "variant": "F",
-     "statsVariants": 2
+     "statsVariants": 3
     },
     {
      "slot": 117,
      "species": "Frillish",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "M",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Cursed Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       15,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 118,
@@ -6370,7 +6386,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Basculin",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
