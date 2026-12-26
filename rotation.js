@@ -1882,7 +1882,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Diggersby",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10097,7 +10097,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Gigalith",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10121,8 +10121,24 @@ window.ROTATION = {
      "slot": 134,
      "species": "Glaceon",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Snow Cloak",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
