@@ -2343,8 +2343,24 @@ window.ROTATION = {
      "slot": 102,
      "species": "Elgyem",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 3,
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -10852,7 +10868,7 @@ window.ROTATION = {
      "slot": 298,
      "species": "Scizor",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
