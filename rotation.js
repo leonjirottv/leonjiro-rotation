@@ -1355,7 +1355,24 @@ window.ROTATION = {
      "slot": 58,
      "species": "Cinccino",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9278,8 +9295,24 @@ window.ROTATION = {
      "slot": 105,
      "species": "Eiscue",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Ice Face",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
