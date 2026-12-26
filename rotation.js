@@ -1858,7 +1858,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Dewpider",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -1882,12 +1882,12 @@ window.ROTATION = {
      "slot": 80,
      "species": "Diggersby",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Pickup",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1896,9 +1896,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -10097,7 +10097,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Gigalith",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
