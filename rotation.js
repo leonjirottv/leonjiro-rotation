@@ -5294,7 +5294,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -9729,7 +9729,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Feebas",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
