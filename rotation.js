@@ -1187,7 +1187,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Chansey",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -9147,9 +9147,25 @@ window.ROTATION = {
      "slot": 103,
      "species": "Eevee",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Anticipation",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
