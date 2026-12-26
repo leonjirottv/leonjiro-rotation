@@ -1929,7 +1929,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dottler",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -12271,7 +12271,7 @@ window.ROTATION = {
      "slot": 385,
      "species": "Zoroark",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "variant": "F",
      "stats": {
       "gender": "Female",
