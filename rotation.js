@@ -3427,7 +3427,23 @@ window.ROTATION = {
      "species": "Milcery",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -3436,10 +3452,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
       "ability": "Sap Sipper",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3448,9 +3464,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
@@ -3459,19 +3475,35 @@ window.ROTATION = {
      "species": "MimeJr",
      "level": null,
      "hosted": 4,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Filter",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
      "slot": 206,
      "species": "Mimikyu",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Disguise",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3480,9 +3512,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -3602,7 +3634,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Nickit",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -3610,7 +3642,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "NidoranF",
      "level": null,
-     "hosted": 0,
+     "hosted": 8,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -3618,7 +3650,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "NidoranM",
      "level": null,
-     "hosted": 0,
+     "hosted": 12,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -3997,7 +4029,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -4029,7 +4061,7 @@ window.ROTATION = {
      "slot": 243,
      "species": "Ralts",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "variant": "F"
     },
     {
@@ -4376,7 +4408,7 @@ window.ROTATION = {
      "slot": 267,
      "species": "Sawk",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -4384,7 +4416,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Scolipede",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "variant": "M"
     },
     {
@@ -4689,7 +4721,7 @@ window.ROTATION = {
      "slot": 291,
      "species": "Sneasel",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "variant": "F",
      "statsVariants": 2
     },
@@ -4697,7 +4729,7 @@ window.ROTATION = {
      "slot": 292,
      "species": "Snom",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 3,
      "variant": "M"
     },
@@ -5115,14 +5147,14 @@ window.ROTATION = {
      "slot": 317,
      "species": "Toxel",
      "level": null,
-     "hosted": 0,
+     "hosted": 12,
      "statsVariants": 2
     },
     {
      "slot": 318,
      "species": "Toxel",
      "level": null,
-     "hosted": 12,
+     "hosted": 0,
      "statsVariants": 2
     },
     {
@@ -5450,7 +5482,7 @@ window.ROTATION = {
      "slot": 342,
      "species": "Wingull",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 3,
      "variant": "M"
     },
@@ -8076,8 +8108,25 @@ window.ROTATION = {
      "slot": 156,
      "species": "Heracross",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Moxie",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 157,
@@ -8265,7 +8314,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -10428,7 +10477,7 @@ window.ROTATION = {
      "slot": 345,
      "species": "Togetic",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "ability": "Hustle",
       "abilityHidden": false,
