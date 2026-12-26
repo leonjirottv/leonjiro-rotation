@@ -1522,7 +1522,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Copperajah",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -1546,23 +1546,23 @@ window.ROTATION = {
      "slot": 66,
      "species": "Corphish",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
-      "ability": "Hyper Cutter",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Lax",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
       "ivs": [
-       26,
+       31,
+       31,
+       31,
        27,
        31,
-       31,
-       31,
-       28
+       31
       ],
-      "nature": "Serious",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "M"
     },
@@ -9473,8 +9473,24 @@ window.ROTATION = {
      "slot": 111,
      "species": "Escavalier",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Overcoat",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
