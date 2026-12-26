@@ -727,7 +727,7 @@ window.ROTATION = {
      "slot": 31,
      "species": "Binacle",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -967,7 +967,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Bronzor",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -8647,7 +8647,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Cottonee",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
