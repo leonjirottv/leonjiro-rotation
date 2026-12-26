@@ -2578,7 +2578,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Foongus",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -2753,7 +2753,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Goldeen",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -11104,7 +11104,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Litwick",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
