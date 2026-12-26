@@ -1586,7 +1586,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dottler",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -11076,8 +11076,24 @@ window.ROTATION = {
      "slot": 308,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 18,
-     "statsVariants": 2,
+     "hosted": 19,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Wonder Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
