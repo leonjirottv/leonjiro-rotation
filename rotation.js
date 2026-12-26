@@ -35,7 +35,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -3830,7 +3830,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Metagross",
      "level": null,
-     "hosted": 24,
+     "hosted": 25,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -9865,7 +9865,25 @@ window.ROTATION = {
      "slot": 245,
      "species": "Palpitoad",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 246,
