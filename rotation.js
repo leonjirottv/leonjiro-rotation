@@ -1618,7 +1618,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Armaldo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9561,7 +9561,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Excadrill",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
