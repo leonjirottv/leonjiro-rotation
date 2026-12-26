@@ -1790,7 +1790,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Dunsparce",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -1804,7 +1804,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -3386,7 +3386,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Metagross",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -7939,7 +7939,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Hatterene",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
