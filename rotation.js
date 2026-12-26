@@ -3446,7 +3446,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Krokorok",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -7445,7 +7445,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
