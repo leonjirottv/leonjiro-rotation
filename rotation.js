@@ -1211,7 +1211,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Charizard",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -1235,8 +1235,25 @@ window.ROTATION = {
      "slot": 53,
      "species": "Charizard",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 8
+     "hosted": 11,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 54,
@@ -8329,7 +8346,7 @@ window.ROTATION = {
      "slot": 68,
      "species": "Corviknight",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
