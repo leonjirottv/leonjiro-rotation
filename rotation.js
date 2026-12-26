@@ -1307,8 +1307,24 @@ window.ROTATION = {
      "slot": 56,
      "species": "Chewtle",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3,
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Strong Jaw",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       16,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -7572,7 +7588,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Blastoise",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
