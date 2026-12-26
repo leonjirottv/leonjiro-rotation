@@ -1952,7 +1952,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -11253,7 +11253,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Magikarp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -11340,8 +11340,24 @@ window.ROTATION = {
      "slot": 198,
      "species": "Mantyke",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       16,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
