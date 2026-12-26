@@ -1546,7 +1546,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Corphish",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -9473,7 +9473,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Escavalier",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -9497,7 +9497,24 @@ window.ROTATION = {
      "slot": 112,
      "species": "Espeon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
