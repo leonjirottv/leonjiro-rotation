@@ -1522,12 +1522,12 @@ window.ROTATION = {
      "slot": 65,
      "species": "Copperajah",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
       "ability": "Heavy Metal",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -1536,9 +1536,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "M"
     },
@@ -9281,7 +9281,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Eevee",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "variant": "F",
      "stats": {
       "gender": "Female",
