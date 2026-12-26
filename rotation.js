@@ -2487,8 +2487,24 @@ window.ROTATION = {
      "slot": 106,
      "species": "Exeggcute",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9240,12 +9256,12 @@ window.ROTATION = {
      "slot": 159,
      "species": "Hitmontop",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Modest",
       "ability": "Steadfast",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9254,9 +9270,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
