@@ -2150,7 +2150,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Duraludon",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -12527,7 +12527,7 @@ window.ROTATION = {
      "slot": 300,
      "species": "Silicobra",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
