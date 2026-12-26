@@ -3103,8 +3103,25 @@ window.ROTATION = {
      "slot": 175,
      "species": "Krokorok",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Anger Point",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 176,
@@ -7069,7 +7086,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
