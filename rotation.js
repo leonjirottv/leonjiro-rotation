@@ -1307,7 +1307,7 @@ window.ROTATION = {
      "slot": 56,
      "species": "Chewtle",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -1331,7 +1331,24 @@ window.ROTATION = {
      "slot": 57,
      "species": "Chinchou",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Illuminate",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -9213,7 +9230,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Eevee",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "F",
      "stats": {
       "gender": "Female",
