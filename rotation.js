@@ -2953,7 +2953,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Hatenna",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -5294,7 +5294,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -13146,7 +13146,7 @@ window.ROTATION = {
      "slot": 338,
      "species": "Toxel",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
