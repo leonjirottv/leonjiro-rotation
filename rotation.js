@@ -2578,7 +2578,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -7056,7 +7056,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
