@@ -1168,8 +1168,24 @@ window.ROTATION = {
      "slot": 66,
      "species": "Corphish",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8207,7 +8223,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Frillish",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
