@@ -4431,7 +4431,7 @@ window.ROTATION = {
      "slot": 234,
      "species": "Passimian",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -12894,7 +12894,7 @@ window.ROTATION = {
      "slot": 374,
      "species": "Whirlipede",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
