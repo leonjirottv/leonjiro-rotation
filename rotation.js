@@ -1916,7 +1916,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Elgyem",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -9537,7 +9537,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Larvitar",
      "level": null,
-     "hosted": 25,
+     "hosted": 26,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10122,8 +10122,24 @@ window.ROTATION = {
      "slot": 229,
      "species": "NidoranF",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
