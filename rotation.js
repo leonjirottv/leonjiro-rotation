@@ -3713,22 +3713,22 @@ window.ROTATION = {
      "slot": 208,
      "species": "Morelull",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
-      "ability": "Illuminate",
+      "nature": "Brave",
+      "ability": "Effect Spore",
       "abilityHidden": false,
       "ivs": [
-       15,
-       1,
        31,
        31,
-       8,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -9861,7 +9861,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Nincada",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
