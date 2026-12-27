@@ -1304,8 +1304,24 @@ window.ROTATION = {
      "slot": 73,
      "species": "Cubone",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8239,7 +8255,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Fletchinder",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
