@@ -211,7 +211,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Anorith",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -8969,7 +8969,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Kingdra",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -10203,8 +10203,24 @@ window.ROTATION = {
      "slot": 264,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
