@@ -3246,7 +3246,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Koffing",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -6389,12 +6389,12 @@ window.ROTATION = {
      "slot": 17,
      "species": "Aromatisse",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Healer",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6403,9 +6403,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
