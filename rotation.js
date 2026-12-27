@@ -2694,22 +2694,22 @@ window.ROTATION = {
      "slot": 114,
      "species": "Fomantis",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
+      "nature": "Brave",
       "ability": "Leaf Guard",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       20,
-       27,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -3132,7 +3132,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Hatenna",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -10439,7 +10439,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Natu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
