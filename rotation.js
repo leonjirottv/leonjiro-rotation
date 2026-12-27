@@ -1884,7 +1884,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Electrike",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10079,7 +10079,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Metapod",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
