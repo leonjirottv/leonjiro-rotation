@@ -4928,7 +4928,7 @@ window.ROTATION = {
      "slot": 305,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -9853,12 +9853,12 @@ window.ROTATION = {
      "slot": 270,
      "species": "Rapidash",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Serious",
       "ability": "Anticipation",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9867,9 +9867,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Serious",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
