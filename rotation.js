@@ -5624,7 +5624,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Shuckle",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7615,12 +7615,12 @@ window.ROTATION = {
      "slot": 45,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Careful",
       "ability": "Flame Body",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -7629,9 +7629,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "F"
     },
