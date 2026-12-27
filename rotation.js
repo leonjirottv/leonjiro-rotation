@@ -2766,7 +2766,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Frillish",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -10029,7 +10029,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Larvitar",
      "level": null,
-     "hosted": 20,
+     "hosted": 22,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
