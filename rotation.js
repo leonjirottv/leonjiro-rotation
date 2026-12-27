@@ -2718,22 +2718,22 @@ window.ROTATION = {
      "slot": 115,
      "species": "Foongus",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Regenerator",
-      "abilityHidden": true,
+      "nature": "Quirky",
+      "ability": "Effect Spore",
+      "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -3132,7 +3132,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Hatenna",
      "level": null,
-     "hosted": 0,
+     "hosted": 10,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -8318,7 +8318,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Dragonite",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
