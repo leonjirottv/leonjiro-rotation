@@ -5741,7 +5741,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -5752,7 +5752,23 @@ window.ROTATION = {
      "species": "Skorupi",
      "level": null,
      "hosted": 8,
-     "statsVariants": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       26,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -5797,8 +5813,24 @@ window.ROTATION = {
      "slot": 289,
      "species": "Smoochum",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -5907,7 +5939,7 @@ window.ROTATION = {
      "slot": 297,
      "species": "Starmie",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Timid",
@@ -5930,7 +5962,7 @@ window.ROTATION = {
      "slot": 298,
      "species": "Staryu",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -5959,7 +5991,7 @@ window.ROTATION = {
      "slot": 300,
      "species": "Stonjourner",
      "level": null,
-     "hosted": 14,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -5983,7 +6015,7 @@ window.ROTATION = {
      "slot": 301,
      "species": "Stoutland",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "ability": "Intimidate",
       "abilityHidden": false,
@@ -6007,7 +6039,7 @@ window.ROTATION = {
      "slot": 302,
      "species": "Stunfisk",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -6371,7 +6403,7 @@ window.ROTATION = {
      "slot": 326,
      "species": "Umbreon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "F"
     },
     {
@@ -9981,8 +10013,24 @@ window.ROTATION = {
      "slot": 182,
      "species": "Larvitar",
      "level": null,
-     "hosted": 18,
-     "statsVariants": 2,
+     "hosted": 20,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Guts",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
