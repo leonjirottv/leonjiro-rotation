@@ -865,8 +865,24 @@ window.ROTATION = {
      "slot": 47,
      "species": "Carvanha",
      "level": null,
-     "hosted": 20,
-     "statsVariants": 2,
+     "hosted": 22,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9246,7 +9262,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Krabby",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
