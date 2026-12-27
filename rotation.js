@@ -393,7 +393,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9514,12 +9514,12 @@ window.ROTATION = {
      "slot": 167,
      "species": "Jynx",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Bold",
       "ability": "Forewarn",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9528,9 +9528,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bold",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
