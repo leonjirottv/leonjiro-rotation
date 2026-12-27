@@ -10960,7 +10960,7 @@ window.ROTATION = {
      "slot": 266,
      "species": "Ralts",
      "level": null,
-     "hosted": 27,
+     "hosted": 28,
      "variant": "F",
      "stats": {
       "gender": "Female",
