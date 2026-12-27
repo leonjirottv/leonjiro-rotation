@@ -4661,12 +4661,12 @@ window.ROTATION = {
      "slot": 261,
      "species": "Sandaconda",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Sand Veil",
-      "abilityHidden": true,
+      "nature": "Gentle",
+      "ability": "Sand Spit",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4675,7 +4675,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -6389,7 +6389,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Aromatisse",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
