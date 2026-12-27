@@ -965,7 +965,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Charmander",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -11427,7 +11427,7 @@ window.ROTATION = {
      "slot": 325,
      "species": "Spritzee",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
