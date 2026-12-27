@@ -2674,7 +2674,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -6166,7 +6166,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Basculin",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -9024,7 +9024,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Malamar",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
