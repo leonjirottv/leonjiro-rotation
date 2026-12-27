@@ -2554,7 +2554,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -2578,8 +2578,25 @@ window.ROTATION = {
      "slot": 133,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Shadow Tag",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 134,
@@ -9219,7 +9236,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Lileep",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
