@@ -4057,7 +4057,25 @@ window.ROTATION = {
      "slot": 229,
      "species": "Palpitoad",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 230,
@@ -9861,7 +9879,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Nincada",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
