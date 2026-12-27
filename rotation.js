@@ -393,7 +393,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 20,
+     "hosted": 22,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9803,7 +9803,7 @@ window.ROTATION = {
      "slot": 195,
      "species": "Lurantis",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -9827,7 +9827,24 @@ window.ROTATION = {
      "slot": 196,
      "species": "Luxio",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Rivalry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
