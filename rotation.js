@@ -1916,7 +1916,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Elgyem",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -9537,7 +9537,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Larvitar",
      "level": null,
-     "hosted": 24,
+     "hosted": 25,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
