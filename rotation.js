@@ -2028,7 +2028,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Exeggcute",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -10079,7 +10079,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Metapod",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -10960,9 +10960,25 @@ window.ROTATION = {
      "slot": 266,
      "species": "Ralts",
      "level": null,
-     "hosted": 26,
+     "hosted": 27,
      "variant": "F",
-     "statsVariants": 4
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 267,
