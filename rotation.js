@@ -5176,7 +5176,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Steenee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -9220,7 +9220,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Krokorok",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
