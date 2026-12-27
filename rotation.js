@@ -115,7 +115,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alakazam",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -6367,7 +6367,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
