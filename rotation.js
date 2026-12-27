@@ -2679,8 +2679,24 @@ window.ROTATION = {
      "slot": 144,
      "species": "Hatenna",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Anticipation",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -7386,8 +7402,24 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Reckless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -9902,7 +9934,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
