@@ -4199,21 +4199,21 @@ window.ROTATION = {
      "slot": 223,
      "species": "Nuzleaf",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
-      "ability": "Early Bird",
+      "nature": "Hasty",
+      "ability": "Chlorophyll",
       "abilityHidden": false,
       "ivs": [
        31,
-       6,
-       16,
-       19,
        31,
-       30
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
