@@ -2463,17 +2463,17 @@ window.ROTATION = {
      "slot": 135,
      "species": "Gothorita",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
-      "nature": "Brave",
-      "ability": "Competitive",
+      "nature": "Rash",
+      "ability": "Frisk",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       9,
-       10,
+       31,
+       31,
        31,
        31
       ],
@@ -4487,7 +4487,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Pidove",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -12761,7 +12761,7 @@ window.ROTATION = {
      "slot": 374,
      "species": "Whirlipede",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
