@@ -2195,7 +2195,7 @@ window.ROTATION = {
      "slot": 113,
      "species": "Fletchling",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6205,7 +6205,7 @@ window.ROTATION = {
      "slot": 350,
      "species": "Yamper",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -7200,7 +7200,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Cherubi",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
