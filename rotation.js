@@ -2554,12 +2554,12 @@ window.ROTATION = {
      "slot": 152,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Sand Stream",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        18,
        31,
@@ -2568,9 +2568,9 @@ window.ROTATION = {
        28,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -8928,7 +8928,7 @@ window.ROTATION = {
      "slot": 200,
      "species": "Magmortar",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
