@@ -5176,7 +5176,25 @@ window.ROTATION = {
      "slot": 299,
      "species": "Steenee",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 300,
@@ -9202,7 +9220,25 @@ window.ROTATION = {
      "slot": 179,
      "species": "Krokorok",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 180,
@@ -9552,7 +9588,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Metapod",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
