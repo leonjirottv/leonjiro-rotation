@@ -8236,9 +8236,25 @@ window.ROTATION = {
      "slot": 103,
      "species": "Dwebble",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "F",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
