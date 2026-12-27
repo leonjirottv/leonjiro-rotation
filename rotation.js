@@ -2818,7 +2818,24 @@ window.ROTATION = {
      "slot": 139,
      "species": "Grapploct",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Limber",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -7758,7 +7775,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Dragonite",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -12277,7 +12294,7 @@ window.ROTATION = {
      "slot": 353,
      "species": "Tympole",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
