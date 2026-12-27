@@ -5852,8 +5852,24 @@ window.ROTATION = {
      "slot": 323,
      "species": "Tympole",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Hydration",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11103,7 +11119,7 @@ window.ROTATION = {
      "slot": 274,
      "species": "Rhyhorn",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
