@@ -2338,7 +2338,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Gurdurr",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -10636,8 +10636,24 @@ window.ROTATION = {
      "slot": 334,
      "species": "Swinub",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
