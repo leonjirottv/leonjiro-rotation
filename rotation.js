@@ -6214,7 +6214,7 @@ window.ROTATION = {
      "slot": 345,
      "species": "Wooloo",
      "level": null,
-     "hosted": 26,
+     "hosted": 28,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -9893,8 +9893,24 @@ window.ROTATION = {
      "slot": 188,
      "species": "Litwick",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       26,
+       31,
+       31,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
