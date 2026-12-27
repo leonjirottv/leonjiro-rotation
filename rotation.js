@@ -2631,7 +2631,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Grubbin",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -2645,7 +2645,7 @@ window.ROTATION = {
        24,
        31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -7329,7 +7329,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Blastoise",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
