@@ -2775,12 +2775,12 @@ window.ROTATION = {
      "slot": 148,
      "species": "Haxorus",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Rivalry",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2789,9 +2789,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -2958,14 +2958,14 @@ window.ROTATION = {
      "slot": 159,
      "species": "Indeedee",
      "level": null,
-     "hosted": 0,
+     "hosted": 8,
      "statsVariants": 3
     },
     {
      "slot": 160,
      "species": "Indeedee",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
@@ -7857,12 +7857,12 @@ window.ROTATION = {
      "slot": 46,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Careful",
       "ability": "Flame Body",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -7871,9 +7871,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "F"
     },
