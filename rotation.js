@@ -2751,7 +2751,24 @@ window.ROTATION = {
      "slot": 147,
      "species": "Hawlucha",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lax",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12101,12 +12118,12 @@ window.ROTATION = {
      "slot": 335,
      "species": "Swoobat",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
+      "gender": "Female",
+      "nature": "Careful",
       "ability": "Klutz",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12115,9 +12132,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": 5,
       "shiny": "star",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
