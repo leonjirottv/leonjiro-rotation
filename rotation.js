@@ -299,7 +299,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Arctovish",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -9490,12 +9490,12 @@ window.ROTATION = {
      "slot": 166,
      "species": "Joltik",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
       "ability": "Unnerve",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9504,9 +9504,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
