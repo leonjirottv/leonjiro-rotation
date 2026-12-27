@@ -2814,12 +2814,12 @@ window.ROTATION = {
      "slot": 119,
      "species": "Garbodor",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Aftermath",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -2828,9 +2828,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": 4,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -2839,24 +2839,7 @@ window.ROTATION = {
      "species": "Garbodor",
      "level": null,
      "hosted": 0,
-     "stats": {
-      "ability": "Aftermath",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": true,
-      "ivs": [
-       31,
-       31,
-       31,
-       31,
-       31,
-       31
-      ],
-      "nature": "Naive",
-      "shiny": "star",
-      "stars": null
-     },
-     "variant": "M"
+     "statsVariants": 2
     },
     {
      "slot": 121,
@@ -10630,7 +10613,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Nincada",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
