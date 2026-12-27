@@ -5464,12 +5464,12 @@ window.ROTATION = {
      "slot": 300,
      "species": "Stonjourner",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
+      "nature": "Lax",
       "ability": "Power Spot",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -5478,7 +5478,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -12834,7 +12834,7 @@ window.ROTATION = {
      "slot": 385,
      "species": "Zoroark",
      "level": null,
-     "hosted": 13,
+     "hosted": 15,
      "variant": "F",
      "stats": {
       "gender": "Female",
