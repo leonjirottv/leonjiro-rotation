@@ -158,20 +158,20 @@ window.ROTATION = {
      "hosted": 12,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Aroma Veil",
-      "abilityHidden": true,
+      "nature": "Docile",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
-      "gmax": true
+      "gmax": false
      },
      "variant": "F"
     },
@@ -182,19 +182,19 @@ window.ROTATION = {
      "hosted": 40,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Aroma Veil",
-      "abilityHidden": true,
+      "nature": "Hasty",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": true
      },
      "variant": "F"
@@ -206,10 +206,10 @@ window.ROTATION = {
      "hosted": 24,
      "variant": "F",
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Snow Warning",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -218,9 +218,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -228,7 +228,23 @@ window.ROTATION = {
      "species": "Anorith",
      "level": null,
      "hosted": 14,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -237,10 +253,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Ripen",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -249,9 +265,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -260,6 +276,23 @@ window.ROTATION = {
      "species": "Araquanid",
      "level": null,
      "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Water Bubble",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -280,7 +313,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -303,7 +336,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -315,9 +348,9 @@ window.ROTATION = {
      "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
-      "ability": "Battle Armor",
-      "abilityHidden": false,
+      "nature": "Gentle",
+      "ability": "Swift Swim",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -326,8 +359,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -337,29 +370,45 @@ window.ROTATION = {
      "species": "Aron",
      "level": null,
      "hosted": 4,
-     "statsVariants": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Rock Head",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
      "slot": 17,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Male",
-      "nature": "Bashful",
+      "nature": "Brave",
       "ability": "Swift Swim",
       "abilityHidden": false,
       "ivs": [
-       23,
        31,
-       5,
-       22,
-       7,
-       23
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -1004,14 +1053,14 @@ window.ROTATION = {
      "slot": 59,
      "species": "Cinccino",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "variant": "F"
     },
     {
      "slot": 60,
      "species": "Clauncher",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -1035,7 +1084,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Claydol",
      "level": null,
-     "hosted": 12,
+     "hosted": 0,
      "stats": {
       "ability": "Levitate",
       "abilityHidden": false,
@@ -1058,7 +1107,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Cleffa",
      "level": null,
-     "hosted": 8,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -1082,7 +1131,7 @@ window.ROTATION = {
      "slot": 63,
      "species": "Cleffa",
      "level": null,
-     "hosted": 12,
+     "hosted": 0,
      "variant": "M"
     },
     {
@@ -9707,7 +9756,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Ludicolo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
