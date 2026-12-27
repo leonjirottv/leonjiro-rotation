@@ -115,7 +115,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alakazam",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -10740,12 +10740,12 @@ window.ROTATION = {
      "slot": 341,
      "species": "Throh",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Mold Breaker",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10754,9 +10754,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
