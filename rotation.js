@@ -3324,7 +3324,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Klefki",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -12834,7 +12834,7 @@ window.ROTATION = {
      "slot": 385,
      "species": "Zoroark",
      "level": null,
-     "hosted": 11,
+     "hosted": 13,
      "variant": "F",
      "stats": {
       "gender": "Female",
