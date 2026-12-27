@@ -2794,8 +2794,25 @@ window.ROTATION = {
      "slot": 138,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 139,
@@ -9731,7 +9748,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Lileep",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
