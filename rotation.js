@@ -5904,7 +5904,7 @@ window.ROTATION = {
      "slot": 345,
      "species": "Wooloo",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10478,8 +10478,24 @@ window.ROTATION = {
      "slot": 269,
      "species": "Relicanth",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Sturdy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -12167,7 +12183,7 @@ window.ROTATION = {
      "slot": 383,
      "species": "Yamper",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
