@@ -2650,8 +2650,24 @@ window.ROTATION = {
      "slot": 156,
      "species": "Hoothoot",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Tinted Lens",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -9008,8 +9024,25 @@ window.ROTATION = {
      "slot": 202,
      "species": "Malamar",
      "level": null,
-     "hosted": 0,
-     "variant": "M"
+     "hosted": 1,
+     "variant": "M",
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Contrary",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 203,
