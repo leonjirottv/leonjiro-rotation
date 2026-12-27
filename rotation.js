@@ -2742,9 +2742,25 @@ window.ROTATION = {
      "slot": 116,
      "species": "Frillish",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "F",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       27,
+       31,
+       31,
+       23
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 117,
@@ -10230,8 +10246,24 @@ window.ROTATION = {
      "slot": 202,
      "species": "Mantine",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
