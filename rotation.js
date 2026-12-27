@@ -1810,7 +1810,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Darumaka",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -2646,7 +2646,7 @@ window.ROTATION = {
      "slot": 112,
      "species": "Flareon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -10963,7 +10963,7 @@ window.ROTATION = {
      "slot": 287,
      "species": "Rotom",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
