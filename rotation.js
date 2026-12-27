@@ -2427,7 +2427,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Goldeen",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9262,7 +9262,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Krabby",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -9310,8 +9310,24 @@ window.ROTATION = {
      "slot": 180,
      "species": "Lapras",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Hydration",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
      "variant": "F"
     },
     {
