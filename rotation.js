@@ -5150,7 +5150,7 @@ window.ROTATION = {
      "slot": 280,
      "species": "Silicobra",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -6911,12 +6911,12 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Timid",
       "ability": "Clear Body",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6925,9 +6925,9 @@ window.ROTATION = {
        31,
        19
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
