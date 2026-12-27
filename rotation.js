@@ -3792,7 +3792,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Meowth",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -6963,7 +6963,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Blipbug",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -11103,8 +11103,24 @@ window.ROTATION = {
      "slot": 274,
      "species": "Rhyhorn",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Lightning Rod",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
