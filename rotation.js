@@ -3568,8 +3568,24 @@ window.ROTATION = {
      "slot": 182,
      "species": "Lillipup",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 12,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Vital Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       31,
+       27
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -6633,7 +6649,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Aromatisse",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
