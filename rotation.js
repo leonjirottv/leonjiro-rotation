@@ -2655,8 +2655,24 @@ window.ROTATION = {
      "slot": 161,
      "species": "Inkay",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3,
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Infiltrator",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11255,7 +11271,7 @@ window.ROTATION = {
      "slot": 374,
      "species": "Whirlipede",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
