@@ -6198,7 +6198,7 @@ window.ROTATION = {
      "slot": 345,
      "species": "Wooloo",
      "level": null,
-     "hosted": 25,
+     "hosted": 26,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -11510,12 +11510,12 @@ window.ROTATION = {
      "slot": 300,
      "species": "Seaking",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Lightning Rod",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11524,9 +11524,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
