@@ -6094,7 +6094,7 @@ window.ROTATION = {
      "slot": 340,
      "species": "Whismur",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -12834,7 +12834,7 @@ window.ROTATION = {
      "slot": 385,
      "species": "Zoroark",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "variant": "F",
      "stats": {
       "gender": "Female",
