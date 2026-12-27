@@ -2607,7 +2607,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
@@ -3047,7 +3047,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Kingler",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -3071,7 +3071,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Kirlia",
      "level": null,
-     "hosted": 14,
+     "hosted": 0,
      "stats": {
       "ability": "Telepathy",
       "abilityHidden": true,
@@ -3095,7 +3095,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "Klefki",
      "level": null,
-     "hosted": 12,
+     "hosted": 0,
      "stats": {
       "ability": "Magician",
       "abilityHidden": true,
@@ -3119,7 +3119,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Klink",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
@@ -3498,12 +3498,12 @@ window.ROTATION = {
      "slot": 203,
      "species": "Meowth",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3512,9 +3512,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -3745,7 +3745,7 @@ window.ROTATION = {
      "slot": 220,
      "species": "Ninetales",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -3753,7 +3753,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Ninjask",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "ability": "Speed Boost",
       "abilityHidden": false,
@@ -3777,7 +3777,7 @@ window.ROTATION = {
      "slot": 222,
      "species": "Noibat",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -3809,7 +3809,7 @@ window.ROTATION = {
      "slot": 224,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -3833,7 +3833,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Octillery",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "variant": "M",
      "stats": {
       "ability": "Suction Cups",
@@ -11907,8 +11907,24 @@ window.ROTATION = {
      "slot": 355,
      "species": "Tympole",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Water Absorb",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       25,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
