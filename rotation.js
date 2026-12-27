@@ -1884,7 +1884,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Electrike",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -6386,8 +6386,24 @@ window.ROTATION = {
      "slot": 10,
      "species": "Anorith",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       30,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9818,7 +9834,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Mantine",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
