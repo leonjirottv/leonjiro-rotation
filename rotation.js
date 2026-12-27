@@ -3229,7 +3229,24 @@ window.ROTATION = {
      "slot": 172,
      "species": "Koffing",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Neutralizing Gas",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -9334,8 +9351,24 @@ window.ROTATION = {
      "slot": 181,
      "species": "Larvesta",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
