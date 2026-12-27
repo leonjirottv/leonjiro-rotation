@@ -5813,7 +5813,7 @@ window.ROTATION = {
      "slot": 289,
      "species": "Smoochum",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -8318,7 +8318,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Dragonite",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
