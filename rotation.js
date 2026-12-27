@@ -2530,8 +2530,25 @@ window.ROTATION = {
      "slot": 131,
      "species": "Gothita",
      "level": null,
-     "hosted": 6,
-     "variant": "M"
+     "hosted": 8,
+     "variant": "M",
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Competitive",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       25,
+       31,
+       31,
+       24,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 132,
@@ -8769,7 +8786,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Indeedee",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "variant": "F",
      "stats": {
       "gender": "Female",
