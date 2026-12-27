@@ -2578,7 +2578,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -9108,7 +9108,24 @@ window.ROTATION = {
      "slot": 175,
      "species": "Klink",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Gentle",
+      "ability": "Plus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     }
     },
     {
      "slot": 176,
