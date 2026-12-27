@@ -2655,7 +2655,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Gurdurr",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -9902,7 +9902,24 @@ window.ROTATION = {
      "slot": 197,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Tough Claws",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
