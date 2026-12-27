@@ -2606,8 +2606,25 @@ window.ROTATION = {
      "slot": 111,
      "species": "Flapple",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Gluttony",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 112,
@@ -3067,7 +3084,7 @@ window.ROTATION = {
      "slot": 140,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 8,
+     "hosted": 0,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -10914,7 +10931,7 @@ window.ROTATION = {
      "slot": 287,
      "species": "Rotom",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
