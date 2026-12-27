@@ -5997,7 +5997,7 @@ window.ROTATION = {
      "slot": 278,
      "species": "Shinx",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -8947,8 +8947,25 @@ window.ROTATION = {
      "slot": 99,
      "species": "Duraludon",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Stalwart",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 100,
