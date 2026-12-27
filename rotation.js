@@ -2703,7 +2703,7 @@ window.ROTATION = {
      "slot": 145,
      "species": "Hatterene",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -10977,7 +10977,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Pidove",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
