@@ -3569,7 +3569,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Nuzleaf",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7995,7 +7995,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Gurdurr",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
