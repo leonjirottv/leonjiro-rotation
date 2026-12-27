@@ -3441,8 +3441,24 @@ window.ROTATION = {
      "slot": 209,
      "species": "Minccino",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Cute Charm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       27,
+       31,
+       28,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -7250,22 +7266,22 @@ window.ROTATION = {
      "slot": 102,
      "species": "Duskull",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Brave",
+      "nature": "Lax",
       "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
-       22,
-       30,
-       22,
-       20,
-       30,
+       31,
+       27,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
