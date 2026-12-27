@@ -2459,8 +2459,24 @@ window.ROTATION = {
      "slot": 128,
      "species": "Golurk",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 129,
@@ -8753,7 +8769,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Indeedee",
      "level": null,
-     "hosted": 20,
+     "hosted": 22,
      "variant": "F",
      "stats": {
       "gender": "Female",
