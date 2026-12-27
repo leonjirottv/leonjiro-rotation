@@ -5205,7 +5205,7 @@ window.ROTATION = {
      "slot": 283,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -6911,7 +6911,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Genderless",
       "nature": "Timid",
@@ -8499,7 +8499,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Frillish",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
