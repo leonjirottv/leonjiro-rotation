@@ -1636,9 +1636,25 @@ window.ROTATION = {
      "slot": 89,
      "species": "Drifloon",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "M",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 90,
@@ -9764,7 +9780,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Magnemite",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
