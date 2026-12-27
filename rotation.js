@@ -6198,7 +6198,7 @@ window.ROTATION = {
      "slot": 345,
      "species": "Wooloo",
      "level": null,
-     "hosted": 24,
+     "hosted": 25,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -7088,7 +7088,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
