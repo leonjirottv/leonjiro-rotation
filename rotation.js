@@ -2482,7 +2482,7 @@ window.ROTATION = {
      "slot": 129,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -8985,7 +8985,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Kingdra",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -10941,7 +10941,7 @@ window.ROTATION = {
      "slot": 316,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 23,
+     "hosted": 24,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
