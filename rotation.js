@@ -4351,21 +4351,21 @@ window.ROTATION = {
      "slot": 231,
      "species": "Passimian",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "nature": "Bashful",
+      "ability": "Receiver",
+      "abilityHidden": false,
       "ivs": [
-       4,
-       11,
        31,
        31,
        31,
-       5
+       31,
+       31,
+       31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -9853,8 +9853,24 @@ window.ROTATION = {
      "slot": 187,
      "species": "Lillipup",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       19,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11510,7 +11526,7 @@ window.ROTATION = {
      "slot": 300,
      "species": "Seaking",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
