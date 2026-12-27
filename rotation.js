@@ -2214,7 +2214,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Gothorita",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -10542,12 +10542,12 @@ window.ROTATION = {
      "slot": 324,
      "species": "Snover",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Snow Warning",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10556,9 +10556,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
