@@ -2578,7 +2578,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Hippowdon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -8969,7 +8969,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Magnemite",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
