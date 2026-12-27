@@ -4987,7 +4987,7 @@ window.ROTATION = {
      "slot": 289,
      "species": "Smoochum",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -9178,7 +9178,24 @@ window.ROTATION = {
      "slot": 178,
      "species": "Krabby",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Hyper Cutter",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
