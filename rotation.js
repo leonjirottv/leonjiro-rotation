@@ -5084,7 +5084,7 @@ window.ROTATION = {
      "slot": 284,
      "species": "Sinistea",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Adamant",
@@ -9803,8 +9803,24 @@ window.ROTATION = {
      "slot": 195,
      "species": "Lurantis",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
