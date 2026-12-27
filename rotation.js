@@ -5260,7 +5260,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Steenee",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
