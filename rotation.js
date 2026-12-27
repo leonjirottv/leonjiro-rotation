@@ -6205,7 +6205,7 @@ window.ROTATION = {
      "slot": 350,
      "species": "Yamper",
      "level": null,
-     "hosted": 13,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -7200,7 +7200,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Cherubi",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
