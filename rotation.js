@@ -3657,7 +3657,7 @@ window.ROTATION = {
      "slot": 224,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -7551,12 +7551,12 @@ window.ROTATION = {
      "slot": 120,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Iron Barbs",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7565,9 +7565,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
