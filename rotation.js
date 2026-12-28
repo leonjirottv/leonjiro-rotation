@@ -973,7 +973,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Charmander",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -7897,7 +7897,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Dwebble",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "variant": "F",
      "stats": {
       "gender": "Female",
