@@ -1385,7 +1385,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Deino",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -4432,8 +4432,24 @@ window.ROTATION = {
      "slot": 227,
      "species": "Omanyte",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 3,
+     "hosted": 15,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8646,7 +8662,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Gastly",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
