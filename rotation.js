@@ -3679,7 +3679,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Mareanie",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -10460,21 +10460,21 @@ window.ROTATION = {
      "slot": 242,
      "species": "Onix",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Rock Head",
+      "nature": "Lax",
+      "ability": "Sturdy",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       15,
-       6,
-       11,
-       15
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 2,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
