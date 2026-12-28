@@ -4408,22 +4408,22 @@ window.ROTATION = {
      "slot": 226,
      "species": "Oddish",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Calm",
+      "nature": "Brave",
       "ability": "Chlorophyll",
       "abilityHidden": false,
       "ivs": [
-       20,
-       30,
-       26,
+       28,
        31,
-       26,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -6510,7 +6510,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 393,
-   "known": 376,
+   "known": 375,
    "listChanged": "2026-12-28 13:54:57",
    "slots": [
     {
@@ -10463,17 +10463,29 @@ window.ROTATION = {
      "slot": 262,
      "species": "Ponyta",
      "level": null,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Pastel Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 263,
-     "species": "Ponyta",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": null
     },
     {
      "slot": 264,
