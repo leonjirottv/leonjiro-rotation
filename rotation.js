@@ -3974,7 +3974,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Morelull",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10885,7 +10885,7 @@ window.ROTATION = {
      "slot": 253,
      "species": "Pikachu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
