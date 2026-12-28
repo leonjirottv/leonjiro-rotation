@@ -3034,7 +3034,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Klink",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Rash",
