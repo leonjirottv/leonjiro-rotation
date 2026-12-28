@@ -3128,7 +3128,24 @@ window.ROTATION = {
      "slot": 176,
      "species": "Krabby",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -3982,7 +3999,7 @@ window.ROTATION = {
      "slot": 232,
      "species": "Palpitoad",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7885,7 +7902,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Froslass",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
