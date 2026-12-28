@@ -5835,22 +5835,22 @@ window.ROTATION = {
      "slot": 353,
      "species": "Yamper",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Male",
-      "nature": "Mild",
+      "nature": "Careful",
       "ability": "Ball Fetch",
       "abilityHidden": false,
       "ivs": [
-       21,
        31,
-       17,
-       22,
-       17,
+       31,
+       31,
+       25,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -9822,12 +9822,12 @@ window.ROTATION = {
      "slot": 223,
      "species": "Mudsdale",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Inner Focus",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9836,9 +9836,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": 5,
       "shiny": "star",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
