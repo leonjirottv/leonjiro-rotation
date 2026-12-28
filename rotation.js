@@ -4432,7 +4432,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Omanyte",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -11319,7 +11319,7 @@ window.ROTATION = {
      "slot": 261,
      "species": "Psyduck",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
