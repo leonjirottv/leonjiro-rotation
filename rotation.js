@@ -3981,7 +3981,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "Oddish",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9976,7 +9976,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Lunatone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
