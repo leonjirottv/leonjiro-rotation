@@ -3998,8 +3998,24 @@ window.ROTATION = {
      "slot": 211,
      "species": "Morpeko",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2,
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Hunger Switch",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -10909,12 +10925,12 @@ window.ROTATION = {
      "slot": 254,
      "species": "Pincurchin",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Electric Surge",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10923,9 +10939,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
