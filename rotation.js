@@ -1080,8 +1080,25 @@ window.ROTATION = {
      "slot": 65,
      "species": "Combee",
      "level": null,
-     "hosted": 0,
-     "variant": "F"
+     "hosted": 1,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Honey Gather",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 66,
@@ -3511,7 +3528,7 @@ window.ROTATION = {
      "slot": 229,
      "species": "Octillery",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -7073,7 +7090,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -8213,7 +8230,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Duosion",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
