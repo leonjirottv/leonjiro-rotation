@@ -5633,8 +5633,24 @@ window.ROTATION = {
      "slot": 346,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 16,
-     "statsVariants": 2,
+     "hosted": 18,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Schooling",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -9218,7 +9234,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Maractus",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
