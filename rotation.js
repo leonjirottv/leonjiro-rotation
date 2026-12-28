@@ -4062,7 +4062,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Mudbray",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -11413,7 +11413,7 @@ window.ROTATION = {
      "slot": 284,
      "species": "Rookidee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
