@@ -4116,8 +4116,25 @@ window.ROTATION = {
      "slot": 241,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 242,
@@ -9378,12 +9395,12 @@ window.ROTATION = {
      "slot": 212,
      "species": "Metapod",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Shed Skin",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9392,9 +9409,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
