@@ -3536,7 +3536,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Machop",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -10251,12 +10251,12 @@ window.ROTATION = {
      "slot": 236,
      "species": "Noibat",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Frisk",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10265,9 +10265,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
