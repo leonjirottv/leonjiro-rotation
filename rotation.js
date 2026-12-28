@@ -3567,12 +3567,12 @@ window.ROTATION = {
      "slot": 206,
      "species": "Miltank",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
       "ability": "Sap Sipper",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3581,9 +3581,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
@@ -4726,7 +4726,7 @@ window.ROTATION = {
      "slot": 280,
      "species": "Shelmet",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
@@ -9630,7 +9630,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "MimeJr",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
