@@ -3878,7 +3878,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Miltank",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -3902,7 +3902,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "MimeJr",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9854,7 +9854,7 @@ window.ROTATION = {
      "slot": 210,
      "species": "Meowstic",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
