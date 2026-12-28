@@ -3950,7 +3950,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Minccino",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10845,7 +10845,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Pidove",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
