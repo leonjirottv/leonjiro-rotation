@@ -2169,7 +2169,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Gothita",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -12167,7 +12167,7 @@ window.ROTATION = {
      "slot": 374,
      "species": "Whirlipede",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
