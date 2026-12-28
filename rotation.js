@@ -4101,7 +4101,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Palossand",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
