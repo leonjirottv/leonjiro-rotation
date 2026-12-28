@@ -4125,7 +4125,7 @@ window.ROTATION = {
      "slot": 236,
      "species": "Palpitoad",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -11393,8 +11393,25 @@ window.ROTATION = {
      "slot": 284,
      "species": "Rockruff",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 4
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 285,
