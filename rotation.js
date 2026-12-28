@@ -4077,7 +4077,7 @@ window.ROTATION = {
      "slot": 234,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -11273,7 +11273,7 @@ window.ROTATION = {
      "slot": 279,
      "species": "Rhyhorn",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
