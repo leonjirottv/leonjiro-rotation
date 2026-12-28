@@ -2826,7 +2826,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 33,
+     "hosted": 34,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -10725,8 +10725,24 @@ window.ROTATION = {
      "slot": 249,
      "species": "Pawniard",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Defiant",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
