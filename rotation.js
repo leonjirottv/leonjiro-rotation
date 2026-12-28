@@ -1387,7 +1387,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Clauncher",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -10991,7 +10991,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
