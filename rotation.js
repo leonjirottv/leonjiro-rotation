@@ -5672,7 +5672,7 @@ window.ROTATION = {
      "slot": 302,
      "species": "Solrock",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
