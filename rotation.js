@@ -4295,8 +4295,24 @@ window.ROTATION = {
      "slot": 222,
      "species": "Noibat",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Frisk",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9824,7 +9840,7 @@ window.ROTATION = {
      "slot": 200,
      "species": "Magmortar",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -11246,9 +11262,25 @@ window.ROTATION = {
      "slot": 260,
      "species": "Ponyta",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "M",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Pastel Veil",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 261,
