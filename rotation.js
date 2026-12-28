@@ -700,7 +700,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -6563,7 +6563,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -7598,7 +7598,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Elgyem",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
