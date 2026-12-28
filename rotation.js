@@ -700,12 +700,12 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
       "ability": "Soundproof",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -714,9 +714,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
@@ -4707,7 +4707,7 @@ window.ROTATION = {
      "slot": 282,
      "species": "Shuckle",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7598,8 +7598,24 @@ window.ROTATION = {
      "slot": 111,
      "species": "Elgyem",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hasty",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11877,7 +11893,7 @@ window.ROTATION = {
      "slot": 381,
      "species": "Woobat",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
