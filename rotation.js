@@ -5116,7 +5116,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Swirlix",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -10990,7 +10990,7 @@ window.ROTATION = {
      "slot": 327,
      "species": "Spritzee",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
