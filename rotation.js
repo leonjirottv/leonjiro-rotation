@@ -6961,7 +6961,7 @@ window.ROTATION = {
      "slot": 360,
      "species": "Zorua",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -12916,8 +12916,25 @@ window.ROTATION = {
      "slot": 391,
      "species": "Zoroark",
      "level": null,
-     "hosted": 16,
-     "variant": "F"
+     "hosted": 18,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Illusion",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 392,
