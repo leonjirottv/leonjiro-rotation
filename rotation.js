@@ -3344,7 +3344,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Linoone",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -11351,9 +11351,25 @@ window.ROTATION = {
      "slot": 323,
      "species": "Snorunt",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "variant": "M",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 324,
