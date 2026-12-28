@@ -4711,12 +4711,12 @@ window.ROTATION = {
      "slot": 278,
      "species": "Shedinja",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Genderless",
-      "nature": "Serious",
+      "nature": "Timid",
       "ability": "Wonder Guard",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4725,8 +4725,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -9718,7 +9718,7 @@ window.ROTATION = {
      "slot": 220,
      "species": "Morelull",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
