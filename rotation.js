@@ -3679,9 +3679,25 @@ window.ROTATION = {
      "slot": 199,
      "species": "Mareanie",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "variant": "M",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Merciless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 200,
@@ -10420,7 +10436,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Oddish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
