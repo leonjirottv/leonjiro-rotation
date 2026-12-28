@@ -2554,7 +2554,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
