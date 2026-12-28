@@ -2698,7 +2698,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Impidimp",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -12167,7 +12167,7 @@ window.ROTATION = {
      "slot": 374,
      "species": "Whirlipede",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
