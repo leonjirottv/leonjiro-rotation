@@ -3176,7 +3176,7 @@ window.ROTATION = {
      "slot": 178,
      "species": "Lapras",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -3200,8 +3200,24 @@ window.ROTATION = {
      "slot": 179,
      "species": "Larvesta",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2,
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -9638,7 +9654,7 @@ window.ROTATION = {
      "slot": 216,
      "species": "Miltank",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
