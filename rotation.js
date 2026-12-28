@@ -2314,7 +2314,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Grubbin",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Quirky",
@@ -12167,7 +12167,7 @@ window.ROTATION = {
      "slot": 374,
      "species": "Whirlipede",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
