@@ -4384,13 +4384,13 @@ window.ROTATION = {
      "slot": 225,
      "species": "Octillery",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "M",
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Suction Cups",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4399,9 +4399,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -12010,7 +12010,24 @@ window.ROTATION = {
      "slot": 309,
      "species": "Shuckle",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Contrary",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
