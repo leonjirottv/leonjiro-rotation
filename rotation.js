@@ -4726,8 +4726,24 @@ window.ROTATION = {
      "slot": 280,
      "species": "Shelmet",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2,
+     "hosted": 15,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Hydration",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9614,8 +9630,24 @@ window.ROTATION = {
      "slot": 217,
      "species": "MimeJr",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
