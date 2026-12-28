@@ -559,8 +559,24 @@ window.ROTATION = {
      "slot": 28,
      "species": "Beldum",
      "level": null,
-     "hosted": 28,
-     "statsVariants": 2
+     "hosted": 29,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Lax",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 29,
@@ -10000,8 +10016,25 @@ window.ROTATION = {
      "slot": 285,
      "species": "Rockruff",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 4
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 286,
