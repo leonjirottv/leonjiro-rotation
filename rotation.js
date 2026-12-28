@@ -669,8 +669,25 @@ window.ROTATION = {
      "slot": 34,
      "species": "Blastoise",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 3
+     "hosted": 11,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Rain Dish",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 35,
@@ -5938,7 +5955,7 @@ window.ROTATION = {
      "slot": 326,
      "species": "Tympole",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -11205,9 +11222,25 @@ window.ROTATION = {
      "slot": 259,
      "species": "Ponyta",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "variant": "F",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Pastel Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 260,
