@@ -2829,7 +2829,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Herdier",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -11081,9 +11081,25 @@ window.ROTATION = {
      "slot": 271,
      "species": "Ralts",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "F",
-     "statsVariants": 4
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 272,
