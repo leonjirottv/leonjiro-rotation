@@ -3854,8 +3854,24 @@ window.ROTATION = {
      "slot": 205,
      "species": "Milcery",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -8476,21 +8492,21 @@ window.ROTATION = {
      "slot": 134,
      "species": "Gible",
      "level": null,
-     "hosted": 18,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
+      "nature": "Hasty",
       "ability": "Sand Veil",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
        31,
        31,
-       5
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
