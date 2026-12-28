@@ -2794,7 +2794,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 31,
+     "hosted": 32,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -2818,12 +2818,12 @@ window.ROTATION = {
      "slot": 163,
      "species": "Jellicent",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Mild",
       "ability": "Cursed Body",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2832,9 +2832,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -10311,9 +10311,25 @@ window.ROTATION = {
      "slot": 294,
      "species": "Salandit",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Corrosion",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 295,
