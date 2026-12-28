@@ -4029,7 +4029,7 @@ window.ROTATION = {
      "slot": 232,
      "species": "Omastar",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -11225,7 +11225,7 @@ window.ROTATION = {
      "slot": 277,
      "species": "Remoraid",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
