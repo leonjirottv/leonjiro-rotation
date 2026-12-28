@@ -3560,7 +3560,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Magikarp",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
