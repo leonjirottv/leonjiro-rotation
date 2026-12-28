@@ -3512,7 +3512,7 @@ window.ROTATION = {
      "slot": 192,
      "species": "Machamp",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -3536,7 +3536,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Machop",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -10227,7 +10227,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "Ninjask",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
