@@ -2482,7 +2482,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Heatmor",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -3080,7 +3080,7 @@ window.ROTATION = {
      "slot": 174,
      "species": "Koffing",
      "level": null,
-     "hosted": 20,
+     "hosted": 21,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -6479,7 +6479,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Blipbug",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
