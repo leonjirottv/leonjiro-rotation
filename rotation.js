@@ -1989,7 +1989,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Frillish",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -7897,7 +7897,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Dwebble",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -10749,7 +10749,7 @@ window.ROTATION = {
      "slot": 250,
      "species": "Perrserker",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
