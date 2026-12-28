@@ -973,8 +973,24 @@ window.ROTATION = {
      "slot": 55,
      "species": "Charmander",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2,
+     "hosted": 15,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -3360,7 +3376,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Linoone",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -9303,7 +9319,7 @@ window.ROTATION = {
      "slot": 191,
      "species": "Lotad",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
