@@ -973,7 +973,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Charmander",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -6613,8 +6613,24 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Mold Breaker",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
