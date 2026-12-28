@@ -1791,7 +1791,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -10063,7 +10063,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "NidoranF",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
