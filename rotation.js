@@ -4432,7 +4432,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Omanyte",
      "level": null,
-     "hosted": 15,
+     "hosted": 17,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -11319,8 +11319,24 @@ window.ROTATION = {
      "slot": 261,
      "species": "Psyduck",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Swift Swim",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       29,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
