@@ -2698,7 +2698,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Impidimp",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -2938,7 +2938,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Karrablast",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -12167,7 +12167,7 @@ window.ROTATION = {
      "slot": 374,
      "species": "Whirlipede",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
