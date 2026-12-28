@@ -4038,8 +4038,24 @@ window.ROTATION = {
      "slot": 212,
      "species": "MrMime",
      "level": null,
-     "hosted": 18,
-     "statsVariants": 2,
+     "hosted": 19,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Vital Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8643,7 +8659,7 @@ window.ROTATION = {
      "slot": 141,
      "species": "Goomy",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
