@@ -2650,7 +2650,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Hoothoot",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -11698,12 +11698,12 @@ window.ROTATION = {
      "slot": 347,
      "species": "Togetic",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
       "ability": "Hustle",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11712,9 +11712,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
