@@ -3567,7 +3567,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Miltank",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -9654,7 +9654,24 @@ window.ROTATION = {
      "slot": 218,
      "species": "Mimikyu",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hardy",
+      "ability": "Disguise",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
