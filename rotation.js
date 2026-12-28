@@ -3464,8 +3464,25 @@ window.ROTATION = {
      "slot": 190,
      "species": "Lycanroc",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Sand Rush",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 191,
@@ -10128,8 +10145,24 @@ window.ROTATION = {
      "slot": 233,
      "species": "Nincada",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2,
+     "hosted": 13,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       25
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
