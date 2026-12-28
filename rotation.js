@@ -3128,7 +3128,7 @@ window.ROTATION = {
      "slot": 176,
      "species": "Krabby",
      "level": null,
-     "hosted": 18,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -11747,7 +11747,7 @@ window.ROTATION = {
      "slot": 347,
      "species": "Togetic",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
