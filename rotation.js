@@ -669,7 +669,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Blastoise",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -9824,7 +9824,7 @@ window.ROTATION = {
      "slot": 200,
      "species": "Magmortar",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
