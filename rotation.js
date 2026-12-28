@@ -59,7 +59,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -4384,7 +4384,7 @@ window.ROTATION = {
      "slot": 225,
      "species": "Octillery",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -12010,7 +12010,7 @@ window.ROTATION = {
      "slot": 309,
      "species": "Shuckle",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
