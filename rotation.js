@@ -3560,7 +3560,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Magikarp",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -3655,7 +3655,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Mantyke",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -11665,7 +11665,7 @@ window.ROTATION = {
      "slot": 323,
      "species": "Snorunt",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "variant": "M",
      "stats": {
       "gender": "Male",
