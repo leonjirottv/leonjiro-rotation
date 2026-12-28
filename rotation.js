@@ -2842,7 +2842,7 @@ window.ROTATION = {
      "slot": 164,
      "species": "Jolteon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
