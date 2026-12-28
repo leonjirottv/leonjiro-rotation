@@ -4053,7 +4053,7 @@ window.ROTATION = {
      "slot": 233,
      "species": "Onix",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -11249,7 +11249,7 @@ window.ROTATION = {
      "slot": 278,
      "species": "Reuniclus",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -11263,7 +11263,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
