@@ -6961,7 +6961,7 @@ window.ROTATION = {
      "slot": 360,
      "species": "Zorua",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -11369,8 +11369,25 @@ window.ROTATION = {
      "slot": 283,
      "species": "Rockruff",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 4
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 284,
