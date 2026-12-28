@@ -5633,7 +5633,7 @@ window.ROTATION = {
      "slot": 346,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -9330,8 +9330,25 @@ window.ROTATION = {
      "slot": 210,
      "species": "Meowstic",
      "level": null,
-     "hosted": 0,
-     "variant": "F"
+     "hosted": 2,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Competitive",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 211,
