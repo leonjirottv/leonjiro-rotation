@@ -1387,7 +1387,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Clauncher",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -5672,7 +5672,7 @@ window.ROTATION = {
      "slot": 302,
      "species": "Solrock",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -12652,22 +12652,22 @@ window.ROTATION = {
      "slot": 378,
      "species": "Whismur",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
+      "nature": "Calm",
       "ability": "Soundproof",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       28,
-       27,
-       30
+       31,
+       31,
+       25
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
