@@ -3057,12 +3057,12 @@ window.ROTATION = {
      "slot": 173,
      "species": "Klinklang",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Lax",
       "ability": "Plus",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3071,9 +3071,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -6563,7 +6563,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
