@@ -2826,7 +2826,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 32,
+     "hosted": 33,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -3807,7 +3807,7 @@ window.ROTATION = {
      "slot": 203,
      "species": "Meowth",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -10701,7 +10701,7 @@ window.ROTATION = {
      "slot": 248,
      "species": "Pancham",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
