@@ -4005,7 +4005,7 @@ window.ROTATION = {
      "slot": 231,
      "species": "Omanyte",
      "level": null,
-     "hosted": 18,
+     "hosted": 20,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -11201,9 +11201,25 @@ window.ROTATION = {
      "slot": 276,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "F",
-     "statsVariants": 4
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       30,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 277,
