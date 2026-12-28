@@ -2829,7 +2829,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Herdier",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -11129,7 +11129,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Rapidash",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
