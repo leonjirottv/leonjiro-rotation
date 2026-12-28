@@ -2986,12 +2986,12 @@ window.ROTATION = {
      "slot": 170,
      "species": "Kirlia",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Telepathy",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3000,9 +3000,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -11009,7 +11009,7 @@ window.ROTATION = {
      "slot": 332,
      "species": "Stufful",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
