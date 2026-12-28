@@ -3679,7 +3679,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Mareanie",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -10999,7 +10999,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Rhyhorn",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
