@@ -1625,7 +1625,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Durant",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -9419,7 +9419,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Mienfoo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
