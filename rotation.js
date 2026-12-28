@@ -3511,7 +3511,7 @@ window.ROTATION = {
      "slot": 229,
      "species": "Octillery",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -7679,7 +7679,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Combee",
      "level": null,
-     "hosted": 2,
+     "hosted": 0,
      "variant": "F",
      "statsVariants": 3
     },
@@ -7687,7 +7687,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Combee",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "M",
      "statsVariants": 3
     },
@@ -8213,7 +8213,7 @@ window.ROTATION = {
      "slot": 99,
      "species": "Duosion",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -8893,14 +8893,14 @@ window.ROTATION = {
      "slot": 141,
      "species": "Golett",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 2
     },
     {
      "slot": 142,
      "species": "Goomy",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "statsVariants": 2,
      "variant": "M"
     },
@@ -9988,7 +9988,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Morelull",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
