@@ -1080,7 +1080,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Combee",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -7092,7 +7092,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
