@@ -2890,7 +2890,7 @@ window.ROTATION = {
      "slot": 166,
      "species": "Jynx",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -9258,7 +9258,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Mareanie",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "F",
      "stats": {
       "gender": "Female",
