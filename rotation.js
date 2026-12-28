@@ -2986,7 +2986,7 @@ window.ROTATION = {
      "slot": 170,
      "species": "Kirlia",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -3010,12 +3010,12 @@ window.ROTATION = {
      "slot": 171,
      "species": "Klefki",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Magician",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3024,9 +3024,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -9354,12 +9354,12 @@ window.ROTATION = {
      "slot": 211,
      "species": "Meowth",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9368,9 +9368,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
