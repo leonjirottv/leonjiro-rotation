@@ -4360,7 +4360,7 @@ window.ROTATION = {
      "slot": 224,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -11986,8 +11986,24 @@ window.ROTATION = {
      "slot": 308,
      "species": "Shinx",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2,
+     "hosted": 16,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
