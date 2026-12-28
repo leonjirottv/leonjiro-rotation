@@ -35,7 +35,7 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -973,7 +973,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Charmander",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -7905,7 +7905,7 @@ window.ROTATION = {
      "slot": 102,
      "species": "Duskull",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
