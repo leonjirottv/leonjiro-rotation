@@ -4110,8 +4110,24 @@ window.ROTATION = {
      "slot": 215,
      "species": "Munna",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       29,
+       31,
+       31,
+       31,
+       31,
+       28
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -12201,7 +12217,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Swinub",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
