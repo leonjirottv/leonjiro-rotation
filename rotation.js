@@ -5180,8 +5180,24 @@ window.ROTATION = {
      "slot": 288,
      "species": "Skorupi",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 3,
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       26,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8698,7 +8714,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Gurdurr",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
