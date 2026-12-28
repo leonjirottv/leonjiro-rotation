@@ -2794,8 +2794,24 @@ window.ROTATION = {
      "slot": 162,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 30,
-     "statsVariants": 2,
+     "hosted": 31,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11309,22 +11325,22 @@ window.ROTATION = {
      "slot": 360,
      "species": "Vanillite",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Ice Body",
+      "nature": "Quiet",
+      "ability": "Snow Cloak",
       "abilityHidden": false,
       "ivs": [
-       3,
        31,
-       13,
-       2,
+       31,
+       31,
+       22,
        31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
