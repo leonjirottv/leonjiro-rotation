@@ -3080,7 +3080,24 @@ window.ROTATION = {
      "slot": 174,
      "species": "Koffing",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Neutralizing Gas",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -6462,8 +6479,24 @@ window.ROTATION = {
      "slot": 37,
      "species": "Blipbug",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
