@@ -724,8 +724,24 @@ window.ROTATION = {
      "slot": 39,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       28,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9773,7 +9789,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Metapod",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
