@@ -3010,7 +3010,7 @@ window.ROTATION = {
      "slot": 171,
      "species": "Klefki",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -9354,7 +9354,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "Meowth",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
