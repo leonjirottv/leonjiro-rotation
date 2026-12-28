@@ -2962,12 +2962,12 @@ window.ROTATION = {
      "slot": 169,
      "species": "Kingler",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Sheer Force",
-      "abilityHidden": true,
+      "nature": "Careful",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -2976,8 +2976,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": true
      },
      "variant": "M"
