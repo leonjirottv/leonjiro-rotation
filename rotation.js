@@ -5116,22 +5116,22 @@ window.ROTATION = {
      "slot": 308,
      "species": "Swirlix",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
-      "nature": "Relaxed",
+      "nature": "Sassy",
       "ability": "Sweet Veil",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
+       30,
+       31,
+       31,
+       31,
        31
       ],
       "stars": 1,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -10990,8 +10990,24 @@ window.ROTATION = {
      "slot": 327,
      "species": "Spritzee",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
+      "ability": "Healer",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 1,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
