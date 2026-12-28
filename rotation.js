@@ -400,7 +400,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Azurill",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -11045,7 +11045,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Shellder",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
