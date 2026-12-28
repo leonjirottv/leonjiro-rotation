@@ -3468,7 +3468,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Machop",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -11295,7 +11295,7 @@ window.ROTATION = {
      "slot": 318,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 25,
+     "hosted": 26,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
