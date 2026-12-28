@@ -2914,10 +2914,10 @@ window.ROTATION = {
      "slot": 167,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Impish",
       "ability": "Inner Focus",
       "abilityHidden": true,
       "ivs": [
@@ -2928,7 +2928,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -10041,12 +10041,12 @@ window.ROTATION = {
      "slot": 265,
      "species": "Pyukumuku",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
       "ability": "Innards Out",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10055,9 +10055,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
