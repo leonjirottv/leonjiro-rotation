@@ -2770,7 +2770,7 @@ window.ROTATION = {
      "slot": 161,
      "species": "Inkay",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -9122,7 +9122,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Mantine",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
