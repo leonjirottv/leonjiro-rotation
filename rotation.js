@@ -4236,9 +4236,25 @@ window.ROTATION = {
      "slot": 253,
      "species": "Remoraid",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "variant": "F",
-     "statsVariants": 5
+     "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 254,
@@ -10775,8 +10791,24 @@ window.ROTATION = {
      "slot": 304,
      "species": "Scyther",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Steadfast",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
