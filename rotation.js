@@ -5540,8 +5540,24 @@ window.ROTATION = {
      "slot": 351,
      "species": "Woobat",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 3,
+     "hosted": 14,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Klutz",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -10389,7 +10405,7 @@ window.ROTATION = {
      "slot": 296,
      "species": "Sableye",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
