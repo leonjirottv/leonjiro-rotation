@@ -3933,8 +3933,24 @@ window.ROTATION = {
      "slot": 243,
      "species": "Pinsir",
      "level": null,
-     "hosted": 15,
-     "statsVariants": 4,
+     "hosted": 17,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Mold Breaker",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -10230,8 +10246,24 @@ window.ROTATION = {
      "slot": 292,
      "species": "Rotom",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 293,
