@@ -4608,7 +4608,7 @@ window.ROTATION = {
      "slot": 295,
      "species": "Skwovet",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -9833,10 +9833,10 @@ window.ROTATION = {
      "slot": 182,
      "species": "Klink",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
-      "nature": "Gentle",
+      "nature": "Careful",
       "ability": "Plus",
       "abilityHidden": false,
       "ivs": [
