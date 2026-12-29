@@ -3293,7 +3293,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Milcery",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -10682,12 +10682,12 @@ window.ROTATION = {
      "slot": 348,
      "species": "Tangrowth",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Regenerator",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10696,9 +10696,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
