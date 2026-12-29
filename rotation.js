@@ -5257,27 +5257,27 @@ window.ROTATION = {
     },
     {
      "slot": 288,
-     "species": "Sinistea",
+     "species": "Charmander",
      "level": null,
-     "hosted": 6,
-     "approx": true,
+     "hosted": 2,
      "stats": {
-      "ability": "Weak Armor",
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Adamant",
-      "shiny": "square",
-      "stars": null
-     }
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 289,
@@ -12320,12 +12320,12 @@ window.ROTATION = {
      "slot": 342,
      "species": "Tauros",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Anger Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12334,9 +12334,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
