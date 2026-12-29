@@ -12398,7 +12398,7 @@ window.ROTATION = {
      "slot": 344,
      "species": "Throh",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
