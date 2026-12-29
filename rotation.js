@@ -5587,7 +5587,7 @@ window.ROTATION = {
      "slot": 353,
      "species": "Wooper",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -11659,10 +11659,10 @@ window.ROTATION = {
      "slot": 374,
      "species": "Weavile",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Quirky",
       "ability": "Pickpocket",
       "abilityHidden": true,
       "ivs": [
@@ -11673,7 +11673,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
