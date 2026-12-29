@@ -4680,8 +4680,25 @@ window.ROTATION = {
      "slot": 298,
      "species": "Sneasel",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2
+     "hosted": 16,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 299,
@@ -8159,12 +8176,12 @@ window.ROTATION = {
      "slot": 163,
      "species": "Herdier",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Rash",
       "ability": "Intimidate",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8173,9 +8190,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
