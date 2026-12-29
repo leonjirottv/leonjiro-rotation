@@ -5361,7 +5361,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Unfezant",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -11301,7 +11301,7 @@ window.ROTATION = {
      "slot": 351,
      "species": "Toxapex",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
