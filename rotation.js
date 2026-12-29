@@ -5386,7 +5386,7 @@ window.ROTATION = {
      "slot": 294,
      "species": "Skwovet",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -10354,7 +10354,24 @@ window.ROTATION = {
      "slot": 256,
      "species": "Pikachu",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12472,7 +12489,7 @@ window.ROTATION = {
      "slot": 346,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
