@@ -2501,7 +2501,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Herdier",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -6621,8 +6621,25 @@ window.ROTATION = {
      "slot": 35,
      "species": "Blastoise",
      "level": null,
-     "hosted": 18,
-     "statsVariants": 2
+     "hosted": 20,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hasty",
+      "ability": "Rain Dish",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "F"
     },
     {
      "slot": 36,
