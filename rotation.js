@@ -3501,7 +3501,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Nickit",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -11301,12 +11301,12 @@ window.ROTATION = {
      "slot": 351,
      "species": "Toxapex",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Limber",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11315,9 +11315,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
