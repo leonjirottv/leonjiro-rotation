@@ -4468,7 +4468,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Roserade",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -9098,7 +9098,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Magnemite",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -11161,7 +11161,24 @@ window.ROTATION = {
      "slot": 314,
      "species": "Silicobra",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Sand Spit",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": 1,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
