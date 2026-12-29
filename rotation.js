@@ -4029,7 +4029,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Purrloin",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
