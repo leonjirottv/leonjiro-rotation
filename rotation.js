@@ -3233,7 +3233,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Magnezone",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -11161,7 +11161,7 @@ window.ROTATION = {
      "slot": 314,
      "species": "Silicobra",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
