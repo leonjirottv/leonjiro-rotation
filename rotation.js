@@ -4554,27 +4554,27 @@ window.ROTATION = {
     },
     {
      "slot": 265,
-     "species": "Runerigus",
+     "species": "Charmander",
      "level": null,
-     "hosted": 6,
+     "hosted": 1,
      "stats": {
-      "ability": "Wandering Spirit",
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Hardy",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
-     "variant": "F"
+     "variant": "M"
     },
     {
      "slot": 266,
@@ -11378,7 +11378,7 @@ window.ROTATION = {
      "slot": 321,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 31,
+     "hosted": 32,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
