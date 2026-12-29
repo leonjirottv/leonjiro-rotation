@@ -4746,10 +4746,26 @@ window.ROTATION = {
     },
     {
      "slot": 273,
-     "species": "Sandygast",
+     "species": "Charmander",
      "level": null,
-     "hosted": 16,
-     "statsVariants": 3,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11618,7 +11634,7 @@ window.ROTATION = {
      "slot": 329,
      "species": "Spheal",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
