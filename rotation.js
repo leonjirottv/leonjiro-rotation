@@ -4098,7 +4098,7 @@ window.ROTATION = {
      "slot": 239,
      "species": "Petilil",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -9771,12 +9771,12 @@ window.ROTATION = {
      "slot": 214,
      "species": "Meowth",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9785,9 +9785,9 @@ window.ROTATION = {
        31,
        30
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
