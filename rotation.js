@@ -5186,25 +5186,24 @@ window.ROTATION = {
     },
     {
      "slot": 285,
-     "species": "Shinx",
+     "species": "Charmander",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Guts",
-      "abilityHidden": true,
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
       "ivs": [
-       21,
+       30,
        31,
-       5,
-       1,
-       18,
-       27
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -12232,12 +12231,12 @@ window.ROTATION = {
      "slot": 341,
      "species": "Tangrowth",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Regenerator",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12246,9 +12245,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
