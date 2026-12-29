@@ -211,8 +211,24 @@ window.ROTATION = {
      "slot": 10,
      "species": "Anorith",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2,
+     "hosted": 16,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -6497,7 +6513,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -7820,7 +7836,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Frillish",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
