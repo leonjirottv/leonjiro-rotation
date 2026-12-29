@@ -4468,8 +4468,25 @@ window.ROTATION = {
      "slot": 262,
      "species": "Roserade",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 263,
@@ -9081,8 +9098,24 @@ window.ROTATION = {
      "slot": 204,
      "species": "Magnemite",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Gentle",
+      "ability": "Magnet Pull",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 205,
