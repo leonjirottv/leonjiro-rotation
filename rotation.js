@@ -4597,8 +4597,24 @@ window.ROTATION = {
      "slot": 283,
      "species": "Shellos",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Storm Drain",
+      "abilityHidden": false,
+      "ivs": [
+       23,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -6308,12 +6324,12 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 20,
+     "hosted": 22,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Timid",
       "ability": "Clear Body",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6322,9 +6338,9 @@ window.ROTATION = {
        31,
        19
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
