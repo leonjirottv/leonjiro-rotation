@@ -559,7 +559,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Beldum",
      "level": null,
-     "hosted": 34,
+     "hosted": 35,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -5481,7 +5481,7 @@ window.ROTATION = {
      "slot": 354,
      "species": "Wynaut",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -10096,8 +10096,24 @@ window.ROTATION = {
      "slot": 287,
      "species": "Rookidee",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Unnerve",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       29,
+       31,
+       29
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11621,7 +11637,7 @@ window.ROTATION = {
      "slot": 392,
      "species": "Zorua",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
