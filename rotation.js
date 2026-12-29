@@ -1011,7 +1011,7 @@ window.ROTATION = {
      "slot": 60,
      "species": "Clauncher",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -2277,7 +2277,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Gothorita",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -11225,7 +11225,7 @@ window.ROTATION = {
      "slot": 316,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
