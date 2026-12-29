@@ -4532,7 +4532,7 @@ window.ROTATION = {
      "slot": 264,
      "species": "Charmander",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -11378,8 +11378,24 @@ window.ROTATION = {
      "slot": 321,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 30,
-     "statsVariants": 2,
+     "hosted": 31,
+     "stats": {
+      "gender": "Male",
+      "nature": "Serious",
+      "ability": "Regenerator",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
