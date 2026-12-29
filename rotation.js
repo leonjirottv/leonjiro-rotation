@@ -2630,7 +2630,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Indeedee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -9970,7 +9970,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Koffing",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
