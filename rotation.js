@@ -2261,9 +2261,24 @@ window.ROTATION = {
      "slot": 129,
      "species": "Goldeen",
      "level": null,
-     "hosted": 8,
-     "approx": true,
-     "statsVariants": 3,
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -5552,7 +5567,7 @@ window.ROTATION = {
      "slot": 306,
      "species": "Steenee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -12524,7 +12539,7 @@ window.ROTATION = {
      "slot": 352,
      "species": "Toxel",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
