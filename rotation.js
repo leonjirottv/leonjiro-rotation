@@ -4212,7 +4212,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Remoraid",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -10751,7 +10751,24 @@ window.ROTATION = {
      "slot": 303,
      "species": "Scizor",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Technician",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
