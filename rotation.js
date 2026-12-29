@@ -1816,8 +1816,24 @@ window.ROTATION = {
      "slot": 108,
      "species": "Exeggcute",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3,
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       30,
+       31,
+       31,
+       31,
+       30
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11088,7 +11104,7 @@ window.ROTATION = {
      "slot": 313,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 25,
+     "hosted": 26,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
