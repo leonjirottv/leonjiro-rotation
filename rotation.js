@@ -1058,7 +1058,7 @@ window.ROTATION = {
      "slot": 62,
      "species": "Cleffa",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -1336,7 +1336,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Darumaka",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -10212,7 +10212,7 @@ window.ROTATION = {
      "slot": 302,
      "species": "Sableye",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10226,7 +10226,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
