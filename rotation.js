@@ -2082,28 +2082,27 @@ window.ROTATION = {
     },
     {
      "slot": 117,
-     "species": "Foongus",
+     "species": "Charmander",
      "level": null,
-     "hosted": 8,
-     "approx": true,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Regenerator",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
       "ivs": [
-       29,
+       30,
        31,
-       29,
-       20,
-       27,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
-     "variant": "F"
+     "variant": "M"
     },
     {
      "slot": 118,
@@ -3258,7 +3257,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Charmander",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -8781,7 +8780,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Growlithe",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
