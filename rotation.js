@@ -3795,23 +3795,23 @@ window.ROTATION = {
      "slot": 240,
      "species": "Petilil",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Impish",
       "ability": "Chlorophyll",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       29,
        31,
        31,
        31,
-       30,
-       24
+       31,
+       31,
+       31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "square",
-      "stars": 3
+      "gmax": false
      },
      "variant": "F"
     },
@@ -9011,7 +9011,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Milcery",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
