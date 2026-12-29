@@ -4650,27 +4650,27 @@ window.ROTATION = {
     },
     {
      "slot": 269,
-     "species": "Sandaconda",
+     "species": "Charmander",
      "level": null,
-     "hosted": 6,
+     "hosted": 2,
      "stats": {
-      "gender": "Female",
-      "nature": "Adamant",
-      "ability": "Sand Veil",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
-     "variant": "F"
+     "variant": "M"
     },
     {
      "slot": 270,
@@ -11498,9 +11498,25 @@ window.ROTATION = {
      "slot": 326,
      "species": "Snorunt",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "variant": "M",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 327,
