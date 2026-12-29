@@ -4544,7 +4544,7 @@ window.ROTATION = {
      "slot": 293,
      "species": "Skorupi",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -9167,7 +9167,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Luxio",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "M"
     },
     {
@@ -9929,7 +9929,7 @@ window.ROTATION = {
      "slot": 258,
      "species": "Phantump",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -9937,7 +9937,7 @@ window.ROTATION = {
      "slot": 259,
      "species": "Pidove",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -10647,7 +10647,7 @@ window.ROTATION = {
      "slot": 316,
      "species": "Shiinotic",
      "level": null,
-     "hosted": 4,
+     "hosted": 0,
      "stats": {
       "ability": "Illuminate",
       "abilityHidden": false,
@@ -10671,7 +10671,7 @@ window.ROTATION = {
      "slot": 317,
      "species": "Shinx",
      "level": null,
-     "hosted": 18,
+     "hosted": 0,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -10679,7 +10679,7 @@ window.ROTATION = {
      "slot": 318,
      "species": "Shuckle",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "variant": "F"
     },
     {
@@ -11049,12 +11049,12 @@ window.ROTATION = {
      "slot": 347,
      "species": "Tangrowth",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Regenerator",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11063,9 +11063,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11468,7 +11468,7 @@ window.ROTATION = {
      "slot": 372,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -11476,7 +11476,7 @@ window.ROTATION = {
      "slot": 373,
      "species": "Venipede",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 2,
      "variant": "F"
     },
