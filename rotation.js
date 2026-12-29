@@ -3523,7 +3523,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Milcery",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -10354,7 +10354,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Pikachu",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
