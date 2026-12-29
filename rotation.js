@@ -2812,22 +2812,22 @@ window.ROTATION = {
      "slot": 171,
      "species": "Karrablast",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
+      "nature": "Hasty",
       "ability": "Shed Skin",
       "abilityHidden": false,
       "ivs": [
-       25,
-       18,
-       30,
-       30,
-       30,
+       31,
+       28,
+       29,
+       31,
+       31,
        31
       ],
       "stars": 2,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -7243,8 +7243,24 @@ window.ROTATION = {
      "slot": 92,
      "species": "Dreepy",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
