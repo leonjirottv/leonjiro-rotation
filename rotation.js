@@ -3574,8 +3574,7 @@ window.ROTATION = {
      "species": "Ninetales",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2,
-     "variant": "M"
+     "statsVariants": 2
     },
     {
      "slot": 225,
@@ -4139,27 +4138,27 @@ window.ROTATION = {
     },
     {
      "slot": 249,
-     "species": "Raichu",
+     "species": "Ninetales",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
-      "gender": "Male",
-      "nature": "Lonely",
-      "ability": "Lightning Rod",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       7,
-       14,
-       31,
-       31
+       13,
+       13,
+       1,
+       15
       ],
-      "stars": 4,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "none",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 250,
@@ -10622,7 +10621,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Sandaconda",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
