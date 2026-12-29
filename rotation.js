@@ -4,7 +4,7 @@ window.ROTATION = {
    "switch": "S3",
    "game": "Sword",
    "count": 361,
-   "known": 347,
+   "known": 348,
    "listChanged": "2026-12-28 14:15:19",
    "slots": [
     {
@@ -3434,7 +3434,27 @@ window.ROTATION = {
     },
     {
      "slot": 206,
-     "species": null
+     "species": "Charmander",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 207,
@@ -12094,12 +12114,12 @@ window.ROTATION = {
      "slot": 338,
      "species": "Swoobat",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
+      "gender": "Female",
+      "nature": "Careful",
       "ability": "Klutz",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12108,9 +12128,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": 5,
       "shiny": "star",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
