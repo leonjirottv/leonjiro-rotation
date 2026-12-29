@@ -4332,12 +4332,12 @@ window.ROTATION = {
      "slot": 257,
      "species": "Rockruff",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Own Tempo",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4346,9 +4346,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -10895,7 +10895,7 @@ window.ROTATION = {
      "slot": 307,
      "species": "Sharpedo",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10919,7 +10919,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Shellder",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
