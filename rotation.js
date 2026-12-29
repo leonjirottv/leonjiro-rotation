@@ -4628,7 +4628,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Charmander",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -11474,9 +11474,25 @@ window.ROTATION = {
      "slot": 325,
      "species": "Snorunt",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       30,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 326,
