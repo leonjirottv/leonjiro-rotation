@@ -2925,8 +2925,24 @@ window.ROTATION = {
      "slot": 175,
      "species": "Klink",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 3
+     "hosted": 15,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Careful",
+      "ability": "Plus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 176,
@@ -6694,8 +6710,24 @@ window.ROTATION = {
      "slot": 54,
      "species": "Cherubi",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 3,
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
