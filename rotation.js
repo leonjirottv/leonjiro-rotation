@@ -5563,7 +5563,7 @@ window.ROTATION = {
      "slot": 354,
      "species": "Wynaut",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -10389,7 +10389,7 @@ window.ROTATION = {
      "slot": 296,
      "species": "Sableye",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10403,7 +10403,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
