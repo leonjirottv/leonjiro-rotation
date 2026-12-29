@@ -4983,26 +4983,25 @@ window.ROTATION = {
     },
     {
      "slot": 278,
-     "species": "Scyther",
+     "species": "Charmander",
      "level": null,
      "hosted": 2,
-     "approx": true,
      "stats": {
-      "ability": "Technician",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Calm",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11969,7 +11968,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Stoutland",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
