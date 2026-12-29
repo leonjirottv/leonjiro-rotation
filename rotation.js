@@ -5573,8 +5573,25 @@ window.ROTATION = {
      "slot": 347,
      "species": "Whimsicott",
      "level": null,
-     "hosted": 0,
-     "variant": "M"
+     "hosted": 1,
+     "variant": "M",
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Prankster",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 348,
@@ -8690,8 +8707,24 @@ window.ROTATION = {
      "slot": 188,
      "species": "Larvesta",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Flame Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
