@@ -1336,8 +1336,24 @@ window.ROTATION = {
      "slot": 79,
      "species": "Darumaka",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -2636,7 +2652,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -7659,7 +7675,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
