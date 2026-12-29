@@ -4724,7 +4724,7 @@ window.ROTATION = {
      "slot": 272,
      "species": "Charmander",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -11618,8 +11618,24 @@ window.ROTATION = {
      "slot": 329,
      "species": "Spheal",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2,
+     "hosted": 15,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Ice Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
