@@ -5587,7 +5587,7 @@ window.ROTATION = {
      "slot": 353,
      "species": "Wooper",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
