@@ -3256,16 +3256,16 @@ window.ROTATION = {
     },
     {
      "slot": 190,
-     "species": "Loudred",
+     "species": "Charmander",
      "level": null,
-     "hosted": 10,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Rash",
-      "ability": "Soundproof",
+      "nature": "Docile",
+      "ability": "Blaze",
       "abilityHidden": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
@@ -3273,7 +3273,7 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -8781,8 +8781,24 @@ window.ROTATION = {
      "slot": 149,
      "species": "Growlithe",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
