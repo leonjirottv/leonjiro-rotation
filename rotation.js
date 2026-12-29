@@ -5573,7 +5573,7 @@ window.ROTATION = {
      "slot": 347,
      "species": "Whimsicott",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -5812,8 +5812,24 @@ window.ROTATION = {
      "slot": 2,
      "species": "Absol",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 2,
+     "hosted": 16,
+     "stats": {
+      "gender": "Male",
+      "nature": "Modest",
+      "ability": "Justified",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8707,7 +8723,7 @@ window.ROTATION = {
      "slot": 188,
      "species": "Larvesta",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
