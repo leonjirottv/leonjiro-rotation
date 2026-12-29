@@ -3811,7 +3811,7 @@ window.ROTATION = {
      "slot": 240,
      "species": "Petilil",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -9027,7 +9027,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Milcery",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
