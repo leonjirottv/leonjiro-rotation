@@ -4866,7 +4866,7 @@ window.ROTATION = {
      "slot": 271,
      "species": "Sandshrew",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -9840,12 +9840,12 @@ window.ROTATION = {
      "slot": 219,
      "species": "Miltank",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Thick Fat",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -9854,9 +9854,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -9879,7 +9879,7 @@ window.ROTATION = {
      "slot": 222,
      "species": "Minccino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
