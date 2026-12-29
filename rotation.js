@@ -5209,25 +5209,24 @@ window.ROTATION = {
     },
     {
      "slot": 286,
-     "species": "Shuckle",
+     "species": "Charmander",
      "level": null,
-     "hosted": 14,
-     "approx": true,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -9471,7 +9470,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Lunatone",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
