@@ -5346,8 +5346,7 @@ window.ROTATION = {
      "slot": 291,
      "species": "Skarmory",
      "level": null,
-     "hosted": 4,
-     "approx": true,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -5361,7 +5360,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -11029,7 +11028,7 @@ window.ROTATION = {
      "slot": 286,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
