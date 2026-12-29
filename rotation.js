@@ -3217,7 +3217,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Magnezone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -11047,7 +11047,24 @@ window.ROTATION = {
      "slot": 312,
      "species": "Shuckle",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Contrary",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
