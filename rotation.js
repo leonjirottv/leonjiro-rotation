@@ -1336,7 +1336,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Darumaka",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -8472,8 +8472,24 @@ window.ROTATION = {
      "slot": 172,
      "species": "Jellicent",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
