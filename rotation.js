@@ -5576,7 +5576,7 @@ window.ROTATION = {
      "slot": 360,
      "species": "Zorua",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -10056,8 +10056,24 @@ window.ROTATION = {
      "slot": 286,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11565,7 +11581,7 @@ window.ROTATION = {
      "slot": 391,
      "species": "Zoroark",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "variant": "F",
      "stats": {
       "gender": "Female",
