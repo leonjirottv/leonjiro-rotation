@@ -5345,7 +5345,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Unfezant",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -10413,7 +10413,7 @@ window.ROTATION = {
      "slot": 295,
      "species": "Runerigus",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
