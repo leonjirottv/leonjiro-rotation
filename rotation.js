@@ -559,7 +559,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Beldum",
      "level": null,
-     "hosted": 32,
+     "hosted": 34,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -8356,12 +8356,12 @@ window.ROTATION = {
      "slot": 179,
      "species": "Klink",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Gentle",
       "ability": "Plus",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8370,9 +8370,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
+      "stars": null,
       "shiny": "none",
-      "stars": null
+      "gmax": false
      }
     },
     {
