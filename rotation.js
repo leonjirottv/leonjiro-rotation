@@ -5055,11 +5055,27 @@ window.ROTATION = {
     },
     {
      "slot": 281,
-     "species": "Sharpedo",
+     "species": "Charmander",
      "level": null,
      "hosted": 2,
-     "approx": true,
-     "variant": "F"
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 282,
@@ -12054,7 +12070,7 @@ window.ROTATION = {
      "slot": 337,
      "species": "Swinub",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
