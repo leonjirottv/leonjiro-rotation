@@ -2005,7 +2005,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Frillish",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -7042,7 +7042,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Croagunk",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -8932,7 +8932,7 @@ window.ROTATION = {
      "slot": 194,
      "species": "Lileep",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
