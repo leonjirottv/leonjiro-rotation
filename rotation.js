@@ -5481,8 +5481,24 @@ window.ROTATION = {
      "slot": 354,
      "species": "Wynaut",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 4,
+     "hosted": 15,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11605,7 +11621,24 @@ window.ROTATION = {
      "slot": 392,
      "species": "Zorua",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Illusion",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       26,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {

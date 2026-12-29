@@ -262,7 +262,7 @@ a.tab{text-decoration:none;display:inline-block}
   var mk = function(tag, cls, text){ var n=document.createElement(tag); if(cls) n.className=cls; if(text!=null) n.textContent=text; return n; };
   var sid = function(name){ var s = name.toLowerCase().replace(/[^a-z0-9]/g,''); return s==='whitestripedbasculin' ? 'basculin-whitestriped' : s==='paldeanwooper' ? 'wooper-paldea' : s; };
   // Sword and Shield raid dens only hold the Galarian form of these, but the save folders and bot logs use the plain name.
-  var GALAR = {zigzagoon:1, linoone:1};
+  var GALAR = {zigzagoon:1, linoone:1, meowth:1, mrmime:1, yamask:1, darumaka:1, darmanitan:1, farfetchd:1, stunfisk:1, ponyta:1, rapidash:1, corsola:1, weezing:1};   // raid-den checked; not for S/V
   function formName(sp){ return GALAR[String(sp).toLowerCase()] ? 'Galarian '+sp : sp; }
 
   // Live status (current slot + Now Looping label) comes from a separate file on the repo's "data" branch,
@@ -328,11 +328,11 @@ a.tab{text-decoration:none;display:inline-block}
   setInterval(function(){ if(document.visibilityState !== 'hidden') loadStatus(0); }, 75000);
   document.addEventListener('visibilitychange', function(){ if(document.visibilityState === 'visible' && Date.now() - lastLoad > 45000) loadStatus(0); });
 
-  function sprite(name, shiny){
+  function sprite(name, shiny, den){
     var img = new Image();
     img.alt = name; img.loading = 'lazy';
     var id = sid(name);
-    if(GALAR[id]) id += '-galar';
+    if(den && GALAR[id]) id += '-galar';
     var sh = shiny !== false;
     var tries = [
       'https://play.pokemonshowdown.com/sprites/'+(sh?'ani-shiny':'ani')+'/'+id+'.gif',
@@ -687,7 +687,7 @@ a.tab{text-decoration:none;display:inline-block}
         if(d > NOTIFY_AHEAD){ delete notified[k]; return; }
         if(notified[k]) return;
         notified[k] = 1;
-        var e = etaText(s, sp), msg = formName(sp)+' on '+s.switch+' ('+s.game+'): '+e.text;
+        var e = etaText(s, sp), msg = (s.isSV ? sp : formName(sp))+' on '+s.switch+' ('+s.game+'): '+e.text;
         fireAlert(msg);
       });
     });
@@ -818,11 +818,11 @@ a.tab{text-decoration:none;display:inline-block}
     if(cr >= 1 && cr <= 255){ rate = cr; label = 'Custom catch rate'; }
     else if(typed){
       key = (cs.map && cs.map[typed]) || (cs.all && cs.all[typed]) || null;
-      if(key){ rate = CR[key]; label = pretty(key); }
+      if(key){ rate = CR[key]; label = formName(pretty(key)); }
       else { out.appendChild(mk('p','sub','No match yet. Pick a name from the list, or enter a catch rate.')); return; }
     } else { out.appendChild(mk('p','sub','Choose a Pokemon above to see the odds.')); return; }
     var head = mk('div','cres');
-    if(key){ var im = sprite(key, false); head.appendChild(im); }
+    if(key){ var im = sprite(key, false, true); head.appendChild(im); }
     var tx = mk('div'); tx.appendChild(mk('b',null,label));
     tx.appendChild(mk('div','sub','Base catch rate: '+rate+(rate<=30?' (very hard to catch)':rate<=75?' (hard to catch)':rate<=150?' (medium)':' (easy)')));
     head.appendChild(tx); out.appendChild(head);
@@ -885,7 +885,7 @@ a.tab{text-decoration:none;display:inline-block}
       c.appendChild(mk('span','slot','#'+x.slot));
       if(x.species){
         if(x.level) c.appendChild(mk('span','lv','Lv. '+x.level));
-        c.appendChild(sprite(x.species));
+        c.appendChild(sprite(x.species, true, true));
         c.appendChild(mk('div','name',formName(x.species)+(x.variant==='F'?' \u2640':x.variant==='M'?' \u2642':'')));
         addWatchUI(c, s, x);
         if(x.manual){ c.appendChild(mk('div','tag','Just added · not hosted yet')); }
