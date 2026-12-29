@@ -5007,26 +5007,25 @@ window.ROTATION = {
     },
     {
      "slot": 279,
-     "species": "Seaking",
+     "species": "Charmander",
      "level": null,
-     "hosted": 2,
-     "approx": true,
+     "hosted": 1,
      "stats": {
-      "ability": "Lightning Rod",
-      "abilityHidden": true,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Careful",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11992,8 +11991,24 @@ window.ROTATION = {
      "slot": 335,
      "species": "Stufful",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
