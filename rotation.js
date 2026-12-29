@@ -1548,8 +1548,24 @@ window.ROTATION = {
      "slot": 92,
      "species": "Drilbur",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sand Rush",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11692,7 +11708,7 @@ window.ROTATION = {
      "slot": 374,
      "species": "Weavile",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
