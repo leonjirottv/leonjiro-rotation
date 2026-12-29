@@ -8951,7 +8951,25 @@ window.ROTATION = {
      "slot": 161,
      "species": "Herdier",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Intimidate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 162,
@@ -9470,7 +9488,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Lunatone",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
