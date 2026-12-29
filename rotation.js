@@ -4212,8 +4212,25 @@ window.ROTATION = {
      "slot": 252,
      "species": "Remoraid",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 5
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Sniper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 253,
@@ -10710,7 +10727,7 @@ window.ROTATION = {
      "slot": 302,
      "species": "Sandygast",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
