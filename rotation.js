@@ -4029,12 +4029,12 @@ window.ROTATION = {
      "slot": 247,
      "species": "Purrloin",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Impish",
       "ability": "Unburden",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        28,
@@ -4043,9 +4043,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Impish",
+      "stars": 2,
       "shiny": "star",
-      "stars": 2
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11673,7 +11673,7 @@ window.ROTATION = {
      "slot": 378,
      "species": "Whismur",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
