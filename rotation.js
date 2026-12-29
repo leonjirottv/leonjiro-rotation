@@ -4602,27 +4602,27 @@ window.ROTATION = {
     },
     {
      "slot": 267,
-     "species": "Salazzle",
+     "species": "Charmander",
      "level": null,
-     "hosted": 8,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Brave",
-      "ability": "Corrosion",
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
       "abilityHidden": false,
       "ivs": [
-       2,
-       13,
-       2,
-       23,
+       30,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
-     "variant": "F"
+     "variant": "M"
     },
     {
      "slot": 268,
@@ -11426,7 +11426,7 @@ window.ROTATION = {
      "slot": 323,
      "species": "Snom",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
