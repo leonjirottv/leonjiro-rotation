@@ -4428,8 +4428,25 @@ window.ROTATION = {
      "slot": 261,
      "species": "Roserade",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Technician",
+      "abilityHidden": true,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 262,
@@ -11071,7 +11088,7 @@ window.ROTATION = {
      "slot": 313,
      "species": "Sigilyph",
      "level": null,
-     "hosted": 24,
+     "hosted": 25,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
