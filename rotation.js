@@ -4556,7 +4556,7 @@ window.ROTATION = {
      "slot": 265,
      "species": "Charmander",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -11402,8 +11402,24 @@ window.ROTATION = {
      "slot": 322,
      "species": "Smoochum",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2,
+     "hosted": 14,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
