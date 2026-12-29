@@ -3217,12 +3217,12 @@ window.ROTATION = {
      "slot": 199,
      "species": "Magnezone",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Analytic",
-      "abilityHidden": true,
+      "nature": "Lonely",
+      "ability": "Sturdy",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -3231,7 +3231,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -4404,7 +4404,7 @@ window.ROTATION = {
      "slot": 260,
      "species": "Roselia",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -11023,7 +11023,7 @@ window.ROTATION = {
      "slot": 311,
      "species": "Shinx",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
