@@ -3981,8 +3981,25 @@ window.ROTATION = {
      "slot": 245,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2
+     "hosted": 14,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       30,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 246,
@@ -10308,8 +10325,24 @@ window.ROTATION = {
      "slot": 294,
      "species": "Rotom",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Levitate",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 295,
