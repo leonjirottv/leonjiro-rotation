@@ -3509,7 +3509,7 @@ window.ROTATION = {
      "slot": 209,
      "species": "Charmander",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -7369,7 +7369,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Cleffa",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
