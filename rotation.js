@@ -3909,7 +3909,7 @@ window.ROTATION = {
      "slot": 242,
      "species": "Pikachu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
