@@ -4284,10 +4284,10 @@ window.ROTATION = {
      "slot": 255,
      "species": "Ribombee",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
+      "nature": "Lax",
       "ability": "Honey Gather",
       "abilityHidden": false,
       "ivs": [
@@ -4296,10 +4296,10 @@ window.ROTATION = {
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -10855,8 +10855,24 @@ window.ROTATION = {
      "slot": 306,
      "species": "Seismitoad",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2,
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Water Absorb",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
