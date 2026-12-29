@@ -261,6 +261,9 @@ a.tab{text-decoration:none;display:inline-block}
   var el = function(id){ return document.getElementById(id); };
   var mk = function(tag, cls, text){ var n=document.createElement(tag); if(cls) n.className=cls; if(text!=null) n.textContent=text; return n; };
   var sid = function(name){ var s = name.toLowerCase().replace(/[^a-z0-9]/g,''); return s==='whitestripedbasculin' ? 'basculin-whitestriped' : s==='paldeanwooper' ? 'wooper-paldea' : s; };
+  // Sword and Shield raid dens only hold the Galarian form of these, but the save folders and bot logs use the plain name.
+  var GALAR = {zigzagoon:1, linoone:1};
+  function formName(sp){ return GALAR[String(sp).toLowerCase()] ? 'Galarian '+sp : sp; }
 
   // Live status (current slot + Now Looping label) comes from a separate file on the repo's "data" branch,
   // so frequent updates never trigger a Pages rebuild. Falls back to ./status.json when previewing locally.
@@ -329,6 +332,7 @@ a.tab{text-decoration:none;display:inline-block}
     var img = new Image();
     img.alt = name; img.loading = 'lazy';
     var id = sid(name);
+    if(GALAR[id]) id += '-galar';
     var sh = shiny !== false;
     var tries = [
       'https://play.pokemonshowdown.com/sprites/'+(sh?'ani-shiny':'ani')+'/'+id+'.gif',
@@ -510,7 +514,7 @@ a.tab{text-decoration:none;display:inline-block}
     var d = mk('div','now'+(rotating?'':' paused'));
     if(rotating){
       d.appendChild(mk('b',null,'Rotating through the list'));
-      if(cur && cur.species && !cur.approx){ d.appendChild(mk('div','sub','Now hosting: '+cur.species+' (slot '+cur.slot+' of '+s.count+')')); }
+      if(cur && cur.species && !cur.approx){ d.appendChild(mk('div','sub','Now hosting: '+formName(cur.species)+' (slot '+cur.slot+' of '+s.count+')')); }
       else if(cur){ d.appendChild(mk('div','sub','Now hosting: checking... (this list was renumbered after saves were added; it confirms itself as soon as the bot starts the next raid)')); }
       // Up next: only name Pokemon the bot has actually confirmed at that slot, stopping at the first unconfirmed one.
       var nx = [];
@@ -520,7 +524,7 @@ a.tab{text-decoration:none;display:inline-block}
       }
       if(nx.length){
         d.appendChild(mk('div','sub','Up next:'));
-        var row = mk('div','next'); nx.forEach(function(n){ row.appendChild(mk('span','chip',n)); });
+        var row = mk('div','next'); nx.forEach(function(n){ row.appendChild(mk('span','chip',formName(n))); });
         d.appendChild(row);
       } else {
         d.appendChild(mk('div','sub','Up next: not confirmed yet. The list was renumbered, so each slot fills in as the bot hosts it.'));
@@ -683,7 +687,7 @@ a.tab{text-decoration:none;display:inline-block}
         if(d > NOTIFY_AHEAD){ delete notified[k]; return; }
         if(notified[k]) return;
         notified[k] = 1;
-        var e = etaText(s, sp), msg = sp+' on '+s.switch+' ('+s.game+'): '+e.text;
+        var e = etaText(s, sp), msg = formName(sp)+' on '+s.switch+' ('+s.game+'): '+e.text;
         fireAlert(msg);
       });
     });
@@ -876,13 +880,13 @@ a.tab{text-decoration:none;display:inline-block}
     var grid = el('grid'); grid.innerHTML='';
     var shown = 0;
     s.slots.forEach(function(x){
-      if(q && !(x.species && x.species.toLowerCase().indexOf(q)>-1)) return;
+      if(q && !(x.species && formName(x.species).toLowerCase().indexOf(q)>-1)) return;
       var c = mk('div','card'+(x.species?'':' pending')+(x.approx?' approx':'')+((x.slot===s.currentSlot&&!x.pending)?' current':''));
       c.appendChild(mk('span','slot','#'+x.slot));
       if(x.species){
         if(x.level) c.appendChild(mk('span','lv','Lv. '+x.level));
         c.appendChild(sprite(x.species));
-        c.appendChild(mk('div','name',x.species+(x.variant==='F'?' \u2640':x.variant==='M'?' \u2642':'')));
+        c.appendChild(mk('div','name',formName(x.species)+(x.variant==='F'?' \u2640':x.variant==='M'?' \u2642':'')));
         addWatchUI(c, s, x);
         if(x.manual){ c.appendChild(mk('div','tag','Just added · not hosted yet')); }
         else if(x.approx){ c.appendChild(mk('div','tag','Slot # approximate · re-checking')); }
