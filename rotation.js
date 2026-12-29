@@ -4164,8 +4164,25 @@ window.ROTATION = {
      "slot": 250,
      "species": "Ralts",
      "level": null,
-     "hosted": 2,
-     "variant": "F"
+     "hosted": 3,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 251,
