@@ -4656,8 +4656,24 @@ window.ROTATION = {
      "slot": 297,
      "species": "Smoochum",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3,
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -8205,7 +8221,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Impidimp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -8419,7 +8435,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Klink",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -8434,7 +8450,7 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "none",
+      "shiny": "star",
       "gmax": false
      }
     },
