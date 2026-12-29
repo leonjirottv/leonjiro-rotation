@@ -5571,8 +5571,24 @@ window.ROTATION = {
      "slot": 353,
      "species": "Wooper",
      "level": null,
-     "hosted": 11,
-     "statsVariants": 2,
+     "hosted": 13,
+     "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       25,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11643,7 +11659,25 @@ window.ROTATION = {
      "slot": 376,
      "species": "Whimsicott",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 377,
