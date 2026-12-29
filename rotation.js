@@ -2925,7 +2925,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Klink",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -10957,12 +10957,12 @@ window.ROTATION = {
      "slot": 352,
      "species": "Throh",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Mold Breaker",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10971,9 +10971,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
