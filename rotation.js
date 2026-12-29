@@ -4506,26 +4506,27 @@ window.ROTATION = {
     },
     {
      "slot": 263,
-     "species": "Rotom",
+     "species": "Charmander",
      "level": null,
-     "hosted": 6,
+     "hosted": 2,
      "stats": {
-      "ability": "Levitate",
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
-       31,
+       30,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": null
-     }
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 264,
@@ -11337,12 +11338,12 @@ window.ROTATION = {
      "slot": 320,
      "species": "Skuntank",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Stench",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11351,9 +11352,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
