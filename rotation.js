@@ -4380,7 +4380,7 @@ window.ROTATION = {
      "slot": 259,
      "species": "Rolycoly",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10983,7 +10983,7 @@ window.ROTATION = {
      "slot": 310,
      "species": "Shiinotic",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
