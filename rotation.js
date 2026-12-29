@@ -5233,11 +5233,26 @@ window.ROTATION = {
     },
     {
      "slot": 287,
-     "species": "Silicobra",
+     "species": "Charmander",
      "level": null,
-     "hosted": 6,
-     "approx": true,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       30,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8951,7 +8966,7 @@ window.ROTATION = {
      "slot": 161,
      "species": "Herdier",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
