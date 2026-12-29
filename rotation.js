@@ -2277,21 +2277,21 @@ window.ROTATION = {
      "slot": 137,
      "species": "Gothorita",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Female",
-      "nature": "Brave",
-      "ability": "Competitive",
+      "nature": "Rash",
+      "ability": "Frisk",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       9,
-       10,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -11225,8 +11225,24 @@ window.ROTATION = {
      "slot": 316,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
