@@ -12054,8 +12054,24 @@ window.ROTATION = {
      "slot": 337,
      "species": "Swinub",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2,
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       29
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
