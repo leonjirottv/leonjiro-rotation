@@ -4005,8 +4005,25 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2
+     "hosted": 11,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Frisk",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 247,
@@ -10348,8 +10365,24 @@ window.ROTATION = {
      "slot": 295,
      "species": "Runerigus",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Wandering Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
