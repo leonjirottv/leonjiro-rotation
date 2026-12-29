@@ -4704,9 +4704,25 @@ window.ROTATION = {
      "slot": 299,
      "species": "Sneasel",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 300,
@@ -8254,7 +8270,7 @@ window.ROTATION = {
      "slot": 169,
      "species": "Impidimp",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -8468,7 +8484,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Klink",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
