@@ -3885,7 +3885,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Pidove",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
