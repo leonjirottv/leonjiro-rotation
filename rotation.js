@@ -4260,7 +4260,7 @@ window.ROTATION = {
      "slot": 254,
      "species": "Remoraid",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -10831,7 +10831,7 @@ window.ROTATION = {
      "slot": 305,
      "species": "Seaking",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
