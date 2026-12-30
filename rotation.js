@@ -3455,9 +3455,25 @@ window.ROTATION = {
      "slot": 211,
      "species": "MimeJr",
      "level": null,
-     "hosted": 15,
-     "statsVariants": 2,
-     "variant": "M"
+     "hosted": 16,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 212,
@@ -9053,7 +9069,7 @@ window.ROTATION = {
      "slot": 213,
      "species": "Mantyke",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12509,7 +12525,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Blastoise",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
