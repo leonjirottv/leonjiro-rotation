@@ -3663,7 +3663,7 @@ window.ROTATION = {
      "slot": 219,
      "species": "Munna",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -9522,7 +9522,24 @@ window.ROTATION = {
      "slot": 228,
      "species": "Minccino",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Cute Charm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12708,7 +12725,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Baltoy",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -15916,6 +15933,23 @@ window.ROTATION = {
      "species": "Minccino",
      "level": null,
      "hosted": 0,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Cute Charm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
