@@ -3273,8 +3273,24 @@ window.ROTATION = {
      "slot": 185,
      "species": "Lickitung",
      "level": null,
-     "hosted": 24,
-     "statsVariants": 2,
+     "hosted": 25,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8929,7 +8945,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Horsea",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -16286,7 +16302,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Lotad",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
