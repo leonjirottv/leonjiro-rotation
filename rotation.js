@@ -2657,7 +2657,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Haxorus",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -12738,22 +12738,22 @@ window.ROTATION = {
      "slot": 374,
      "species": "Vanillite",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Timid",
       "ability": "Ice Body",
       "abilityHidden": false,
       "ivs": [
-       3,
        31,
-       13,
-       2,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -14156,7 +14156,7 @@ window.ROTATION = {
      "slot": 56,
      "species": "Cinccino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -18640,19 +18640,19 @@ window.ROTATION = {
      "hosted": 0,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Timid",
       "ability": "Ice Body",
       "abilityHidden": false,
       "ivs": [
-       3,
        31,
-       13,
-       2,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
