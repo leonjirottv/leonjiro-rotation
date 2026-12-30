@@ -4955,7 +4955,7 @@ window.ROTATION = {
      "slot": 320,
      "species": "Sylveon",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -12633,7 +12633,7 @@ window.ROTATION = {
      "slot": 378,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -15628,7 +15628,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Goldeen",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
