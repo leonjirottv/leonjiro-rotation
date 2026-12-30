@@ -4893,7 +4893,7 @@ window.ROTATION = {
      "slot": 307,
      "species": "Staryu",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -11206,22 +11206,22 @@ window.ROTATION = {
      "slot": 373,
      "species": "Vanillite",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Timid",
       "ability": "Ice Body",
       "abilityHidden": false,
       "ivs": [
-       3,
        31,
-       13,
-       2,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -16971,7 +16971,7 @@ window.ROTATION = {
      "slot": 357,
      "species": "Togepi",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -17275,19 +17275,19 @@ window.ROTATION = {
      "hosted": 0,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Timid",
       "ability": "Ice Body",
       "abilityHidden": false,
       "ivs": [
-       3,
        31,
-       13,
-       2,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
