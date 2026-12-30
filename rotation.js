@@ -4584,7 +4584,7 @@ window.ROTATION = {
      "slot": 301,
      "species": "Slurpuff",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -9520,8 +9520,25 @@ window.ROTATION = {
      "slot": 275,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 5
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 276,
@@ -16843,7 +16860,24 @@ window.ROTATION = {
      "species": "Pumpkaboo",
      "level": null,
      "hosted": 0,
-     "statsVariants": 5
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 276,
@@ -19536,7 +19570,7 @@ window.ROTATION = {
      "slot": 391,
      "species": "Whismur",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
