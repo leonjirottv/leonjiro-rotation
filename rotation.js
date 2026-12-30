@@ -2756,7 +2756,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Klink",
      "level": null,
-     "hosted": 20,
+     "hosted": 21,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -3836,7 +3836,7 @@ window.ROTATION = {
      "slot": 250,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -11020,7 +11020,7 @@ window.ROTATION = {
      "slot": 375,
      "species": "Unfezant",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -12502,7 +12502,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
