@@ -9989,7 +9989,7 @@ window.ROTATION = {
      "slot": 296,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -17304,7 +17304,7 @@ window.ROTATION = {
      "slot": 356,
      "species": "Throh",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
