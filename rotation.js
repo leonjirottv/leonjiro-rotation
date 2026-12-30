@@ -4085,7 +4085,7 @@ window.ROTATION = {
      "slot": 242,
      "species": "Pidove",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -10360,8 +10360,25 @@ window.ROTATION = {
      "slot": 282,
      "species": "Remoraid",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 4
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 283,
@@ -10369,7 +10386,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 2,
      "variant": "F",
-     "statsVariants": 4
+     "statsVariants": 5
     },
     {
      "slot": 284,
@@ -10377,7 +10394,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 2,
      "variant": "M",
-     "statsVariants": 4
+     "statsVariants": 5
     },
     {
      "slot": 285,
@@ -12868,12 +12885,12 @@ window.ROTATION = {
      "slot": 29,
      "species": "Beartic",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
       "ability": "Snow Cloak",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12882,9 +12899,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -16849,14 +16866,31 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
-     "statsVariants": 4
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 283,
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
-     "statsVariants": 4,
+     "statsVariants": 5,
      "variant": "F"
     },
     {
@@ -16864,7 +16898,7 @@ window.ROTATION = {
      "species": "Remoraid",
      "level": null,
      "hosted": 0,
-     "statsVariants": 4,
+     "statsVariants": 5,
      "variant": "M"
     },
     {
