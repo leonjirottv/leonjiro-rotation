@@ -2007,9 +2007,25 @@ window.ROTATION = {
      "slot": 123,
      "species": "Frillish",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "variant": "M",
-     "statsVariants": 5
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Damp",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 124,
@@ -9973,8 +9989,24 @@ window.ROTATION = {
      "slot": 296,
      "species": "Roggenrola",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -16374,7 +16406,23 @@ window.ROTATION = {
      "species": "Roggenrola",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -17104,7 +17152,7 @@ window.ROTATION = {
      "slot": 347,
      "species": "Stufful",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
