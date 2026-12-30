@@ -5251,7 +5251,7 @@ window.ROTATION = {
      "slot": 326,
      "species": "Toxel",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -6415,9 +6415,25 @@ window.ROTATION = {
      "slot": 40,
      "species": "Budew",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
-     "variant": "M"
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 41,
@@ -11114,7 +11130,7 @@ window.ROTATION = {
      "slot": 363,
      "species": "Tranquill",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -12100,7 +12116,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -12114,7 +12130,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -12484,8 +12500,24 @@ window.ROTATION = {
      "species": "Budew",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
-     "variant": "M"
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 41,
