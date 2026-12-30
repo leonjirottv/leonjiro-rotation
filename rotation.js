@@ -1784,8 +1784,24 @@ window.ROTATION = {
      "slot": 102,
      "species": "Electrike",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -10844,9 +10860,25 @@ window.ROTATION = {
      "slot": 339,
      "species": "Spritzee",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 3,
-     "variant": "M"
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Healer",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 340,
@@ -12363,7 +12395,7 @@ window.ROTATION = {
      "slot": 18,
      "species": "Aron",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -17121,8 +17153,24 @@ window.ROTATION = {
      "species": "Spritzee",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3,
-     "variant": "M"
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Healer",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 340,
