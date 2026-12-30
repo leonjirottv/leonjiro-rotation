@@ -5884,8 +5884,24 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 18,
-     "statsVariants": 3,
+     "hosted": 20,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Rivalry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11770,7 +11786,23 @@ window.ROTATION = {
      "species": "Axew",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Rivalry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12068,7 +12100,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Budew",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
