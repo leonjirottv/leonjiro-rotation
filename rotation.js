@@ -2756,7 +2756,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Klink",
      "level": null,
-     "hosted": 21,
+     "hosted": 22,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -11020,7 +11020,7 @@ window.ROTATION = {
      "slot": 375,
      "species": "Unfezant",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -13080,7 +13080,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
