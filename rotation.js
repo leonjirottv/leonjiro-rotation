@@ -3287,7 +3287,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Metagross",
      "level": null,
-     "hosted": 42,
+     "hosted": 43,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -10823,8 +10823,24 @@ window.ROTATION = {
      "slot": 351,
      "species": "Tentacool",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 12,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
