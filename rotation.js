@@ -3140,12 +3140,12 @@ window.ROTATION = {
      "slot": 176,
      "species": "Klinklang",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Lax",
       "ability": "Plus",
       "abilityHidden": false,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3154,9 +3154,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      }
     },
     {
