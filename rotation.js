@@ -1698,8 +1698,24 @@ window.ROTATION = {
      "slot": 106,
      "species": "Electrike",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -8239,15 +8255,31 @@ window.ROTATION = {
      "species": "Indeedee",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 3
     },
     {
      "slot": 175,
      "species": "Indeedee",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Psychic Surge",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 176,
@@ -14396,14 +14428,30 @@ window.ROTATION = {
      "species": "Indeedee",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "statsVariants": 3
     },
     {
      "slot": 175,
      "species": "Indeedee",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Psychic Surge",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -17786,7 +17834,7 @@ window.ROTATION = {
      "slot": 391,
      "species": "Whismur",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
