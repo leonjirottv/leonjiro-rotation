@@ -945,25 +945,25 @@ window.ROTATION = {
      "slot": 49,
      "species": "Caterpie",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Shield Dust",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       29,
+       31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 50,
@@ -8480,8 +8480,24 @@ window.ROTATION = {
      "slot": 143,
      "species": "Golett",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Bold",
+      "ability": "Klutz",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 144,
@@ -15217,7 +15233,23 @@ window.ROTATION = {
      "species": "Golett",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Bold",
+      "ability": "Klutz",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 144,
@@ -18256,8 +18288,24 @@ window.ROTATION = {
      "slot": 345,
      "species": "Swablu",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
