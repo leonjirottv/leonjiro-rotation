@@ -2304,25 +2304,25 @@ window.ROTATION = {
      "slot": 132,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
-      "ability": "Regenerator",
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Cotton Down",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
-       28,
+       31,
        31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 133,
@@ -7913,7 +7913,7 @@ window.ROTATION = {
      "slot": 126,
      "species": "Frillish",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12491,12 +12491,12 @@ window.ROTATION = {
      "slot": 20,
      "species": "Audino",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Healer",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12505,9 +12505,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
