@@ -4851,7 +4851,7 @@ window.ROTATION = {
      "slot": 289,
      "species": "Silicobra",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -10976,8 +10976,24 @@ window.ROTATION = {
      "slot": 325,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -17546,7 +17562,23 @@ window.ROTATION = {
      "species": "Sizzlipede",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -18635,22 +18667,22 @@ window.ROTATION = {
      "slot": 388,
      "species": "Whismur",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
+      "nature": "Timid",
       "ability": "Soundproof",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       28,
-       27,
-       30
+       31,
+       31,
+       31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
