@@ -3194,8 +3194,25 @@ window.ROTATION = {
      "slot": 179,
      "species": "Krabby",
      "level": null,
-     "hosted": 20,
-     "variant": "M"
+     "hosted": 22,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Hyper Cutter",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 180,
@@ -8945,7 +8962,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Horsea",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -15117,12 +15134,12 @@ window.ROTATION = {
      "slot": 128,
      "species": "Gallade",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Justified",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -15131,9 +15148,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -16452,7 +16469,7 @@ window.ROTATION = {
      "slot": 207,
      "species": "Magikarp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
