@@ -559,7 +559,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Beldum",
      "level": null,
-     "hosted": 42,
+     "hosted": 44,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -7129,8 +7129,24 @@ window.ROTATION = {
      "slot": 89,
      "species": "Drampa",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -12283,7 +12299,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -13236,7 +13252,23 @@ window.ROTATION = {
      "species": "Drampa",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
