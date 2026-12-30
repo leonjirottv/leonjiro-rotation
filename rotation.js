@@ -4854,10 +4854,10 @@ window.ROTATION = {
      "slot": 306,
      "species": "Starmie",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
-      "nature": "Timid",
+      "nature": "Quiet",
       "ability": "Analytic",
       "abilityHidden": true,
       "ivs": [
@@ -4868,7 +4868,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -11690,12 +11690,12 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alcremie",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Sweet Veil",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -11704,9 +11704,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "F"
     },
