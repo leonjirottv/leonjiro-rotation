@@ -1296,8 +1296,24 @@ window.ROTATION = {
      "slot": 76,
      "species": "Cufant",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Timid",
+      "ability": "Sheer Force",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8866,7 +8882,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Lotad",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12251,7 +12267,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
