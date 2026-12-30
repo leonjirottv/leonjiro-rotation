@@ -3455,7 +3455,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "MimeJr",
      "level": null,
-     "hosted": 20,
+     "hosted": 21,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6252,7 +6252,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Baltoy",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -12235,8 +12235,25 @@ window.ROTATION = {
      "slot": 16,
      "species": "Armaldo",
      "level": null,
-     "hosted": 0,
-     "variant": "F"
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Swift Swim",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 17,
