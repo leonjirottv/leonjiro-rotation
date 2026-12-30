@@ -5035,8 +5035,24 @@ window.ROTATION = {
      "slot": 322,
      "species": "Tentacruel",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -10792,12 +10808,12 @@ window.ROTATION = {
      "slot": 354,
      "species": "Tauros",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Anger Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10806,9 +10822,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -14710,21 +14726,21 @@ window.ROTATION = {
      "slot": 183,
      "species": "Karrablast",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Sassy",
+      "nature": "Hasty",
       "ability": "Swarm",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       29,
-       30,
-       22,
-       26
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
