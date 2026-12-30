@@ -4816,7 +4816,7 @@ window.ROTATION = {
      "slot": 319,
      "species": "Swoobat",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -10691,7 +10691,7 @@ window.ROTATION = {
      "slot": 364,
      "species": "Toxel",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -13079,7 +13079,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Dratini",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
