@@ -4171,7 +4171,7 @@ window.ROTATION = {
      "slot": 257,
      "species": "Riolu",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11238,7 +11238,7 @@ window.ROTATION = {
      "slot": 373,
      "species": "Vanillite",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -17051,7 +17051,7 @@ window.ROTATION = {
      "slot": 357,
      "species": "Togepi",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
