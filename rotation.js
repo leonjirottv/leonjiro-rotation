@@ -6548,7 +6548,7 @@ window.ROTATION = {
      "slot": 316,
      "species": "Swirlix",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12974,12 +12974,12 @@ window.ROTATION = {
      "slot": 371,
      "species": "Tyrunt",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Strong Jaw",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12988,9 +12988,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -13516,7 +13516,7 @@ window.ROTATION = {
    "switch": "S7",
    "game": "Shield",
    "count": 404,
-   "known": 67,
+   "known": 68,
    "listChanged": "2026-12-30 11:12:25",
    "slots": [
     {
@@ -14131,7 +14131,27 @@ window.ROTATION = {
     },
     {
      "slot": 39,
-     "species": null
+     "species": "Bounsweet",
+     "level": null,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 40,
