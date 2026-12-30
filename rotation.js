@@ -4783,7 +4783,7 @@ window.ROTATION = {
      "slot": 303,
      "species": "Snorlax",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -10794,7 +10794,7 @@ window.ROTATION = {
      "slot": 355,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -15894,12 +15894,12 @@ window.ROTATION = {
      "slot": 252,
      "species": "Oranguru",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Symbiosis",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -15908,9 +15908,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
