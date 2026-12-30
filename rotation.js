@@ -3455,7 +3455,7 @@ window.ROTATION = {
      "slot": 211,
      "species": "MimeJr",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11742,8 +11742,24 @@ window.ROTATION = {
      "slot": 396,
      "species": "Wynaut",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12525,7 +12541,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Blastoise",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
@@ -17922,7 +17938,23 @@ window.ROTATION = {
      "species": "Wynaut",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
