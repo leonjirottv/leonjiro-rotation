@@ -1652,7 +1652,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Druddigon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -9666,7 +9666,7 @@ window.ROTATION = {
      "slot": 236,
      "species": "Natu",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12844,7 +12844,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Basculin",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -12858,7 +12858,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
