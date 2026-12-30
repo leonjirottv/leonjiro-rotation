@@ -3631,8 +3631,24 @@ window.ROTATION = {
      "slot": 217,
      "species": "Mudbray",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2,
+     "hosted": 13,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Own Tempo",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11793,8 +11809,24 @@ window.ROTATION = {
      "slot": 382,
      "species": "Wailmer",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -12748,7 +12780,7 @@ window.ROTATION = {
      "slot": 26,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
