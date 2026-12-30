@@ -1965,7 +1965,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Frillish",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -3153,12 +3153,12 @@ window.ROTATION = {
      "slot": 199,
      "species": "Magnezone",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
-      "nature": "Naive",
-      "ability": "Analytic",
-      "abilityHidden": true,
+      "nature": "Lonely",
+      "ability": "Sturdy",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -3167,7 +3167,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7320,8 +7320,24 @@ window.ROTATION = {
      "slot": 112,
      "species": "Elgyem",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Telepathy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
