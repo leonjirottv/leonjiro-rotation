@@ -818,25 +818,25 @@ window.ROTATION = {
      "slot": 43,
      "species": "Bunnelby",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
-      "ability": "Cheek Pouch",
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Pickup",
       "abilityHidden": false,
       "ivs": [
-       3,
-       18,
-       4,
-       11,
        31,
-       5
+       31,
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 44,
@@ -6922,8 +6922,24 @@ window.ROTATION = {
      "slot": 66,
      "species": "Corphish",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 4,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Hyper Cutter",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12622,7 +12638,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Blastoise",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
@@ -13121,7 +13137,23 @@ window.ROTATION = {
      "species": "Corphish",
      "level": null,
      "hosted": 0,
-     "statsVariants": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Hyper Cutter",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
