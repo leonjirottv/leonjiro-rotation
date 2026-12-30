@@ -4924,12 +4924,12 @@ window.ROTATION = {
      "slot": 309,
      "species": "Stonjourner",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
+      "nature": "Lax",
       "ability": "Power Spot",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4938,7 +4938,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -7813,7 +7813,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Gible",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -11891,7 +11891,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Appletun",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -11915,8 +11915,25 @@ window.ROTATION = {
      "slot": 12,
      "species": "Appletun",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Thick Fat",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "F"
     },
     {
      "slot": 13,
