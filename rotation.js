@@ -2836,7 +2836,7 @@ window.ROTATION = {
      "slot": 179,
      "species": "Klink",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -6488,7 +6488,7 @@ window.ROTATION = {
      "species": "Charmander",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "statsVariants": 3,
      "variant": "F"
     },
     {
@@ -10539,7 +10539,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Smoochum",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -12711,8 +12711,24 @@ window.ROTATION = {
      "slot": 53,
      "species": "Charmander",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
