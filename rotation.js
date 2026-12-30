@@ -3869,7 +3869,7 @@ window.ROTATION = {
      "slot": 239,
      "species": "Passimian",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -12299,7 +12299,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
