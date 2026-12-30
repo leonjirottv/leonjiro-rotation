@@ -1264,23 +1264,23 @@ window.ROTATION = {
      "slot": 74,
      "species": "Cubchoo",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "ability": "Slush Rush",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Timid",
+      "ability": "Snow Cloak",
+      "abilityHidden": false,
       "ivs": [
-       30,
-       31,
-       28,
        31,
        31,
-       28
+       31,
+       31,
+       31,
+       31
       ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": 2
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "F"
     },
@@ -6611,12 +6611,12 @@ window.ROTATION = {
      "slot": 57,
      "species": "Claydol",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
       "ability": "Levitate",
       "abilityHidden": true,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6625,9 +6625,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -12267,7 +12267,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -12399,14 +12399,14 @@ window.ROTATION = {
      "slot": 39,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Brave",
-      "ability": "Oblivious",
+      "nature": "Careful",
+      "ability": "Leaf Guard",
       "abilityHidden": false,
       "ivs": [
-       28,
+       31,
        31,
        31,
        31,
@@ -12702,10 +12702,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
       "ability": "Levitate",
       "abilityHidden": true,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12714,9 +12714,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
