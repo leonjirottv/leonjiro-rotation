@@ -3821,7 +3821,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Palpitoad",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7813,21 +7813,21 @@ window.ROTATION = {
      "slot": 136,
      "species": "Gible",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
+      "nature": "Hasty",
       "ability": "Sand Veil",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
        31,
        31,
-       5
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -11891,8 +11891,25 @@ window.ROTATION = {
      "slot": 11,
      "species": "Appletun",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Gluttony",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 12,
