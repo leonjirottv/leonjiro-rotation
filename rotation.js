@@ -1248,7 +1248,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Cottonee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -14931,7 +14931,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Goldeen",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
