@@ -2007,7 +2007,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Frillish",
      "level": null,
-     "hosted": 18,
+     "hosted": 20,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -7050,7 +7050,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Dratini",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -17152,7 +17152,7 @@ window.ROTATION = {
      "slot": 347,
      "species": "Stufful",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
