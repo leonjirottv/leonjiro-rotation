@@ -1698,8 +1698,24 @@ window.ROTATION = {
      "slot": 108,
      "species": "Elgyem",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Analytic",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11903,7 +11919,7 @@ window.ROTATION = {
      "slot": 376,
      "species": "Vanillite",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -14495,7 +14511,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Espurr",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
