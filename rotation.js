@@ -3821,12 +3821,12 @@ window.ROTATION = {
      "slot": 237,
      "species": "Palpitoad",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Swift Swim",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3835,9 +3835,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -7909,7 +7909,7 @@ window.ROTATION = {
      "species": "Goldeen",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "statsVariants": 3,
      "variant": "F"
     },
     {
@@ -10976,12 +10976,12 @@ window.ROTATION = {
      "slot": 362,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Technician",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -10990,9 +10990,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "F"
     },
@@ -13894,9 +13894,25 @@ window.ROTATION = {
      "slot": 142,
      "species": "Goldeen",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
-     "variant": "F"
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 143,
@@ -16961,10 +16977,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Technician",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -16973,9 +16989,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "F"
     },
