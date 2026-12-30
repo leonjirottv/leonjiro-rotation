@@ -4294,8 +4294,24 @@ window.ROTATION = {
      "slot": 284,
      "species": "Seedot",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11364,23 +11380,23 @@ window.ROTATION = {
      "slot": 404,
      "species": "Zubat",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
-      "ability": "Infiltrator",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Timid",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       28,
+       31,
        31
       ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "F"
     }
@@ -11681,7 +11697,24 @@ window.ROTATION = {
      "slot": 19,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -17346,21 +17379,21 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
-      "ability": "Infiltrator",
-      "abilityHidden": true,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Timid",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
-       28,
+       31,
        31
       ],
-      "nature": "Mild",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "F"
     }
