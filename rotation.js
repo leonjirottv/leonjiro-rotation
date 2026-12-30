@@ -4938,9 +4938,25 @@ window.ROTATION = {
      "slot": 294,
      "species": "Skorupi",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 3,
-     "variant": "M"
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 295,
@@ -10976,7 +10992,7 @@ window.ROTATION = {
      "slot": 325,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16134,12 +16150,12 @@ window.ROTATION = {
      "slot": 225,
      "species": "Miltank",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Modest",
       "ability": "Thick Fat",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -16148,9 +16164,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Modest",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
