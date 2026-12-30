@@ -2125,7 +2125,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Frillish",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -10444,23 +10444,23 @@ window.ROTATION = {
      "slot": 274,
      "species": "Purrloin",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
-      "ability": "Unburden",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Timid",
+      "ability": "Limber",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       25,
+       31,
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -17113,21 +17113,21 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
-      "ability": "Unburden",
-      "abilityHidden": false,
       "gender": "Female",
-      "gmax": false,
+      "nature": "Timid",
+      "ability": "Limber",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       25,
+       31,
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
