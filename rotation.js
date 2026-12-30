@@ -2215,7 +2215,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Gothitelle",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -7167,7 +7167,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Dunsparce",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
