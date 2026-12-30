@@ -4868,9 +4868,25 @@ window.ROTATION = {
      "slot": 285,
      "species": "Shellos",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
-     "variant": "M"
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sticky Hold",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 286,
@@ -8897,7 +8913,24 @@ window.ROTATION = {
      "slot": 168,
      "species": "Horsea",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -15681,6 +15714,23 @@ window.ROTATION = {
      "species": "Horsea",
      "level": null,
      "hosted": 0,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -16204,8 +16254,24 @@ window.ROTATION = {
      "slot": 198,
      "species": "Lotad",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 4,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
