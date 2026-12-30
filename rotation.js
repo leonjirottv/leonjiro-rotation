@@ -9235,7 +9235,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Magnemite",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
