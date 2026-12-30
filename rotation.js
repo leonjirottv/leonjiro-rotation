@@ -4719,7 +4719,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Solrock",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -12577,7 +12577,7 @@ window.ROTATION = {
      "slot": 377,
      "species": "Vanilluxe",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -14059,12 +14059,12 @@ window.ROTATION = {
      "slot": 49,
      "species": "Chandelure",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Infiltrator",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -14073,9 +14073,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
