@@ -3320,7 +3320,7 @@ window.ROTATION = {
      "slot": 208,
      "species": "Metagross",
      "level": null,
-     "hosted": 44,
+     "hosted": 45,
      "stats": {
       "gender": "Genderless",
       "nature": "Bashful",
@@ -5683,7 +5683,7 @@ window.ROTATION = {
      "species": "Abra",
      "level": null,
      "hosted": 10,
-     "statsVariants": 3,
+     "statsVariants": 4,
      "variant": "F"
     },
     {
@@ -6146,7 +6146,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -11733,14 +11733,14 @@ window.ROTATION = {
    "game": "Shield",
    "count": 402,
    "known": 402,
-   "listChanged": "",
+   "listChanged": "2026-12-29 22:09:41",
    "slots": [
     {
      "slot": 1,
      "species": "Abra",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3,
+     "statsVariants": 4,
      "variant": "F"
     },
     {
