@@ -2684,8 +2684,24 @@ window.ROTATION = {
      "slot": 165,
      "species": "Jangmoo",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2,
+     "hosted": 14,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -6178,7 +6194,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -12267,7 +12283,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
