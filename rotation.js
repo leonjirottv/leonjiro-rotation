@@ -2282,7 +2282,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Gothita",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
@@ -7933,18 +7933,18 @@ window.ROTATION = {
      "slot": 125,
      "species": "Frillish",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
-      "nature": "Quirky",
+      "nature": "Timid",
       "ability": "Water Absorb",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       23,
-       30,
+       31,
+       31,
        31
       ],
       "stars": null,
