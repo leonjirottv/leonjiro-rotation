@@ -5318,9 +5318,25 @@ window.ROTATION = {
      "slot": 312,
      "species": "Stunky",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3,
-     "variant": "M"
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Stench",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 313,
@@ -9269,7 +9285,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Litwick",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12380,7 +12396,7 @@ window.ROTATION = {
      "slot": 399,
      "species": "Yamper",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18090,7 +18106,7 @@ window.ROTATION = {
      "slot": 351,
      "species": "Tauros",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
