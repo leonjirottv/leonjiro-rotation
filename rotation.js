@@ -2652,12 +2652,12 @@ window.ROTATION = {
      "slot": 172,
      "species": "Joltik",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
+      "gender": "Male",
+      "nature": "Timid",
       "ability": "Compound Eyes",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2666,9 +2666,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -10792,12 +10792,12 @@ window.ROTATION = {
      "slot": 356,
      "species": "Throh",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Mold Breaker",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10806,9 +10806,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -13274,7 +13274,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Dratini",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -17226,10 +17226,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Mold Breaker",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -17238,9 +17238,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
