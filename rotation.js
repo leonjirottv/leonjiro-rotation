@@ -2328,7 +2328,7 @@ window.ROTATION = {
      "slot": 133,
      "species": "Gothita",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7547,22 +7547,22 @@ window.ROTATION = {
      "slot": 104,
      "species": "Duskull",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
-      "nature": "Brave",
+      "nature": "Timid",
       "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
-       22,
-       30,
-       22,
-       20,
-       30,
+       31,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -12532,7 +12532,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Aurorus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -13879,19 +13879,19 @@ window.ROTATION = {
      "hosted": 0,
      "stats": {
       "gender": "Female",
-      "nature": "Brave",
+      "nature": "Timid",
       "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
-       22,
-       30,
-       22,
-       20,
-       30,
+       31,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
