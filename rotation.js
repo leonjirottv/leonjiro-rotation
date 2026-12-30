@@ -4482,12 +4482,12 @@ window.ROTATION = {
      "slot": 292,
      "species": "Shuckle",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Contrary",
-      "abilityHidden": true,
+      "nature": "Lax",
+      "ability": "Gluttony",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -4496,7 +4496,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -7734,7 +7734,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Goldeen",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -14099,8 +14099,24 @@ window.ROTATION = {
      "slot": 50,
      "species": "Chansey",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
