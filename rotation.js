@@ -5251,8 +5251,25 @@ window.ROTATION = {
      "slot": 326,
      "species": "Toxel",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2
+     "hosted": 13,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       28,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 2,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 327,
@@ -11097,12 +11114,12 @@ window.ROTATION = {
      "slot": 363,
      "species": "Tranquill",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Big Pecks",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11111,9 +11128,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": 3,
       "shiny": "star",
-      "stars": 3
+      "gmax": false
      },
      "variant": "M"
     },
@@ -12060,7 +12077,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctovish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -17213,10 +17230,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Male",
+      "nature": "Calm",
       "ability": "Big Pecks",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -17225,9 +17242,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": 3,
       "shiny": "star",
-      "stars": 3
+      "gmax": false
      },
      "variant": "M"
     },
