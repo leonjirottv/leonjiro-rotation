@@ -1005,9 +1005,25 @@ window.ROTATION = {
      "slot": 55,
      "species": "Charmander",
      "level": null,
-     "hosted": 18,
-     "statsVariants": 2,
-     "variant": "M"
+     "hosted": 19,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Blaze",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 56,
@@ -7061,9 +7077,25 @@ window.ROTATION = {
      "slot": 59,
      "species": "Clobbopus",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
-     "variant": "M"
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Limber",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 60,
@@ -12263,7 +12295,7 @@ window.ROTATION = {
      "species": "Wingull",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2,
+     "statsVariants": 3,
      "variant": "F"
     },
     {
@@ -13699,8 +13731,24 @@ window.ROTATION = {
      "species": "Clobbopus",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
-     "variant": "M"
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Limber",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 60,
@@ -18977,8 +19025,24 @@ window.ROTATION = {
      "slot": 390,
      "species": "Wingull",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
