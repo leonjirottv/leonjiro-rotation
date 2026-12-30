@@ -7734,9 +7734,25 @@ window.ROTATION = {
      "slot": 144,
      "species": "Goldeen",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
-     "variant": "F"
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 145,
@@ -14059,7 +14075,7 @@ window.ROTATION = {
      "slot": 49,
      "species": "Chandelure",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
