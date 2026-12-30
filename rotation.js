@@ -3820,8 +3820,25 @@ window.ROTATION = {
      "slot": 250,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 3
+     "hosted": 16,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 251,
@@ -9744,8 +9761,24 @@ window.ROTATION = {
      "slot": 298,
      "species": "Rookidee",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -14606,6 +14639,14 @@ window.ROTATION = {
      "slot": 193,
      "species": "Larvesta",
      "level": null,
+     "hosted": 0,
+     "statsVariants": 2,
+     "variant": "F"
+    },
+    {
+     "slot": 194,
+     "species": "Larvitar",
+     "level": null,
      "hosted": 4,
      "stats": {
       "gender": "Female",
@@ -14624,14 +14665,6 @@ window.ROTATION = {
       "shiny": "star",
       "gmax": false
      },
-     "variant": "F"
-    },
-    {
-     "slot": 194,
-     "species": "Larvitar",
-     "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
      "variant": "F"
     },
     {
@@ -14694,6 +14727,14 @@ window.ROTATION = {
      "slot": 200,
      "species": "Litwick",
      "level": null,
+     "hosted": 0,
+     "statsVariants": 3,
+     "variant": "F"
+    },
+    {
+     "slot": 201,
+     "species": "Lotad",
+     "level": null,
      "hosted": 4,
      "stats": {
       "gender": "Female",
@@ -14712,14 +14753,6 @@ window.ROTATION = {
       "shiny": "star",
       "gmax": false
      },
-     "variant": "F"
-    },
-    {
-     "slot": 201,
-     "species": "Lotad",
-     "level": null,
-     "hosted": 0,
-     "statsVariants": 4,
      "variant": "F"
     },
     {
@@ -14758,6 +14791,30 @@ window.ROTATION = {
      "slot": 204,
      "species": "Ludicolo",
      "level": null,
+     "hosted": 0,
+     "stats": {
+      "ability": "Rain Dish",
+      "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "nature": "Lax",
+      "shiny": "star",
+      "stars": 5
+     },
+     "variant": "F"
+    },
+    {
+     "slot": 205,
+     "species": "Lunatone",
+     "level": null,
      "hosted": 5,
      "stats": {
       "gender": "Genderless",
@@ -14774,29 +14831,6 @@ window.ROTATION = {
       ],
       "stars": 5,
       "shiny": "star",
-      "gmax": false
-     }
-    },
-    {
-     "slot": 205,
-     "species": "Lunatone",
-     "level": null,
-     "hosted": 0,
-     "stats": {
-      "gender": "Genderless",
-      "nature": "Lax",
-      "ability": "Levitate",
-      "abilityHidden": false,
-      "ivs": [
-       31,
-       21,
-       31,
-       31,
-       31,
-       31
-      ],
-      "stars": 5,
-      "shiny": "square",
       "gmax": false
      }
     },
@@ -15716,22 +15750,22 @@ window.ROTATION = {
      "slot": 270,
      "species": "Poliwag",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Mild",
+      "nature": "Timid",
       "ability": "Water Absorb",
       "abilityHidden": false,
       "ivs": [
-       25,
-       29,
        31,
-       20,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -16094,7 +16128,23 @@ window.ROTATION = {
      "species": "Rookidee",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
