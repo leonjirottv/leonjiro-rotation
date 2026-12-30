@@ -1376,7 +1376,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Deino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -11815,7 +11815,7 @@ window.ROTATION = {
      "slot": 398,
      "species": "Yamper",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
