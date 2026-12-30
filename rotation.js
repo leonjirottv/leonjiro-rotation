@@ -1037,8 +1037,24 @@ window.ROTATION = {
      "slot": 57,
      "species": "Chewtle",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 3,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Strong Jaw",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -6922,7 +6938,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Corphish",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -17763,7 +17779,7 @@ window.ROTATION = {
      "slot": 378,
      "species": "Venusaur",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
