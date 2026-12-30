@@ -4524,7 +4524,7 @@ window.ROTATION = {
      "slot": 284,
      "species": "Shedinja",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Timid",
@@ -6200,7 +6200,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 13,
+     "hosted": 15,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -12642,7 +12642,7 @@ window.ROTATION = {
      "slot": 201,
      "species": "Lunatone",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
