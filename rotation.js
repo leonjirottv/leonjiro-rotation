@@ -2638,23 +2638,23 @@ window.ROTATION = {
      "slot": 155,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Sand Stream",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       18,
        31,
        31,
        31,
-       28,
+       31,
+       31,
        31
       ],
-      "nature": "Quirky",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "F"
     },
@@ -9656,8 +9656,24 @@ window.ROTATION = {
      "slot": 241,
      "species": "NidoranM",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -12620,7 +12636,24 @@ window.ROTATION = {
      "slot": 24,
      "species": "Azurill",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Thick Fat",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -16001,7 +16034,23 @@ window.ROTATION = {
      "species": "NidoranM",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Gentle",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
