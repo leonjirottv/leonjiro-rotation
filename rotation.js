@@ -2790,8 +2790,25 @@ window.ROTATION = {
      "slot": 162,
      "species": "Indeedee",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Psychic Surge",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 163,
@@ -12259,9 +12276,25 @@ window.ROTATION = {
      "slot": 394,
      "species": "Woobat",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
-     "variant": "F"
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Unaware",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 395,
@@ -18878,8 +18911,24 @@ window.ROTATION = {
      "species": "Woobat",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
-     "variant": "F"
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Unaware",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 395,
