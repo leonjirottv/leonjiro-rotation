@@ -2304,7 +2304,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -2328,22 +2328,22 @@ window.ROTATION = {
      "slot": 133,
      "species": "Gothita",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Competitive",
+      "nature": "Timid",
+      "ability": "Frisk",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -8781,8 +8781,25 @@ window.ROTATION = {
      "slot": 180,
      "species": "Karrablast",
      "level": null,
-     "hosted": 0,
-     "variant": "F"
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 181,
@@ -12491,7 +12508,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Audino",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -12515,12 +12532,12 @@ window.ROTATION = {
      "slot": 21,
      "species": "Aurorus",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Mild",
       "ability": "Refrigerate",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12529,9 +12546,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Mild",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -15093,7 +15110,24 @@ window.ROTATION = {
      "species": "Karrablast",
      "level": null,
      "hosted": 0,
-     "variant": "F"
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 181,
