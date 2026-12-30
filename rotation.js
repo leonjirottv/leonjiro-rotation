@@ -448,7 +448,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Bagon",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -16971,7 +16971,7 @@ window.ROTATION = {
      "slot": 357,
      "species": "Togepi",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
