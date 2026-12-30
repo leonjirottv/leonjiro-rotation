@@ -5831,7 +5831,24 @@ window.ROTATION = {
      "slot": 353,
      "species": "Wooloo",
      "level": null,
-     "hosted": 30,
+     "hosted": 32,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9218,8 +9235,24 @@ window.ROTATION = {
      "slot": 208,
      "species": "Magnemite",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2
+     "hosted": 13,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Gentle",
+      "ability": "Magnet Pull",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 209,
