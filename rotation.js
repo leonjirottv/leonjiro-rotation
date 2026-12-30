@@ -4900,12 +4900,12 @@ window.ROTATION = {
      "slot": 308,
      "species": "Steenee",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Sassy",
       "ability": "Leaf Guard",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -4914,9 +4914,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -11443,7 +11443,7 @@ window.ROTATION = {
      "slot": 393,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -13734,7 +13734,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Gible",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
