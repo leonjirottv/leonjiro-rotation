@@ -2125,7 +2125,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Frillish",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -5350,7 +5350,7 @@ window.ROTATION = {
      "slot": 314,
      "species": "Swirlix",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -9633,7 +9633,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Mienfoo",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -14595,7 +14595,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Espurr",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
