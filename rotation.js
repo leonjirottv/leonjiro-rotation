@@ -8913,7 +8913,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Horsea",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
