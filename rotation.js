@@ -1107,21 +1107,21 @@ window.ROTATION = {
      "slot": 60,
      "species": "Clauncher",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
-      "nature": "Hardy",
+      "nature": "Hasty",
       "ability": "Mega Launcher",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -12110,8 +12110,25 @@ window.ROTATION = {
      "slot": 366,
      "species": "Trubbish",
      "level": null,
-     "hosted": 2,
-     "variant": "F"
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Aftermath",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 367,
@@ -13589,7 +13606,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Bisharp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -19056,7 +19073,24 @@ window.ROTATION = {
      "species": "Trubbish",
      "level": null,
      "hosted": 0,
-     "variant": "F"
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Aftermath",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 367,
