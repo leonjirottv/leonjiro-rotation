@@ -4584,7 +4584,24 @@ window.ROTATION = {
      "slot": 301,
      "species": "Slurpuff",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -9510,7 +9527,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -13351,7 +13368,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
