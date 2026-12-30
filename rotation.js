@@ -5199,8 +5199,24 @@ window.ROTATION = {
      "slot": 311,
      "species": "Stunky",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3,
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Aftermath",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       27,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8336,7 +8352,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Growlithe",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
