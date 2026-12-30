@@ -1299,8 +1299,24 @@ window.ROTATION = {
      "slot": 81,
      "species": "Darumaka",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 3,
+     "hosted": 12,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Inner Focus",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -7734,7 +7750,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Goldeen",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -20899,7 +20915,7 @@ window.ROTATION = {
      "slot": 397,
      "species": "Woobat",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
