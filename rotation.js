@@ -5571,9 +5571,25 @@ window.ROTATION = {
      "slot": 353,
      "species": "Woobat",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 3,
-     "variant": "M"
+     "hosted": 15,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Unaware",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 354,
@@ -11867,7 +11883,7 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aerodactyl",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
