@@ -4893,7 +4893,7 @@ window.ROTATION = {
      "slot": 307,
      "species": "Staryu",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -6133,7 +6133,7 @@ window.ROTATION = {
      "species": "Axew",
      "level": null,
      "hosted": 18,
-     "statsVariants": 2,
+     "statsVariants": 3,
      "variant": "F"
     },
     {
@@ -7175,9 +7175,25 @@ window.ROTATION = {
      "slot": 95,
      "species": "Drifloon",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "M",
-     "statsVariants": 4
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Aftermath",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 96,
@@ -12168,8 +12184,24 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Rivalry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -13229,7 +13261,23 @@ window.ROTATION = {
      "species": "Drifloon",
      "level": null,
      "hosted": 0,
-     "statsVariants": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Aftermath",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
