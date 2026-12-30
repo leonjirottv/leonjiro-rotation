@@ -3924,7 +3924,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -10816,7 +10816,7 @@ window.ROTATION = {
      "slot": 357,
      "species": "Timburr",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -17104,8 +17104,24 @@ window.ROTATION = {
      "slot": 347,
      "species": "Stufful",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
