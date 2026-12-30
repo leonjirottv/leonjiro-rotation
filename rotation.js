@@ -1652,12 +1652,12 @@ window.ROTATION = {
      "slot": 93,
      "species": "Druddigon",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Hardy",
       "ability": "Rough Skin",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1666,9 +1666,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hardy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -3631,7 +3631,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Mudbray",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -9666,9 +9666,25 @@ window.ROTATION = {
      "slot": 236,
      "species": "Natu",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
-     "variant": "M"
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 237,
@@ -12804,8 +12820,24 @@ window.ROTATION = {
      "slot": 27,
      "species": "Barboach",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -16109,8 +16141,24 @@ window.ROTATION = {
      "species": "Natu",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
-     "variant": "M"
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 237,
