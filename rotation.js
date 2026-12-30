@@ -4854,7 +4854,7 @@ window.ROTATION = {
      "slot": 306,
      "species": "Starmie",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -5875,23 +5875,7 @@ window.ROTATION = {
      "species": "Altaria",
      "level": null,
      "hosted": 7,
-     "stats": {
-      "ability": "Cloud Nine",
-      "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
-      "ivs": [
-       31,
-       31,
-       31,
-       5,
-       31,
-       31
-      ],
-      "nature": "Naive",
-      "shiny": "square",
-      "stars": null
-     },
+     "statsVariants": 2,
      "variant": "M"
     },
     {
@@ -10847,9 +10831,25 @@ window.ROTATION = {
      "slot": 358,
      "species": "Togepi",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "variant": "F",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 359,
@@ -11714,23 +11714,23 @@ window.ROTATION = {
      "slot": 7,
      "species": "Altaria",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Cloud Nine",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
-       5,
+       31,
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -16686,7 +16686,23 @@ window.ROTATION = {
      "species": "Togepi",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
