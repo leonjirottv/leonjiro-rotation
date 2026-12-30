@@ -6419,10 +6419,10 @@ window.ROTATION = {
      "slot": 303,
      "species": "Snom",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
-      "gender": "Male",
-      "nature": "Gentle",
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Shield Dust",
       "abilityHidden": false,
       "ivs": [
@@ -6431,13 +6431,13 @@ window.ROTATION = {
        31,
        31,
        31,
-       26
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "star",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 304,
@@ -12710,8 +12710,24 @@ window.ROTATION = {
      "slot": 347,
      "species": "Swinub",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -14406,12 +14422,12 @@ window.ROTATION = {
      "slot": 44,
      "species": "Carkol",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Steam Engine",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -14420,9 +14436,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -18659,7 +18675,23 @@ window.ROTATION = {
      "species": "Swinub",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
