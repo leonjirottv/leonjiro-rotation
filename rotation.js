@@ -2638,7 +2638,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Hippopotas",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -9656,7 +9656,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "NidoranM",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -12636,7 +12636,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Azurill",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
