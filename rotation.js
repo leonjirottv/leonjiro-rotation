@@ -3837,21 +3837,21 @@ window.ROTATION = {
      "slot": 239,
      "species": "Passimian",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "nature": "Bashful",
+      "ability": "Receiver",
+      "abilityHidden": false,
       "ivs": [
-       4,
-       11,
        31,
        31,
        31,
-       5
+       31,
+       31,
+       31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -6162,7 +6162,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -12842,8 +12842,25 @@ window.ROTATION = {
      "slot": 67,
      "species": "Corsola",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 68,
