@@ -3663,9 +3663,25 @@ window.ROTATION = {
      "slot": 219,
      "species": "Munna",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2,
-     "variant": "M"
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Forewarn",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 220,
@@ -18183,8 +18199,24 @@ window.ROTATION = {
      "slot": 382,
      "species": "Wailmer",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
