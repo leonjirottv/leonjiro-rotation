@@ -4719,7 +4719,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Solrock",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -4733,7 +4733,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -8609,7 +8609,7 @@ window.ROTATION = {
      "slot": 205,
      "species": "Lunatone",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
@@ -16271,7 +16271,7 @@ window.ROTATION = {
      "slot": 190,
      "species": "Krabby",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
