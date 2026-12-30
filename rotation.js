@@ -4900,7 +4900,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Steenee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -10919,9 +10919,25 @@ window.ROTATION = {
      "slot": 361,
      "species": "Toxel",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
-     "variant": "M"
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Rattled",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 362,
@@ -14510,7 +14526,7 @@ window.ROTATION = {
      "slot": 191,
      "species": "Larvitar",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -16854,8 +16870,24 @@ window.ROTATION = {
      "species": "Toxel",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
-     "variant": "M"
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Rattled",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 362,
