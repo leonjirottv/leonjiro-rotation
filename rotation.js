@@ -6524,7 +6524,7 @@ window.ROTATION = {
      "slot": 315,
      "species": "Sudowoodo",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -12950,8 +12950,24 @@ window.ROTATION = {
      "slot": 370,
      "species": "Tyrogue",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Vital Spirit",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -13500,7 +13516,7 @@ window.ROTATION = {
    "switch": "S7",
    "game": "Shield",
    "count": 404,
-   "known": 66,
+   "known": 67,
    "listChanged": "2026-12-30 11:12:25",
    "slots": [
     {
@@ -14091,7 +14107,27 @@ window.ROTATION = {
     },
     {
      "slot": 38,
-     "species": null
+     "species": "Bouffalant",
+     "level": null,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Reckless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 39,
