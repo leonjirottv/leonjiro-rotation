@@ -3964,7 +3964,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pichu",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6193,12 +6193,12 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alcremie",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Sweet Veil",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -6207,9 +6207,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "F"
     },
@@ -17283,7 +17283,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Rookidee",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
