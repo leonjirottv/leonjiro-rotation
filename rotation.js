@@ -5435,8 +5435,24 @@ window.ROTATION = {
      "slot": 336,
      "species": "Turtonator",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 11,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -12025,8 +12041,24 @@ window.ROTATION = {
      "slot": 398,
      "species": "Woobat",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3,
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Unaware",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -17692,7 +17724,7 @@ window.ROTATION = {
      "slot": 365,
      "species": "Toxel",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
