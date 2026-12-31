@@ -2683,7 +2683,7 @@ window.ROTATION = {
      "slot": 168,
      "species": "Indeedee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -9622,7 +9622,7 @@ window.ROTATION = {
      "slot": 223,
      "species": "Meowth",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -19262,7 +19262,7 @@ window.ROTATION = {
      "slot": 404,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
