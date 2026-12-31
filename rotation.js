@@ -861,8 +861,24 @@ window.ROTATION = {
      "slot": 49,
      "species": "Carvanha",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Rough Skin",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -3566,7 +3582,7 @@ window.ROTATION = {
      "slot": 226,
      "species": "Nickit",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11518,7 +11534,7 @@ window.ROTATION = {
      "slot": 383,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -14559,7 +14575,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Indeedee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
