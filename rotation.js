@@ -6116,8 +6116,24 @@ window.ROTATION = {
      "slot": 357,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 22,
-     "statsVariants": 2,
+     "hosted": 24,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Schooling",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -12137,7 +12153,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 20,
+     "hosted": 21,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -19149,7 +19165,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 26,
+     "hosted": 28,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
