@@ -4316,7 +4316,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Riolu",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6532,7 +6532,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctovish",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -6546,7 +6546,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -14321,7 +14321,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Croagunk",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
