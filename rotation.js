@@ -4100,7 +4100,7 @@ window.ROTATION = {
      "slot": 270,
      "species": "Rufflet",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -9268,21 +9268,21 @@ window.ROTATION = {
      "slot": 233,
      "species": "Morelull",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
-      "nature": "Serious",
+      "nature": "Timid",
       "ability": "Illuminate",
       "abilityHidden": false,
       "ivs": [
        31,
-       29,
+       31,
        31,
        31,
        31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "star",
       "gmax": false
      },
@@ -13424,7 +13424,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alcremie",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -17041,18 +17041,18 @@ window.ROTATION = {
      "hosted": 0,
      "stats": {
       "gender": "Female",
-      "nature": "Serious",
+      "nature": "Timid",
       "ability": "Illuminate",
       "abilityHidden": false,
       "ivs": [
        31,
-       29,
+       31,
        31,
        31,
        31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "star",
       "gmax": false
      },
