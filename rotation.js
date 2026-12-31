@@ -6444,7 +6444,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Appletun",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -14216,7 +14216,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Cottonee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
