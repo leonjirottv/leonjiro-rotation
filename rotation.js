@@ -187,13 +187,13 @@ window.ROTATION = {
      "slot": 9,
      "species": "Amaura",
      "level": null,
-     "hosted": 24,
+     "hosted": 25,
      "variant": "F",
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Snow Warning",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -202,9 +202,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -4212,7 +4212,7 @@ window.ROTATION = {
      "slot": 255,
      "species": "Ninetales",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -6609,7 +6609,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Armaldo",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -14458,7 +14458,7 @@ window.ROTATION = {
      "slot": 76,
      "species": "Crobat",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
