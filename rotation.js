@@ -5315,7 +5315,7 @@ window.ROTATION = {
      "slot": 331,
      "species": "Toxel",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -11864,22 +11864,22 @@ window.ROTATION = {
      "slot": 392,
      "species": "Whismur",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
+      "nature": "Timid",
       "ability": "Soundproof",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       28,
-       27,
-       30
+       31,
+       31,
+       31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
