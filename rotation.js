@@ -4283,7 +4283,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Riolu",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -10131,7 +10131,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -19278,7 +19278,7 @@ window.ROTATION = {
      "slot": 395,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
