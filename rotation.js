@@ -5099,8 +5099,24 @@ window.ROTATION = {
      "slot": 324,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sturdy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11383,10 +11399,10 @@ window.ROTATION = {
      "slot": 380,
      "species": "Venusaur",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Chlorophyll",
       "abilityHidden": true,
       "ivs": [
@@ -11397,11 +11413,11 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 381,
@@ -12514,7 +12530,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Blipbug",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
