@@ -2241,7 +2241,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Golisopod",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -9590,25 +9590,25 @@ window.ROTATION = {
      "slot": 223,
      "species": "Meowth",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Male",
+      "nature": "Impish",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       30
+       31
       ],
-      "nature": "Quiet",
-      "shiny": "star",
-      "stars": null
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
      },
-     "variant": "F"
+     "variant": "M"
     },
     {
      "slot": 224,
@@ -16216,23 +16216,23 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Male",
+      "nature": "Impish",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       30
+       31
       ],
-      "nature": "Quiet",
-      "shiny": "star",
-      "stars": null
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
      },
-     "variant": "F"
+     "variant": "M"
     },
     {
      "slot": 224,
