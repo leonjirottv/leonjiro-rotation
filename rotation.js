@@ -635,7 +635,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Blastoise",
      "level": null,
-     "hosted": 21,
+     "hosted": 22,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -3033,7 +3033,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Krabby",
      "level": null,
-     "hosted": 24,
+     "hosted": 25,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6851,7 +6851,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Blastoise",
      "level": null,
-     "hosted": 21,
+     "hosted": 22,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -18680,7 +18680,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
