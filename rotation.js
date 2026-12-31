@@ -5571,7 +5571,7 @@ window.ROTATION = {
      "slot": 341,
      "species": "Unfezant",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -9021,8 +9021,24 @@ window.ROTATION = {
      "slot": 196,
      "species": "Leafeon",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -13210,12 +13226,12 @@ window.ROTATION = {
      "slot": 58,
      "species": "Cinccino",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Jolly",
-      "ability": "Skill Link",
-      "abilityHidden": true,
+      "nature": "Lax",
+      "ability": "Technician",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -13224,7 +13240,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -15402,7 +15418,23 @@ window.ROTATION = {
      "species": "Leafeon",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bashful",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
