@@ -2241,12 +2241,12 @@ window.ROTATION = {
      "slot": 135,
      "species": "Golisopod",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Emergency Exit",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2255,9 +2255,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -9053,7 +9053,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Kingdra",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -15662,7 +15662,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Kingdra",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
