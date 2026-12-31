@@ -1892,22 +1892,22 @@ window.ROTATION = {
      "slot": 121,
      "species": "Fomantis",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
+      "nature": "Brave",
       "ability": "Leaf Guard",
       "abilityHidden": false,
       "ivs": [
-       29,
        31,
-       20,
-       27,
+       31,
+       31,
+       31,
        31,
        31
       ],
-      "stars": 3,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -8322,7 +8322,7 @@ window.ROTATION = {
      "slot": 188,
      "species": "Klink",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -17905,7 +17905,7 @@ window.ROTATION = {
      "slot": 272,
      "species": "Poliwrath",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
