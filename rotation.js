@@ -1768,7 +1768,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Electrike",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -5827,7 +5827,7 @@ window.ROTATION = {
      "slot": 351,
      "species": "Weavile",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -9037,7 +9037,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Kingdra",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -15470,7 +15470,7 @@ window.ROTATION = {
      "slot": 175,
      "species": "Indeedee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Relaxed",
