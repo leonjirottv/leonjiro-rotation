@@ -1940,7 +1940,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Frillish",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -9804,7 +9804,7 @@ window.ROTATION = {
      "slot": 254,
      "species": "Oddish",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -13456,7 +13456,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alcremie",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -18178,7 +18178,7 @@ window.ROTATION = {
      "slot": 280,
      "species": "Qwilfish",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
