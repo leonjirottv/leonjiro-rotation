@@ -5020,7 +5020,7 @@ window.ROTATION = {
      "slot": 320,
      "species": "Sylveon",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -9588,8 +9588,25 @@ window.ROTATION = {
      "slot": 256,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Frisk",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "F"
     },
     {
      "slot": 257,
@@ -12972,8 +12989,24 @@ window.ROTATION = {
      "slot": 55,
      "species": "Cherubi",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -16138,7 +16171,8 @@ window.ROTATION = {
      "slot": 256,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 0
+     "hosted": 0,
+     "variant": "F"
     },
     {
      "slot": 257,
