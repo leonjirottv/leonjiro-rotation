@@ -5779,7 +5779,7 @@ window.ROTATION = {
      "slot": 349,
      "species": "Wailmer",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -6169,7 +6169,7 @@ window.ROTATION = {
      "slot": 5,
      "species": "Aggron",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -17283,7 +17283,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Rookidee",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
