@@ -5459,8 +5459,24 @@ window.ROTATION = {
      "slot": 337,
      "species": "Tympole",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 4,
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Water Absorb",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -12065,25 +12081,25 @@ window.ROTATION = {
      "slot": 399,
      "species": "Wooper",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
-      "ability": "Water Absorb",
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Damp",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
-       28,
+       31,
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 400,
@@ -18430,29 +18446,29 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
-      "ability": "Water Absorb",
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Damp",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
        31,
-       28,
+       31,
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 400,
      "species": "Wynaut",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
