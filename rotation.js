@@ -5387,7 +5387,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Tranquill",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -11953,7 +11953,7 @@ window.ROTATION = {
      "slot": 395,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -17659,7 +17659,7 @@ window.ROTATION = {
      "slot": 365,
      "species": "Toxel",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
