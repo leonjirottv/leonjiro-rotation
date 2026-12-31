@@ -187,7 +187,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Amaura",
      "level": null,
-     "hosted": 26,
+     "hosted": 28,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -6657,25 +6657,25 @@ window.ROTATION = {
      "slot": 18,
      "species": "Aron",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Rock Head",
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sturdy",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       8,
        31,
-       28
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
-     "variant": "F"
+     "variant": "M"
     },
     {
      "slot": 19,
@@ -14482,7 +14482,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Crustle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
