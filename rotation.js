@@ -5291,12 +5291,12 @@ window.ROTATION = {
      "slot": 330,
      "species": "Toxapex",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
       "ability": "Merciless",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5305,9 +5305,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": 5,
       "shiny": "star",
-      "stars": 5
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11840,12 +11840,12 @@ window.ROTATION = {
      "slot": 391,
      "species": "Whirlipede",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
+      "gender": "Male",
+      "nature": "Rash",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11854,9 +11854,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -15433,7 +15433,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Mantyke",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18122,10 +18122,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Male",
+      "nature": "Rash",
       "ability": "Poison Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -18134,9 +18134,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
