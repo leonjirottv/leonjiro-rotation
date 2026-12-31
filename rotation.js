@@ -1944,22 +1944,22 @@ window.ROTATION = {
      "slot": 115,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Steadfast",
-      "abilityHidden": false,
+      "nature": "Careful",
+      "ability": "Scrappy",
+      "abilityHidden": true,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -3152,7 +3152,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Linoone",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -10003,7 +10003,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "NidoranM",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -17559,7 +17559,7 @@ window.ROTATION = {
      "slot": 292,
      "species": "Riolu",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
