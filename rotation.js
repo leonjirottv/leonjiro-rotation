@@ -3031,19 +3031,19 @@ window.ROTATION = {
      "slot": 188,
      "species": "Leafeon",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
-      "nature": "Careful",
+      "nature": "Hasty",
       "ability": "Leaf Guard",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
-       2,
        31,
        31,
-       30
+       31,
+       31
       ],
       "stars": 5,
       "shiny": "square",
@@ -10629,12 +10629,12 @@ window.ROTATION = {
      "slot": 310,
      "species": "Salazzle",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Oblivious",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10643,9 +10643,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -13314,8 +13314,24 @@ window.ROTATION = {
      "slot": 61,
      "species": "Clobbopus",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Limber",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -17073,10 +17089,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Female",
+      "nature": "Lax",
       "ability": "Oblivious",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -17085,9 +17101,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
