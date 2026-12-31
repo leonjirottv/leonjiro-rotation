@@ -3932,7 +3932,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pichu",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -5440,7 +5440,7 @@ window.ROTATION = {
      "slot": 341,
      "species": "Unfezant",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -11606,7 +11606,7 @@ window.ROTATION = {
      "slot": 384,
      "species": "Vikavolt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -14623,7 +14623,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
