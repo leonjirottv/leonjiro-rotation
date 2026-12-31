@@ -4215,7 +4215,7 @@ window.ROTATION = {
      "slot": 270,
      "species": "Rufflet",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -7882,7 +7882,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Goomy",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -8267,7 +8267,7 @@ window.ROTATION = {
      "slot": 172,
      "species": "Horsea",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -13344,7 +13344,7 @@ window.ROTATION = {
      "slot": 103,
      "species": "Duosion",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
