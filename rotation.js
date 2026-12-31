@@ -5037,7 +5037,7 @@ window.ROTATION = {
      "slot": 320,
      "species": "Sylveon",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -11516,7 +11516,7 @@ window.ROTATION = {
      "slot": 382,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -15135,8 +15135,24 @@ window.ROTATION = {
      "slot": 187,
      "species": "Klink",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Careful",
+      "ability": "Plus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     }
     },
     {
      "slot": 188,
