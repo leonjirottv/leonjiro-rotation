@@ -649,7 +649,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Blissey",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -1659,7 +1659,7 @@ window.ROTATION = {
      "slot": 101,
      "species": "Dunsparce",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -1673,7 +1673,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -8531,7 +8531,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Kingdra",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -12062,25 +12062,25 @@ window.ROTATION = {
      "slot": 18,
      "species": "Aron",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Rock Head",
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sturdy",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       8,
        31,
-       28
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
-     "variant": "F"
+     "variant": "M"
     },
     {
      "slot": 19,
@@ -12149,7 +12149,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Azumarill",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
