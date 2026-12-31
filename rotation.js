@@ -6029,7 +6029,7 @@ window.ROTATION = {
      "slot": 354,
      "species": "Whismur",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6587,7 +6587,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -6601,7 +6601,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -19020,7 +19020,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 20,
+     "hosted": 22,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
