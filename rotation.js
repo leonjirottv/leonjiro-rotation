@@ -2939,7 +2939,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Klink",
      "level": null,
-     "hosted": 26,
+     "hosted": 28,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -11695,12 +11695,12 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Technician",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -11709,9 +11709,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "F"
     },
@@ -18432,10 +18432,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Technician",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -18444,9 +18444,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "F"
     },
@@ -19262,7 +19262,7 @@ window.ROTATION = {
      "slot": 404,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
