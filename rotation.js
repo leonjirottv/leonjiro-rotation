@@ -1848,7 +1848,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Espeon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -11732,7 +11732,7 @@ window.ROTATION = {
      "slot": 379,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -13436,9 +13436,25 @@ window.ROTATION = {
      "slot": 64,
      "species": "Combee",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 4,
-     "variant": "M"
+     "hosted": 1,
+     "variant": "M",
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Honey Gather",
+      "abilityHidden": false,
+      "ivs": [
+       27,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 65,
