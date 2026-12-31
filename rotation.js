@@ -6092,7 +6092,7 @@ window.ROTATION = {
      "slot": 356,
      "species": "Wingull",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6777,7 +6777,7 @@ window.ROTATION = {
      "slot": 21,
      "species": "Aurorus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -14618,7 +14618,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
