@@ -5267,7 +5267,7 @@ window.ROTATION = {
      "slot": 329,
      "species": "Torkoal",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -11816,7 +11816,7 @@ window.ROTATION = {
      "slot": 390,
      "species": "Whimsicott",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -15433,7 +15433,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Mantyke",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
