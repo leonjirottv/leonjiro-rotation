@@ -3932,7 +3932,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pichu",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11630,8 +11630,24 @@ window.ROTATION = {
      "slot": 385,
      "species": "Vullaby",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Big Pecks",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -14623,7 +14639,7 @@ window.ROTATION = {
      "slot": 173,
      "species": "Igglybuff",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -17847,7 +17863,23 @@ window.ROTATION = {
      "species": "Vullaby",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Big Pecks",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
