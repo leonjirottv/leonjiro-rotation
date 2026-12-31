@@ -5667,8 +5667,25 @@ window.ROTATION = {
      "slot": 345,
      "species": "Venusaur",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 4
+     "hosted": 8,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 346,
@@ -12364,8 +12381,25 @@ window.ROTATION = {
      "slot": 406,
      "species": "Zorua",
      "level": null,
-     "hosted": 12,
-     "variant": "F"
+     "hosted": 14,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Illusion",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 407,
@@ -13436,7 +13470,7 @@ window.ROTATION = {
      "slot": 64,
      "species": "Combee",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -18873,7 +18907,24 @@ window.ROTATION = {
      "species": "Zorua",
      "level": null,
      "hosted": 0,
-     "variant": "F"
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Illusion",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 407,
