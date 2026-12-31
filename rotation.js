@@ -2540,7 +2540,7 @@ window.ROTATION = {
      "slot": 164,
      "species": "Hoothoot",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -8251,7 +8251,24 @@ window.ROTATION = {
      "slot": 172,
      "species": "Horsea",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       28,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12185,7 +12202,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beartic",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
