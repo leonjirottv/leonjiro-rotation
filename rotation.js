@@ -4215,7 +4215,7 @@ window.ROTATION = {
      "slot": 270,
      "species": "Rufflet",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -8482,7 +8482,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Kingdra",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -14037,7 +14037,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Goomy",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
