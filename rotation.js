@@ -2531,7 +2531,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Hydreigon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -3898,7 +3898,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -8851,7 +8851,7 @@ window.ROTATION = {
      "slot": 191,
      "species": "Krabby",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -20383,7 +20383,7 @@ window.ROTATION = {
      "slot": 340,
      "species": "Snover",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
