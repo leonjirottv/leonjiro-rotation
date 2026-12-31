@@ -940,7 +940,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Charizard",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -10656,7 +10656,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Smoochum",
      "level": null,
-     "hosted": 21,
+     "hosted": 22,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -17683,7 +17683,7 @@ window.ROTATION = {
      "slot": 356,
      "species": "Throh",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
