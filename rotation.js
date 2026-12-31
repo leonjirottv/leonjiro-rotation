@@ -424,25 +424,25 @@ window.ROTATION = {
      "slot": 21,
      "species": "Bagon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Bashful",
       "ability": "Rock Head",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       31,
+       29,
+       30,
        31,
        31,
-       5
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 22,
@@ -10555,7 +10555,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Smoochum",
      "level": null,
-     "hosted": 18,
+     "hosted": 20,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -17385,7 +17385,7 @@ window.ROTATION = {
      "slot": 356,
      "species": "Throh",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
