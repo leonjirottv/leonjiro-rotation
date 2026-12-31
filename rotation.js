@@ -5595,8 +5595,25 @@ window.ROTATION = {
      "slot": 342,
      "species": "Unfezant",
      "level": null,
-     "hosted": 2,
-     "variant": "M"
+     "hosted": 4,
+     "variant": "M",
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Super Luck",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 343,
@@ -9021,7 +9038,7 @@ window.ROTATION = {
      "slot": 196,
      "species": "Leafeon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bashful",
@@ -13250,12 +13267,12 @@ window.ROTATION = {
      "slot": 59,
      "species": "Claydol",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
       "ability": "Levitate",
       "abilityHidden": true,
-      "gender": "Genderless",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -13264,9 +13281,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
