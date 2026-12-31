@@ -697,7 +697,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bonsly",
      "level": null,
-     "hosted": 15,
+     "hosted": 17,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6395,7 +6395,24 @@ window.ROTATION = {
      "slot": 24,
      "species": "Azurill",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Thick Fat",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -13542,7 +13559,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Comfey",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
