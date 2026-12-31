@@ -5131,8 +5131,24 @@ window.ROTATION = {
      "slot": 324,
      "species": "Thievul",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Unburden",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -9251,7 +9267,7 @@ window.ROTATION = {
      "species": "MimeJr",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "statsVariants": 3,
      "variant": "F"
     },
     {
@@ -11398,13 +11414,13 @@ window.ROTATION = {
      "slot": 376,
      "species": "Unfezant",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "M",
      "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Big Pecks",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -11413,9 +11429,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -15404,8 +15420,24 @@ window.ROTATION = {
      "slot": 230,
      "species": "MimeJr",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Soundproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
