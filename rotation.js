@@ -6236,7 +6236,24 @@ window.ROTATION = {
      "slot": 362,
      "species": "Xatu",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Early Bird",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -7049,7 +7066,7 @@ window.ROTATION = {
      "slot": 29,
      "species": "Basculin",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -14994,7 +15011,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
