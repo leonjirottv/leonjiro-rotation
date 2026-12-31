@@ -2554,8 +2554,25 @@ window.ROTATION = {
      "slot": 168,
      "species": "Indeedee",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 169,
@@ -5981,7 +5998,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Barraskewda",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -18022,7 +18039,7 @@ window.ROTATION = {
      "slot": 272,
      "species": "Poliwrath",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
