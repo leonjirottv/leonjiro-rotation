@@ -6013,8 +6013,24 @@ window.ROTATION = {
      "slot": 354,
      "species": "Whismur",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2,
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Rattled",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11992,7 +12008,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -13600,7 +13616,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Blipbug",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
