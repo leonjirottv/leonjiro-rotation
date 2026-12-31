@@ -2475,7 +2475,7 @@ window.ROTATION = {
      "slot": 162,
      "species": "Hitmonlee",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -12875,7 +12875,7 @@ window.ROTATION = {
      "slot": 368,
      "species": "Trapinch",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -18678,7 +18678,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Pincurchin",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
