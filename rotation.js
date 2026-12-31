@@ -3655,7 +3655,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "NidoranF",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -6794,7 +6794,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Blastoise",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
@@ -18698,7 +18698,7 @@ window.ROTATION = {
      "slot": 373,
      "species": "Tyrogue",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
