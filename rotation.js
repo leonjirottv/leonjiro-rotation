@@ -5219,7 +5219,7 @@ window.ROTATION = {
      "slot": 327,
      "species": "Togepi",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12001,9 +12001,25 @@ window.ROTATION = {
      "slot": 397,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Telepathy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 398,
@@ -17676,7 +17692,7 @@ window.ROTATION = {
      "slot": 365,
      "species": "Toxel",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18349,7 +18365,23 @@ window.ROTATION = {
      "species": "Wobbuffet",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Telepathy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
