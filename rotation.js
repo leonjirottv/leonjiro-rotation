@@ -4423,7 +4423,7 @@ window.ROTATION = {
      "slot": 280,
      "species": "Sawk",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -10672,7 +10672,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Smoochum",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -15956,7 +15956,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Nidoking",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
