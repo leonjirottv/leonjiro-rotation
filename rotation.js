@@ -2491,8 +2491,24 @@ window.ROTATION = {
      "slot": 164,
      "species": "Hoothoot",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Careful",
+      "ability": "Tinted Lens",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -11036,7 +11052,7 @@ window.ROTATION = {
      "slot": 309,
      "species": "Salandit",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -14545,7 +14561,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
