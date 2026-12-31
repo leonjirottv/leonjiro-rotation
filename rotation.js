@@ -5195,7 +5195,7 @@ window.ROTATION = {
      "slot": 326,
      "species": "Togekiss",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -12626,7 +12626,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Budew",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
