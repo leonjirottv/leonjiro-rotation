@@ -5633,7 +5633,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -11874,7 +11874,7 @@ window.ROTATION = {
      "slot": 257,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -20111,7 +20111,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Rookidee",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
