@@ -697,7 +697,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bonsly",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12169,23 +12169,23 @@ window.ROTATION = {
      "slot": 402,
      "species": "Yamask",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Wandering Spirit",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       22,
-       30,
-       22,
-       20,
-       30,
+       31,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "F"
     },
@@ -18516,7 +18516,7 @@ window.ROTATION = {
      "slot": 400,
      "species": "Wynaut",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18566,21 +18566,21 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Wandering Spirit",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
-       22,
-       30,
-       22,
-       20,
-       30,
+       31,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "nature": "Brave",
-      "shiny": "square",
-      "stars": null
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
      },
      "variant": "F"
     },
