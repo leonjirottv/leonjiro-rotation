@@ -5435,7 +5435,7 @@ window.ROTATION = {
      "slot": 336,
      "species": "Turtonator",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -12041,7 +12041,7 @@ window.ROTATION = {
      "slot": 398,
      "species": "Woobat",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -18452,8 +18452,24 @@ window.ROTATION = {
      "slot": 400,
      "species": "Wynaut",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Shadow Tag",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
