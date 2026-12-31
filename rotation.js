@@ -4697,7 +4697,24 @@ window.ROTATION = {
      "slot": 301,
      "species": "Skwovet",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Cheek Pouch",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -6662,7 +6679,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Conkeldurr",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -15062,7 +15079,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Kingdra",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
