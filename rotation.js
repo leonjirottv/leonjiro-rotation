@@ -1711,7 +1711,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Escavalier",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -2475,23 +2475,23 @@ window.ROTATION = {
      "slot": 162,
      "species": "Hitmonlee",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "ability": "Reckless",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Rash",
+      "ability": "Limber",
+      "abilityHidden": false,
       "ivs": [
-       28,
-       17,
+       31,
+       31,
        31,
        31,
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -10181,7 +10181,7 @@ window.ROTATION = {
      "slot": 269,
      "species": "Politoed",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -18072,7 +18072,7 @@ window.ROTATION = {
      "slot": 272,
      "species": "Poliwrath",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
