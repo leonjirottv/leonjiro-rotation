@@ -697,7 +697,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bonsly",
      "level": null,
-     "hosted": 17,
+     "hosted": 19,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6395,7 +6395,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Azurill",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -13607,12 +13607,12 @@ window.ROTATION = {
      "slot": 67,
      "species": "Copperajah",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Heavy Metal",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": true,
       "ivs": [
        31,
        31,
@@ -13621,9 +13621,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": true
      },
      "variant": "F"
     },
