@@ -683,7 +683,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Blissey",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -6890,12 +6890,12 @@ window.ROTATION = {
      "slot": 23,
      "species": "Azumarill",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Female",
+      "nature": "Naive",
       "ability": "Thick Fat",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6904,9 +6904,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -14747,8 +14747,24 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dewpider",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Water Bubble",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
