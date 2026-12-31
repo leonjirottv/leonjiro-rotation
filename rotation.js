@@ -1140,13 +1140,13 @@ window.ROTATION = {
      "slot": 67,
      "species": "Combee",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "variant": "F",
      "stats": {
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Honey Gather",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -1155,9 +1155,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Timid",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -10789,7 +10789,7 @@ window.ROTATION = {
      "slot": 292,
      "species": "Riolu",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -19278,7 +19278,7 @@ window.ROTATION = {
      "slot": 395,
      "species": "Wishiwashi",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
