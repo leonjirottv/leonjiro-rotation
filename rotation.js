@@ -1273,7 +1273,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Cubone",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -6662,10 +6662,10 @@ window.ROTATION = {
      "slot": 66,
      "species": "Conkeldurr",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
+      "nature": "Gentle",
       "ability": "Iron Fist",
       "abilityHidden": true,
       "ivs": [
@@ -6674,10 +6674,10 @@ window.ROTATION = {
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -13197,7 +13197,7 @@ window.ROTATION = {
      "hosted": 0,
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
+      "nature": "Gentle",
       "ability": "Iron Fist",
       "abilityHidden": true,
       "ivs": [
@@ -13206,10 +13206,10 @@ window.ROTATION = {
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
