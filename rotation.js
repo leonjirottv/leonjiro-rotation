@@ -6029,7 +6029,7 @@ window.ROTATION = {
      "slot": 354,
      "species": "Whismur",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -11472,7 +11472,7 @@ window.ROTATION = {
      "slot": 324,
      "species": "Shinx",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -19020,7 +19020,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
