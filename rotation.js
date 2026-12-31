@@ -940,8 +940,25 @@ window.ROTATION = {
      "slot": 55,
      "species": "Charizard",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 8
+     "hosted": 11,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 56,
@@ -9588,7 +9605,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -12773,7 +12790,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Caterpie",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12989,7 +13006,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Cherubi",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
