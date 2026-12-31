@@ -3346,7 +3346,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Manectric",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Naughty",
@@ -12238,7 +12238,7 @@ window.ROTATION = {
      "slot": 379,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -14240,8 +14240,25 @@ window.ROTATION = {
      "slot": 73,
      "species": "Cradily",
      "level": null,
-     "hosted": 0,
-     "variant": "F"
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Storm Drain",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 74,
