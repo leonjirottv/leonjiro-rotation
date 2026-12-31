@@ -1157,7 +1157,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Combee",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -11893,7 +11893,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -18728,7 +18728,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
