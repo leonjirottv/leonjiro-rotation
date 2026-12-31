@@ -1711,8 +1711,24 @@ window.ROTATION = {
      "slot": 110,
      "species": "Escavalier",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -10165,7 +10181,7 @@ window.ROTATION = {
      "slot": 269,
      "species": "Politoed",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -18176,7 +18192,7 @@ window.ROTATION = {
      "slot": 277,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
