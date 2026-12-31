@@ -12153,7 +12153,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 21,
+     "hosted": 22,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -19165,7 +19165,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 28,
+     "hosted": 30,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
