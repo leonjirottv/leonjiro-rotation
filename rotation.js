@@ -1792,7 +1792,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Elekid",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -6241,9 +6241,25 @@ window.ROTATION = {
      "slot": 8,
      "species": "Amaura",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "variant": "F",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Snow Warning",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 9,
@@ -13775,9 +13791,25 @@ window.ROTATION = {
      "slot": 70,
      "species": "Corsola",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "M",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       26,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 71,
