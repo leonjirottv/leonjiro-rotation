@@ -940,7 +940,7 @@ window.ROTATION = {
      "slot": 55,
      "species": "Charizard",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -11516,8 +11516,24 @@ window.ROTATION = {
      "slot": 382,
      "species": "Vespiquen",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Pressure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12790,7 +12806,7 @@ window.ROTATION = {
      "slot": 46,
      "species": "Caterpie",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18210,7 +18226,23 @@ window.ROTATION = {
      "species": "Vespiquen",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Modest",
+      "ability": "Pressure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
