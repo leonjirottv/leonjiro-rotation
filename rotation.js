@@ -5363,7 +5363,7 @@ window.ROTATION = {
      "slot": 333,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
@@ -11929,7 +11929,7 @@ window.ROTATION = {
      "slot": 394,
      "species": "Wingull",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -17562,7 +17562,7 @@ window.ROTATION = {
      "slot": 361,
      "species": "Togepi",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
