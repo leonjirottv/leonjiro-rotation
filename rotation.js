@@ -10993,12 +10993,12 @@ window.ROTATION = {
      "slot": 305,
      "species": "Rotom",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
       "ability": "Levitate",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -15005,22 +15005,22 @@ window.ROTATION = {
      "slot": 107,
      "species": "Duskull",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Brave",
+      "nature": "Timid",
       "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
-       22,
-       30,
-       22,
-       20,
-       30,
+       31,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -18833,7 +18833,7 @@ window.ROTATION = {
       "gender": "Genderless",
       "nature": "Impish",
       "ability": "Levitate",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
