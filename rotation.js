@@ -697,7 +697,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bonsly",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12169,7 +12169,7 @@ window.ROTATION = {
      "slot": 402,
      "species": "Yamask",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18516,7 +18516,7 @@ window.ROTATION = {
      "slot": 400,
      "species": "Wynaut",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
