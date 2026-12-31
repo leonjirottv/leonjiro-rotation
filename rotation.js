@@ -3655,7 +3655,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "NidoranF",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -10773,8 +10773,25 @@ window.ROTATION = {
      "slot": 292,
      "species": "Riolu",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 4
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 293,
@@ -13322,7 +13339,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Blastoise",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
