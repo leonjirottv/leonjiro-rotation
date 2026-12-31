@@ -5291,7 +5291,7 @@ window.ROTATION = {
      "slot": 330,
      "species": "Toxapex",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -11840,7 +11840,7 @@ window.ROTATION = {
      "slot": 391,
      "species": "Whirlipede",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -15433,7 +15433,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Mantyke",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
