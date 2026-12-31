@@ -5619,7 +5619,7 @@ window.ROTATION = {
      "slot": 343,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -12405,7 +12405,7 @@ window.ROTATION = {
      "slot": 407,
      "species": "Zubat",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -13534,7 +13534,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Conkeldurr",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
