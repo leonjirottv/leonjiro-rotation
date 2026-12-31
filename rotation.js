@@ -4013,7 +4013,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pichu",
      "level": null,
-     "hosted": 20,
+     "hosted": 21,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6034,7 +6034,7 @@ window.ROTATION = {
      "slot": 365,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -10003,7 +10003,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "NidoranM",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -10774,7 +10774,7 @@ window.ROTATION = {
      "species": "Riolu",
      "level": null,
      "hosted": 2,
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 293,
@@ -10782,7 +10782,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 2,
      "variant": "F",
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 294,
@@ -17542,15 +17542,32 @@ window.ROTATION = {
      "slot": 292,
      "species": "Riolu",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Steadfast",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 293,
      "species": "Riolu",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3,
+     "statsVariants": 4,
      "variant": "F"
     },
     {
