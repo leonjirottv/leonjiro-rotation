@@ -972,7 +972,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Cherubi",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
@@ -9621,7 +9621,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -15956,12 +15956,12 @@ window.ROTATION = {
      "slot": 241,
      "species": "Nidoking",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Brave",
       "ability": "Sheer Force",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -15970,9 +15970,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Brave",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "M"
     },
