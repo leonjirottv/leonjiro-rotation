@@ -1848,12 +1848,12 @@ window.ROTATION = {
      "slot": 111,
      "species": "Espeon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Magic Bounce",
-      "abilityHidden": true,
+      "nature": "Careful",
+      "ability": "Synchronize",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -1862,7 +1862,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -6985,7 +6985,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "variant": "F",
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 64,
@@ -6993,7 +6993,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 2,
      "variant": "M",
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 65,
@@ -11732,8 +11732,24 @@ window.ROTATION = {
      "slot": 379,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Hydration",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -13396,16 +13412,32 @@ window.ROTATION = {
      "slot": 63,
      "species": "Combee",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
-     "variant": "F"
+     "hosted": 2,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Honey Gather",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 64,
      "species": "Combee",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3,
+     "statsVariants": 4,
      "variant": "M"
     },
     {
@@ -18241,7 +18273,23 @@ window.ROTATION = {
      "species": "Vaporeon",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Hydration",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
