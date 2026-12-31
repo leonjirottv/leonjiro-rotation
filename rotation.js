@@ -5547,7 +5547,7 @@ window.ROTATION = {
      "slot": 340,
      "species": "Umbreon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -6603,7 +6603,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Budew",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18549,7 +18549,7 @@ window.ROTATION = {
      "slot": 400,
      "species": "Wynaut",
      "level": null,
-     "hosted": 15,
+     "hosted": 17,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
