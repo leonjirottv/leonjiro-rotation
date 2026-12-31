@@ -5729,7 +5729,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Ralts",
      "level": null,
-     "hosted": 4,
+     "hosted": 2,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -8897,7 +8897,25 @@ window.ROTATION = {
      "slot": 53,
      "species": "Charjabug",
      "level": null,
-     "hosted": 0
+     "hosted": 0,
+     "stats": {
+      "ability": "Battery",
+      "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "nature": "Gentle",
+      "shiny": "square",
+      "stars": 3
+     },
+     "variant": "F"
     },
     {
      "slot": 54,
@@ -11874,7 +11892,7 @@ window.ROTATION = {
      "slot": 257,
      "species": "Orbeetle",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -16082,7 +16100,25 @@ window.ROTATION = {
      "slot": 53,
      "species": "Charjabug",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Battery",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 54,
