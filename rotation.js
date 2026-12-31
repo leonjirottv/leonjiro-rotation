@@ -4046,7 +4046,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pichu",
      "level": null,
-     "hosted": 23,
+     "hosted": 24,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -10120,7 +10120,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Nickit",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -13600,8 +13600,24 @@ window.ROTATION = {
      "slot": 38,
      "species": "Blipbug",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3,
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
