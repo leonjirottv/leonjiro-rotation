@@ -3790,7 +3790,7 @@ window.ROTATION = {
      "slot": 234,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -10053,7 +10053,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "NidoranM",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -16953,7 +16953,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Obstagoon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
