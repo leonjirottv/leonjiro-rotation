@@ -4300,7 +4300,7 @@ window.ROTATION = {
      "slot": 262,
      "species": "Riolu",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -10053,7 +10053,7 @@ window.ROTATION = {
      "slot": 245,
      "species": "NidoranM",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -17609,7 +17609,7 @@ window.ROTATION = {
      "slot": 292,
      "species": "Riolu",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
