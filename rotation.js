@@ -5973,13 +5973,13 @@ window.ROTATION = {
      "slot": 353,
      "species": "Whimsicott",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "M",
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Prankster",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -5988,9 +5988,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      }
     },
     {
@@ -8595,7 +8595,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Golett",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Bold",
@@ -14143,10 +14143,10 @@ window.ROTATION = {
      "slot": 71,
      "species": "Corviknight",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Serious",
       "ability": "Mirror Armor",
       "abilityHidden": true,
       "ivs": [
@@ -14158,8 +14158,8 @@ window.ROTATION = {
        31
       ],
       "stars": 5,
-      "shiny": "square",
-      "gmax": false
+      "shiny": "star",
+      "gmax": true
      },
      "variant": "F"
     },
