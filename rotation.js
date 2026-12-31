@@ -5219,7 +5219,7 @@ window.ROTATION = {
      "slot": 327,
      "species": "Togepi",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -17676,7 +17676,7 @@ window.ROTATION = {
      "slot": 365,
      "species": "Toxel",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
