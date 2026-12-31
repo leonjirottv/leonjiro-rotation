@@ -4866,8 +4866,24 @@ window.ROTATION = {
      "slot": 296,
      "species": "Sirfetchd",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Scrappy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -19085,7 +19101,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 22,
+     "hosted": 23,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
