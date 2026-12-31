@@ -6188,8 +6188,24 @@ window.ROTATION = {
      "slot": 360,
      "species": "Wooper",
      "level": null,
-     "hosted": 13,
-     "statsVariants": 3,
+     "hosted": 15,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Damp",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -6850,8 +6866,24 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Rivalry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -14691,7 +14723,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Dedenne",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
