@@ -6212,7 +6212,7 @@ window.ROTATION = {
      "slot": 361,
      "species": "Wynaut",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6954,7 +6954,7 @@ window.ROTATION = {
      "slot": 25,
      "species": "Baltoy",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -14819,7 +14819,7 @@ window.ROTATION = {
      "slot": 83,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
