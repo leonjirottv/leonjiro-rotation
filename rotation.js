@@ -1157,7 +1157,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Combee",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -5949,7 +5949,7 @@ window.ROTATION = {
      "slot": 352,
      "species": "Weavile",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -11893,7 +11893,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 9,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -18728,7 +18728,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
