@@ -5241,7 +5241,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Tranquill",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -8564,7 +8564,7 @@ window.ROTATION = {
      "slot": 185,
      "species": "Kingdra",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Docile",
@@ -17469,12 +17469,13 @@ window.ROTATION = {
      "slot": 376,
      "species": "Unfezant",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "variant": "M",
      "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
       "ability": "Big Pecks",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -17483,11 +17484,10 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Relaxed",
+      "stars": null,
       "shiny": "star",
-      "stars": null
-     },
-     "variant": "M"
+      "gmax": false
+     }
     },
     {
      "slot": 377,
