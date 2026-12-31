@@ -6164,7 +6164,24 @@ window.ROTATION = {
      "slot": 359,
      "species": "Wooloo",
      "level": null,
-     "hosted": 26,
+     "hosted": 27,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12169,7 +12186,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 24,
+     "hosted": 26,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -19181,7 +19198,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 31,
+     "hosted": 32,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
