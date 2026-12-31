@@ -3932,8 +3932,24 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pichu",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3,
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Static",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11414,7 +11430,7 @@ window.ROTATION = {
      "slot": 376,
      "species": "Unfezant",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -15420,7 +15436,7 @@ window.ROTATION = {
      "slot": 230,
      "species": "MimeJr",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
