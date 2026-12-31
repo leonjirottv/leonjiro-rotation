@@ -1560,7 +1560,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Dracovish",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -4237,7 +4237,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Ralts",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -11210,7 +11210,7 @@ window.ROTATION = {
      "slot": 309,
      "species": "Salandit",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -18988,7 +18988,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
