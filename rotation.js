@@ -6140,8 +6140,24 @@ window.ROTATION = {
      "slot": 358,
      "species": "Woobat",
      "level": null,
-     "hosted": 18,
-     "statsVariants": 4,
+     "hosted": 20,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Unaware",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12153,7 +12169,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -19165,7 +19181,7 @@ window.ROTATION = {
      "slot": 366,
      "species": "Toxtricity",
      "level": null,
-     "hosted": 30,
+     "hosted": 31,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
