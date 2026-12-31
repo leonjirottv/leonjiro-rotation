@@ -3997,7 +3997,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pichu",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -8074,9 +8074,27 @@ window.ROTATION = {
     },
     {
      "slot": 123,
-     "species": "Farfetchd",
+     "species": "Gurdurr",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Iron Fist",
+      "abilityHidden": true,
+      "ivs": [
+       5,
+       31,
+       20,
+       31,
+       18,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 124,
@@ -8638,8 +8656,7 @@ window.ROTATION = {
      "species": "Gurdurr",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
-     "variant": "M"
+     "statsVariants": 2
     },
     {
      "slot": 157,
@@ -13297,7 +13314,7 @@ window.ROTATION = {
      "slot": 37,
      "species": "Blastoise",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -13414,8 +13431,24 @@ window.ROTATION = {
      "slot": 46,
      "species": "Caterpie",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3,
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -15313,8 +15346,7 @@ window.ROTATION = {
      "species": "Gurdurr",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
-     "variant": "M"
+     "statsVariants": 2
     },
     {
      "slot": 157,
