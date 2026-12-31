@@ -3016,22 +3016,22 @@ window.ROTATION = {
      "slot": 184,
      "species": "Krabby",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Female",
-      "nature": "Mild",
-      "ability": "Shell Armor",
+      "nature": "Timid",
+      "ability": "Hyper Cutter",
       "abilityHidden": false,
       "ivs": [
-       14,
        31,
-       21,
        31,
-       24,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -11914,7 +11914,7 @@ window.ROTATION = {
      "slot": 373,
      "species": "Tyrogue",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -14798,9 +14798,27 @@ window.ROTATION = {
     },
     {
      "slot": 123,
-     "species": "Farfetchd",
+     "species": "Gurdurr",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Iron Fist",
+      "abilityHidden": true,
+      "ivs": [
+       5,
+       31,
+       20,
+       31,
+       18,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 124,
