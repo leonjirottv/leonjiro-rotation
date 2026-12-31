@@ -2939,8 +2939,24 @@ window.ROTATION = {
      "slot": 180,
      "species": "Klink",
      "level": null,
-     "hosted": 24,
-     "statsVariants": 4
+     "hosted": 26,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Careful",
+      "ability": "Plus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 181,
@@ -11815,8 +11831,24 @@ window.ROTATION = {
      "slot": 373,
      "species": "Tyrogue",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bold",
+      "ability": "Vital Spirit",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -18518,7 +18550,7 @@ window.ROTATION = {
      "slot": 373,
      "species": "Tyrogue",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
