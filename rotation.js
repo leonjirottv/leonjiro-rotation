@@ -5779,21 +5779,21 @@ window.ROTATION = {
      "slot": 349,
      "species": "Wailmer",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
-      "nature": "Quiet",
-      "ability": "Pressure",
-      "abilityHidden": true,
+      "nature": "Naive",
+      "ability": "Oblivious",
+      "abilityHidden": false,
       "ivs": [
        31,
-       5,
-       8,
-       24,
-       23,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -6169,12 +6169,12 @@ window.ROTATION = {
      "slot": 5,
      "species": "Aggron",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
       "ability": "Sturdy",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6183,9 +6183,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Adamant",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -13735,7 +13735,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Corsola",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
