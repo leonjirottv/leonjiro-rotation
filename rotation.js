@@ -697,8 +697,24 @@ window.ROTATION = {
      "slot": 38,
      "species": "Bonsly",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 3,
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -5507,7 +5523,7 @@ window.ROTATION = {
      "slot": 339,
      "species": "Tyrunt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -12129,7 +12145,7 @@ window.ROTATION = {
      "slot": 401,
      "species": "Xatu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -18500,7 +18516,7 @@ window.ROTATION = {
      "slot": 400,
      "species": "Wynaut",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
