@@ -5619,7 +5619,7 @@ window.ROTATION = {
      "slot": 343,
      "species": "Vaporeon",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -12405,8 +12405,24 @@ window.ROTATION = {
      "slot": 407,
      "species": "Zubat",
      "level": null,
-     "hosted": 18,
-     "statsVariants": 2,
+     "hosted": 19,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     }
    ]
@@ -13494,7 +13510,24 @@ window.ROTATION = {
      "slot": 65,
      "species": "Comfey",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Hasty",
+      "ability": "Natural Cure",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -18931,7 +18964,23 @@ window.ROTATION = {
      "species": "Zubat",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     }
    ]
