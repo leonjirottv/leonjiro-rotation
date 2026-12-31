@@ -5571,7 +5571,7 @@ window.ROTATION = {
      "slot": 341,
      "species": "Unfezant",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -12226,8 +12226,24 @@ window.ROTATION = {
      "slot": 403,
      "species": "Yamper",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 3,
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Ball Fetch",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -18549,7 +18565,7 @@ window.ROTATION = {
      "slot": 400,
      "species": "Wynaut",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18622,7 +18638,23 @@ window.ROTATION = {
      "species": "Yamper",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Ball Fetch",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
