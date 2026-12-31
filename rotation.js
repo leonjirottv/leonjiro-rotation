@@ -5755,8 +5755,24 @@ window.ROTATION = {
      "slot": 348,
      "species": "Vulpix",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 4,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Flash Fire",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -6129,12 +6145,12 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aerodactyl",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
+      "gender": "Female",
+      "nature": "Lonely",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6143,9 +6159,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lonely",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -13719,8 +13735,25 @@ window.ROTATION = {
      "slot": 69,
      "species": "Corsola",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Bold",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 70,
