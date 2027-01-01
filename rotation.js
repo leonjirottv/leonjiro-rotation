@@ -179,22 +179,22 @@ window.ROTATION = {
      "slot": 8,
      "species": "Alcremie",
      "level": null,
-     "hosted": 34,
+     "hosted": 36,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
-      "ability": "Aroma Veil",
-      "abilityHidden": true,
+      "nature": "Hasty",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
        31,
        31,
-       0
+       31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": true
      },
      "variant": "F"
@@ -10354,7 +10354,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Milcery",
      "level": null,
-     "hosted": 28,
+     "hosted": 29,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -17579,7 +17579,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Milcery",
      "level": null,
-     "hosted": 13,
+     "hosted": 15,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
