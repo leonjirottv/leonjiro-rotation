@@ -656,12 +656,12 @@ window.ROTATION = {
      "slot": 28,
      "species": "Beheeyem",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Female",
+      "nature": "Quirky",
       "ability": "Analytic",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -670,9 +670,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Quirky",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -12869,12 +12869,12 @@ window.ROTATION = {
      "slot": 351,
      "species": "Swoobat",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
+      "gender": "Female",
+      "nature": "Careful",
       "ability": "Klutz",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -12883,9 +12883,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": 5,
       "shiny": "star",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
@@ -20531,10 +20531,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Female",
+      "nature": "Careful",
       "ability": "Klutz",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -20543,9 +20543,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": 5,
       "shiny": "star",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
@@ -21512,7 +21512,7 @@ window.ROTATION = {
      "slot": 398,
      "species": "Woobat",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
