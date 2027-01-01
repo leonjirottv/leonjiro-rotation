@@ -526,7 +526,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Basculin",
      "level": null,
-     "hosted": 24,
+     "hosted": 25,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7766,7 +7766,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Dracovish",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -7971,7 +7971,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Dreepy",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -15156,7 +15156,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Arctovish",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
