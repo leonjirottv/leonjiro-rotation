@@ -2841,8 +2841,25 @@ window.ROTATION = {
      "slot": 167,
      "species": "Indeedee",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3
+     "hosted": 7,
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Psychic Surge",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 168,
@@ -13462,7 +13479,7 @@ window.ROTATION = {
      "slot": 400,
      "species": "Wynaut",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -17571,7 +17588,7 @@ window.ROTATION = {
      "slot": 206,
      "species": "Lunatone",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Lonely",
