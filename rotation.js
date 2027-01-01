@@ -1174,7 +1174,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Comfey",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -6436,7 +6436,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Basculin",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -20762,12 +20762,12 @@ window.ROTATION = {
      "slot": 319,
      "species": "Scyther",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Female",
-      "nature": "Naughty",
-      "ability": "Steadfast",
-      "abilityHidden": true,
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Technician",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -20777,10 +20777,10 @@ window.ROTATION = {
        31
       ],
       "stars": null,
-      "shiny": "star",
+      "shiny": "square",
       "gmax": false
      },
-     "variant": "F"
+     "variant": "M"
     },
     {
      "slot": 320,
