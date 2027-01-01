@@ -683,7 +683,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Blissey",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -7130,8 +7130,24 @@ window.ROTATION = {
      "slot": 31,
      "species": "Beldum",
      "level": null,
-     "hosted": 15,
-     "statsVariants": 2
+     "hosted": 17,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 32,
@@ -13855,7 +13871,23 @@ window.ROTATION = {
      "species": "Beldum",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 32,
@@ -15122,8 +15154,24 @@ window.ROTATION = {
      "slot": 91,
      "species": "Drakloak",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
