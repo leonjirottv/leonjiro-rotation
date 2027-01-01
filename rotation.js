@@ -1104,7 +1104,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Chansey",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -4354,7 +4354,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pichu",
      "level": null,
-     "hosted": 25,
+     "hosted": 26,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -8132,12 +8132,12 @@ window.ROTATION = {
      "slot": 60,
      "species": "Cleffa",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
       "ability": "Cute Charm",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8146,9 +8146,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Hasty",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -16654,7 +16654,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Gurdurr",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
