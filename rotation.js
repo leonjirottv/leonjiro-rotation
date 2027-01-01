@@ -3520,7 +3520,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Milcery",
      "level": null,
-     "hosted": 48,
+     "hosted": 50,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -10354,7 +10354,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Milcery",
      "level": null,
-     "hosted": 44,
+     "hosted": 45,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -15191,7 +15191,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
