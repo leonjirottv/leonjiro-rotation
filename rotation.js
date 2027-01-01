@@ -2253,7 +2253,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Gloom",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -12951,10 +12951,10 @@ window.ROTATION = {
      "slot": 329,
      "species": "Silicobra",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
-      "nature": "Naughty",
+      "nature": "Timid",
       "ability": "Sand Spit",
       "abilityHidden": false,
       "ivs": [
@@ -12963,9 +12963,9 @@ window.ROTATION = {
        31,
        31,
        31,
-       29
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "star",
       "gmax": false
      },
@@ -20818,7 +20818,7 @@ window.ROTATION = {
      "slot": 288,
      "species": "Remoraid",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
