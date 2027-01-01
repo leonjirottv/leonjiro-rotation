@@ -107,12 +107,12 @@ window.ROTATION = {
      "slot": 5,
      "species": "Aerodactyl",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
+      "gender": "Male",
+      "nature": "Docile",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -121,9 +121,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11953,7 +11953,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 33,
+     "hosted": 34,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
@@ -19191,7 +19191,7 @@ window.ROTATION = {
      "slot": 334,
      "species": "Slowpoke",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Serious",
