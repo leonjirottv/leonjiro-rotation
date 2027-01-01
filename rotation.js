@@ -369,7 +369,7 @@ window.ROTATION = {
      "slot": 16,
      "species": "Aron",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Lax",
@@ -7756,12 +7756,12 @@ window.ROTATION = {
      "slot": 49,
      "species": "Chandelure",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Infiltrator",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7770,9 +7770,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Docile",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -14898,7 +14898,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Clobbopus",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
