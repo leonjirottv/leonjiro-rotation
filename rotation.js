@@ -4514,7 +4514,7 @@ window.ROTATION = {
      "slot": 256,
      "species": "Ralts",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -16438,22 +16438,22 @@ window.ROTATION = {
      "slot": 120,
      "species": "Espurr",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
-      "nature": "Jolly",
-      "ability": "Infiltrator",
+      "nature": "Timid",
+      "ability": "Keen Eye",
       "abilityHidden": false,
       "ivs": [
        31,
-       22,
        31,
-       22,
-       30,
-       11
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
