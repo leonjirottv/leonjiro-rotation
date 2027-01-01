@@ -2539,8 +2539,24 @@ window.ROTATION = {
      "slot": 168,
      "species": "Impidimp",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Prankster",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -7900,8 +7916,24 @@ window.ROTATION = {
      "slot": 150,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Cotton Down",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -14172,7 +14204,24 @@ window.ROTATION = {
      "slot": 157,
      "species": "Grubbin",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
