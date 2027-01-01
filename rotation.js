@@ -2966,7 +2966,7 @@ window.ROTATION = {
      "slot": 181,
      "species": "Klefki",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
@@ -7297,7 +7297,7 @@ window.ROTATION = {
      "slot": 66,
      "species": "Comfey",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Hasty",
@@ -15156,7 +15156,7 @@ window.ROTATION = {
      "slot": 15,
      "species": "Arctovish",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -15170,7 +15170,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
