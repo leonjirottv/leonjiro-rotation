@@ -6677,7 +6677,7 @@ window.ROTATION = {
      "slot": 364,
      "species": "Yamper",
      "level": null,
-     "hosted": 20,
+     "hosted": 22,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7094,7 +7094,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Applin",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -15773,7 +15773,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dewpider",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18357,7 +18357,7 @@ window.ROTATION = {
      "slot": 218,
      "species": "Maractus",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
