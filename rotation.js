@@ -441,7 +441,7 @@ window.ROTATION = {
      "slot": 19,
      "species": "Axew",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -7924,7 +7924,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Charmander",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16373,7 +16373,7 @@ window.ROTATION = {
      "slot": 118,
      "species": "Escavalier",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
