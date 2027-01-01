@@ -393,7 +393,7 @@ window.ROTATION = {
      "slot": 17,
      "species": "Arrokuda",
      "level": null,
-     "hosted": 32,
+     "hosted": 34,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -7780,7 +7780,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Chansey",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
