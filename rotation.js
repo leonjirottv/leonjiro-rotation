@@ -2491,7 +2491,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Hatenna",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -12488,7 +12488,7 @@ window.ROTATION = {
      "slot": 384,
      "species": "Venusaur",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -15618,7 +15618,7 @@ window.ROTATION = {
      "slot": 163,
      "species": "Haunter",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
