@@ -1576,7 +1576,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -1590,7 +1590,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -6436,7 +6436,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Basculin",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -7971,7 +7971,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Dreepy",
      "level": null,
-     "hosted": 4,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Naive",
@@ -20762,7 +20762,7 @@ window.ROTATION = {
      "slot": 319,
      "species": "Scyther",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
