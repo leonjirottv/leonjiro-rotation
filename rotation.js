@@ -3520,7 +3520,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Milcery",
      "level": null,
-     "hosted": 52,
+     "hosted": 53,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -6757,7 +6757,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctovish",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Gentle",
@@ -17579,7 +17579,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Milcery",
      "level": null,
-     "hosted": 32,
+     "hosted": 34,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
