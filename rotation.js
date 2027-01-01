@@ -3298,12 +3298,12 @@ window.ROTATION = {
      "slot": 195,
      "species": "Loudred",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Rash",
       "ability": "Soundproof",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -3312,9 +3312,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11230,7 +11230,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Ponyta",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -18932,7 +18932,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Rookidee",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
