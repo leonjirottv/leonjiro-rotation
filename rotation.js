@@ -4200,7 +4200,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "Pidove",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -13334,7 +13334,7 @@ window.ROTATION = {
      "slot": 396,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -18571,7 +18571,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Ponyta",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "variant": "F",
      "stats": {
       "gender": "Female",
