@@ -4909,8 +4909,24 @@ window.ROTATION = {
      "slot": 327,
      "species": "Togedemaru",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sturdy",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -5658,7 +5674,7 @@ window.ROTATION = {
      "slot": 7,
      "species": "Altaria",
      "level": null,
-     "hosted": 9,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -7885,7 +7901,7 @@ window.ROTATION = {
      "species": "Gossifleur",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "statsVariants": 3,
      "variant": "F"
     },
     {
@@ -14004,8 +14020,24 @@ window.ROTATION = {
      "slot": 150,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Cotton Down",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
