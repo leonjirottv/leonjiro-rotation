@@ -251,7 +251,7 @@ window.ROTATION = {
      "slot": 11,
      "species": "Applin",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7593,7 +7593,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -18520,7 +18520,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Ponyta",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
