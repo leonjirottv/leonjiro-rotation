@@ -857,7 +857,24 @@ window.ROTATION = {
      "slot": 44,
      "species": "Bunnelby",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -11230,7 +11247,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Ponyta",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -16080,12 +16097,12 @@ window.ROTATION = {
      "slot": 124,
      "species": "Feebas",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Adaptability",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -16094,9 +16111,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
