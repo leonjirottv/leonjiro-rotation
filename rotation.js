@@ -6356,7 +6356,7 @@ window.ROTATION = {
      "slot": 367,
      "species": "Zorua",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -11080,7 +11080,7 @@ window.ROTATION = {
      "slot": 277,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18247,7 +18247,7 @@ window.ROTATION = {
      "slot": 276,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
