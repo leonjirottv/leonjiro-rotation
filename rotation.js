@@ -6465,7 +6465,7 @@ window.ROTATION = {
      "slot": 364,
      "species": "Yamper",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -9275,8 +9275,24 @@ window.ROTATION = {
      "slot": 145,
      "species": "Goldeen",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3,
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -14051,8 +14067,24 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Rivalry",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -19551,7 +19583,7 @@ window.ROTATION = {
      "slot": 329,
      "species": "Sizzlipede",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
