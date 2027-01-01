@@ -4132,7 +4132,7 @@ window.ROTATION = {
      "slot": 251,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 20,
+     "hosted": 22,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7345,8 +7345,24 @@ window.ROTATION = {
      "slot": 40,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Leaf Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -15378,27 +15394,26 @@ window.ROTATION = {
     },
     {
      "slot": 99,
-     "species": "Drilbur",
+     "species": "Metagross",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naughty",
-      "ability": "Mold Breaker",
+      "gender": "Genderless",
+      "nature": "Gentle",
+      "ability": "Light Metal",
       "abilityHidden": true,
       "ivs": [
-       12,
+       24,
        31,
-       17,
-       22,
-       16,
-       28
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
+      "stars": 5,
       "shiny": "square",
       "gmax": false
-     },
-     "variant": "M"
+     }
     },
     {
      "slot": 100,
