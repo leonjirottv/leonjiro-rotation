@@ -227,7 +227,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Anorith",
      "level": null,
-     "hosted": 27,
+     "hosted": 28,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -8169,7 +8169,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Dracovish",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -15217,7 +15217,7 @@ window.ROTATION = {
      "slot": 86,
      "species": "Dracovish",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
