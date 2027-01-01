@@ -7094,7 +7094,7 @@ window.ROTATION = {
      "slot": 13,
      "species": "Applin",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -8547,7 +8547,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dewpider",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -15773,7 +15773,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dewpider",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
