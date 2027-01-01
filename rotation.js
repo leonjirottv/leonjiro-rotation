@@ -1095,22 +1095,22 @@ window.ROTATION = {
      "slot": 65,
      "species": "Cleffa",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
-      "nature": "Relaxed",
+      "nature": "Timid",
       "ability": "Cute Charm",
       "abilityHidden": false,
       "ivs": [
-       3,
-       15,
        31,
-       1,
-       8,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -9972,7 +9972,7 @@ window.ROTATION = {
      "slot": 240,
      "species": "Munchlax",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -20978,7 +20978,7 @@ window.ROTATION = {
      "slot": 377,
      "species": "Tyrunt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
