@@ -5102,7 +5102,7 @@ window.ROTATION = {
      "slot": 301,
      "species": "Skwovet",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11218,7 +11218,7 @@ window.ROTATION = {
      "slot": 269,
      "species": "Politoed",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -17427,7 +17427,7 @@ window.ROTATION = {
      "slot": 198,
      "species": "Liepard",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
