@@ -5325,7 +5325,7 @@ window.ROTATION = {
      "slot": 309,
      "species": "Solrock",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -5339,7 +5339,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7948,12 +7948,12 @@ window.ROTATION = {
      "slot": 55,
      "species": "Cherrim",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Flower Gift",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7962,9 +7962,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -14869,10 +14869,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Flower Gift",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -14881,9 +14881,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -19181,7 +19181,8 @@ window.ROTATION = {
      "slot": 283,
      "species": "Ralts",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "variant": "M",
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -19198,8 +19199,7 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     },
-     "variant": "M"
+     }
     },
     {
      "slot": 284,
