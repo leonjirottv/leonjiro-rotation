@@ -6260,8 +6260,24 @@ window.ROTATION = {
      "slot": 363,
      "species": "Yamask",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 11,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Wandering Spirit",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -7090,7 +7106,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beartic",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -15058,7 +15074,7 @@ window.ROTATION = {
      "slot": 89,
      "species": "Dragapult",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
