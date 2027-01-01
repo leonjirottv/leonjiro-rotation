@@ -465,7 +465,24 @@ window.ROTATION = {
      "slot": 20,
      "species": "Azurill",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Thick Fat",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -5325,7 +5342,7 @@ window.ROTATION = {
      "slot": 309,
      "species": "Solrock",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -11658,7 +11675,7 @@ window.ROTATION = {
      "slot": 282,
      "species": "Ralts",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -17788,8 +17805,24 @@ window.ROTATION = {
      "slot": 199,
      "species": "Lileep",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Suction Cups",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
