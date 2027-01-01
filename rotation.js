@@ -5468,7 +5468,7 @@ window.ROTATION = {
      "slot": 330,
      "species": "Toxapex",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -9128,7 +9128,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -15419,12 +15419,12 @@ window.ROTATION = {
      "slot": 100,
      "species": "Druddigon",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
       "ability": "Sheer Force",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -15433,9 +15433,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Bashful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
