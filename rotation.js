@@ -2253,8 +2253,25 @@ window.ROTATION = {
      "slot": 134,
      "species": "Gloom",
      "level": null,
-     "hosted": 0,
-     "variant": "M"
+     "hosted": 1,
+     "variant": "M",
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 135,
@@ -6451,7 +6468,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Beldum",
      "level": null,
-     "hosted": 20,
+     "hosted": 21,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -21746,10 +21763,10 @@ window.ROTATION = {
      "slot": 329,
      "species": "Silicobra",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Naughty",
+      "nature": "Timid",
       "ability": "Sand Spit",
       "abilityHidden": false,
       "ivs": [
@@ -21758,9 +21775,9 @@ window.ROTATION = {
        31,
        31,
        31,
-       29
+       31
       ],
-      "stars": 1,
+      "stars": null,
       "shiny": "star",
       "gmax": false
      },
