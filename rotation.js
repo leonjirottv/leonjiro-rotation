@@ -6332,13 +6332,13 @@ window.ROTATION = {
      "slot": 366,
      "species": "Zoroark",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
-      "nature": "Brave",
+      "nature": "Adamant",
       "ability": "Illusion",
-      "abilityHidden": true,
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -6347,8 +6347,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7297,7 +7297,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Blipbug",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -8220,7 +8220,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 4,
      "variant": "F",
-     "statsVariants": 4
+     "statsVariants": 5
     },
     {
      "slot": 98,
@@ -8228,7 +8228,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "variant": "M",
-     "statsVariants": 4
+     "statsVariants": 5
     },
     {
      "slot": 99,
@@ -15332,16 +15332,32 @@ window.ROTATION = {
      "slot": 97,
      "species": "Drifloon",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 4,
-     "variant": "F"
+     "hosted": 2,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Aftermath",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 98,
      "species": "Drifloon",
      "level": null,
      "hosted": 0,
-     "statsVariants": 4,
+     "statsVariants": 5,
      "variant": "M"
     },
     {
