@@ -83,7 +83,7 @@ window.ROTATION = {
      "slot": 4,
      "species": "Aegislash",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -13170,7 +13170,7 @@ window.ROTATION = {
      "slot": 392,
      "species": "Whismur",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -15784,7 +15784,7 @@ window.ROTATION = {
      "slot": 107,
      "species": "Duskull",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
