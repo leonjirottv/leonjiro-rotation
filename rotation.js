@@ -4008,7 +4008,7 @@ window.ROTATION = {
      "slot": 237,
      "species": "Omanyte",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Male",
       "nature": "Naughty",
@@ -9425,7 +9425,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Growlithe",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -20873,7 +20873,7 @@ window.ROTATION = {
      "slot": 403,
      "species": "Yamper",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
