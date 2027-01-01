@@ -1104,7 +1104,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Chansey",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -11431,9 +11431,25 @@ window.ROTATION = {
      "slot": 261,
      "species": "Pancham",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3,
-     "variant": "M"
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 262,
@@ -16654,7 +16670,7 @@ window.ROTATION = {
      "slot": 123,
      "species": "Gurdurr",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
