@@ -417,12 +417,12 @@ window.ROTATION = {
      "slot": 18,
      "species": "Audino",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Regenerator",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -431,9 +431,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -7836,12 +7836,12 @@ window.ROTATION = {
      "slot": 51,
      "species": "Charizard",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
-      "gender": "Male",
-      "nature": "Careful",
-      "ability": "Solar Power",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Blaze",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -7850,11 +7850,11 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
-      "gmax": false
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 52,
@@ -16253,21 +16253,21 @@ window.ROTATION = {
      "slot": 115,
      "species": "Elekid",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
-      "nature": "Sassy",
+      "nature": "Hasty",
       "ability": "Static",
       "abilityHidden": false,
       "ivs": [
-       25,
        31,
        31,
        31,
        31,
-       29
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
