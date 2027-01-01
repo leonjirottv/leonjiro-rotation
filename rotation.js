@@ -537,7 +537,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Baltoy",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -560,7 +560,7 @@ window.ROTATION = {
      "slot": 24,
      "species": "Barbaracle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Sassy",
@@ -8029,8 +8029,24 @@ window.ROTATION = {
      "slot": 57,
      "species": "Chinchou",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Rash",
+      "ability": "Illuminate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -16566,7 +16582,7 @@ window.ROTATION = {
      "slot": 122,
      "species": "Exploud",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
