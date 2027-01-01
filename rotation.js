@@ -1576,7 +1576,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -7137,10 +7137,10 @@ window.ROTATION = {
      "slot": 88,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Genderless",
-      "nature": "Gentle",
+      "nature": "Quiet",
       "ability": "Sand Rush",
       "abilityHidden": true,
       "ivs": [
@@ -7151,7 +7151,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -9146,7 +9146,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Mareanie",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -15573,8 +15573,24 @@ window.ROTATION = {
      "slot": 248,
      "species": "Nincada",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
