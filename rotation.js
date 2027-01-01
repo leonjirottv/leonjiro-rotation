@@ -1132,7 +1132,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Chewtle",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7478,7 +7478,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Blipbug",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
