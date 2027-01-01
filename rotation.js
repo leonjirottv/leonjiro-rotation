@@ -1275,8 +1275,24 @@ window.ROTATION = {
      "slot": 78,
      "species": "Cubchoo",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Snow Cloak",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -6737,7 +6753,7 @@ window.ROTATION = {
      "slot": 70,
      "species": "Corsola",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Bold",
@@ -7375,9 +7391,25 @@ window.ROTATION = {
      "slot": 111,
      "species": "Eevee",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "F",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Female",
+      "nature": "Careful",
+      "ability": "Anticipation",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 112,
@@ -15035,7 +15067,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Lillipup",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
