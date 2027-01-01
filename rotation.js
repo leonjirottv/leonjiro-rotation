@@ -5468,7 +5468,7 @@ window.ROTATION = {
      "slot": 330,
      "species": "Toxapex",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -7369,7 +7369,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Budew",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -9128,7 +9128,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -15419,7 +15419,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Druddigon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
