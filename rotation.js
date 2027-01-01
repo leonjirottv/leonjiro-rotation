@@ -2075,7 +2075,7 @@ window.ROTATION = {
      "slot": 115,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -10759,7 +10759,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Nickit",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16736,7 +16736,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Growlithe",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
