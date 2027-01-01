@@ -417,7 +417,7 @@ window.ROTATION = {
      "slot": 18,
      "species": "Audino",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -7860,7 +7860,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Charizard",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -7874,7 +7874,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -16277,8 +16277,24 @@ window.ROTATION = {
      "slot": 116,
      "species": "Elgyem",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Telepathy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
