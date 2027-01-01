@@ -1576,7 +1576,7 @@ window.ROTATION = {
      "slot": 92,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Genderless",
       "nature": "Naive",
@@ -7388,7 +7388,7 @@ window.ROTATION = {
      "slot": 104,
      "species": "Duosion",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Bold",
@@ -7825,7 +7825,7 @@ window.ROTATION = {
      "species": "Foongus",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "statsVariants": 3,
      "variant": "F"
     },
     {
@@ -13799,8 +13799,24 @@ window.ROTATION = {
      "slot": 129,
      "species": "Foongus",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Effect Spore",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
