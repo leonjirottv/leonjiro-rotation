@@ -3577,7 +3577,7 @@ window.ROTATION = {
      "slot": 215,
      "species": "Miltank",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -8498,7 +8498,25 @@ window.ROTATION = {
      "slot": 106,
      "species": "Dusknoir",
      "level": null,
-     "hosted": 0
+     "hosted": 0,
+     "stats": {
+      "ability": "Pressure",
+      "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "nature": "Gentle",
+      "shiny": "square",
+      "stars": null
+     },
+     "variant": "F"
     },
     {
      "slot": 107,
@@ -10728,8 +10746,24 @@ window.ROTATION = {
      "slot": 246,
      "species": "Nincada",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 3,
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -15726,7 +15760,25 @@ window.ROTATION = {
      "slot": 106,
      "species": "Dusknoir",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Pressure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 107,
@@ -18003,7 +18055,23 @@ window.ROTATION = {
      "species": "Nincada",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Compound Eyes",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
