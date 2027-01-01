@@ -289,7 +289,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -3520,7 +3520,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Milcery",
      "level": null,
-     "hosted": 53,
+     "hosted": 54,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -10354,7 +10354,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Milcery",
      "level": null,
-     "hosted": 46,
+     "hosted": 47,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -17579,7 +17579,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Milcery",
      "level": null,
-     "hosted": 34,
+     "hosted": 35,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
