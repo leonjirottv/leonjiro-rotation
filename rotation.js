@@ -1249,7 +1249,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Charmander",
      "level": null,
-     "hosted": 23,
+     "hosted": 24,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -13456,7 +13456,7 @@ window.ROTATION = {
      "slot": 108,
      "species": "Duskull",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -14350,7 +14350,24 @@ window.ROTATION = {
      "slot": 163,
      "species": "Heatmor",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Gluttony",
+      "abilityHidden": false,
+      "ivs": [
+       3,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
