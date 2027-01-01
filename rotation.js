@@ -6345,7 +6345,7 @@ window.ROTATION = {
      "slot": 359,
      "species": "Wooloo",
      "level": null,
-     "hosted": 28,
+     "hosted": 30,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -9458,7 +9458,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Growlithe",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16768,7 +16768,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Growlithe",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
