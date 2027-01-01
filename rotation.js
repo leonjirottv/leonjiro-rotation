@@ -1132,7 +1132,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Chewtle",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6794,7 +6794,7 @@ window.ROTATION = {
      "slot": 10,
      "species": "Anorith",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -20658,7 +20658,7 @@ window.ROTATION = {
      "slot": 392,
      "species": "Whismur",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
