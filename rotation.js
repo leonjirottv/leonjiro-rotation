@@ -322,7 +322,7 @@ window.ROTATION = {
      "slot": 14,
      "species": "Arctozolt",
      "level": null,
-     "hosted": 12,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Calm",
@@ -7112,7 +7112,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 9,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16037,7 +16037,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Eevee",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "F",
      "stats": {
       "gender": "Female",
