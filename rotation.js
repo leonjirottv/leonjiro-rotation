@@ -99,7 +99,7 @@ window.ROTATION = {
      "slot": 6,
      "species": "Alakazam",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -7273,7 +7273,7 @@ window.ROTATION = {
      "slot": 65,
      "species": "Combee",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -17058,7 +17058,7 @@ window.ROTATION = {
      "slot": 128,
      "species": "Fletchinder",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Rash",
