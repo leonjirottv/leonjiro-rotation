@@ -526,21 +526,21 @@ window.ROTATION = {
      "slot": 28,
      "species": "Basculin",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Male",
-      "nature": "Bold",
-      "ability": "Adaptability",
-      "abilityHidden": false,
+      "nature": "Sassy",
+      "ability": "Mold Breaker",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
-       29,
-       12,
-       21,
-       0
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -5743,7 +5743,7 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6436,7 +6436,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Basculin",
      "level": null,
-     "hosted": 16,
+     "hosted": 17,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -16393,10 +16393,10 @@ window.ROTATION = {
      "slot": 88,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Genderless",
-      "nature": "Gentle",
+      "nature": "Quiet",
       "ability": "Sand Rush",
       "abilityHidden": true,
       "ivs": [
@@ -16407,7 +16407,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
