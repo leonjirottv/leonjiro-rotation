@@ -574,7 +574,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 55,
+     "hosted": 56,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -2253,7 +2253,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Gloom",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -10945,7 +10945,7 @@ window.ROTATION = {
      "slot": 241,
      "species": "Musharna",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -17642,7 +17642,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Escavalier",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
