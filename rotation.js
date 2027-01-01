@@ -1116,7 +1116,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Charmander",
      "level": null,
-     "hosted": 20,
+     "hosted": 22,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7756,7 +7756,7 @@ window.ROTATION = {
      "slot": 49,
      "species": "Chandelure",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -18625,8 +18625,24 @@ window.ROTATION = {
      "slot": 261,
      "species": "Pancham",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Iron Fist",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
