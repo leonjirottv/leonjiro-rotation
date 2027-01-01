@@ -656,7 +656,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Beheeyem",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
@@ -680,8 +680,24 @@ window.ROTATION = {
      "slot": 29,
      "species": "Beldum",
      "level": null,
-     "hosted": 44,
-     "statsVariants": 2
+     "hosted": 45,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Lax",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 30,
@@ -8531,8 +8547,24 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dewpider",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Water Bubble",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12869,7 +12901,7 @@ window.ROTATION = {
      "slot": 351,
      "species": "Swoobat",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -15741,7 +15773,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dewpider",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
