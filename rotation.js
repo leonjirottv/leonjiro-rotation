@@ -203,7 +203,7 @@ window.ROTATION = {
      "slot": 9,
      "species": "Amaura",
      "level": null,
-     "hosted": 29,
+     "hosted": 30,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -7473,8 +7473,24 @@ window.ROTATION = {
      "slot": 44,
      "species": "Carbink",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 45,
@@ -17579,7 +17595,7 @@ window.ROTATION = {
      "slot": 227,
      "species": "Milcery",
      "level": null,
-     "hosted": 42,
+     "hosted": 44,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
