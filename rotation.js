@@ -526,7 +526,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Basculin",
      "level": null,
-     "hosted": 25,
+     "hosted": 26,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -7766,7 +7766,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Dracovish",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -16646,8 +16646,24 @@ window.ROTATION = {
      "slot": 104,
      "species": "Duosion",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 5,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naughty",
+      "ability": "Magic Guard",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
