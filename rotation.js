@@ -574,7 +574,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 54,
+     "hosted": 55,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -13516,7 +13516,7 @@ window.ROTATION = {
      "slot": 352,
      "species": "Swinub",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -17642,7 +17642,7 @@ window.ROTATION = {
      "slot": 119,
      "species": "Escavalier",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
