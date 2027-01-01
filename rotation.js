@@ -3169,7 +3169,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Klink",
      "level": null,
-     "hosted": 28,
+     "hosted": 29,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -8974,7 +8974,7 @@ window.ROTATION = {
      "slot": 125,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -18625,7 +18625,7 @@ window.ROTATION = {
      "slot": 261,
      "species": "Pancham",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
