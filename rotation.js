@@ -526,7 +526,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Basculin",
      "level": null,
-     "hosted": 27,
+     "hosted": 28,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -9146,7 +9146,7 @@ window.ROTATION = {
      "slot": 221,
      "species": "Mareanie",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -13104,7 +13104,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Dracovish",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
