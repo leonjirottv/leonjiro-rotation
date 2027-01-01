@@ -4200,7 +4200,24 @@ window.ROTATION = {
      "slot": 247,
      "species": "Pidove",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Big Pecks",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -13317,7 +13334,7 @@ window.ROTATION = {
      "slot": 396,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -18554,7 +18571,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Ponyta",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "variant": "F",
      "stats": {
       "gender": "Female",
