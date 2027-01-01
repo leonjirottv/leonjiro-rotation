@@ -537,7 +537,7 @@ window.ROTATION = {
      "slot": 23,
      "species": "Baltoy",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -10888,7 +10888,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "MrMime",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
