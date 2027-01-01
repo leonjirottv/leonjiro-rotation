@@ -1809,7 +1809,7 @@ window.ROTATION = {
      "slot": 97,
      "species": "Drilbur",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -10888,7 +10888,7 @@ window.ROTATION = {
      "slot": 235,
      "species": "MrMime",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Modest",
@@ -21349,7 +21349,7 @@ window.ROTATION = {
      "slot": 402,
      "species": "Yamask",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
