@@ -6284,25 +6284,25 @@ window.ROTATION = {
      "slot": 364,
      "species": "Yamper",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
-      "gender": "Male",
-      "nature": "Mild",
+      "gender": "Female",
+      "nature": "Timid",
       "ability": "Ball Fetch",
       "abilityHidden": false,
       "ivs": [
-       21,
        31,
-       17,
-       22,
-       17,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 365,
@@ -7201,7 +7201,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Binacle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7225,12 +7225,12 @@ window.ROTATION = {
      "slot": 35,
      "species": "Bisharp",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Inner Focus",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7239,9 +7239,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -13984,10 +13984,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Inner Focus",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -13996,9 +13996,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -15260,12 +15260,12 @@ window.ROTATION = {
      "slot": 94,
      "species": "Dratini",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Shed Skin",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -15274,9 +15274,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
