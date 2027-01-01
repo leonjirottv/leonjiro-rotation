@@ -3169,7 +3169,7 @@ window.ROTATION = {
      "slot": 180,
      "species": "Klink",
      "level": null,
-     "hosted": 29,
+     "hosted": 30,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -7780,8 +7780,24 @@ window.ROTATION = {
      "slot": 50,
      "species": "Chansey",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 2,
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Serene Grace",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -16141,12 +16157,12 @@ window.ROTATION = {
      "slot": 113,
      "species": "Eldegoss",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Sassy",
       "ability": "Cotton Down",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -16155,9 +16171,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Sassy",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
