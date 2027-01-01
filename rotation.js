@@ -465,7 +465,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Azurill",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11675,7 +11675,7 @@ window.ROTATION = {
      "slot": 282,
      "species": "Ralts",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -17805,7 +17805,7 @@ window.ROTATION = {
      "slot": 199,
      "species": "Lileep",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
