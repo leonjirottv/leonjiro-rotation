@@ -1132,8 +1132,24 @@ window.ROTATION = {
      "slot": 59,
      "species": "Chewtle",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 3,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Strong Jaw",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -8877,12 +8893,12 @@ window.ROTATION = {
      "slot": 125,
      "species": "Ferroseed",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Naive",
       "ability": "Iron Barbs",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -8891,9 +8907,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naive",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11281,7 +11297,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Ponyta",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -18437,7 +18453,7 @@ window.ROTATION = {
      "slot": 266,
      "species": "Pidove",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
