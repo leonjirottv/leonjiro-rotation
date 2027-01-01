@@ -1148,7 +1148,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Chewtle",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7112,7 +7112,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -8681,7 +8681,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 10,
      "variant": "F",
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 109,
@@ -8689,7 +8689,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "variant": "M",
-     "statsVariants": 3
+     "statsVariants": 4
     },
     {
      "slot": 110,
@@ -16013,9 +16013,25 @@ window.ROTATION = {
      "slot": 109,
      "species": "Dwebble",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
-     "variant": "M"
+     "hosted": 2,
+     "variant": "M",
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 110,
