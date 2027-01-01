@@ -1770,8 +1770,24 @@ window.ROTATION = {
      "slot": 107,
      "species": "Eevee",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Adaptability",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -6405,21 +6421,21 @@ window.ROTATION = {
      "slot": 48,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 24,
+     "hosted": 10,
      "statsVariants": 2
     },
     {
      "slot": 49,
      "species": "Centiskorch",
      "level": null,
-     "hosted": 0,
+     "hosted": 24,
      "statsVariants": 2
     },
     {
      "slot": 50,
      "species": "Chandelure",
      "level": null,
-     "hosted": 0,
+     "hosted": 4,
      "stats": {
       "ability": "Infiltrator",
       "abilityHidden": true,
@@ -6443,7 +6459,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Chansey",
      "level": null,
-     "hosted": 0,
+     "hosted": 8,
      "statsVariants": 2,
      "variant": "F"
     },
@@ -6451,7 +6467,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Charizard",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -6927,12 +6943,12 @@ window.ROTATION = {
      "slot": 80,
      "species": "Cursola",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Calm",
       "ability": "Weak Armor",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6941,9 +6957,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Calm",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -6968,7 +6984,23 @@ window.ROTATION = {
      "species": "Dewpider",
      "level": null,
      "hosted": 4,
-     "statsVariants": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Water Bubble",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -6976,7 +7008,23 @@ window.ROTATION = {
      "species": "Dhelmise",
      "level": null,
      "hosted": 2,
-     "statsVariants": 2
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Modest",
+      "ability": "Steelworker",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 85,
@@ -7033,7 +7081,7 @@ window.ROTATION = {
      "hosted": 8,
      "stats": {
       "gender": "Genderless",
-      "nature": "Gentle",
+      "nature": "Quiet",
       "ability": "Sand Rush",
       "abilityHidden": true,
       "ivs": [
@@ -7044,7 +7092,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7056,7 +7104,7 @@ window.ROTATION = {
      "hosted": 4,
      "stats": {
       "gender": "Genderless",
-      "nature": "Gentle",
+      "nature": "Quiet",
       "ability": "Sand Rush",
       "abilityHidden": true,
       "ivs": [
@@ -7067,7 +7115,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -20045,7 +20093,7 @@ window.ROTATION = {
      "slot": 294,
      "species": "Riolu",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
