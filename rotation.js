@@ -574,7 +574,7 @@ window.ROTATION = {
      "slot": 30,
      "species": "Beldum",
      "level": null,
-     "hosted": 52,
+     "hosted": 53,
      "stats": {
       "gender": "Genderless",
       "nature": "Lax",
@@ -4137,7 +4137,7 @@ window.ROTATION = {
      "slot": 264,
      "species": "Riolu",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7803,7 +7803,7 @@ window.ROTATION = {
      "slot": 90,
      "species": "Dragapult",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -8143,7 +8143,7 @@ window.ROTATION = {
      "slot": 111,
      "species": "Eevee",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -15413,8 +15413,24 @@ window.ROTATION = {
      "slot": 32,
      "species": "Beldum",
      "level": null,
-     "hosted": 18,
-     "statsVariants": 2
+     "hosted": 20,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Impish",
+      "ability": "Clear Body",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 33,
