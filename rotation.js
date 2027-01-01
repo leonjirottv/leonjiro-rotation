@@ -1001,7 +1001,7 @@ window.ROTATION = {
      "slot": 50,
      "species": "Caterpie",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7112,7 +7112,7 @@ window.ROTATION = {
      "slot": 22,
      "species": "Axew",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16037,7 +16037,7 @@ window.ROTATION = {
      "slot": 110,
      "species": "Eevee",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "F",
      "stats": {
       "gender": "Female",
