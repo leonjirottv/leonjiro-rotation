@@ -2040,7 +2040,7 @@ window.ROTATION = {
      "slot": 121,
      "species": "Fletchling",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -6451,7 +6451,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Beldum",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Genderless",
       "nature": "Impish",
@@ -21372,7 +21372,7 @@ window.ROTATION = {
      "slot": 312,
      "species": "Salazzle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
