@@ -4746,8 +4746,24 @@ window.ROTATION = {
      "slot": 301,
      "species": "Skorupi",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 4,
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Battle Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -13104,7 +13120,7 @@ window.ROTATION = {
      "slot": 87,
      "species": "Dracovish",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
