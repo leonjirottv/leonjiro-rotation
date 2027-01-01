@@ -4123,8 +4123,25 @@ window.ROTATION = {
      "slot": 260,
      "species": "Remoraid",
      "level": null,
-     "hosted": 16,
-     "statsVariants": 5
+     "hosted": 18,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Hustle",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 261,
@@ -4132,7 +4149,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 16,
      "variant": "F",
-     "statsVariants": 5
+     "statsVariants": 6
     },
     {
      "slot": 262,
@@ -4140,7 +4157,7 @@ window.ROTATION = {
      "level": null,
      "hosted": 4,
      "variant": "M",
-     "statsVariants": 5
+     "statsVariants": 6
     },
     {
      "slot": 263,
@@ -9129,9 +9146,25 @@ window.ROTATION = {
      "slot": 221,
      "species": "Mareanie",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "F",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Merciless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 222,
@@ -15154,7 +15187,23 @@ window.ROTATION = {
      "species": "Mareanie",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Merciless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       29,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
