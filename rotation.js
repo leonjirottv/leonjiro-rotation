@@ -683,7 +683,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Blissey",
      "level": null,
-     "hosted": 25,
+     "hosted": 27,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -7177,12 +7177,12 @@ window.ROTATION = {
      "slot": 33,
      "species": "Bewear",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7191,9 +7191,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
@@ -13919,10 +13919,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Female",
+      "nature": "Rash",
       "ability": "Unnerve",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -13931,9 +13931,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Rash",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
@@ -15202,8 +15202,25 @@ window.ROTATION = {
      "slot": 93,
      "species": "Drampa",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Cloud Nine",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 94,
