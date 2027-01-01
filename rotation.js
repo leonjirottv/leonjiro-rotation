@@ -4156,7 +4156,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -7321,7 +7321,7 @@ window.ROTATION = {
      "slot": 39,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -15356,7 +15356,7 @@ window.ROTATION = {
      "slot": 98,
      "species": "Drifloon",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
