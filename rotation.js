@@ -4354,7 +4354,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Pichu",
      "level": null,
-     "hosted": 24,
+     "hosted": 25,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11875,7 +11875,7 @@ window.ROTATION = {
      "slot": 285,
      "species": "Relicanth",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -19415,7 +19415,8 @@ window.ROTATION = {
      "slot": 282,
      "species": "Ralts",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
+     "variant": "F",
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -19432,8 +19433,7 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     },
-     "variant": "F"
+     }
     },
     {
      "slot": 283,
