@@ -3267,7 +3267,7 @@ window.ROTATION = {
      "slot": 193,
      "species": "Linoone",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -11247,7 +11247,7 @@ window.ROTATION = {
      "slot": 273,
      "species": "Ponyta",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -20415,8 +20415,24 @@ window.ROTATION = {
      "slot": 386,
      "species": "Wailmer",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Male",
+      "nature": "Naive",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
