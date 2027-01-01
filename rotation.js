@@ -6380,23 +6380,23 @@ window.ROTATION = {
      "slot": 368,
      "species": "Zubat",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
-      "ability": "Inner Focus",
-      "abilityHidden": false,
       "gender": "Male",
-      "gmax": false,
+      "nature": "Impish",
+      "ability": "Infiltrator",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
        31,
        31,
-       23,
+       31,
        31
       ],
-      "nature": "Docile",
-      "shiny": "star",
-      "stars": null
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
      },
      "variant": "M"
     }
@@ -9056,25 +9056,25 @@ window.ROTATION = {
      "slot": 149,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 150,
@@ -16236,23 +16236,23 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 150,
@@ -16282,7 +16282,7 @@ window.ROTATION = {
      "slot": 151,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
