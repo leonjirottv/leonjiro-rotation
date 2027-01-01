@@ -59,7 +59,7 @@ window.ROTATION = {
      "slot": 3,
      "species": "Accelgor",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -9128,7 +9128,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -16234,7 +16234,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
