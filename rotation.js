@@ -526,7 +526,7 @@ window.ROTATION = {
      "slot": 28,
      "species": "Basculin",
      "level": null,
-     "hosted": 28,
+     "hosted": 29,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -9327,7 +9327,7 @@ window.ROTATION = {
      "slot": 247,
      "species": "NidoranF",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -15083,7 +15083,7 @@ window.ROTATION = {
      "slot": 131,
      "species": "Froslass",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Lax",
