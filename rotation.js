@@ -1132,7 +1132,7 @@ window.ROTATION = {
      "slot": 59,
      "species": "Chewtle",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7478,7 +7478,7 @@ window.ROTATION = {
      "slot": 38,
      "species": "Blipbug",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18132,7 +18132,24 @@ window.ROTATION = {
      "slot": 241,
      "species": "Nickit",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
