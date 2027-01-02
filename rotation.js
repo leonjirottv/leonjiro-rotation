@@ -1105,7 +1105,7 @@ window.ROTATION = {
      "slot": 53,
      "species": "Chandelure",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Relaxed",
@@ -9550,8 +9550,24 @@ window.ROTATION = {
      "slot": 202,
      "species": "Lileep",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Suction Cups",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -15274,7 +15290,7 @@ window.ROTATION = {
      "slot": 153,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -16037,7 +16053,23 @@ window.ROTATION = {
      "species": "Lileep",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Suction Cups",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
