@@ -4081,21 +4081,21 @@ window.ROTATION = {
      "slot": 246,
      "species": "Passimian",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
-      "ability": "Defiant",
-      "abilityHidden": true,
+      "nature": "Bashful",
+      "ability": "Receiver",
+      "abilityHidden": false,
       "ivs": [
-       4,
-       11,
        31,
        31,
        31,
-       5
+       31,
+       31,
+       31
       ],
-      "stars": 4,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
@@ -14072,7 +14072,7 @@ window.ROTATION = {
      "slot": 136,
      "species": "Garchomp",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
