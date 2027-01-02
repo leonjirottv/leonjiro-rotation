@@ -2100,22 +2100,22 @@ window.ROTATION = {
      "slot": 116,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Male",
-      "nature": "Timid",
-      "ability": "Steadfast",
-      "abilityHidden": false,
+      "nature": "Careful",
+      "ability": "Scrappy",
+      "abilityHidden": true,
       "ivs": [
-       29,
        31,
-       29,
-       20,
-       27,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "M"
@@ -5097,7 +5097,7 @@ window.ROTATION = {
      "slot": 311,
      "species": "Solrock",
      "level": null,
-     "hosted": 21,
+     "hosted": 22,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -7230,7 +7230,7 @@ window.ROTATION = {
      "slot": 77,
      "species": "Corviknight",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -17880,7 +17880,7 @@ window.ROTATION = {
      "slot": 385,
      "species": "Vanillite",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
