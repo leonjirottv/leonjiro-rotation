@@ -5097,7 +5097,7 @@ window.ROTATION = {
      "slot": 311,
      "species": "Solrock",
      "level": null,
-     "hosted": 20,
+     "hosted": 21,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -7228,11 +7228,27 @@ window.ROTATION = {
     },
     {
      "slot": 77,
-     "species": "Crobat",
+     "species": "Corviknight",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
-     "variant": "M"
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Serious",
+      "ability": "Mirror Armor",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "F"
     },
     {
      "slot": 78,
@@ -17862,14 +17878,14 @@ window.ROTATION = {
     },
     {
      "slot": 385,
-     "species": "Venusaur",
+     "species": "Vanillite",
      "level": null,
-     "hosted": 4,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Adamant",
-      "ability": "Chlorophyll",
-      "abilityHidden": true,
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Ice Body",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
@@ -17878,11 +17894,11 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 386,
