@@ -5608,7 +5608,24 @@ window.ROTATION = {
      "slot": 385,
      "species": "Zigzagoon",
      "level": null,
-     "hosted": 20,
+     "hosted": 21,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Pickup",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -7942,7 +7959,7 @@ window.ROTATION = {
      "slot": 100,
      "species": "Dratini",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Naive",
@@ -15378,7 +15395,7 @@ window.ROTATION = {
      "slot": 114,
      "species": "Dwebble",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "F",
      "stats": {
       "gender": "Female",
