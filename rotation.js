@@ -840,23 +840,23 @@ window.ROTATION = {
      "slot": 48,
      "species": "Butterfree",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
-      "nature": "Quiet",
-      "ability": "Compound Eyes",
-      "abilityHidden": false,
+      "nature": "Lonely",
+      "ability": "Tinted Lens",
+      "abilityHidden": true,
       "ivs": [
-       17,
-       15,
-       14,
        31,
        31,
-       9
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
-      "shiny": "square",
-      "gmax": false
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
      },
      "variant": "M"
     },
@@ -7076,12 +7076,12 @@ window.ROTATION = {
      "slot": 94,
      "species": "Dragalge",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Poison Touch",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7090,9 +7090,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -16984,8 +16984,24 @@ window.ROTATION = {
      "slot": 367,
      "species": "Swinub",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
