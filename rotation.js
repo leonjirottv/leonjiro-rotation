@@ -995,7 +995,25 @@ window.ROTATION = {
      "slot": 58,
      "species": "Charjabug",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Rash",
+      "ability": "Battery",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 59,
@@ -7960,7 +7978,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Garchomp",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -14382,7 +14400,7 @@ window.ROTATION = {
      "slot": 158,
      "species": "Goodra",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
