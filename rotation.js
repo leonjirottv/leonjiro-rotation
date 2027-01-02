@@ -2258,9 +2258,25 @@ window.ROTATION = {
      "slot": 124,
      "species": "Frillish",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "variant": "F",
-     "statsVariants": 5
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 125,
@@ -7398,7 +7414,7 @@ window.ROTATION = {
      "slot": 82,
      "species": "Dedenne",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Timid",
@@ -12876,8 +12892,24 @@ window.ROTATION = {
      "slot": 42,
      "species": "Budew",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 3,
+     "hosted": 13,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
