@@ -5445,8 +5445,25 @@ window.ROTATION = {
      "slot": 361,
      "species": "Venusaur",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 4
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 362,
@@ -12057,7 +12074,7 @@ window.ROTATION = {
      "slot": 397,
      "species": "Wingull",
      "level": null,
-     "hosted": 11,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -15403,7 +15420,7 @@ window.ROTATION = {
      "slot": 204,
      "species": "Litwick",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
