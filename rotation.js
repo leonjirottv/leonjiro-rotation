@@ -1129,7 +1129,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Chansey",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -7927,8 +7927,25 @@ window.ROTATION = {
      "slot": 94,
      "species": "Drampa",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Impish",
+      "ability": "Cloud Nine",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       0
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 95,
@@ -15474,7 +15491,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Growlithe",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
