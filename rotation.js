@@ -5065,7 +5065,7 @@ window.ROTATION = {
      "slot": 311,
      "species": "Solrock",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -6887,8 +6887,24 @@ window.ROTATION = {
      "slot": 62,
      "species": "Clobbopus",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3,
+     "hosted": 7,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Limber",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -7134,7 +7150,7 @@ window.ROTATION = {
      "slot": 75,
      "species": "Crawdaunt",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -14265,10 +14281,10 @@ window.ROTATION = {
      "slot": 140,
      "species": "Gengar",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Modest",
       "ability": "Cursed Body",
       "abilityHidden": true,
       "ivs": [
@@ -14279,8 +14295,8 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": true
      },
      "variant": "F"
