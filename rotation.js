@@ -3567,7 +3567,7 @@ window.ROTATION = {
      "slot": 240,
      "species": "NidoranF",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -8137,25 +8137,25 @@ window.ROTATION = {
      "slot": 163,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 164,
@@ -15312,7 +15312,7 @@ window.ROTATION = {
      "slot": 165,
      "species": "Growlithe",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
