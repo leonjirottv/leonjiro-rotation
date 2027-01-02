@@ -861,7 +861,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Braviary",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -7611,7 +7611,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Cursola",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -18983,14 +18983,14 @@ window.ROTATION = {
     },
     {
      "slot": 385,
-     "species": "Vanillite",
+     "species": "Venusaur",
      "level": null,
-     "hosted": 4,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
-      "nature": "Timid",
-      "ability": "Ice Body",
-      "abilityHidden": false,
+      "nature": "Bold",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
       "ivs": [
        31,
        31,
@@ -19001,7 +19001,7 @@ window.ROTATION = {
       ],
       "stars": null,
       "shiny": "star",
-      "gmax": false
+      "gmax": true
      },
      "variant": "F"
     },
