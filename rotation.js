@@ -2505,7 +2505,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Golbat",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
@@ -11489,7 +11489,7 @@ window.ROTATION = {
      "slot": 351,
      "species": "Stufful",
      "level": null,
-     "hosted": 14,
+     "hosted": 16,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -15397,7 +15397,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Joltik",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
