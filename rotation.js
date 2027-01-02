@@ -5219,7 +5219,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Snom",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7879,8 +7879,24 @@ window.ROTATION = {
      "slot": 92,
      "species": "Drakloak",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -15410,7 +15426,7 @@ window.ROTATION = {
      "slot": 154,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
