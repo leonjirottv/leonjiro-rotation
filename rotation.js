@@ -813,12 +813,12 @@ window.ROTATION = {
      "slot": 40,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
       "ability": "Soundproof",
       "abilityHidden": true,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -827,9 +827,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": 5,
       "shiny": "square",
-      "stars": 5
+      "gmax": false
      },
      "variant": "F"
     },
@@ -5678,7 +5678,7 @@ window.ROTATION = {
      "slot": 347,
      "species": "Venusaur",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Male",
       "nature": "Mild",
@@ -7311,22 +7311,22 @@ window.ROTATION = {
      "slot": 79,
      "species": "Cryogonal",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
-      "nature": "Modest",
+      "nature": "Careful",
       "ability": "Levitate",
       "abilityHidden": false,
       "ivs": [
        31,
        31,
        31,
-       23,
+       31,
        31,
        31
       ],
       "stars": 4,
-      "shiny": "square",
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -14474,21 +14474,21 @@ window.ROTATION = {
      "slot": 142,
      "species": "Gible",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
+      "nature": "Sassy",
       "ability": "Sand Veil",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
+       31,
+       29,
        31,
        31,
-       5
+       30,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
