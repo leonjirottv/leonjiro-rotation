@@ -4557,7 +4557,7 @@ window.ROTATION = {
      "slot": 304,
      "species": "Sharpedo",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Hardy",
@@ -8956,7 +8956,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Liepard",
      "level": null,
-     "hosted": 7,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -17663,8 +17663,24 @@ window.ROTATION = {
      "slot": 401,
      "species": "Venipede",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
