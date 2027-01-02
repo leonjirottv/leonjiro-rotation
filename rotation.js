@@ -5400,7 +5400,7 @@ window.ROTATION = {
      "slot": 321,
      "species": "Swirlix",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7092,7 +7092,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Cleffa",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7711,12 +7711,12 @@ window.ROTATION = {
      "slot": 89,
      "species": "Dragalge",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Poison Touch",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7725,9 +7725,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -15113,25 +15113,25 @@ window.ROTATION = {
      "slot": 151,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 152,
