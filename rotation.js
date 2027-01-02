@@ -669,7 +669,7 @@ window.ROTATION = {
      "slot": 34,
      "species": "Bisharp",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Lonely",
@@ -7498,7 +7498,7 @@ window.ROTATION = {
      "slot": 69,
      "species": "Corphish",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16775,12 +16775,12 @@ window.ROTATION = {
      "slot": 133,
      "species": "Gallade",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Careful",
       "ability": "Justified",
       "abilityHidden": true,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -16789,9 +16789,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Careful",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
