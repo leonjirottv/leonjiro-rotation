@@ -1160,8 +1160,25 @@ window.ROTATION = {
      "slot": 56,
      "species": "Charizard",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 8
+     "hosted": 14,
+     "stats": {
+      "gender": "Male",
+      "nature": "Bashful",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 57,
@@ -7594,7 +7611,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Cursola",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -15180,7 +15197,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Gigalith",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
