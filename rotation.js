@@ -837,7 +837,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -7374,8 +7374,24 @@ window.ROTATION = {
      "slot": 81,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Honey Gather",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -8451,7 +8467,24 @@ window.ROTATION = {
      "species": "Gloom",
      "level": null,
      "hosted": 0,
-     "variant": "F"
+     "variant": "F",
+     "stats": {
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "nature": "Naughty",
+      "shiny": "star",
+      "stars": 4
+     }
     },
     {
      "slot": 146,
@@ -14562,8 +14595,25 @@ window.ROTATION = {
      "slot": 145,
      "species": "Gloom",
      "level": null,
-     "hosted": 0,
-     "variant": "F"
+     "hosted": 1,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Chlorophyll",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 4,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 146,
