@@ -384,23 +384,23 @@ window.ROTATION = {
      "slot": 20,
      "species": "Axew",
      "level": null,
-     "hosted": 12,
+     "hosted": 15,
      "variant": "M",
      "stats": {
       "gender": "Male",
-      "nature": "Modest",
-      "ability": "Mold Breaker",
+      "nature": "Lax",
+      "ability": "Rivalry",
       "abilityHidden": false,
       "ivs": [
-       25,
        31,
-       4,
-       16,
-       23,
+       31,
+       31,
+       31,
+       31,
        31
       ],
-      "stars": 2,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -10779,8 +10779,24 @@ window.ROTATION = {
      "slot": 339,
      "species": "Snom",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 3,
+     "hosted": 13,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -13934,7 +13950,7 @@ window.ROTATION = {
      "slot": 135,
      "species": "Garbodor",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -16745,7 +16761,23 @@ window.ROTATION = {
      "species": "Snom",
      "level": null,
      "hosted": 0,
-     "statsVariants": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
