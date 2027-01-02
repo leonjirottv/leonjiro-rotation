@@ -5219,7 +5219,7 @@ window.ROTATION = {
      "slot": 308,
      "species": "Snom",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -5756,7 +5756,7 @@ window.ROTATION = {
      "slot": 338,
      "species": "Turtonator",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -11710,7 +11710,7 @@ window.ROTATION = {
      "slot": 346,
      "species": "Spritzee",
      "level": null,
-     "hosted": 21,
+     "hosted": 22,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18243,7 +18243,7 @@ window.ROTATION = {
      "slot": 344,
      "species": "Solosis",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
