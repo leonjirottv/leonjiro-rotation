@@ -813,7 +813,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Jolly",
@@ -7547,7 +7547,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Crustle",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -15156,7 +15156,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Gible",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
@@ -15881,7 +15881,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Kabuto",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
