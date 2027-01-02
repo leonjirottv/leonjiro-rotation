@@ -980,7 +980,7 @@ window.ROTATION = {
      "slot": 47,
      "species": "Butterfree",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -7399,7 +7399,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Cursola",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -14199,8 +14199,24 @@ window.ROTATION = {
      "slot": 119,
      "species": "Escavalier",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Impish",
+      "ability": "Overcoat",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
