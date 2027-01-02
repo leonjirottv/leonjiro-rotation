@@ -2399,7 +2399,7 @@ window.ROTATION = {
      "slot": 134,
      "species": "Gloom",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -6638,8 +6638,24 @@ window.ROTATION = {
      "slot": 40,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 9,
-     "statsVariants": 2,
+     "hosted": 10,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lonely",
+      "ability": "Reckless",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -7334,7 +7350,7 @@ window.ROTATION = {
      "slot": 80,
      "species": "Cursola",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Calm",
@@ -14498,7 +14514,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Gigalith",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
