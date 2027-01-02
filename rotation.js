@@ -3944,7 +3944,7 @@ window.ROTATION = {
      "slot": 266,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 16,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -6973,12 +6973,12 @@ window.ROTATION = {
      "slot": 91,
      "species": "Doublade",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
+      "gender": "Female",
+      "nature": "Quiet",
       "ability": "No Guard",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -6987,9 +6987,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Quiet",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -16320,7 +16320,7 @@ window.ROTATION = {
      "slot": 293,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
