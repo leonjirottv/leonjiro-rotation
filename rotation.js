@@ -908,7 +908,24 @@ window.ROTATION = {
      "slot": 44,
      "species": "Buneary",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -10730,8 +10747,24 @@ window.ROTATION = {
      "slot": 303,
      "species": "Roselia",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
+      "ability": "Poison Point",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       29,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -14331,8 +14364,24 @@ window.ROTATION = {
      "slot": 130,
      "species": "Frillish",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Water Absorb",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
