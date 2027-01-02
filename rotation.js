@@ -864,7 +864,7 @@ window.ROTATION = {
      "slot": 49,
      "species": "Carbink",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Relaxed",
@@ -7116,8 +7116,24 @@ window.ROTATION = {
      "slot": 95,
      "species": "Dragapult",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Docile",
+      "ability": "Infiltrator",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12396,7 +12412,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Butterfree",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Hardy",
