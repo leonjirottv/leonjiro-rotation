@@ -621,7 +621,7 @@ window.ROTATION = {
      "slot": 32,
      "species": "Bewear",
      "level": null,
-     "hosted": 8,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -8693,7 +8693,25 @@ window.ROTATION = {
      "slot": 132,
      "species": "Frosmoth",
      "level": null,
-     "hosted": 0
+     "hosted": 0,
+     "stats": {
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "nature": "Gentle",
+      "shiny": "square",
+      "stars": null
+     },
+     "variant": "F"
     },
     {
      "slot": 133,
@@ -10765,7 +10783,7 @@ window.ROTATION = {
      "slot": 248,
      "species": "NidoranM",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -17109,7 +17127,25 @@ window.ROTATION = {
      "slot": 132,
      "species": "Frosmoth",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Shield Dust",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 133,
