@@ -4863,7 +4863,7 @@ window.ROTATION = {
      "slot": 327,
      "species": "Staryu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -11536,8 +11536,24 @@ window.ROTATION = {
      "slot": 410,
      "species": "Weezing",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Misty Surge",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -14063,7 +14079,7 @@ window.ROTATION = {
      "slot": 152,
      "species": "Gloom",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -17655,7 +17671,23 @@ window.ROTATION = {
      "species": "Weezing",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Relaxed",
+      "ability": "Misty Surge",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
