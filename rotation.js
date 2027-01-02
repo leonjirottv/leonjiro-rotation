@@ -861,7 +861,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Braviary",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -7635,7 +7635,7 @@ window.ROTATION = {
      "slot": 81,
      "species": "Cutiefly",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -15221,7 +15221,7 @@ window.ROTATION = {
      "slot": 144,
      "species": "Glaceon",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
