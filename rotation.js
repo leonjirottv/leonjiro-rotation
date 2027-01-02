@@ -3064,7 +3064,7 @@ window.ROTATION = {
      "slot": 177,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -9301,7 +9301,7 @@ window.ROTATION = {
      "slot": 214,
      "species": "Magikarp",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -12214,7 +12214,7 @@ window.ROTATION = {
      "slot": 8,
      "species": "Amaura",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -14385,21 +14385,21 @@ window.ROTATION = {
      "slot": 141,
      "species": "Gible",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Male",
-      "nature": "Naive",
+      "nature": "Hasty",
       "ability": "Sand Veil",
       "abilityHidden": false,
       "ivs": [
-       18,
-       4,
-       11,
        31,
        31,
-       5
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 3,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
