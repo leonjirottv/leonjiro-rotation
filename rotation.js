@@ -1129,7 +1129,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Chansey",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -7927,7 +7927,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Drampa",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -15156,7 +15156,7 @@ window.ROTATION = {
      "slot": 142,
      "species": "Gible",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Sassy",
