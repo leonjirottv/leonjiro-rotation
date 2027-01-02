@@ -5400,7 +5400,24 @@ window.ROTATION = {
      "slot": 321,
      "species": "Swirlix",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sweet Veil",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -7075,7 +7092,7 @@ window.ROTATION = {
      "slot": 61,
      "species": "Cleffa",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -15072,7 +15089,7 @@ window.ROTATION = {
      "slot": 150,
      "species": "Gossifleur",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
