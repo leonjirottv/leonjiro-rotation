@@ -2505,12 +2505,12 @@ window.ROTATION = {
      "slot": 135,
      "species": "Golbat",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Inner Focus",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -2519,9 +2519,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "star",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -11489,8 +11489,24 @@ window.ROTATION = {
      "slot": 351,
      "species": "Stufful",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2,
+     "hosted": 14,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Fluffy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -15381,7 +15397,7 @@ window.ROTATION = {
      "slot": 182,
      "species": "Joltik",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quiet",
