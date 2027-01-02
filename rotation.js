@@ -5756,7 +5756,7 @@ window.ROTATION = {
      "slot": 338,
      "species": "Turtonator",
      "level": null,
-     "hosted": 17,
+     "hosted": 18,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -7903,7 +7903,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Drampa",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -15450,7 +15450,7 @@ window.ROTATION = {
      "slot": 155,
      "species": "Grimmsnarl",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Male",
       "nature": "Modest",
