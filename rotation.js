@@ -891,7 +891,7 @@ window.ROTATION = {
      "slot": 44,
      "species": "Bronzor",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -7203,7 +7203,7 @@ window.ROTATION = {
      "slot": 88,
      "species": "Dewpider",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16516,7 +16516,7 @@ window.ROTATION = {
      "slot": 293,
      "species": "Purrloin",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
