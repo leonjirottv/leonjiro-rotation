@@ -741,8 +741,24 @@ window.ROTATION = {
      "slot": 37,
      "species": "Blissey",
      "level": null,
-     "hosted": 32,
-     "statsVariants": 2,
+     "hosted": 34,
+     "stats": {
+      "gender": "Female",
+      "nature": "Adamant",
+      "ability": "Healer",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -6974,7 +6990,7 @@ window.ROTATION = {
      "slot": 71,
      "species": "Corsola",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -13284,8 +13300,25 @@ window.ROTATION = {
      "slot": 93,
      "species": "Drampa",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3
+     "hosted": 3,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 94,
