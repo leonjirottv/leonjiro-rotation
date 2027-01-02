@@ -837,7 +837,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 12,
+     "hosted": 13,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -6638,7 +6638,7 @@ window.ROTATION = {
      "slot": 40,
      "species": "Bouffalant",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Lonely",
@@ -14538,9 +14538,25 @@ window.ROTATION = {
      "slot": 144,
      "species": "Glaceon",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
-     "variant": "F"
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Ice Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 145,
