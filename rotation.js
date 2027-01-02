@@ -6981,7 +6981,7 @@ window.ROTATION = {
    "switch": "S6",
    "game": "Shield",
    "count": 430,
-   "known": 400,
+   "known": 399,
    "listChanged": "2027-01-02 14:36:09",
    "slots": [
     {
@@ -12734,19 +12734,31 @@ window.ROTATION = {
     },
     {
      "slot": 279,
-     "species": "Phantump",
-     "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "species": null
     },
     {
      "slot": 280,
-     "species": "Phantump",
+     "species": "Pelipper",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 3
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 281,
@@ -20218,7 +20230,7 @@ window.ROTATION = {
      "slot": 367,
      "species": "Swablu",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
