@@ -4863,22 +4863,22 @@ window.ROTATION = {
      "slot": 327,
      "species": "Staryu",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
-      "nature": "Careful",
-      "ability": "Analytic",
-      "abilityHidden": true,
+      "nature": "Quiet",
+      "ability": "Natural Cure",
+      "abilityHidden": false,
       "ivs": [
        31,
        31,
-       5,
-       5,
-       8,
-       24
+       31,
+       31,
+       31,
+       31
       ],
-      "stars": 1,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      }
     },
@@ -7053,7 +7053,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Dracozolt",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Quiet",
@@ -14063,13 +14063,13 @@ window.ROTATION = {
      "slot": 152,
      "species": "Gloom",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "variant": "F",
      "stats": {
+      "gender": "Female",
+      "nature": "Naughty",
       "ability": "Chlorophyll",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -14078,9 +14078,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Naughty",
+      "stars": 4,
       "shiny": "star",
-      "stars": 4
+      "gmax": false
      }
     },
     {
