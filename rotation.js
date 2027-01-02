@@ -768,7 +768,7 @@ window.ROTATION = {
      "slot": 45,
      "species": "Buneary",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Mild",
@@ -9631,12 +9631,27 @@ window.ROTATION = {
     },
     {
      "slot": 235,
-     "species": "Marowak",
+     "species": "Marill",
      "level": null,
-     "hosted": 2,
-     "approx": true,
-     "statsVariants": 2,
-     "variant": "M"
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Thick Fat",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 236,
@@ -17208,7 +17223,25 @@ window.ROTATION = {
      "slot": 235,
      "species": "Marill",
      "level": null,
-     "hosted": 0
+     "hosted": 0,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Thick Fat",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 236,
@@ -19098,7 +19131,7 @@ window.ROTATION = {
      "slot": 356,
      "species": "Snorunt",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
