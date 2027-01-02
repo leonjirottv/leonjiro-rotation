@@ -5118,7 +5118,7 @@ window.ROTATION = {
      "slot": 301,
      "species": "Skorupi",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -11000,8 +11000,24 @@ window.ROTATION = {
      "slot": 302,
      "species": "Rookidee",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3,
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -13486,7 +13502,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Chinchou",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
