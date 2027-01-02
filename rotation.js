@@ -765,12 +765,12 @@ window.ROTATION = {
      "slot": 38,
      "species": "Boltund",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
      "stats": {
+      "gender": "Male",
+      "nature": "Lax",
       "ability": "Strong Jaw",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -779,9 +779,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Lax",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -869,7 +869,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Bronzor",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -7030,7 +7030,7 @@ window.ROTATION = {
      "slot": 72,
      "species": "Corviknight",
      "level": null,
-     "hosted": 19,
+     "hosted": 20,
      "stats": {
       "gender": "Female",
       "nature": "Serious",
@@ -13569,7 +13569,7 @@ window.ROTATION = {
      "slot": 109,
      "species": "Dwebble",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
      "variant": "F",
      "stats": {
       "gender": "Female",
