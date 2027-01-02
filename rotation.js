@@ -384,7 +384,7 @@ window.ROTATION = {
      "slot": 20,
      "species": "Axew",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -6974,9 +6974,25 @@ window.ROTATION = {
      "slot": 71,
      "species": "Corsola",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "variant": "M",
-     "statsVariants": 3
+     "stats": {
+      "gender": "Male",
+      "nature": "Docile",
+      "ability": "Weak Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       26,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     }
     },
     {
      "slot": 72,
@@ -10779,7 +10795,7 @@ window.ROTATION = {
      "slot": 339,
      "species": "Snom",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -13504,9 +13520,25 @@ window.ROTATION = {
      "slot": 109,
      "species": "Dwebble",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "variant": "F",
-     "statsVariants": 4
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 110,
