@@ -5065,7 +5065,7 @@ window.ROTATION = {
      "slot": 311,
      "species": "Solrock",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Genderless",
       "nature": "Brave",
@@ -5079,7 +5079,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -7134,12 +7134,12 @@ window.ROTATION = {
      "slot": 75,
      "species": "Crawdaunt",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
+      "gender": "Female",
+      "nature": "Gentle",
       "ability": "Hyper Cutter",
       "abilityHidden": false,
-      "gender": "Female",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -7148,9 +7148,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Gentle",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "F"
     },
@@ -15561,7 +15561,7 @@ window.ROTATION = {
      "slot": 233,
      "species": "MimeJr",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
