@@ -2258,7 +2258,7 @@ window.ROTATION = {
      "slot": 124,
      "species": "Frillish",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -7438,8 +7438,24 @@ window.ROTATION = {
      "slot": 83,
      "species": "Dewpider",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3,
+     "hosted": 6,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Water Bubble",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12892,7 +12908,7 @@ window.ROTATION = {
      "slot": 42,
      "species": "Budew",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
