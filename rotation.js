@@ -5724,8 +5724,24 @@ window.ROTATION = {
      "slot": 338,
      "species": "Turtonator",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2,
+     "hosted": 14,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Shell Armor",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -9550,7 +9566,7 @@ window.ROTATION = {
      "slot": 202,
      "species": "Lileep",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Adamant",
@@ -13470,7 +13486,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Chinchou",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
