@@ -2100,7 +2100,7 @@ window.ROTATION = {
      "slot": 116,
      "species": "Farfetchd",
      "level": null,
-     "hosted": 9,
+     "hosted": 11,
      "stats": {
       "gender": "Male",
       "nature": "Careful",
@@ -7270,8 +7270,24 @@ window.ROTATION = {
      "slot": 78,
      "species": "Crustle",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Weak Armor",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -17889,7 +17905,7 @@ window.ROTATION = {
      "slot": 384,
      "species": "Venusaur",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
