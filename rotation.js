@@ -7927,7 +7927,7 @@ window.ROTATION = {
      "slot": 94,
      "species": "Drampa",
      "level": null,
-     "hosted": 1,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Impish",
@@ -15491,7 +15491,7 @@ window.ROTATION = {
      "slot": 156,
      "species": "Growlithe",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
