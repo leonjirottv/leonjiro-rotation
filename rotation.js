@@ -717,8 +717,25 @@ window.ROTATION = {
      "slot": 36,
      "species": "Blastoise",
      "level": null,
-     "hosted": 14,
-     "statsVariants": 3
+     "hosted": 15,
+     "stats": {
+      "gender": "Male",
+      "nature": "Lax",
+      "ability": "Rain Dish",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 37,
@@ -8814,10 +8831,10 @@ window.ROTATION = {
      "slot": 193,
      "species": "Koffing",
      "level": null,
-     "hosted": 4,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
-      "nature": "Sassy",
+      "nature": "Brave",
       "ability": "Neutralizing Gas",
       "abilityHidden": false,
       "ivs": [
@@ -8825,11 +8842,11 @@ window.ROTATION = {
        31,
        31,
        31,
-       28,
+       31,
        31
       ],
-      "stars": 4,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
@@ -9129,7 +9146,7 @@ window.ROTATION = {
      "slot": 217,
      "species": "Malamar",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "M",
      "stats": {
       "gender": "Male",
@@ -13893,8 +13910,25 @@ window.ROTATION = {
      "slot": 134,
      "species": "Garbodor",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Brave",
+      "ability": "Aftermath",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 135,
@@ -14766,7 +14800,7 @@ window.ROTATION = {
      "hosted": 0,
      "stats": {
       "gender": "Female",
-      "nature": "Sassy",
+      "nature": "Brave",
       "ability": "Neutralizing Gas",
       "abilityHidden": false,
       "ivs": [
@@ -14774,11 +14808,11 @@ window.ROTATION = {
        31,
        31,
        31,
-       28,
+       31,
        31
       ],
-      "stars": 4,
-      "shiny": "square",
+      "stars": null,
+      "shiny": "star",
       "gmax": false
      },
      "variant": "F"
