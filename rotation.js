@@ -4291,7 +4291,7 @@ window.ROTATION = {
      "slot": 246,
      "species": "Passimian",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Bashful",
@@ -11454,8 +11454,24 @@ window.ROTATION = {
      "slot": 338,
      "species": "Smoochum",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 2,
+     "hosted": 13,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -14875,7 +14891,7 @@ window.ROTATION = {
      "slot": 137,
      "species": "Gardevoir",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -17956,7 +17972,23 @@ window.ROTATION = {
      "species": "Smoochum",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Calm",
+      "ability": "Oblivious",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
