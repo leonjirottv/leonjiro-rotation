@@ -1959,7 +1959,7 @@ window.ROTATION = {
      "slot": 106,
      "species": "Dwebble",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "variant": "F",
      "stats": {
       "gender": "Female",
@@ -12023,7 +12023,7 @@ window.ROTATION = {
      "slot": 384,
      "species": "Venusaur",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
@@ -14218,7 +14218,7 @@ window.ROTATION = {
      "slot": 117,
      "species": "Elgyem",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -14888,8 +14888,24 @@ window.ROTATION = {
      "slot": 147,
      "species": "Goldeen",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 3,
+     "hosted": 1,
+     "stats": {
+      "gender": "Male",
+      "nature": "Hasty",
+      "ability": "Swift Swim",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
