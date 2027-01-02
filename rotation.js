@@ -1959,8 +1959,25 @@ window.ROTATION = {
      "slot": 106,
      "species": "Dwebble",
      "level": null,
-     "hosted": 0,
-     "variant": "F"
+     "hosted": 1,
+     "variant": "F",
+     "stats": {
+      "gender": "Female",
+      "nature": "Relaxed",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 107,
@@ -10302,7 +10319,7 @@ window.ROTATION = {
      "slot": 266,
      "species": "Pelipper",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
@@ -14201,8 +14218,24 @@ window.ROTATION = {
      "slot": 117,
      "species": "Elgyem",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Telepathy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
