@@ -768,7 +768,24 @@ window.ROTATION = {
      "slot": 45,
      "species": "Buneary",
      "level": null,
-     "hosted": 10,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Run Away",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -4372,7 +4389,7 @@ window.ROTATION = {
      "slot": 299,
      "species": "Scraggy",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Impish",
@@ -10488,7 +10505,7 @@ window.ROTATION = {
      "slot": 293,
      "species": "Pumpkaboo",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -19081,9 +19098,25 @@ window.ROTATION = {
      "slot": 356,
      "species": "Snorunt",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "variant": "M",
-     "statsVariants": 2
+     "stats": {
+      "gender": "Male",
+      "nature": "Brave",
+      "ability": "Inner Focus",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 357,
