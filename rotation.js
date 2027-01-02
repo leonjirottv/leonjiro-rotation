@@ -869,8 +869,24 @@ window.ROTATION = {
      "slot": 43,
      "species": "Bronzor",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 2
+     "hosted": 9,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Brave",
+      "ability": "Heatproof",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 44,
@@ -7014,10 +7030,10 @@ window.ROTATION = {
      "slot": 72,
      "species": "Corviknight",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Female",
-      "nature": "Adamant",
+      "nature": "Serious",
       "ability": "Mirror Armor",
       "abilityHidden": true,
       "ivs": [
@@ -7029,8 +7045,8 @@ window.ROTATION = {
        31
       ],
       "stars": 5,
-      "shiny": "square",
-      "gmax": false
+      "shiny": "star",
+      "gmax": true
      },
      "variant": "F"
     },
@@ -13300,7 +13316,7 @@ window.ROTATION = {
      "slot": 93,
      "species": "Drampa",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
