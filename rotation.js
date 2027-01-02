@@ -4840,10 +4840,10 @@ window.ROTATION = {
      "slot": 326,
      "species": "Starmie",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
       "gender": "Genderless",
-      "nature": "Timid",
+      "nature": "Quiet",
       "ability": "Analytic",
       "abilityHidden": true,
       "ivs": [
@@ -4854,7 +4854,7 @@ window.ROTATION = {
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      }
@@ -10928,12 +10928,12 @@ window.ROTATION = {
      "slot": 373,
      "species": "Tauros",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Anger Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -10942,9 +10942,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -17048,10 +17048,10 @@ window.ROTATION = {
      "level": null,
      "hosted": 0,
      "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
       "ability": "Anger Point",
       "abilityHidden": false,
-      "gender": "Male",
-      "gmax": false,
       "ivs": [
        31,
        31,
@@ -17060,9 +17060,9 @@ window.ROTATION = {
        31,
        31
       ],
-      "nature": "Jolly",
+      "stars": null,
       "shiny": "square",
-      "stars": null
+      "gmax": false
      },
      "variant": "M"
     },
@@ -17440,7 +17440,7 @@ window.ROTATION = {
      "slot": 397,
      "species": "Vanillite",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
