@@ -789,8 +789,24 @@ window.ROTATION = {
      "slot": 39,
      "species": "Bonsly",
      "level": null,
-     "hosted": 20,
-     "statsVariants": 3,
+     "hosted": 22,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Sturdy",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -7054,8 +7070,24 @@ window.ROTATION = {
      "slot": 73,
      "species": "Cottonee",
      "level": null,
-     "hosted": 12,
-     "statsVariants": 3,
+     "hosted": 14,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -14136,8 +14168,24 @@ window.ROTATION = {
      "slot": 138,
      "species": "Gastly",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2,
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
