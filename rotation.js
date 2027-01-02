@@ -1779,8 +1779,24 @@ window.ROTATION = {
      "slot": 113,
      "species": "Eevee",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 2,
+     "hosted": 5,
+     "stats": {
+      "gender": "Male",
+      "nature": "Jolly",
+      "ability": "Adaptability",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -8923,7 +8939,7 @@ window.ROTATION = {
      "slot": 212,
      "species": "Liepard",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Docile",
@@ -17078,7 +17094,7 @@ window.ROTATION = {
      "slot": 367,
      "species": "Swablu",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Female",
       "nature": "Quirky",
