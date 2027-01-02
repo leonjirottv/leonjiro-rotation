@@ -837,7 +837,7 @@ window.ROTATION = {
      "slot": 41,
      "species": "Bounsweet",
      "level": null,
-     "hosted": 14,
+     "hosted": 15,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -7547,7 +7547,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Crustle",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7571,7 +7571,7 @@ window.ROTATION = {
      "slot": 79,
      "species": "Cryogonal",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Genderless",
       "nature": "Careful",
@@ -15881,7 +15881,7 @@ window.ROTATION = {
      "slot": 184,
      "species": "Kabuto",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
