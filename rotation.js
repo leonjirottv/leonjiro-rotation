@@ -931,8 +931,25 @@ window.ROTATION = {
      "slot": 56,
      "species": "Charizard",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 8
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Mild",
+      "ability": "Solar Power",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 57,
@@ -7225,8 +7242,24 @@ window.ROTATION = {
      "slot": 102,
      "species": "Dreepy",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 2,
+     "hosted": 3,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -13255,7 +13288,23 @@ window.ROTATION = {
      "species": "Dreepy",
      "level": null,
      "hosted": 0,
-     "statsVariants": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Naive",
+      "ability": "Cursed Body",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 3,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -15824,7 +15873,7 @@ window.ROTATION = {
      "slot": 252,
      "species": "Mudsdale",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Jolly",
