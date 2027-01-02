@@ -5756,7 +5756,7 @@ window.ROTATION = {
      "slot": 338,
      "species": "Turtonator",
      "level": null,
-     "hosted": 15,
+     "hosted": 16,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
@@ -11710,7 +11710,7 @@ window.ROTATION = {
      "slot": 346,
      "species": "Spritzee",
      "level": null,
-     "hosted": 22,
+     "hosted": 24,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -15410,25 +15410,25 @@ window.ROTATION = {
      "slot": 154,
      "species": "Gourgeist",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
      "stats": {
-      "gender": "Male",
-      "nature": "Naive",
+      "gender": "Female",
+      "nature": "Docile",
       "ability": "Insomnia",
       "abilityHidden": true,
       "ivs": [
        31,
        31,
-       28,
+       31,
        31,
        31,
        31
       ],
-      "stars": 5,
+      "stars": null,
       "shiny": "square",
       "gmax": false
      },
-     "variant": "M"
+     "variant": "F"
     },
     {
      "slot": 155,
@@ -18243,7 +18243,7 @@ window.ROTATION = {
      "slot": 344,
      "species": "Solosis",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
