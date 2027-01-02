@@ -6097,8 +6097,24 @@ window.ROTATION = {
      "slot": 357,
      "species": "Wimpod",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 4,
+     "hosted": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Wimp Out",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12253,7 +12269,7 @@ window.ROTATION = {
      "slot": 374,
      "species": "Tympole",
      "level": null,
-     "hosted": 19,
+     "hosted": 22,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -15389,7 +15405,7 @@ window.ROTATION = {
      "slot": 149,
      "species": "Goomy",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
