@@ -1190,7 +1190,7 @@ window.ROTATION = {
      "slot": 58,
      "species": "Charmander",
      "level": null,
-     "hosted": 18,
+     "hosted": 19,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7740,7 +7740,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 9,
+     "hosted": 10,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -15326,7 +15326,7 @@ window.ROTATION = {
      "slot": 147,
      "species": "Goldeen",
      "level": null,
-     "hosted": 2,
+     "hosted": 4,
      "stats": {
       "gender": "Male",
       "nature": "Hasty",
