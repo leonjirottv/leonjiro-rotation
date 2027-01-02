@@ -935,7 +935,7 @@ window.ROTATION = {
      "slot": 52,
      "species": "Caterpie",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16875,7 +16875,8 @@ window.ROTATION = {
      "slot": 355,
      "species": "Snorunt",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "variant": "F",
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16892,8 +16893,7 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     },
-     "variant": "F"
+     }
     },
     {
      "slot": 356,
