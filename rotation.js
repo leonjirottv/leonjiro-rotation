@@ -1064,7 +1064,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Chansey",
      "level": null,
-     "hosted": 7,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -6386,8 +6386,24 @@ window.ROTATION = {
      "slot": 26,
      "species": "Baltoy",
      "level": null,
-     "hosted": 4,
-     "statsVariants": 3
+     "hosted": 6,
+     "stats": {
+      "gender": "Genderless",
+      "nature": "Careful",
+      "ability": "Levitate",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 27,
@@ -17873,7 +17889,7 @@ window.ROTATION = {
      "slot": 384,
      "species": "Venusaur",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Rash",
