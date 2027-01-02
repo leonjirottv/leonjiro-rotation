@@ -11,8 +11,24 @@ window.ROTATION = {
      "slot": 1,
      "species": "Abra",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 2,
+     "hosted": 12,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Synchronize",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -7944,7 +7960,7 @@ window.ROTATION = {
      "slot": 143,
      "species": "Garchomp",
      "level": null,
-     "hosted": 2,
+     "hosted": 3,
      "stats": {
       "gender": "Male",
       "nature": "Calm",
@@ -8205,7 +8221,25 @@ window.ROTATION = {
      "slot": 158,
      "species": "Goodra",
      "level": null,
-     "hosted": 0
+     "hosted": 0,
+     "stats": {
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "gender": "Female",
+      "gmax": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "nature": "Jolly",
+      "shiny": "none",
+      "stars": null
+     },
+     "variant": "F"
     },
     {
      "slot": 159,
@@ -14348,7 +14382,25 @@ window.ROTATION = {
      "slot": 158,
      "species": "Goodra",
      "level": null,
-     "hosted": 0
+     "hosted": 1,
+     "stats": {
+      "gender": "Female",
+      "nature": "Jolly",
+      "ability": "Sap Sipper",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "none",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 159,
@@ -17663,7 +17715,7 @@ window.ROTATION = {
      "slot": 401,
      "species": "Venipede",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
