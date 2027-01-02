@@ -1064,7 +1064,7 @@ window.ROTATION = {
      "slot": 54,
      "species": "Chansey",
      "level": null,
-     "hosted": 6,
+     "hosted": 7,
      "stats": {
       "gender": "Female",
       "nature": "Brave",
@@ -8924,7 +8924,7 @@ window.ROTATION = {
      "slot": 186,
      "species": "Kangaskhan",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Adamant",
@@ -14794,8 +14794,25 @@ window.ROTATION = {
      "slot": 167,
      "species": "Heracross",
      "level": null,
-     "hosted": 0,
-     "statsVariants": 2
+     "hosted": 2,
+     "stats": {
+      "gender": "Male",
+      "nature": "Quiet",
+      "ability": "Swarm",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "M"
     },
     {
      "slot": 168,
