@@ -3534,7 +3534,7 @@ window.ROTATION = {
      "slot": 236,
      "species": "Mudbray",
      "level": null,
-     "hosted": 10,
+     "hosted": 12,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -7283,9 +7283,25 @@ window.ROTATION = {
      "slot": 103,
      "species": "Drifloon",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "variant": "F",
-     "statsVariants": 5
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Aftermath",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     }
     },
     {
      "slot": 104,
@@ -13347,7 +13363,23 @@ window.ROTATION = {
      "species": "Drifloon",
      "level": null,
      "hosted": 0,
-     "statsVariants": 5,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Aftermath",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -14228,7 +14260,7 @@ window.ROTATION = {
      "slot": 157,
      "species": "Golett",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Genderless",
       "nature": "Bold",
