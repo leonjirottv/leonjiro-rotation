@@ -6201,8 +6201,24 @@ window.ROTATION = {
      "slot": 362,
      "species": "Wooper",
      "level": null,
-     "hosted": 10,
-     "statsVariants": 3,
+     "hosted": 11,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Damp",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -12709,8 +12725,24 @@ window.ROTATION = {
      "slot": 397,
      "species": "Wingull",
      "level": null,
-     "hosted": 6,
-     "statsVariants": 3,
+     "hosted": 8,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Keen Eye",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
@@ -13577,7 +13609,7 @@ window.ROTATION = {
      "slot": 51,
      "species": "Chansey",
      "level": null,
-     "hosted": 6,
+     "hosted": 8,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
