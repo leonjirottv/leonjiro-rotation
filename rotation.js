@@ -5678,8 +5678,25 @@ window.ROTATION = {
      "slot": 347,
      "species": "Venusaur",
      "level": null,
-     "hosted": 8,
-     "statsVariants": 4
+     "hosted": 9,
+     "stats": {
+      "gender": "Male",
+      "nature": "Mild",
+      "ability": "Chlorophyll",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": 5,
+      "shiny": "star",
+      "gmax": true
+     },
+     "variant": "M"
     },
     {
      "slot": 348,
@@ -7270,7 +7287,7 @@ window.ROTATION = {
      "slot": 78,
      "species": "Crustle",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -16272,8 +16289,24 @@ window.ROTATION = {
      "slot": 269,
      "species": "Pidove",
      "level": null,
-     "hosted": 2,
-     "statsVariants": 3,
+     "hosted": 4,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Big Pecks",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "F"
     },
     {
