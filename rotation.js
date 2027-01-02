@@ -757,7 +757,7 @@ window.ROTATION = {
      "slot": 35,
      "species": "Bisharp",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "ability": "Defiant",
       "abilityHidden": false,
@@ -781,7 +781,7 @@ window.ROTATION = {
      "slot": 36,
      "species": "Blastoise",
      "level": null,
-     "hosted": 22,
+     "hosted": 0,
      "statsVariants": 3
     },
     {
@@ -867,7 +867,7 @@ window.ROTATION = {
      "slot": 43,
      "species": "Braviary",
      "level": null,
-     "hosted": 13,
+     "hosted": 14,
      "stats": {
       "gender": "Male",
       "nature": "Brave",
@@ -891,28 +891,28 @@ window.ROTATION = {
      "slot": 44,
      "species": "Bronzor",
      "level": null,
-     "hosted": 0,
+     "hosted": 12,
      "statsVariants": 2
     },
     {
      "slot": 45,
      "species": "Buneary",
      "level": null,
-     "hosted": 0,
+     "hosted": 10,
      "variant": "F"
     },
     {
      "slot": 46,
      "species": "Bunnelby",
      "level": null,
-     "hosted": 0,
+     "hosted": 16,
      "variant": "F"
     },
     {
      "slot": 47,
      "species": "Butterfree",
      "level": null,
-     "hosted": 0,
+     "hosted": 6,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -936,7 +936,7 @@ window.ROTATION = {
      "slot": 48,
      "species": "Butterfree",
      "level": null,
-     "hosted": 6,
+     "hosted": 0,
      "stats": {
       "gender": "Male",
       "nature": "Quiet",
@@ -1052,7 +1052,7 @@ window.ROTATION = {
      "slot": 57,
      "species": "Charizard",
      "level": null,
-     "hosted": 0,
+     "hosted": 2,
      "statsVariants": 8
     },
     {
@@ -1157,7 +1157,7 @@ window.ROTATION = {
      "slot": 67,
      "species": "Claydol",
      "level": null,
-     "hosted": 0,
+     "hosted": 14,
      "stats": {
       "ability": "Levitate",
       "abilityHidden": false,
@@ -7163,7 +7163,25 @@ window.ROTATION = {
      "slot": 87,
      "species": "Delibird",
      "level": null,
-     "hosted": 0
+     "hosted": 2,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 88,
@@ -13420,7 +13438,25 @@ window.ROTATION = {
      "slot": 87,
      "species": "Delibird",
      "level": null,
-     "hosted": 0
+     "hosted": 0,
+     "stats": {
+      "gender": "Female",
+      "nature": "Timid",
+      "ability": "Insomnia",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
+     "variant": "F"
     },
     {
      "slot": 88,
@@ -18215,7 +18251,8 @@ window.ROTATION = {
      "slot": 418,
      "species": "Wobbuffet",
      "level": null,
-     "hosted": 0,
+     "hosted": 1,
+     "variant": "F",
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -18232,8 +18269,7 @@ window.ROTATION = {
       "stars": null,
       "shiny": "star",
       "gmax": false
-     },
-     "variant": "F"
+     }
     },
     {
      "slot": 419,
