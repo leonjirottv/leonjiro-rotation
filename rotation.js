@@ -5134,7 +5134,7 @@ window.ROTATION = {
      "slot": 301,
      "species": "Skorupi",
      "level": null,
-     "hosted": 17,
+     "hosted": 19,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
@@ -9510,7 +9510,7 @@ window.ROTATION = {
      "slot": 197,
      "species": "Larvesta",
      "level": null,
-     "hosted": 5,
+     "hosted": 6,
      "stats": {
       "gender": "Female",
       "nature": "Careful",
@@ -17125,7 +17125,7 @@ window.ROTATION = {
      "slot": 268,
      "species": "Phantump",
      "level": null,
-     "hosted": 3,
+     "hosted": 5,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
