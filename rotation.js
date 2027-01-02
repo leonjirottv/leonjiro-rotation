@@ -6201,7 +6201,24 @@ window.ROTATION = {
      "slot": 364,
      "species": "Xatu",
      "level": null,
-     "hosted": 4,
+     "hosted": 6,
+     "stats": {
+      "gender": "Male",
+      "nature": "Adamant",
+      "ability": "Early Bird",
+      "abilityHidden": false,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "square",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -7723,7 +7740,7 @@ window.ROTATION = {
      "slot": 84,
      "species": "Dhelmise",
      "level": null,
-     "hosted": 8,
+     "hosted": 9,
      "stats": {
       "gender": "Genderless",
       "nature": "Modest",
@@ -15285,7 +15302,7 @@ window.ROTATION = {
      "slot": 146,
      "species": "Golbat",
      "level": null,
-     "hosted": 3,
+     "hosted": 4,
      "stats": {
       "gender": "Female",
       "nature": "Timid",
