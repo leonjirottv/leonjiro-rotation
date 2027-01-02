@@ -645,8 +645,24 @@ window.ROTATION = {
      "slot": 33,
      "species": "Binacle",
      "level": null,
-     "hosted": 16,
-     "statsVariants": 2,
+     "hosted": 17,
+     "stats": {
+      "gender": "Male",
+      "nature": "Calm",
+      "ability": "Pickpocket",
+      "abilityHidden": true,
+      "ivs": [
+       31,
+       31,
+       31,
+       31,
+       31,
+       31
+      ],
+      "stars": null,
+      "shiny": "star",
+      "gmax": false
+     },
      "variant": "M"
     },
     {
@@ -10783,7 +10799,7 @@ window.ROTATION = {
      "slot": 248,
      "species": "NidoranM",
      "level": null,
-     "hosted": 11,
+     "hosted": 12,
      "stats": {
       "gender": "Male",
       "nature": "Gentle",
@@ -17127,7 +17143,7 @@ window.ROTATION = {
      "slot": 132,
      "species": "Frosmoth",
      "level": null,
-     "hosted": 1,
+     "hosted": 2,
      "stats": {
       "gender": "Female",
       "nature": "Gentle",
